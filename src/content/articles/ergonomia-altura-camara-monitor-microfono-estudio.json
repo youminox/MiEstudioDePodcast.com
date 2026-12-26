@@ -1,0 +1,191 @@
+{
+  "id": 242,
+  "slug": "ergonomia-altura-camara-monitor-microfono-estudio",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "brazos-tripodes-accesorios",
+  "title": "Altura Ergonómica de Cámara, Monitor y Micro en tu Estudio",
+  "metaDescription": "Evita planos contrapicados poco favorecedores y tensión cervical alineando la lente a la altura de tus ojos y el micro fuera de la vista.",
+  "primaryKeyword": "altura correcta camara monitor estudio podcast",
+  "secondaryKeywords": [
+    "altura correcta camara monitor estudio podcast guia",
+    "altura correcta camara monitor estudio podcast estudio podcast",
+    "brazos tripodes accesorios"
+  ],
+  "searchIntentSummary": "Intención educativa y técnica paso a paso para resolver: altura correcta camara monitor estudio podcast.",
+  "amazonBrandsModels": [],
+  "gearSpecBadge": {
+    "category": "Ergonomía y Geometría de Estudio",
+    "connectivity": "Aplicable a mesas de trabajo, brazos articulados y trípodes",
+    "gainOrResolution": "Lente a nivel ocular · Monitor 15° abajo · Micro a 10–15 cm",
+    "idealRoom": "Escritorios desde 120 cm de ancho y sets de videopodcast",
+    "keyAlert": "Un brazo alto frente al monitor obliga a girar el cuello y rompe el contacto visual"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-27",
+  "publishedAt": "2027-03-27",
+  "updatedAt": "2027-03-27",
+  "readTime": "6 min de lectura",
+  "wordCount": 1236,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "En un estudio de videopodcast, el centro de la lente de la cámara debe quedar exactamente a la altura de tus ojos (o 2 cm por encima) para evitar planos contrapicados desde abajo. El borde superior del monitor principal debe alinearse con tu mirada para que la vista descanse 15 grados hacia abajo sin forzar las cervicales, y el micrófono debe entrar desde un lateral o por debajo con un brazo de perfil bajo a 10–15 cm de tu boca.",
+  "comparisonTable": {
+    "caption": "Medidas ergonómicas de referencia para un escritorio de podcast y vídeo",
+    "headers": [
+      "Elemento del estudio",
+      "Altura o posición ideal",
+      "Distancia recomendada",
+      "Error más frecuente"
+    ],
+    "rows": [
+      [
+        "Cámara principal",
+        "Centro de la lente al nivel de los ojos",
+        "70 cm – 120 cm según focal",
+        "Dejarla sobre la mesa mirando hacia arriba"
+      ],
+      [
+        "Monitor de ordenador",
+        "Borde superior a la altura de los ojos",
+        "55 cm – 75 cm (largo de brazo)",
+        "Colocarlo muy bajo o tapado por la cámara"
+      ],
+      [
+        "Micrófono (brazo bajo)",
+        "Por debajo de la barbilla en ángulo de 45°",
+        "10 cm – 15 cm de la boca",
+        "Tapar la mitad inferior de la cara en plano"
+      ],
+      [
+        "Silla y escritorio",
+        "Codos en ángulo de 90° sobre la mesa",
+        "Pies apoyados planos en el suelo",
+        "Encorvar los hombros hacia el micrófono"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Elgato Wave Mic Arm LP",
+      "badge": "Referencia Perfil Bajo",
+      "bestFor": "Creadores que graban frente a un monitor o teleprompter y no quieren que el brazo tape la pantalla ni la cámara.",
+      "category": "Brazo Articulado Low-Profile",
+      "connectivity": "Rosca 1/4\", 3/8\" y 5/8\" con canales magnéticos para cable XLR/USB",
+      "keySpecHighlight": "Altura mínima bajo monitor · Rotación 360°",
+      "priceRange": "85 € – 100 €",
+      "keySpecs": [
+        "Diseño horizontal de perfil bajo que pasa por debajo de la línea de visión del monitor",
+        "Construcción metálica que soporta hasta 2 kg (apto para Shure SM7B)",
+        "Canaleta magnética oculta para guiar el cable XLR sin bridas",
+        "Mordaza de escritorio acolchada con apertura de hasta 60 mm"
+      ],
+      "pros": [
+        "Despeja por completo el monitor y evita sombras molestas de la luz principal",
+        "Movimiento suave sin muelles ruidosos a la vista"
+      ],
+      "cons": [
+        "No sirve si tienes una mesa con poco fondo y necesitas elevar el micro desde arriba"
+      ],
+      "analysis": "El brazo de perfil bajo cambió la ergonomía de los escritorios de videopodcast: al deslizarse por debajo del monitor y subir únicamente en el último tramo hacia la barbilla, te permite leer guiones en pantalla, mirar a la lente y hablar al micrófono sin adoptar posturas forzadas.",
+      "queryES": "Elgato Wave Mic Arm LP brazo microfono",
+      "queryUS": "Elgato Wave Mic Arm LP low profile"
+    },
+    {
+      "name": "Røde PSA1+",
+      "badge": "Brazo Aéreo Silencioso",
+      "bestFor": "Estudios con mesas amplias o entrevistas de dos personas que prefieren acercar el micro desde arriba o un lateral.",
+      "category": "Brazo Articulado de Estudio",
+      "connectivity": "Rosca 3/8\" y 5/8\" con gestión integrada de cables",
+      "keySpecHighlight": "Muelles internos silenciosos · Alcance 94 cm",
+      "priceRange": "115 € – 135 €",
+      "keySpecs": [
+        "Sistema de paralelogramo con amortiguación de neopreno totalmente silenciosa",
+        "Soporta micrófonos pesados de entre 94 g y 1,2 kg sin ceder",
+        "Alcance horizontal de 940 mm y vertical de 860 mm"
+      ],
+      "pros": [
+        "Cero ruido mecánico al recolocar el micrófono en mitad de una grabación",
+        "Gran alcance para mesas compartidas o invitados en ángulo"
+      ],
+      "cons": [
+        "Si se coloca directamente delante, puede tapar parte del monitor"
+      ],
+      "analysis": "Cuando montas una mesa de entrevistas con dos personas o tienes un escritorio profundo, un brazo aéreo clásico como el Røde PSA1+ resulta más versátil que un perfil bajo, siempre que lo ancles en un lateral de la mesa para que entre en diagonal hacia tu boca sin bloquear la cámara.",
+      "queryES": "Rode PSA1+ brazo microfono estudio",
+      "queryUS": "Rode PSA1+ studio boom arm"
+    }
+  ],
+  "sections": [
+    {
+      "id": "altura-de-camara-y-contacto-visual",
+      "heading": "La regla de la lente a la altura de los ojos y el plano contrapicado",
+      "level": 2,
+      "paragraphs": [
+        "El error visual más común al empezar un videopodcast en escritorio es apoyar la cámara en un trípode corto sobre la mesa o usar la webcam integrada del portátil. Al quedar la lente por debajo de tu barbilla, el plano contrapicado ensancha la mandíbula, muestra el techo de la habitación y transmite sensación de distancia o frialdad.",
+        "Eleva la cámara con un mástil de escritorio (desk mount) o un trípode firme hasta que el centro físico del objetivo coincida exactamente con la línea de tus ojos cuando estás sentado en postura natural. Si trabajas con una focal angular de 24 mm o 28 mm, colocar la lente apenas 2 centímetros por encima de los ojos e inclinarla muy levemente hacia abajo estiliza el rostro sin perder cercanía."
+      ]
+    },
+    {
+      "id": "posicion-del-monitor-y-teleprompter",
+      "heading": "Cómo alinear el monitor para evitar dolor cervical y miradas desviadas",
+      "level": 2,
+      "paragraphs": [
+        "Si grabas entrevistas por Zoom, Riverside o lees notas en directo, la posición del monitor determina tanto tu salud cervical como la naturalidad de tu mirada en vídeo. La regla ergonómica básica indica que el borde superior de la pantalla debe quedar al nivel de tus ojos, a una distancia de entre 55 y 75 centímetros.",
+        "El problema surge cuando la cámara y el monitor compiten por el mismo espacio central. Si pones el monitor en un lado y la cámara delante, pasarás el episodio mirando de reojo al entrevistado. La solución más limpia es montar la cámara justo encima del borde superior del monitor (con un brazo articulado o soporte VESA) y colocar la ventana de videollamada en la parte superior central de la pantalla, pegada a la lente."
+      ],
+      "callout": {
+        "label": "Solución con teleprompter",
+        "text": "Si lees guiones completos o realizas entrevistas largas, un teleprompter con espejo divisor coloca la imagen de tu invitado o tu texto exactamente delante de la lente, logrando contacto visual del 100 % sin girar el cuello."
+      }
+    },
+    {
+      "id": "geometria-del-microfono-fuera-de-plano",
+      "heading": "Geometría del micrófono: sonido cercano sin tapar la cara",
+      "level": 2,
+      "paragraphs": [
+        "En radio solo importa estar cerca de la cápsula, pero en videopodcast un micrófono enorme plantado delante de la boca rompe la expresividad facial. Para conseguir el cuerpo vocal de un micrófono dinámico (10 a 15 cm de distancia) sin ocultar tu rostro, sitúalo ligeramente por debajo de la barbilla y desplazado unos 30 grados hacia un lateral, apuntando hacia la comisura de los labios.",
+        "Esta angulación de 45 grados respecto a la vertical evita además los golpes de aire directos (plosivas de las letras P y B) sin necesidad de colocar un filtro antipop gigantesco que tape media pantalla. Si utilizas un brazo de perfil bajo, hazlo salir desde detrás o debajo del monitor para mantener la mesa despejada."
+      ]
+    },
+    {
+      "id": "secuencia-practica-de-montaje",
+      "heading": "Orden exacto para ajustar tu estudio en cinco minutos",
+      "level": 2,
+      "paragraphs": [
+        "Nunca ajustes la cámara primero. Si colocas la cámara y luego cambias la altura de la silla, todo el encuadre quedará descuadrado. Sigue siempre esta secuencia de abajo arriba para que tu postura sea sostenible en sesiones de dos horas:"
+      ],
+      "bullets": [
+        "Paso 1: Ajusta la silla para que tus pies apoyen planos en el suelo y tus antebrazos descansen a 90 grados sobre la mesa.",
+        "Paso 2: Sitúa el monitor de forma que tu mirada caiga unos 15 grados hacia el centro de la pantalla sin bajar la cabeza.",
+        "Paso 3: Fija la lente de la cámara justo sobre el borde superior del monitor o detrás de un teleprompter a la altura de tus ojos.",
+        "Paso 4: Acerca el micrófono con el brazo articulado hasta tu barbilla manteniendo los hombros relajados y la espalda apoyada en el respaldo."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿A qué altura debo colocar la cámara si grabo de pie?",
+      "answer": "Se aplica la misma regla: el centro de la lente debe quedar al nivel de tus ojos en postura erguida, usando un trípode alto o soporte de pared para no tener que agachar la cabeza."
+    },
+    {
+      "question": "¿Es mejor un brazo de perfil bajo o uno tradicional por encima?",
+      "answer": "Para un solo locutor frente a un monitor de ordenador, el brazo de perfil bajo es muy superior porque no tapa la pantalla ni proyecta sombras. El brazo tradicional es mejor si grabas alrededor de una mesa sin monitores."
+    },
+    {
+      "question": "¿Cuánto espacio libre debe quedar por encima de mi cabeza en el encuadre?",
+      "answer": "Deja aproximadamente un 10 % de aire por encima de la coronilla (unos dos o tres dedos en pantalla), evitando cortar la frente o dejar medio plano vacío de pared arriba."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-brazos-articulados-microfono-podcast",
+    "mejores-tripodes-soportes-camara-podcast",
+    "mejores-teleprompters-camaras-podcast",
+    "elgato-stream-deck-plus",
+    "mejores-microfonos-podcast",
+    "mejores-microfonos-inalambricos-solapa-podcast"
+  ]
+}

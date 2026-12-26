@@ -1,0 +1,296 @@
+{
+  "id": 123,
+  "slug": "microfonos-consolas-maono-podcast",
+  "type": "transactional",
+  "transactionalSubtype": "brand",
+  "cluster": "microfonos-podcast",
+  "title": "Mejores Micrófonos y Consolas Maono para Podcast en Amazon",
+  "metaDescription": "Guía comparativa de Maono: micrófonos dinámicos PD400X, PD200X y PD100X junto a las consolas MaonoCaster AME2 para creadores con presupuesto ajustado.",
+  "primaryKeyword": "mejores productos maono para podcast",
+  "secondaryKeywords": [
+    "mejores productos maono para podcast amazon",
+    "mejores productos maono para podcast espana",
+    "mejores productos maono para podcast precio",
+    "microfonos podcast"
+  ],
+  "searchIntentSummary": "Intención comercial (brand) orientada a comparar y elegir Maono PD400X, Maono PD200X, Maono PD100X en Amazon.",
+  "amazonBrandsModels": [
+    "Maono PD400X",
+    "Maono PD200X",
+    "Maono PD100X",
+    "MaonoCaster AME2",
+    "MaonoCaster E2"
+  ],
+  "gearSpecBadge": {
+    "category": "Ecosistema Maono de Podcast (USB / XLR / Consolas)",
+    "connectivity": "USB-C, XLR, Bluetooth y salidas de monitorización",
+    "gainOrResolution": "Previos hasta 60 dB (AME2) · 24-bit/48 kHz en USB",
+    "idealRoom": "Home studios y creadores con presupuesto de 60 € a 160 €",
+    "keyAlert": "La MaonoCaster E2 no graba multipista por separado en el ordenador (solo mezcla estéreo)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-27",
+  "publishedAt": "2027-01-27",
+  "updatedAt": "2027-01-27",
+  "readTime": "9 min de lectura",
+  "wordCount": 1740,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El catálogo de Maono destaca en Amazon por ofrecer micrófonos dinámicos híbridos USB-C/XLR y consolas todo en uno a mitad de precio que marcas tradicionales. El Maono PD400X es su mejor micrófono por sonido y DSP, el PD200X gana en relación calidad-precio y la MaonoCaster AME2 resuelve estudios de dos voces con pads y Bluetooth.",
+  "comparisonTable": {
+    "caption": "Comparativa del catálogo Maono para podcast en Amazon",
+    "headers": [
+      "Producto Maono",
+      "Tipo",
+      "Conectividad",
+      "Software / DSP",
+      "Mejor para"
+    ],
+    "rows": [
+      [
+        "Maono PD400X",
+        "Micrófono dinámico",
+        "USB-C + XLR + Auriculares",
+        "Maono Link (EQ, compresor, limitador)",
+        "Locutores exigentes que quieren calidad estilo Shure MV7"
+      ],
+      [
+        "Maono PD200X",
+        "Micrófono dinámico",
+        "USB-C + XLR + Auriculares",
+        "Maono Link + aro RGB desactivable",
+        "Mejor compra calidad-precio para podcast y streaming"
+      ],
+      [
+        "Maono PD100X",
+        "Micrófono dinámico",
+        "USB-C + XLR + Auriculares",
+        "Maono Link básico + botón mute táctil",
+        "Presupuestos ajustados por debajo de 65 euros"
+      ],
+      [
+        "MaonoCaster AME2",
+        "Consola de podcast",
+        "2x XLR (60 dB) + USB-C + Bluetooth",
+        "11 pads programables + batería interna",
+        "Podcast de 2 personas con sintonías y llamadas sin PC potente"
+      ],
+      [
+        "MaonoCaster E2",
+        "Consola portátil",
+        "2x XLR/TRS + USB-C + Bluetooth",
+        "8 pads de efectos + mezcla estéreo",
+        "Streaming rápido y directos móviles muy económicos"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Maono PD400X",
+      "badge": "Tope de Gama Maono",
+      "bestFor": "Creadores que buscan cuerpo vocal broadcast, rueda 3 en 1 física y control DSP completo por USB-C o XLR.",
+      "category": "Micrófono Dinámico Dual",
+      "connectivity": "USB-C, XLR y salida de auriculares 3,5 mm",
+      "keySpecHighlight": "24-bit/48 kHz · Rueda 3-en-1 · Maono Link",
+      "priceRange": "125 € – 149 €",
+      "keySpecs": [
+        "Cápsula dinámica cardioide con respuesta de 40 Hz a 16 kHz y filtro paso alto integrado",
+        "Dial multifunción 3 en 1 para ganancia, volumen de auriculares y mezcla monitor/PC",
+        "Botón táctil de silencio y conmutador físico de ecualización (Flat, High-pass, Presence, Combo)",
+        "Construcción íntegra en metal con soporte antivibración y pie de sobremesa"
+      ],
+      "pros": [
+        "Voz cálida y con buena presencia que rivaliza de cerca con micrófonos de 250 euros",
+        "La rueda física 3 en 1 permite ajustar todo sin abrir el software en mitad del directo"
+      ],
+      "cons": [
+        "Requiere hablar a 8–12 cm para aprovechar su respuesta en graves",
+        "El filtro antipop de espuma incluido es básico frente a chasquidos muy fuertes"
+      ],
+      "analysis": "El Maono PD400X es el buque insignia de la marca por méritos propios. Frente a modelos más económicos, incorpora una cápsula más refinada en frecuencias medias, una carcasa metálica sólida y un dial multifunción iluminado por LED que muestra de un vistazo el nivel de ganancia o auriculares. Por USB-C puedes activar compresor, limitador y ecualizador desde Maono Link y dejarlos guardados; cuando des el salto a una interfaz XLR, el micrófono sigue siendo totalmente válido.",
+      "queryES": "Maono PD400X microfono dinamico USB XLR",
+      "queryUS": "Maono PD400X dynamic USB XLR microphone"
+    },
+    {
+      "name": "Maono PD200X",
+      "badge": "Mejor Calidad-Precio",
+      "bestFor": "Podcasters y streamers que quieren doble salida USB/XLR, suspensión elástica incluida y estética cuidada por menos de 90 €.",
+      "category": "Micrófono Dinámico Dual",
+      "connectivity": "USB-C, XLR y auriculares 3,5 mm",
+      "keySpecHighlight": "Incluye Shock Mount · USB-C y XLR",
+      "priceRange": "75 € – 90 €",
+      "keySpecs": [
+        "Cápsula dinámica cardioide con aislamiento de ruido ambiental en salas sin tratar",
+        "Montura antivibración (shock mount) de serie para absorber golpes en la mesa",
+        "Control dual para ganancia de micrófono y volumen de auriculares en el cuerpo",
+        "Iluminación RGB configurable y completamente desactivable con un botón"
+      ],
+      "pros": [
+        "Incluye suspensión antivibración de fábrica, ahorrando un accesorio aparte",
+        "Excelente relación calidad-precio en Amazon, sobre todo en packs con brazo"
+      ],
+      "cons": [
+        "Algo menos de peso en subgraves que el PD400X si tienes voz muy aguda"
+      ],
+      "analysis": "El Maono PD200X es probablemente el modelo más equilibrado de todo el catálogo Maono para empezar un podcast serio. Mantiene la doble conectividad USB-C y XLR, añade un soporte elástico integrado que reduce el retumbo cuando tecleas en el escritorio y ofrece acceso completo a Maono Link para aplicar reducción de ruido o realce vocal. Si tu presupuesto ronda los 80 euros, es difícil encontrar un conjunto más completo.",
+      "queryES": "Maono PD200X microfono podcast",
+      "queryUS": "Maono PD200X dynamic podcast microphone"
+    },
+    {
+      "name": "Maono PD100X",
+      "badge": "Opción Económica",
+      "bestFor": "Estudios de presupuesto ajustado o setups secundarios que buscan un dinámico dual compacto.",
+      "category": "Micrófono Dinámico Dual",
+      "connectivity": "USB-C, XLR y auriculares 3,5 mm",
+      "keySpecHighlight": "Menos de 65 € · Mute táctil",
+      "priceRange": "50 € – 65 €",
+      "keySpecs": [
+        "Cápsula dinámica cardioide con frecuencia de 40 Hz a 16 kHz",
+        "Conexión USB-C y XLR con monitorización directa sin latencia",
+        "Botón superior capacitivo para silenciar al instante",
+        "Base de escritorio incluida y rosca estándar compatible con cualquier brazo"
+      ],
+      "pros": [
+        "Precio muy accesible manteniendo salida XLR para crecer en el futuro",
+        "Tamaño contenido que no tapa la cara en cámara"
+      ],
+      "cons": [
+        "Sin suspensión elástica ni perfil DSP tan completo como el PD400X"
+      ],
+      "analysis": "El Maono PD100X recorta en accesorios y materiales respecto a sus hermanos mayores, pero conserva lo esencial: una cápsula dinámica que ignora el eco de habitaciones vacías y salidas USB-C más XLR. Funciona especialmente bien si necesitas equipar dos o tres puestos de tertulia sin disparar el gasto inicial.",
+      "queryES": "Maono PD100X microfono dinamico",
+      "queryUS": "Maono PD100X dynamic USB XLR microphone"
+    },
+    {
+      "name": "MaonoCaster AME2",
+      "badge": "Consola Todo en Uno",
+      "bestFor": "Podcast de 1 o 2 locutores que graban con sintonías, llamadas por Bluetooth y batería portátil.",
+      "category": "Consola de Mezclas para Podcast",
+      "connectivity": "2x XLR (+48V y 60 dB), USB-C, Bluetooth, 2x Aux, 2x Auriculares",
+      "keySpecHighlight": "60 dB ganancia · 11 Pads · Batería 8 h",
+      "priceRange": "120 € – 150 €",
+      "keySpecs": [
+        "Dos entradas de micrófono XLR con previos de hasta 60 dB y alimentación phantom +48V",
+        "11 pads personalizables para disparar jingles, cortinillas y efectos en directo",
+        "Batería interna recargable con hasta 8 horas de autonomía fuera de casa",
+        "Bluetooth integrado, supresión de ruido en 3 niveles y salida directa para móvil/cámara"
+      ],
+      "pros": [
+        "Permite llevar un mini estudio con pads y efectos a cualquier parte sin enchufe",
+        "Mueve micrófonos dinámicos de baja sensibilidad mejor que consolas baratas de 40 dB"
+      ],
+      "cons": [
+        "La salida USB-C graba una mezcla estéreo combinada, no pistas multipista separadas",
+        "El chasis plástico y los botones brillantes tienen estética más gamer que de estudio clásico"
+      ],
+      "analysis": "La MaonoCaster AME2 ocupa el hueco entre las interfaces básicas y consolas caras como la RødeCaster Duo. Sus previos alcanzan 60 dB reales (suficientes para los PD200X/PD400X o un PodMic), incorpora 11 pads de audio grabables y cuenta con batería interna. Su única limitación importante es que envía mezcla estéreo al ordenador en lugar de pistas aisladas por canal.",
+      "queryES": "MaonoCaster AME2 consola podcast",
+      "queryUS": "MaonoCaster AME2 podcast production studio"
+    },
+    {
+      "name": "MaonoCaster E2",
+      "badge": "Alternativa Compacta",
+      "bestFor": "Directos sencillos, Twitch y grabaciones móviles con un presupuesto muy contenido.",
+      "category": "Consola Portátil de Streaming",
+      "connectivity": "2x XLR/TRS, USB-C, Bluetooth, 3,5 mm",
+      "keySpecHighlight": "8 Pads · Controles de tono rápidos",
+      "priceRange": "95 € – 115 €",
+      "keySpecs": [
+        "Doble entrada de micrófono con alimentación +48V y ajuste de ganancia por botón",
+        "Ocho pads de sonido (4 fijos y 4 personalizables) con efectos vocales integrados",
+        "Conectividad Bluetooth para música de fondo o llamadas sin cables",
+        "Batería integrada para grabar directamente en smartphone"
+      ],
+      "pros": [
+        "Muy ligera y fácil de transportar junto a un móvil o portátil",
+        "Incluye funciones de Ducking automático (baja la música al hablar)"
+      ],
+      "cons": [
+        "Menos ganancia limpia y menos pads que la AME2",
+        "Tampoco ofrece grabación multipista independiente"
+      ],
+      "analysis": "La MaonoCaster E2 es una versión recortada de la AME2 para directos rápidos en redes o grabaciones en pareja. Si la diferencia en Amazon ronda los 20 euros, conviene subir a la AME2 por sus mejores previos.",
+      "queryES": "MaonoCaster E2 interfaz podcast",
+      "queryUS": "MaonoCaster E2 podcast audio interface"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-maono-domina-gama-entrada",
+      "heading": "Por qué Maono se ha hecho fuerte frente a Shure, Røde y FIFINE",
+      "level": 2,
+      "paragraphs": [
+        "Durante años, empezar un podcast con sonido decente obligaba a elegir entre micrófonos USB de condensador que captaban todo el eco de la sala o gastar más de 300 euros en una interfaz y un dinámico XLR. Maono ha atacado justo ese punto medio con micrófonos dinámicos híbridos (USB-C y XLR a la vez) que integran procesamiento DSP y monitorización directa.",
+        "Frente a rivales directos como FIFINE, Maono destaca especialmente por su software Maono Link y por la robustez mecánica de modelos como el PD400X o el PD200X, ofreciendo una curva de entrada muy segura sin renunciar a conectar el micrófono a una interfaz profesional meses después."
+      ]
+    },
+    {
+      "id": "pd400x-vs-pd200x-vs-pd100x",
+      "heading": "PD400X vs PD200X vs PD100X: diferencias reales al hablar",
+      "level": 2,
+      "paragraphs": [
+        "Sobre el papel los tres comparten formato dinámico cardioide y doble salida USB-C/XLR, pero al escuchar las grabaciones se notan matices claros. El PD400X ofrece el registro grave más controlado y una articulación en medios muy agradable sin sibilancias duras, además de permitir cambiar perfiles de ecualización desde el propio cuerpo del micrófono.",
+        "El PD200X suena ligeramente más brillante y abierto, algo que favorece a voces graves o apagadas, y suma el soporte antivibración elástico de serie. El PD100X cumple con solvencia para empezar, pero presenta una ligera caída de cuerpo si te separas más de 10 centímetros."
+      ],
+      "callout": {
+        "label": "Consejo de compatibilidad",
+        "text": "En cualquiera de los tres modelos, el software Maono Link con ecualizador, compresor y limitador solo actúa cuando usas la salida USB-C. Por cable XLR la señal sale pura y sin procesar hacia tu interfaz."
+      }
+    },
+    {
+      "id": "maonocaster-ame2-vs-interfaz-tradicional",
+      "heading": "MaonoCaster AME2 frente a una interfaz tradicional (Focusrite o Audient)",
+      "level": 2,
+      "paragraphs": [
+        "Antes de comprar una MaonoCaster AME2 debes tener clara una diferencia técnica clave: las consolas MaonoCaster entregan por USB una mezcla estéreo ya combinada (tu voz, la del invitado y la música de los pads van juntas en los canales L/R). En cambio, una interfaz como la Focusrite Vocaster Two o la Scarlett 2i2 graba cada micrófono en una pista separada.",
+        "Si editas poco, haces directos o quieres disparar efectos y llamadas con batería sin ordenador, la AME2 te simplifica la vida enormemente. Si planeas editar a fondo cada voz por separado en Reaper o Audition, te conviene combinar dos Maono PD200X por XLR con una interfaz multipista dedicada."
+      ]
+    },
+    {
+      "id": "combos-recomendados-amazon",
+      "heading": "Combinaciones Maono recomendadas según tu formato de podcast",
+      "level": 2,
+      "paragraphs": [
+        "Para un podcast en solitario desde casa con ordenador, la combinación más rentable es el Maono PD200X conectado directamente por USB-C sobre un brazo articulado económico: no necesitas interfaz ni cables XLR extra y el ruido de sala queda bajo control.",
+        "Si sois dos locutores grabando en la misma mesa y buscáis inmediatez con sintonías en directo, el paquete de MaonoCaster AME2 junto a dos Maono PD100X o PD200X por XLR ofrece un estudio completo por debajo de 270 euros."
+      ],
+      "bullets": [
+        "Solitario en escritorio: Maono PD400X (o PD200X) por USB-C + Maono Link.",
+        "Pareja con edición avanzada: 2x Maono PD200X por XLR + interfaz de 2 canales.",
+        "Directos móviles y efectos: MaonoCaster AME2 + 1 o 2 dinámicos XLR."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Veredicto final: qué producto Maono comprar hoy",
+    "paragraphs": [
+      "Si solo vas a comprar un producto de la marca, el Maono PD200X es el punto dulce indiscutible por incluir salida dual USB/XLR y montura antivibración por unos 80 euros. Si quieres un acabado metálico superior, rueda física multifunción y un timbre aún más cercano al broadcast clásico, sube al Maono PD400X.",
+      "En el apartado de consolas, elige la MaonoCaster AME2 únicamente si valoras la batería portátil, el Bluetooth y los pads de sonido en directo por encima de la grabación multipista independiente."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Los micrófonos Maono PD400X y PD200X necesitan alimentación phantom +48V?",
+      "answer": "No. Al ser micrófonos dinámicos pasivos en su salida XLR, funcionan sin +48V. Si los conectas por USB-C toman la energía directamente del ordenador o móvil."
+    },
+    {
+      "question": "¿Se puede apagar la luz RGB del Maono PD200X y PD100X?",
+      "answer": "Sí. Ambos modelos incluyen un botón físico en el cuerpo del micrófono para cambiar de color o apagar por completo el anillo LED si prefieres una estética sobria en cámara."
+    },
+    {
+      "question": "¿La MaonoCaster AME2 sirve para mover un Shure SM7B?",
+      "answer": "Sus previos alcanzan hasta 60 dB de ganancia, lo justo para voces potentes cerca del SM7B, aunque con locutores de voz suave puede quedarse algo justa sin un activador en línea. Para micrófonos Maono PD200X/PD400X o Røde PodMic va sobrada."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-microfonos-podcast",
+    "microfono-dinamico-vs-condensador-podcast",
+    "como-ajustar-ganancia-microfono-podcast",
+    "usb-vs-xlr-microfono-podcast",
+    "mejores-microfonos-inalambricos-solapa-podcast",
+    "mejores-grabadoras-portatiles-podcast"
+  ]
+}

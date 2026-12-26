@@ -1,0 +1,260 @@
+{
+  "id": 177,
+  "slug": "rode-nth-100",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "auriculares-monitorizacion",
+  "title": "Røde NTH-100: Análisis con Gel CoolTech para Podcast",
+  "metaDescription": "Analizamos los Røde NTH-100: almohadillas de Alcantara con gel refrigerante CoolTech, entrada de cable dual y sistema de bloqueo FitLok.",
+  "primaryKeyword": "rode nth 100 analisis opiniones",
+  "secondaryKeywords": [
+    "rode nth 100 analisis opiniones amazon",
+    "rode nth 100 analisis opiniones espana",
+    "rode nth 100 analisis opiniones precio",
+    "auriculares monitorizacion"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product) orientada a comparar y elegir Røde NTH-100, Beyerdynamic DT 770 Pro, Audio-Technica ATH-M50x en Amazon.",
+  "amazonBrandsModels": [
+    "Røde NTH-100",
+    "Beyerdynamic DT 770 Pro",
+    "Audio-Technica ATH-M50x",
+    "Sony MDR-7506"
+  ],
+  "gearSpecBadge": {
+    "category": "Auriculares Cerrados de Monitorización",
+    "connectivity": "Cable desmontable 3,5 mm (entrada L o R) + adaptador 6,35 mm",
+    "gainOrResolution": "32 ohmios · 110 dB/V · Drivers dinámicos 40 mm",
+    "idealRoom": "Grabación y edición de larga duración en cualquier interfaz o portátil",
+    "keyAlert": "No se pliegan por completo para ahorrar espacio en mochila pequeña"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-23",
+  "publishedAt": "2027-02-23",
+  "updatedAt": "2027-02-23",
+  "readTime": "8 min de lectura",
+  "wordCount": 1554,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Los Røde NTH-100 son unos de los auriculares cerrados más cómodos para grabar y editar podcasts de varias horas gracias a sus almohadillas de Alcantara rellenas de gel refrigerante CoolTech y su sistema de ajuste bloqueable FitLok. Su impedancia de 32 ohmios funciona sin esfuerzo en cualquier interfaz, portátil o grabadora, ofreciendo una respuesta equilibrada y muy poco aislamiento perdido hacia el micrófono.",
+  "comparisonTable": {
+    "caption": "Røde NTH-100 frente a los tres grandes clásicos de monitorización en Amazon",
+    "headers": [
+      "Modelo",
+      "Impedancia",
+      "Almohadillas / Confort térmico",
+      "Cable desmontable",
+      "Perfil sonoro principal"
+    ],
+    "rows": [
+      [
+        "Røde NTH-100",
+        "32 Ω",
+        "Alcantara + gel CoolTech (muy frescas)",
+        "Sí (entrada izquierda o derecha)",
+        "Medio-cálido neutro, cero fatiga en agudos"
+      ],
+      [
+        "Beyerdynamic DT 770 Pro (80 Ω)",
+        "80 Ω (también 32/250 Ω)",
+        "Terciopelo suave (muy cómodas, más calor)",
+        "No (cable fijo de 3 m)",
+        "Analítico con agudos marcados y subgrave firme"
+      ],
+      [
+        "Audio-Technica ATH-M50x",
+        "38 Ω",
+        "Polipiel (aísla bien, calienta antes)",
+        "Sí (3 cables incluidos)",
+        "Curva en V ligera, pegada en graves y agudos"
+      ],
+      [
+        "Sony MDR-7506",
+        "63 Ω",
+        "Polipiel fina (ligeros, desgasta con años)",
+        "No (cable en espiral fijo)",
+        "Medios-agudos muy adelantados para detectar fallos"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Røde NTH-100",
+      "badge": "Producto Analizado",
+      "bestFor": "Locutores y editores que graban episodios largos o llevan gafas y buscan máxima comodidad sin calor.",
+      "category": "Auriculares Cerrados Circumaurales",
+      "connectivity": "Jack 3,5 mm TRS bloqueable (ambos lados) + adaptador 6,35 mm",
+      "keySpecHighlight": "32 Ω · Alcantara con gel CoolTech · FitLok",
+      "priceRange": "135 € – 165 €",
+      "keySpecs": [
+        "Transductores dinámicos emparejados de 40 mm con respuesta de 5 Hz a 35 kHz",
+        "Almohadillas de Alcantara y espuma viscoelástica con gel refrigerante CoolTech",
+        "Doble conector TRS de 3,5 mm para enchufar el cable a izquierda o derecha según tu mesa",
+        "Sistema FitLok en la diadema de acero inoxidable para fijar tu talla exacta"
+      ],
+      "pros": [
+        "Reducción real de calor y sudor en sesiones de grabación de más de 2 horas",
+        "Cable intercambiable de lado que evita cruzarlo por delante del teclado o brazo de micro",
+        "Agudos suaves sin estridencias que permiten editar diálogos durante toda la tarde"
+      ],
+      "cons": [
+        "No tienen bisagras plegables para compactarlos en una bolsa pequeña",
+        "La diadema algo estrecha puede notar presión en cabezas muy grandes si no se ajusta bien"
+      ],
+      "analysis": "Røde diseñó los NTH-100 pensando específicamente en creadores de contenido, podcasters y editores que pasan horas con los cascos puestos frente a una cámara. La combinación de Alcantara transpirable con gel CoolTech marca una diferencia tangible respecto a la polipiel tradicional: las orejas tardan mucho más en calentarse y el tacto suave no cruje al mover la mandíbula mientras hablas. A nivel acústico no exageran los agudos, lo que evita la fatiga auditiva al limpiar respiraciones y clics, mientras que sus 32 ohmios entregan volumen sobrado incluso conectados directamente a un MacBook o a una grabadora portátil.",
+      "queryES": "Rode NTH-100 auriculares estudio",
+      "queryUS": "Rode NTH-100 studio headphones"
+    },
+    {
+      "name": "Beyerdynamic DT 770 Pro",
+      "badge": "Clásico de Estudio",
+      "bestFor": "Estudios fijos que priorizan la durabilidad alemana y máxima precisión analítica en edición.",
+      "category": "Auriculares Cerrados de Estudio",
+      "connectivity": "Cable fijo 3 m (3,5 mm + 6,35 mm)",
+      "keySpecHighlight": "Versiones 32 / 80 / 250 Ω · Terciopelo",
+      "priceRange": "135 € – 160 €",
+      "keySpecs": [
+        "Construcción alemana robusta con todas las piezas reemplazables por separado",
+        "Almohadillas de terciopelo gris muy amplias alrededor de toda la oreja",
+        "Disponibles en 32 Ω (portátiles), 80 Ω (estudio mixto) y 250 Ω (amplificación dedicada)"
+      ],
+      "pros": [
+        "Comodidad legendaria para orejas grandes y gran durabilidad mecánica",
+        "Excelente separación estéreo y detalle para detectar ruidos de fondo en pista"
+      ],
+      "cons": [
+        "Cable fijo no desmontable: si se daña o estorba, requiere soldadura",
+        "El pico en agudos puede fatigar tras varias horas de edición vocal"
+      ],
+      "analysis": "El Beyerdynamic DT 770 Pro de 80 ohmios es el competidor directo de los Røde NTH-100 en Amazon por precio idéntico. Gana en amplitud interior de la copa para orejas grandes y en un sonido ligeramente más analítico en agudos, pero pierde en practicidad diaria al tener un cable fijo de tres metros que siempre sale por el lado izquierdo.",
+      "queryES": "Beyerdynamic DT 770 Pro 80 ohm",
+      "queryUS": "Beyerdynamic DT 770 Pro 80 ohm"
+    },
+    {
+      "name": "Audio-Technica ATH-M50x",
+      "badge": "Alternativa Plegable",
+      "bestFor": "Creadores que viajan mucho con mochila y necesitan auriculares plegables con gran aislamiento.",
+      "category": "Auriculares Cerrados Plegables",
+      "connectivity": "Cable desmontable (3 cables incluidos: recto, largo y espiral)",
+      "keySpecHighlight": "38 Ω · Drivers 45 mm · Plegables",
+      "priceRange": "140 € – 169 €",
+      "keySpecs": [
+        "Drivers de gran apertura de 45 mm con imanes de neodimio",
+        "Diseño plegable y copas giratorias de 90 grados para monitorizar con un oído",
+        "Incluye tres cables intercambiables y funda de transporte"
+      ],
+      "pros": [
+        "Se pliegan por completo ocupando muy poco espacio en la mochila",
+        "Buen aislamiento pasivo frente a ruidos externos"
+      ],
+      "cons": [
+        "Las almohadillas de polipiel dan bastante calor tras 45 minutos",
+        "Mayor presión lateral (clamp force) sobre las patillas de las gafas"
+      ],
+      "analysis": "Los ATH-M50x siguen siendo los favoritos para llevar de viaje gracias a su diseño plegable y a sus tres cables incluidos. Sin embargo, para grabar episodios largos en un estudio fijo, los Røde NTH-100 resultan claramente más frescos y menos opresivos si usas gafas graduadas.",
+      "queryES": "Audio-Technica ATH-M50x auriculares",
+      "queryUS": "Audio-Technica ATH-M50x studio headphones"
+    },
+    {
+      "name": "Sony MDR-7506",
+      "badge": "Opción Económica Broadcast",
+      "bestFor": "Presupuestos ajustados o equipar 3–4 puestos de invitados con un estándar fiable de radio.",
+      "category": "Auriculares Broadcast Cerrados",
+      "connectivity": "Cable fijo en espiral 3 m",
+      "keySpecHighlight": "63 Ω · Plegables · Estándar TV/Radio",
+      "priceRange": "95 € – 115 €",
+      "keySpecs": [
+        "Diseño clásico ligero (230 g sin cable) usado en emisoras desde los años 90",
+        "Plegables para guardar en maletín de grabaciones exteriores",
+        "Realce en medios-agudos pensado para evaluar inteligibilidad vocal"
+      ],
+      "pros": [
+        "Más baratos que los NTH-100 si necesitas comprar varias unidades para invitados",
+        "Muy ligeros sobre la cabeza"
+      ],
+      "cons": [
+        "La polipiel original suele pelarse tras un par de años de uso intenso",
+        "Sonido algo fino y brillante si también escuchas música o editas largas horas"
+      ],
+      "analysis": "Si montas una mesa de cuatro micrófonos y necesitas cuatro pares de auriculares sin disparar el presupuesto, los Sony MDR-7506 cumplen con nota. Para tu puesto principal de anfitrión y editor, los NTH-100 justifican la diferencia de precio en materiales y descanso auditivo.",
+      "queryES": "Sony MDR-7506 auriculares",
+      "queryUS": "Sony MDR-7506 studio headphones"
+    }
+  ],
+  "sections": [
+    {
+      "id": "alcantara-y-cooltech",
+      "heading": "Alcantara y gel CoolTech: ¿de verdad evitan el calor en sesiones largas?",
+      "level": 2,
+      "paragraphs": [
+        "El mayor enemigo de unos auriculares cerrados en podcasting no es su peso, sino la acumulación de calor y humedad alrededor de las orejas tras cuarenta minutos de charla. Røde ataca este punto sustituyendo el clásico cuero sintético por Alcantara suave combinada con una capa de gel CoolTech integrada bajo la espuma viscoelástica.",
+        "En la práctica, el gel no enfría activamente como un ventilador, pero absorbe y disipa el calor corporal mucho más despacio que la espuma estándar. En grabaciones de una hora o sesiones de edición de tarde, la diferencia frente a unos ATH-M50x de polipiel es inmediata: sudas menos y no sientes la necesidad de quitarte los cascos entre bloque y bloque."
+      ],
+      "callout": {
+        "label": "Detalle importante para quien usa gafas",
+        "text": "La forma triangular ergonómica de las copas y la suavidad de la espuma reducen la presión sobre las patillas de las gafas, evitando dolores en las sienes sin perder sellado acústico."
+      }
+    },
+    {
+      "id": "entrada-dual-y-fitlok",
+      "heading": "Entrada de cable dual y sistema FitLok en el escritorio",
+      "level": 2,
+      "paragraphs": [
+        "Un detalle aparentemente menor pero brillante en mesas reales es que ambas copas tienen entrada TRS de 3,5 mm con bloqueo por giro. Si tu interfaz Focusrite o RødeCaster está a tu derecha, enchufas el cable en el auricular derecho y te olvidas de cruzar cables por delante del teclado o del brazo del micrófono.",
+        "El sistema FitLok consiste en dos pestañas mecánicas en la diadema de acero inoxidable: ajustas la altura exacta de tus copas una sola vez, giras el cierre y los auriculares conservan esa medida para siempre aunque los guardes o los muevas. El único punto a vigilar en las primeras unidades de 2022 fue la fragilidad de la pieza plástica de ajuste si se forzaba en exceso, un componente que Røde reforzó en lotes posteriores y cubre con garantía."
+      ]
+    },
+    {
+      "id": "perfil-sonoro-y-aislamiento",
+      "heading": "Perfil sonoro para voz hablada y fuga hacia el micrófono",
+      "level": 2,
+      "paragraphs": [
+        "Los NTH-100 están afinados con una respuesta equilibrada y ligeramente cálida, priorizando medios naturales para que tu propia voz suene fiel cuando te monitorizas en tiempo real. A diferencia de los Sony MDR-7506 o los Beyerdynamic DT 770 Pro, evitan picos agresivos en la zona de 6 a 8 kHz, por lo que las sibilancias no pinchan el oído.",
+        "En aislamiento pasivo cumplen con solvencia: aunque el micrófono esté a diez centímetros de tu boca, el sonido de la llamada remota o de la música de fondo no se cuela por la pista vocal salvo que escuches a volúmenes dañinos."
+      ]
+    },
+    {
+      "id": "impedancia-32-ohmios",
+      "heading": "32 ohmios y compatibilidad con interfaces, portátiles y grabadoras",
+      "level": 2,
+      "paragraphs": [
+        "Con una impedancia de 32 ohmios y sensibilidad de 110 dB/V, no necesitas amplificadores de auriculares dedicados. Suenan con pegada y limpieza tanto en una Focusrite Vocaster o Scarlett como directamente en la salida de un portátil, una grabadora Zoom PodTrak P4 o una cámara mirrorless."
+      ],
+      "bullets": [
+        "Cable recto incluido de 2,4 metros (ideal para estudio fijo; opcionalmente venden cable corto de 1,2 m).",
+        "Incluye anillos de colores intercambiables para identificar cada auricular en mesas de varios locutores."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Veredicto de compra: ¿Røde NTH-100 o Beyerdynamic DT 770 Pro?",
+    "paragraphs": [
+      "Si grabas en un escritorio fijo, usas gafas o pasas más de dos horas seguidas editando episodios, los Røde NTH-100 ofrecen la mejor ergonomía de su rango de precio gracias al cable configurable a izquierda o derecha y a las almohadillas con gel CoolTech.",
+      "Elige los Beyerdynamic DT 770 Pro (80 Ω) únicamente si tienes orejas muy grandes que rozan en copas medianas o si prefieres unos agudos más brillantes para mezcla musical. Y si necesitas meter los cascos cada día en una mochila pequeña para grabar fuera de casa, ve directo a los Audio-Technica ATH-M50x plegables."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Los Røde NTH-100 sirven para mezclar música además de podcast?",
+      "answer": "Sí. Su respuesta de 5 Hz a 35 kHz es suficientemente neutra y definida para editar diálogos, podcast y producir música a nivel semiprofesional sin coloraciones exageradas en graves."
+    },
+    {
+      "question": "¿Se pueden comprar almohadillas de repuesto si se gastan con los años?",
+      "answer": "Sí. Tanto las almohadillas de Alcantara con CoolTech como la banda superior de la diadema y los cables son recambios oficiales que Røde vende por separado."
+    },
+    {
+      "question": "¿Incluyen micrófono para usar como headset en videollamadas?",
+      "answer": "De serie no llevan micrófono integrado, pero Røde comercializa el accesorio NTH-Mic que se conecta directamente en la entrada libre de la copa para convertirlos en headset broadcast."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-auriculares-estudio-podcast",
+    "impedancia-auriculares-estudio-32-80-250-ohmios",
+    "auriculares-cerrados-vs-abiertos-podcast",
+    "que-son-lufs-volumen-estandar-podcast-spotify-youtube",
+    "mejores-microfonos-podcast",
+    "mejores-microfonos-inalambricos-solapa-podcast"
+  ]
+}

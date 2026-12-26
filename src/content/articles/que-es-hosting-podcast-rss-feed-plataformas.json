@@ -1,0 +1,212 @@
+{
+  "id": 82,
+  "slug": "que-es-hosting-podcast-rss-feed-plataformas",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "acustica-kits-produccion",
+  "title": "Qué Es un Hosting de Podcast (RSS) y Qué Plataforma Elegir",
+  "metaDescription": "Diferencias entre Spotify for Creators, Ivoox, Buzzsprout, Podbean y Captivate: propiedad del feed RSS, estadísticas IAB y redirecciones.",
+  "primaryKeyword": "mejor hosting podcast rss gratis pago comparativa",
+  "secondaryKeywords": [
+    "mejor hosting podcast rss gratis pago comparativa guia",
+    "mejor hosting podcast rss gratis pago comparativa estudio podcast",
+    "acustica kits produccion"
+  ],
+  "searchIntentSummary": "Intención educativa y técnica paso a paso para resolver: mejor hosting podcast rss gratis pago comparativa.",
+  "amazonBrandsModels": [],
+  "gearSpecBadge": {
+    "category": "Guía de Alojamiento y Feed RSS",
+    "connectivity": "MP3 128–192 kbps · XML RSS 2.0",
+    "gainOrResolution": "Estándar IAB v2.1 · Redirección HTTP 301",
+    "idealRoom": "Cualquier flujo de producción de audio semanal o quincenal",
+    "keyAlert": "Nunca elijas un hosting que te impida configurar una redirección 301 gratuita"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-06",
+  "publishedAt": "2027-01-06",
+  "updatedAt": "2027-01-06",
+  "readTime": "6 min de lectura",
+  "wordCount": 1187,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Un hosting de podcast almacena tus archivos de audio y genera el feed RSS que permite a Spotify, Apple Podcasts o iVoox actualizar tus episodios automáticamente. Si buscas coste cero, Spotify for Creators es sólido; si priorizas estadísticas certificadas IAB, inserción dinámica de anuncios o gestionar varios programas, conviene un hosting de pago como Buzzsprout, Podbean o Captivate.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica de plataformas de hosting de podcast gratis y de pago",
+    "headers": [
+      "Plataforma",
+      "Modelo / Precio",
+      "Redirección 301 y propiedad RSS",
+      "Estadísticas IAB",
+      "Enfoque recomendado"
+    ],
+    "rows": [
+      [
+        "Spotify for Creators",
+        "100 % Gratis",
+        "Sí (permite exportar y 301)",
+        "Certificadas IAB",
+        "Proyectos personales o videopodcast en Spotify sin presupuesto"
+      ],
+      [
+        "iVoox",
+        "Gratis (con límites) / Planes de pago",
+        "Sí en planes compatibles",
+        "Métricas propias e IAB en pro",
+        "Audiencia de España y Latam que descubre programas dentro de iVoox"
+      ],
+      [
+        "Buzzsprout",
+        "Gratis (90 días) / desde ~12 $/mes",
+        "Sí, inmediata",
+        "Certificadas IAB v2.1",
+        "Creadores que buscan interfaz sencilla y Magic Mastering"
+      ],
+      [
+        "Podbean",
+        "Limitado gratis / desde ~9 $/mes",
+        "Sí, completa",
+        "Certificadas IAB",
+        "Almacenamiento ilimitado económico y podcasts corporativos"
+      ],
+      [
+        "Captivate",
+        "Pago (desde ~17 $/mes)",
+        "Sí, sin fricciones",
+        "Certificadas IAB v2.1",
+        "Redes con varios podcasts bajo una misma suscripción"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Røde PodMic USB",
+      "badge": "Micrófono Todo-en-Uno",
+      "bestFor": "Podcasters que publican desde casa y quieren grabar con DSP integrado por USB-C o pasar a XLR.",
+      "category": "Micrófono Dinámico Dual",
+      "connectivity": "USB-C y XLR",
+      "keySpecHighlight": "DSP APHEX · USB-C + XLR",
+      "priceRange": "185 € – 220 €",
+      "keySpecs": [
+        "Cápsula dinámica cardioide con filtro antipop interno de alta densidad",
+        "Procesamiento APHEX integrado por USB-C (Aural Exciter, Big Bottom, compresor)",
+        "Salida dual USB-C con monitorización sin latencia y XLR analógico"
+      ],
+      "pros": [
+        "Suena pulido directamente sin pasar por edición pesada antes de subir al hosting",
+        "Construcción metálica muy duradera"
+      ],
+      "cons": [
+        "Peso elevado que requiere un brazo articulado firme"
+      ],
+      "analysis": "Antes de preocuparte por el hosting, necesitas una señal vocal limpia. El Røde PodMic USB entrega audio ya comprimido y equilibrado desde el propio micrófono, reduciendo el tiempo de preparación antes de subir el MP3.",
+      "queryES": "Rode PodMic USB microfono podcast",
+      "queryUS": "Rode PodMic USB dynamic microphone"
+    },
+    {
+      "name": "Zoom PodTrak P4",
+      "badge": "Estudio Portátil Autónomo",
+      "bestFor": "Entrevistas presenciales de hasta 4 personas y grabación directa en tarjeta SD sin ordenador.",
+      "category": "Grabadora Multipista Podcast",
+      "connectivity": "4x XLR, 4x Auriculares, TRRS, USB-C",
+      "keySpecHighlight": "4 XLR + 4 Auriculares · Tarjeta SD",
+      "priceRange": "155 € – 190 €",
+      "keySpecs": [
+        "Cuatro entradas XLR con +48V y cuatro salidas de auriculares independientes",
+        "Grabación multipista directa en tarjeta SD con alimentación por pilas AA o USB",
+        "Conexión de llamadas sin eco mediante TRRS o adaptador Bluetooth opcional"
+      ],
+      "pros": [
+        "Permite grabar entrevistas fuera del estudio con fiabilidad total",
+        "Guarda cada micrófono en pista separada para editar sin complicaciones"
+      ],
+      "cons": [
+        "Grabación a 16-bit / 44,1 kHz, suficiente para voz pero básica para música"
+      ],
+      "analysis": "Si tu podcast incluye mesas redondas o entrevistas presenciales frecuentes, el Zoom PodTrak P4 te garantiza pistas separadas listas para mezclar y subir a tu feed RSS.",
+      "queryES": "Zoom PodTrak P4 grabadora podcast",
+      "queryUS": "Zoom PodTrak P4 podcast recorder"
+    }
+  ],
+  "sections": [
+    {
+      "id": "que-es-hosting-y-feed-rss",
+      "heading": "Qué es un hosting de podcast y cómo funciona el feed RSS",
+      "level": 2,
+      "paragraphs": [
+        "Spotify, Apple Podcasts o Amazon Music no almacenan tus archivos MP3 por defecto: funcionan como directorios que leen un archivo de texto estructurado llamado feed RSS. Cuando subes un episodio nuevo a tu hosting de podcast, este guarda el audio en sus servidores de alta velocidad y añade una entrada XML al feed RSS con el título, la descripción, la duración y la URL directa del MP3.",
+        "Al instante o en pocos minutos, todas las aplicaciones donde diste de alta tu feed consultan ese enlace y muestran el nuevo capítulo a tus oyentes. No puedes alojar un podcast en un servidor web compartido normal ni en Google Drive, porque cuando cientos de suscriptores descargan un archivo de 60 MB simultáneamente, los servidores convencionales colapsan o bloquean las descargas parciales por rango de bytes que exige Apple Podcasts."
+      ]
+    },
+    {
+      "id": "hosting-gratis-vs-pago",
+      "heading": "Hosting gratuito frente a hosting de pago: dónde está la trampa",
+      "level": 2,
+      "paragraphs": [
+        "La pregunta habitual al arrancar es si merece la pena pagar 12 o 18 dólares al mes cuando Spotify for Creators (antes Anchor) ofrece alojamiento gratuito e ilimitado. La diferencia real no está en si el audio suena mejor, sino en el control comercial, el soporte técnico y las herramientas de crecimiento.",
+        "Un hosting gratuito como Spotify for Creators es perfectamente válido para empezar sin riesgo económico. Sin embargo, si gestionas un podcast de marca, una red de varios programas o quieres insertar cuñas publicitarias dinámicas en episodios antiguos con un solo clic, los planes de pago de Buzzsprout, Captivate o Podbean ahorran horas de trabajo."
+      ],
+      "callout": {
+        "label": "Cuidado con los planes gratuitos limitados",
+        "text": "Algunos hostings de pago ofrecen una capa gratuita que borra tus episodios a los 90 días (como Buzzsprout Free) o limita los minutos mensuales de escucha. Lee siempre la letra pequeña antes de publicar."
+      }
+    },
+    {
+      "id": "propiedad-rss-y-redirecciones-301",
+      "heading": "Propiedad del feed RSS y redirecciones 301 para no perder suscriptores",
+      "level": 2,
+      "paragraphs": [
+        "El requisito técnico más importante de cualquier hosting es que seas dueño de tu feed RSS y puedas aplicar una redirección HTTP 301 permanente. Si dentro de dos años decides mudarte de plataforma, la redirección 301 avisa automáticamente a Apple, Spotify y Pocket Casts para que apunten al nuevo servidor sin perder ni un solo suscriptor, reseña ni estadística histórica.",
+        "Evita cualquier servicio que te obligue a ceder la propiedad del feed, que oculte tu dirección de correo electrónico dentro de la etiqueta del propietario en el XML o que cobre por activar la redirección de salida."
+      ]
+    },
+    {
+      "id": "estadisticas-iab-y-monetizacion",
+      "heading": "Estadísticas certificadas IAB y opciones de monetización real",
+      "level": 2,
+      "paragraphs": [
+        "Las descargas infladas por bots o precargas automáticas de navegadores engañan a muchos creadores primerizos. Por eso los anunciantes serios exigen métricas certificadas bajo el estándar IAB v2.1, que filtra reproducciones duplicadas, descargas incompletas de menos de 60 segundos y tráfico automatizado.",
+        "En cuanto a monetización, plataformas como iVoox facilitan las suscripciones de fans en el mercado hispanohablante, mientras que Captivate o Buzzsprout destacan por la inserción dinámica de audio (DAI): puedes grabar una promoción hoy y colocarla al principio de tus 100 episodios antiguos automáticamente, y retirarla cuando termine la campaña."
+      ]
+    },
+    {
+      "id": "comparativa-plataformas-espana-latam",
+      "heading": "Qué plataforma elegir según tu proyecto en España o Latinoamérica",
+      "level": 2,
+      "paragraphs": [
+        "Si empiezas desde cero con presupuesto ajustado o planeas subir también videopodcast directamente a Spotify, Spotify for Creators es la opción más directa y sin costes ocultos. Si tu audiencia principal está en España y quieres aprovechar el algoritmo de descubrimiento interno y las suscripciones para fans en euros, iVoox juega con ventaja local.",
+        "Para proyectos profesionales, podcasts de empresa o creadores con varios shows activos, Buzzsprout destaca por su facilidad de uso, Podbean por su tarifa plana de almacenamiento desde menos de 10 dólares al mes y Captivate por permitir múltiples podcasts ilimitados bajo una sola cuota."
+      ],
+      "bullets": [
+        "Empieza gratis y sin fricción: Spotify for Creators.",
+        "Crecimiento orgánico en España y apoyo de fans: iVoox.",
+        "Simplicidad máxima y audios bien nivelados: Buzzsprout.",
+        "Varios podcasts bajo una sola cuenta profesional: Captivate."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo cambiar de hosting de podcast más adelante sin perder mis oyentes?",
+      "answer": "Sí. Siempre que tu hosting actual permita configurar una redirección 301 hacia la URL de tu nuevo proveedor, todos los directorios actualizarán el origen automáticamente sin perder suscriptores."
+    },
+    {
+      "question": "¿Spotify for Creators aloja mi podcast gratis para siempre?",
+      "answer": "Actualmente es 100 % gratuito sin límite de episodios ni almacenamiento, y te permite distribuir el mismo feed RSS en Apple Podcasts, Amazon Music y otras apps externas."
+    },
+    {
+      "question": "¿Qué diferencia hay entre subir MP3 a 128 kbps y 192 kbps en el hosting?",
+      "answer": "Para voz hablada en mono, 96–128 kbps ofrece calidad transparente ocupando menos datos móviles. Si tu podcast tiene música estéreo cuidada o diseño sonoro complejo, exporta en estéreo a 192 kbps."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-kits-completos-estudio-podcast",
+    "mejores-paneles-acusticos-estudio-podcast",
+    "trampas-graves-paneles-madera-acusticos",
+    "kits-podcast-2-personas-amazon",
+    "mejores-microfonos-podcast",
+    "mejores-microfonos-inalambricos-solapa-podcast"
+  ]
+}

@@ -1,0 +1,204 @@
+{
+  "id": 144,
+  "slug": "temperatura-color-kelvin-cri-tlci-videopodcast",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "iluminacion-estudio-podcast",
+  "title": "Temperatura Kelvin e Índice CRI/TLCI: Piel Natural en Cámara",
+  "metaDescription": "Por qué las bombillas domésticas baratas tiñen la piel de verde y qué valores mínimos de CRI (>95) y Kelvin (4500–5600K) exigir.",
+  "primaryKeyword": "que es cri tlci temperatura color kelvin video",
+  "secondaryKeywords": [
+    "que es cri tlci temperatura color kelvin video guia",
+    "que es cri tlci temperatura color kelvin video estudio podcast",
+    "iluminacion estudio podcast"
+  ],
+  "searchIntentSummary": "Intención educativa y técnica paso a paso para resolver: que es cri tlci temperatura color kelvin video.",
+  "amazonBrandsModels": [],
+  "gearSpecBadge": {
+    "category": "Guía Técnica de Iluminación para Vídeo",
+    "connectivity": "Aplicable a paneles LED, focos COB y aros de luz",
+    "gainOrResolution": "CRI ≥ 95 · TLCI ≥ 95 · R9 > 90 · 4500K–5600K",
+    "idealRoom": "Estudios de videopodcast sin mezcla de luz de ventana",
+    "keyAlert": "Una bombilla doméstica CRI 80 arruina el tono de piel aunque la cámara sea 4K"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-06",
+  "publishedAt": "2027-02-06",
+  "updatedAt": "2027-02-06",
+  "readTime": "6 min de lectura",
+  "wordCount": 1179,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para conseguir tonos de piel naturales en un videopodcast necesitas focos con una temperatura de color estable entre 4500K y 5600K y un índice de reproducción cromática CRI ≥ 95 y TLCI ≥ 95 (con R9 superior a 90). Las bombillas domésticas baratas suelen rondar un CRI de 80 y carecen de espectro rojo continuo, lo que obliga al sensor de la cámara a interpretar la piel con un matiz verdoso o grisáceo imposible de corregir del todo en edición.",
+  "comparisonTable": {
+    "caption": "Comparativa de calidad cromática según el tipo de fuente de luz",
+    "headers": [
+      "Tipo de luz",
+      "CRI / TLCI típico",
+      "Valor R9 (rojos/piel)",
+      "Resultado en cámara"
+    ],
+    "rows": [
+      [
+        "Bombilla LED doméstica",
+        "CRI 80–85 / sin TLCI",
+        "Muy bajo (< 20)",
+        "Piel verdosa o apagada; parpadeo a 50/60 Hz"
+      ],
+      [
+        "Aro de luz económico",
+        "CRI 85–90 / TLCI 82",
+        "Bajo (30–50)",
+        "Aceptable de cerca, pero tonos planos y reflejo en gafas"
+      ],
+      [
+        "Panel LED Bi-Color de estudio",
+        "CRI 95+ / TLCI 96+",
+        "Alto (> 85)",
+        "Piel fiel y ajuste rápido entre 3200K y 5600K"
+      ],
+      [
+        "Foco COB de vídeo (5600K / Bi-Color)",
+        "CRI 96+ / TLCI 98+",
+        "Muy alto (> 92)",
+        "Color cinematográfico sin tintes ni pérdida de saturación"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Elgato Key Light",
+      "badge": "Referencia Panel Escritorio",
+      "bestFor": "Videopodcast en escritorio con luz difusa y control Wi-Fi.",
+      "category": "Panel LED Bi-Color",
+      "connectivity": "Wi-Fi (app Mac/Windows/Stream Deck)",
+      "keySpecHighlight": "2800 lm · 2900K–7000K · CRI > 94",
+      "priceRange": "170 € – 200 €",
+      "keySpecs": [
+        "Temperatura ajustable de 2900K a 7000K",
+        "2800 lúmenes con difusor multicapa integrado",
+        "Montura telescópica de escritorio"
+      ],
+      "pros": [
+        "Suaviza sombras faciales sin softbox externo",
+        "Ajuste exacto de grados Kelvin desde el ordenador"
+      ],
+      "cons": [
+        "No admite batería y depende de Wi-Fi para control"
+      ],
+      "analysis": "Panel diseñado para hablantes frente a cámara: su difusor frontal suaviza la luz de serie y evita saltos de color.",
+      "queryES": "Elgato Key Light panel LED",
+      "queryUS": "Elgato Key Light studio LED panel"
+    },
+    {
+      "name": "amaran 100x S",
+      "badge": "Referencia COB Estudio",
+      "bestFor": "Estudios de 1 a 3 personas con softbox Bowens.",
+      "category": "Foco LED COB Bi-Color 100W",
+      "connectivity": "Bluetooth (Sidus Link) y AC/batería",
+      "keySpecHighlight": "CRI 95+ · TLCI 97+ · 2700K–6500K",
+      "priceRange": "240 € – 280 €",
+      "keySpecs": [
+        "Motor LED de espectro dual con TLCI ≥ 97 y CRI ≥ 95",
+        "Montura Bowens para softboxes octogonales",
+        "Ventilador silencioso apto para grabar audio cerca"
+      ],
+      "pros": [
+        "Reproducción fiel de tonos rojos y piel humana",
+        "Potencia sobrada para iluminar planos medios con difusor"
+      ],
+      "cons": [
+        "Requiere pie de estudio y softbox Bowens aparte"
+      ],
+      "analysis": "La serie S de amaran demuestra por qué el TLCI importa más que los vatios: con una fuente de 100W bien difundida obtienes piel natural sin etalonaje complejo.",
+      "queryES": "amaran 100x S foco LED video",
+      "queryUS": "amaran 100x S bi-color LED video light"
+    }
+  ],
+  "sections": [
+    {
+      "id": "que-mide-temperatura-kelvin",
+      "heading": "Qué miden los grados Kelvin y por qué nunca debes mezclar fuentes",
+      "level": 2,
+      "paragraphs": [
+        "La temperatura de color expresada en grados Kelvin (K) describe el tono dominante de una luz blanca en la escala que va del cálido al frío. Un valor bajo como 2700K o 3200K corresponde a una bombilla incandescente o de tungsteno anaranjada, mientras que 5500K–5600K equivale a la luz solar de mediodía y 6500K tira hacia un blanco azulado.",
+        "El error más frecuente en un estudio doméstico de videopodcast es encender una lámpara de techo cálida (3000K), abrir la persiana con luz natural (5600K) y poner un foco frontal a 4500K. Cuando mezclas dos temperaturas distintas sobre tu rostro, el balance de blancos de la cámara solo puede corregir una: si ajustas para el foco frontal, el fondo saldrá naranja intenso o azul eléctrico."
+      ],
+      "bullets": [
+        "3200K: ideal solo si todo tu set imita iluminación cálida de salón nocturno.",
+        "4500K–5000K: punto intermedio muy favorecedor para pieles claras y ambientes neutros.",
+        "5600K (Daylight): el estándar más fácil de igualar si entra algo de luz de ventana."
+      ]
+    },
+    {
+      "id": "cri-vs-tlci-y-r9",
+      "heading": "CRI vs TLCI y el valor R9: la métrica que define el tono de piel",
+      "level": 2,
+      "paragraphs": [
+        "El CRI (Color Rendering Index) mide de 0 a 100 con qué fidelidad una luz revela los colores de ocho muestras pastel estándar frente a una fuente natural. Sin embargo, el CRI clásico se diseñó para el ojo humano, no para los sensores RGB de las cámaras de vídeo, y deja fuera los rojos profundos.",
+        "Aquí entra el TLCI (Television Lighting Consistency Index), creado específicamente para evaluar cómo interpreta una cámara de broadcast esa fuente de luz. Un foco puede marcar CRI 92 y aun así rendir mal en cámara si su espectro tiene huecos. Por eso debes exigir también un valor R9 alto (idealmente superior a 90), que mide la fidelidad en el canal rojo: sin suficiente rojo en el espectro emitido, los labios pierden viveza y la cara adquiere aspecto enfermizo."
+      ],
+      "callout": {
+        "label": "Regla práctica de compra",
+        "text": "Descarta cualquier panel o bombilla que no especifique su CRI/TLCI en la ficha técnica, o que declare un CRI inferior a 95. Si además indica TLCI ≥ 95 y SSI alto, tendrás margen de sobra en postproducción."
+      }
+    },
+    {
+      "id": "por-que-tinte-verde-bombillas-baratas",
+      "heading": "Por qué las bombillas domésticas baratas tiñen la piel de verde",
+      "level": 2,
+      "paragraphs": [
+        "Las bombillas LED de ferretería o supermercado buscan maximizar los lúmenes por vatio para iluminar una habitación gastando poco. Como el ojo humano es mucho más sensible al espectro verde-amarillo, los fabricantes concentran la emisión del LED en esa banda y recortan el rojo y el cian.",
+        "Esa desviación respecto a la curva de luz natural se mide como Duv (Delta u,v): un Duv positivo tiñe la imagen de verde y un Duv negativo la vuelve magenta. Ni el balance de blancos automático ni un ajuste rápido de temperatura Kelvin solucionan un Duv extremo, porque la información cromática roja simplemente no estaba presente cuando la luz rebotó en tu cara."
+      ]
+    },
+    {
+      "id": "balance-blancos-manual-camara",
+      "heading": "Cómo fijar el balance de blancos manual en cámara para clavar el color",
+      "level": 2,
+      "paragraphs": [
+        "Dejar el balance de blancos (WB) en automático es otro sabotaje silencioso en videopodcast: cada vez que cambias de camiseta, mueves una taza blanca o varía la nube tras la ventana, la cámara recalcula los tonos de piel en mitad del episodio.",
+        "La solución lleva diez segundos antes de pulsar grabar: apaga la luz del techo, enciende únicamente tus focos de vídeo a su temperatura fija (por ejemplo, 5200K o 5600K) y configura el menú de tu cámara o webcam en Kelvin manual exactamente al mismo número. Si usas una tarjeta gris neutra del 18 %, el ajuste personalizado dejará el blanco puro y la piel lista sin tocar curvas en edición."
+      ]
+    },
+    {
+      "id": "checklist-iluminacion-fiel",
+      "heading": "Checklist rápido para iluminar un videopodcast con color natural",
+      "level": 2,
+      "paragraphs": [
+        "Una vez garantizada la calidad espectral del foco, la consistencia visual depende de controlar el entorno y la difusión. Aplica esta secuencia antes de pulsar grabar:"
+      ],
+      "bullets": [
+        "Bloquea las fuentes ambientales: cierra persianas o apaga lámparas de techo con distinta temperatura Kelvin.",
+        "Iguala todas las luces del set: luz principal (key light) y luz de relleno deben compartir los mismos grados Kelvin.",
+        "Usa difusión amplia (softbox o panel grande) a 45 grados respecto a tu eje de mirada.",
+        "Fija el balance de blancos en manual (K) y bloquea la exposición para evitar cambios de tono."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Qué temperatura Kelvin es mejor para un videopodcast, 3200K o 5600K?",
+      "answer": "Para la mayoría de estudios domésticos y oficinas, 5000K o 5600K ofrece el aspecto más limpio, nítido y fácil de combinar con luz diurna. Reserva 3200K–4000K solo si buscas una estética íntima nocturna y controlas el 100 % de las luces de la sala."
+    },
+    {
+      "question": "¿Puedo usar un aro de luz barato si subo la saturación en Premiere o DaVinci?",
+      "answer": "No del todo. Si la fuente de luz tiene un CRI bajo y carece de espectro rojo (R9 pobre), al subir la saturación en edición solo intensificarás los tintes verdosos o amarillentos sobre la piel."
+    },
+    {
+      "question": "¿Qué diferencia hay entre CRI y SSI en los focos modernos?",
+      "answer": "El CRI evalúa 8 colores pastel frente a una luz ideal, mientras que el SSI (Spectral Similarity Index) compara todo el espectro emitido por el LED frente al espectro real del sol o del tungsteno, siendo mucho más estricto para cámaras digitales modernas."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-kits-iluminacion-led-videopodcast",
+    "elgato-key-light",
+    "amaran-100x-s",
+    "amaran-60d-s-vs-godox-sl60iid",
+    "mejores-microfonos-podcast",
+    "mejores-microfonos-inalambricos-solapa-podcast"
+  ]
+}

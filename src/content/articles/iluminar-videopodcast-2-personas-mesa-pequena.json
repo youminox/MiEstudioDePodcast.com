@@ -1,0 +1,194 @@
+{
+  "id": 134,
+  "slug": "iluminar-videopodcast-2-personas-mesa-pequena",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "iluminacion-estudio-podcast",
+  "title": "Cómo Iluminar a 2 Personas Frente a Frente en un Espacio Pequeño",
+  "metaDescription": "Técnica de iluminación cruzada (Cross-Key Lighting) con 2 softboxes o 1 fuente cenital suave para evitar sombras duras entre invitados.",
+  "primaryKeyword": "como iluminar entrevista 2 personas mesa pequena",
+  "secondaryKeywords": [
+    "como iluminar entrevista 2 personas mesa pequena guia",
+    "como iluminar entrevista 2 personas mesa pequena estudio podcast",
+    "iluminacion estudio podcast"
+  ],
+  "searchIntentSummary": "Intención educativa y técnica paso a paso para resolver: como iluminar entrevista 2 personas mesa pequena.",
+  "amazonBrandsModels": [],
+  "gearSpecBadge": {
+    "category": "Esquema de Iluminación para 2 Voces",
+    "connectivity": "2 fuentes LED con grid (Cross-Key) o 1 foco cenital Lantern",
+    "gainOrResolution": "CRI 95+ · Temperatura unificada 5600K o 3200K–4500K",
+    "idealRoom": "Mesas de 1,2 a 1,8 m frente a frente o en L en cuartos pequeños",
+    "keyAlert": "Evita apuntar una luz frontal plana a cada cara o proyectarás sombras en la pared"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-01",
+  "publishedAt": "2027-02-01",
+  "updatedAt": "2027-02-01",
+  "readTime": "6 min de lectura",
+  "wordCount": 1224,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para iluminar a dos personas sentadas frente a frente en una mesa pequeña sin llenar el cuadro de trípodes ni sombras duras, la técnica más eficaz es la iluminación cruzada (Cross-Key Lighting): colocas dos focos suaves con rejilla (grid) detrás y a un lado de cada interlocutor para que la luz principal de la persona A ilumine a la persona B desde un ángulo de 45° y sirva a la vez de luz de recorte trasera para A. Si el techo es bajo o no caben dos soportes, una única luz cenital con modificador tipo linterna (Lantern Softbox) sobre el centro de la mesa resuelve ambas caras con un solo soporte.",
+  "comparisonTable": {
+    "caption": "Esquemas de iluminación viables para 2 personas en habitaciones estrechas",
+    "headers": [
+      "Esquema de luz",
+      "Equipo mínimo",
+      "Espacio requerido",
+      "Ventaja principal y limitación"
+    ],
+    "rows": [
+      [
+        "Cross-Key Lighting (cruzada)",
+        "2 paneles LED o 2 COB con softbox + grid",
+        "1,8 × 2,2 m libres",
+        "Aspecto cinematográfico con volumen; requiere controlar derrame con rejilla"
+      ],
+      [
+        "Cenital única (Overhead Lantern)",
+        "1 foco COB + Lantern Softbox 50–65 cm + brazo jirafa",
+        "1,5 × 1,5 m (altura > 2,3 m)",
+        "Cero sombras cruzadas en la mesa; luz menos direccional"
+      ],
+      [
+        "Doble Key Light frontal en L",
+        "2 paneles finos con pinza de escritorio",
+        "Mesa de 1,4 m pegada a pared",
+        "No usa trípodes de suelo; imagen más plana si no añades luz trasera"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Elgato Key Light",
+      "badge": "Ideal Mesas con Poco Suelo",
+      "bestFor": "Estudios donde no caben trípodes en el suelo y necesitas montar dos luces directamente con pinza a la mesa.",
+      "category": "Panel LED Edge-Lit Wi-Fi",
+      "connectivity": "Wi-Fi (Control PC/Mac/Stream Deck) · Pinza de escritorio",
+      "keySpecHighlight": "2800 lúmenes · 2900K–7000K · Sin trípodes en el suelo",
+      "priceRange": "170 € – 200 €",
+      "keySpecs": [
+        "Panel LED ultrafino de 2800 lúmenes con difusor integrado de luz suave",
+        "Mástil telescópico con pinza acolchada para sujetar al borde de la mesa",
+        "Ajuste preciso de brillo y temperatura (2900K–7000K) desde el ordenador"
+      ],
+      "pros": [
+        "Libera por completo el suelo alrededor de la mesa pequeña",
+        "Luz muy homogénea y sin parpadeos en cámara"
+      ],
+      "cons": [
+        "No permite acoplar rejillas (honeycomb grid) fácilmente para cortar el derrame"
+      ],
+      "analysis": "En habitaciones donde apenas puedes caminar alrededor de la mesa, los trípodes de pie son un estorbo constante. Dos Elgato Key Light sujetos en esquinas opuestas del escritorio permiten montar una iluminación cruzada limpia sin ocupar ni un centímetro cuadrado de suelo.",
+      "queryES": "Elgato Key Light panel LED",
+      "queryUS": "Elgato Key Light LED panel"
+    },
+    {
+      "name": "Amaran 60x S",
+      "badge": "Ideal Cross-Key o Cenital",
+      "bestFor": "Creadores que buscan volumen cinematográfico con softbox con rejilla o modificador Lantern cenital.",
+      "category": "Foco LED COB Bicolor",
+      "connectivity": "Montura Bowens · App Sidus Link · AC o batería NP-F",
+      "keySpecHighlight": "65 W bicolor (2700K–6500K) · CRI 96+",
+      "priceRange": "199 € – 230 €",
+      "keySpecs": [
+        "Fuente puntual COB de 65 W bicolor compatible con cualquier softbox Bowens",
+        "Índice de reproducción cromática CRI 96+ y TLCI 97+ para tonos de piel fieles",
+        "Cuerpo ultracompacto de menos de 700 g fácil de colgar en brazo cenital"
+      ],
+      "pros": [
+        "Admite softboxes con rejilla (grid) para evitar manchar las paredes cercanas",
+        "Su peso ligero permite suspenderlo sobre la mesa con un brazo C-Stand o jirafa"
+      ],
+      "cons": [
+        "Requiere comprar el modificador (softbox o lantern) y el soporte aparte"
+      ],
+      "analysis": "El Amaran 60x S ofrece potencia más que sobrada para una sala pequeña trabajando al 25–40 % de brillo en silencio absoluto, y su montura Bowens estándar te permite elegir entre dos softboxes cruzados con rejilla o una única esfera Lantern sobre la mesa.",
+      "queryES": "Amaran 60x S foco LED",
+      "queryUS": "Amaran 60x S LED video light"
+    }
+  ],
+  "sections": [
+    {
+      "id": "problema-habitual-mesas-pequenas",
+      "heading": "Por qué fracasa la iluminación frontal cuando dos personas se miran",
+      "level": 2,
+      "paragraphs": [
+        "Cuando grabas un podcast en solitario, colocar una luz a 45° frente a ti es sencillo. El problema aparece cuando sientas a dos personas cara a cara en una mesa de 1,40 metros: si pones dos luces frontales mirando hacia la mesa desde el lado de las cámaras, una ilumina la cara de un invitado pero proyecta la sombra de su micrófono y su brazo sobre el pecho del otro.",
+        "Además, en habitaciones pequeñas las paredes están muy cerca. Si usas paneles LED anchos sin control direccional, la luz rebota en la pared de enfrente, lava todo el contraste y deja una imagen plana con sombras dobles muy poco favorecedoras."
+      ]
+    },
+    {
+      "id": "tecnica-cross-key-lighting",
+      "heading": "Técnica Cross-Key Lighting: dos luces que hacen el trabajo de cuatro",
+      "level": 2,
+      "paragraphs": [
+        "La solución estándar en cine y televisión para diálogos frente a frente es la iluminación cruzada (Cross-Key Lighting). En lugar de iluminar desde el lado de la cámara, colocas el foco 1 ligeramente detrás y a la izquierda de la persona A, apuntando en diagonal hacia el rostro de la persona B. Y haces exactamente lo contrario con el foco 2 respecto a A.",
+        "De este modo, cada luz cumple dos funciones simultáneas: actúa como luz principal suave a 45° (tipo Rembrandt o Loop) sobre la persona que está enfrente, y al mismo tiempo dibuja un fino borde de luz en el pelo y el hombro (luz de recorte o hair light) de la persona que tiene más cerca. El resultado tiene profundidad inmediata y mantiene los micrófonos fuera de la trayectoria principal de sombra."
+      ],
+      "callout": {
+        "label": "Regla de la rejilla (Grid)",
+        "text": "En cuartos pequeños, monta siempre una rejilla de tela (honeycomb grid) en el softbox. Concentra la luz en la cara del invitado y evita que ilumine la pared del fondo."
+      }
+    },
+    {
+      "id": "alternativa-cenital-lantern",
+      "heading": "Alternativa de un solo foco: luz cenital con Lantern Softbox",
+      "level": 2,
+      "paragraphs": [
+        "Si tu habitación es tan estrecha que no caben dos pies de foco ni pinzas de mesa, recurre a una única fuente cenital. Suspende un foco COB ligero (como un Amaran 60x S) con un modificador esférico tipo linterna (Lantern de 50–65 cm) sobre el centro de la mesa, fuera del encuadre.",
+        "La esfera difunde 270 grados de luz suave hacia abajo, envolviendo a ambos interlocutores sin sombras duras bajo la nariz. Para evitar derrame hacia la pared trasera, usa los faldones negros laterales con velcro que incluyen muchos Lantern."
+      ]
+    },
+    {
+      "id": "temperatura-color-y-exposicion",
+      "heading": "Temperatura de color (Kelvin) y control del fondo",
+      "level": 2,
+      "paragraphs": [
+        "En entrevistas con dos cámaras cruzadas, ambos focos deben ir exactamente a la misma temperatura de color (5600K o 4000K) y con CRI superior a 95; de lo contrario, cada plano tendrá un tono de piel distinto.",
+        "Apaga la lámpara del techo y cierra persianas para evitar cambios de luz solar. Deja el fondo un paso más oscuro que las caras y añade una lámpara práctica o tira LED cálida detrás para crear separación."
+      ]
+    },
+    {
+      "id": "pasos-montaje-rapido",
+      "heading": "Lista de montaje paso a paso en menos de 15 minutos",
+      "level": 2,
+      "paragraphs": [
+        "Sigue este orden exacto cada vez que prepares una sesión de dos personas en espacio reducido para no perder tiempo recolocando soportes:"
+      ],
+      "bullets": [
+        "1. Coloca mesa, sillas y brazos de micrófono para fijar la altura real de las cabezas.",
+        "2. Posiciona las cámaras cruzadas a la altura de los ojos sin que los trípodes invadan el plano.",
+        "3. Sitúa los dos focos a 15°–25° por encima de los ojos en Cross-Key con rejilla.",
+        "4. Iguala exposición en ambas cámaras (piel en 65–70 IRE).",
+        "5. Añade las luces decorativas del fondo al mínimo para dar contraste."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿De qué tamaño debe ser el softbox en un cuarto pequeño?",
+      "answer": "Lo ideal para mesas pequeñas es un softbox octogonal o rectangular compacto de 45 a 60 cm con rejilla. Los de 90 o 120 cm generan luz preciosa, pero bloquean el paso y suelen colarse en el plano de la cámara opuesta."
+    },
+    {
+      "question": "¿Puedo usar aros de luz (ring lights) para iluminar a dos personas?",
+      "answer": "No es recomendable en entrevistas frente a frente. Los aros de luz obligan a colocarse justo delante de la lente, producen un reflejo circular artificial en los ojos o gafas y proyectan sombras planas muy poco estéticas."
+    },
+    {
+      "question": "¿Qué potencia en vatios necesito para una habitación de 10 m²?",
+      "answer": "Con focos de 60 W por lado (o paneles de 2500–3000 lúmenes) tienes potencia de sobra para trabajar entre el 25 % y el 50 % de intensidad, manteniendo los ventiladores en silencio total."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-kits-iluminacion-led-videopodcast",
+    "elgato-key-light",
+    "amaran-100x-s",
+    "amaran-60d-s-vs-godox-sl60iid",
+    "mejores-microfonos-podcast",
+    "mejores-microfonos-inalambricos-solapa-podcast"
+  ]
+}

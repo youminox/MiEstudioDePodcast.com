@@ -1,0 +1,193 @@
+{
+  "id": 106,
+  "slug": "como-grabar-podcast-entrevistas-calle-viento",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "microfonos-inalambricos-grabadoras",
+  "title": "Cómo Grabar Entrevistas en la Calle con Viento y Tráfico",
+  "metaDescription": "Uso correcto del paravientos deadcat, colocación de espalda al ruido, cancelación ENC moderada y grabación interna de respaldo en exteriores.",
+  "primaryKeyword": "como grabar entrevistas en la calle viento trafico",
+  "secondaryKeywords": [
+    "como grabar entrevistas en la calle viento trafico guia",
+    "como grabar entrevistas en la calle viento trafico estudio podcast",
+    "microfonos inalambricos grabadoras"
+  ],
+  "searchIntentSummary": "Intención educativa y técnica paso a paso para resolver: como grabar entrevistas en la calle viento trafico.",
+  "amazonBrandsModels": [],
+  "gearSpecBadge": {
+    "category": "Técnica de Grabación en Exteriores",
+    "connectivity": "Inalámbricos 2,4 GHz · Solapa · Dinámicos de mano",
+    "gainOrResolution": "Filtro paso alto 80–120 Hz · 32-bit float recomendado",
+    "idealRoom": "Calles, ferias, eventos y exteriores con ráfagas de viento",
+    "keyAlert": "La cancelación ENC agresiva destruye consonantes si hay viento fuerte sin deadcat"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-18",
+  "publishedAt": "2027-01-18",
+  "updatedAt": "2027-01-18",
+  "readTime": "6 min de lectura",
+  "wordCount": 1122,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para grabar entrevistas en la calle con viento y tráfico necesitas protección física antes que filtros digitales: coloca siempre un paravientos peludo (deadcat), orienta al entrevistado de espaldas al flujo de coches y viento, acerca el micrófono a 10–15 cm de la boca, activa un filtro paso alto a 100 Hz y graba en 32-bit float internos para evitar distorsiones por ráfagas.",
+  "comparisonTable": {
+    "caption": "Qué micrófono elegir según el nivel de ruido y viento en exteriores",
+    "headers": [
+      "Escenario exterior",
+      "Micrófono recomendado",
+      "Protección necesaria",
+      "Ajuste clave de grabación"
+    ],
+    "rows": [
+      [
+        "Calle tranquila / parque con brisa",
+        "Inalámbrico de solapa (DJI Mic 2 / Røde Wireless PRO)",
+        "Deadcat peludo en el transmisor",
+        "Filtro paso alto 80–100 Hz + 32-bit float"
+      ],
+      [
+        "Avenida con tráfico intenso o feria",
+        "Dinámico de mano omnidireccional/cardioide + grabadora",
+        "Espuma densa + deadcat si hay ráfagas",
+        "Distancia de 5–8 cm a la boca"
+      ],
+      [
+        "Costa o zona con viento superior a 25 km/h",
+        "Lavalier oculto bajo solapa + dinámico de respaldo",
+        "Montaje bajo tela o blimp con peluche",
+        "ENC desactivado o nivel bajo + limpieza en DAW"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "DJI Mic 2",
+      "badge": "Top Exteriores y Viento",
+      "bestFor": "Creadores que graban entrevistas callejeras en vídeo o móvil con cambio rápido entre dos personas.",
+      "category": "Micrófono Inalámbrico Dual",
+      "connectivity": "USB-C, Lightning, TRS 3,5 mm y Bluetooth directo",
+      "keySpecHighlight": "32-bit float interno · Cancelación inteligente",
+      "priceRange": "320 € – 360 €",
+      "keySpecs": [
+        "Grabación interna de 32 bits flotantes con 8 GB por transmisor (hasta 14 horas)",
+        "Paravientos peludos con anclaje a presión que no se sueltan con el viento",
+        "Cancelación inteligente de ruido ambiental con botón físico en el transmisor"
+      ],
+      "pros": [
+        "El anclaje del deadcat es muy firme frente a modelos de pinza frágiles",
+        "Los 32-bit float evitan perder la toma si pasa una ambulancia o camión"
+      ],
+      "cons": [
+        "La cancelación activa puede sonar ligeramente metálica si se abusa con viento fuerte"
+      ],
+      "analysis": "En entrevistas urbanas imprevisibles, el DJI Mic 2 combina dos salvavidas: un paravientos físico bien fijado y copia interna de 32 bits flotantes. Así puedes dejar el ENC apagado cuando hay viento racheado y limpiar después el tráfico constante en edición sin artefactos robóticos.",
+      "queryES": "DJI Mic 2 microfono inalambrico",
+      "queryUS": "DJI Mic 2 wireless microphone"
+    },
+    {
+      "name": "Zoom F3",
+      "badge": "Grabadora Indestructible",
+      "bestFor": "Periodistas y podcasters que usan micrófonos dinámicos XLR de mano en entornos ruidosos.",
+      "category": "Grabadora Portátil 32-bit Float",
+      "connectivity": "2x XLR con +48V, USB-C y salida auriculares",
+      "keySpecHighlight": "Conversores duales 32-bit float · Sin rueda de ganancia",
+      "priceRange": "295 € – 340 €",
+      "keySpecs": [
+        "Dos entradas XLR con bloqueo y alimentación phantom +24V/+48V",
+        "Tecnología de doble convertidor A/D en 32 bits flotantes sin ajuste manual de ganancia",
+        "Chasis compacto metálico que cabe en el bolsillo o sujeto al brazo/cinturón"
+      ],
+      "pros": [
+        "Cero saturación aunque alguien grite junto al micrófono en un evento",
+        "Permite usar micrófonos dinámicos de mano que aíslan mucho mejor que una solapa"
+      ],
+      "cons": [
+        "No incluye micrófonos ni tarjetas microSD en la caja"
+      ],
+      "analysis": "Si entrevistas en manifestaciones, conciertos o avenidas con mucho tráfico, un micrófono de solapa capta demasiado ambiente. Conectar un dinámico de mano a la Zoom F3 garantiza aislamiento físico y rango dinámico infinito.",
+      "queryES": "Zoom F3 grabadora 32 bit",
+      "queryUS": "Zoom F3 32-bit float field recorder"
+    }
+  ],
+  "sections": [
+    {
+      "id": "fisica-del-viento-deadcat",
+      "heading": "Por qué falla la espuma normal y cómo colocar el deadcat",
+      "level": 2,
+      "paragraphs": [
+        "El viento no es un sonido lejano que el micrófono recoge, sino una turbulencia física que golpea la membrana y la satura con frecuencias graves por debajo de 150 Hz. Una funda de espuma fina apenas frena brisas suaves; en cuanto supera los 10–15 km/h necesitas un paravientos peludo (deadcat o windshield).",
+        "Los pelos largos del deadcat disipan la velocidad del aire antes de que llegue a la cápsula, dejando pasar la voz intacta. Colócalo cubriendo por completo la rejilla superior del transmisor inalámbrico o del micrófono de mano, sin aplastar el pelo con los dedos ni dejar huecos en la base."
+      ]
+    },
+    {
+      "id": "posicion-y-distancia-frente-al-ruido",
+      "heading": "Orientación del cuerpo y distancia de captura",
+      "level": 2,
+      "paragraphs": [
+        "Antes de pulsar grabar, observa de dónde viene el viento y dónde está la calzada con coches. Coloca al entrevistado de espaldas al viento principal para que su propio cuerpo actúe como escudo, y orienta la cápsula del micrófono en dirección contraria al tráfico.",
+        "Si usas un transmisor de solapa con pinza magnética, fíjalo en el centro del pecho (sobre el esternón) a unos 15 cm de la barbilla, nunca en un collar abierto que roce con cada giro de cabeza. En calles realmente ruidosas, un micrófono dinámico de mano sostenido a 6–8 cm de la boca gana por goleada en relación señal-ruido."
+      ]
+    },
+    {
+      "id": "filtro-paso-alto-y-enc",
+      "heading": "Filtro paso alto a 100 Hz y cuidado con el ENC agresivo",
+      "level": 2,
+      "paragraphs": [
+        "La voz humana adulta apenas contiene información útil por debajo de 80 Hz, mientras que el rugido de motores, autobuses y golpes de viento vive entre 20 y 120 Hz. Activar el filtro paso alto (Low Cut / High Pass) a 80 o 100 Hz en la grabadora o transmisor limpia gran parte del retumbo sin adelgazar la voz.",
+        "En cambio, usa la cancelación de ruido ambiental (ENC) integrada con mucha cautela. En niveles suaves ayuda frente a un zumbido constante de aire acondicionado o tráfico lejano, pero en exteriores con ráfagas de viento tiende a cortar el final de las palabras y deja una textura acuosa imposible de revertir en postproducción."
+      ],
+      "callout": {
+        "label": "Regla de oro en edición",
+        "text": "Si tu grabadora o inalámbrico soporta 32-bit float, graba el audio en crudo sin ENC y aplica reducción de ruido moderada después en iZotope RX, DaVinci Resolve o Adobe Audition."
+      }
+    },
+    {
+      "id": "grabacion-interna-y-32-bit-float",
+      "heading": "Grabación interna de respaldo y seguridad en 32-bit float",
+      "level": 2,
+      "paragraphs": [
+        "Las interferencias de 2,4 GHz en centros urbanos llenos de redes Wi-Fi pueden provocar microcortes en la señal que llega a tu cámara o móvil. Activa siempre la grabación interna en la memoria de cada transmisor antes de empezar la entrevista.",
+        "Si además trabajas en 32 bits flotantes, un claxon repentino o una ráfaga imprevista no arruinarán la pista con recorte digital irreversible: podrás bajar el pico en edición manteniendo la voz comprensible."
+      ]
+    },
+    {
+      "id": "checklist-previo-a-grabar",
+      "heading": "Lista de comprobación en 30 segundos antes de la entrevista",
+      "level": 2,
+      "paragraphs": [
+        "Seguir una rutina rápida evita volver al estudio con una entrevista inservible por un cable flojo o un roce constante de chaqueta."
+      ],
+      "bullets": [
+        "Monitoriza con auriculares cerrados durante 10 segundos antes de arrancar para detectar roces de ropa o viento",
+        "Comprueba que el deadcat está bien anclado y que el filtro paso alto (80–100 Hz) está activo",
+        "Verifica que la grabación interna en el transmisor o tarjeta SD está en marcha (luz roja fija)",
+        "Si grabas con móvil o cámara, captura 10 segundos de ambiente en silencio para facilitar la limpieza posterior"
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Sirve un micrófono de condensador en la calle para entrevistas?",
+      "answer": "No es recomendable sin un zeppelín (blimp) profesional. Los condensadores tienen diafragmas muy sensibles que captan tráfico lejano y saturan con facilidad frente a ráfagas de viento."
+    },
+    {
+      "question": "¿Es mejor esconder el lavalier bajo la camisa si hace mucho viento?",
+      "answer": "Solo si usas monturas adhesivas antivibración y cinta específica para evitar el roce de la tela. Si el vídeo lo permite, dejar el transmisor visible con su deadcat peludo ofrece un sonido mucho más limpio."
+    },
+    {
+      "question": "¿A qué distancia debo sujetar un micrófono dinámico de mano en una calle ruidosa?",
+      "answer": "Entre 5 y 10 centímetros de la boca, ligeramente inclinado a 45 grados para evitar golpes de aire al pronunciar las letras P y B, apuntando la parte trasera del micrófono hacia los coches."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-microfonos-inalambricos-solapa-podcast",
+    "mejores-grabadoras-portatiles-podcast",
+    "dji-mic-2",
+    "rode-wireless-pro",
+    "mejores-microfonos-podcast",
+    "mejores-interfaces-audio-podcast"
+  ]
+}

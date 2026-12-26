@@ -1,0 +1,259 @@
+{
+  "id": 267,
+  "slug": "pantallas-acusticas-microfono-escudos",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "acustica-kits-produccion",
+  "title": "Pantallas Acústicas de Micrófono: Cuándo Sirven y Mejores",
+  "metaDescription": "Análisis honesto de filtros de reflexión portátiles y cabinas de escritorio (Kaotica Eyeball, TroyStudio, Neewer): cuándo ayudan y cuándo estorban.",
+  "primaryKeyword": "mejores pantallas acusticas microfono reflexion",
+  "secondaryKeywords": [
+    "mejores pantallas acusticas microfono reflexion amazon",
+    "mejores pantallas acusticas microfono reflexion espana",
+    "mejores pantallas acusticas microfono reflexion precio",
+    "acustica kits produccion"
+  ],
+  "searchIntentSummary": "Intención comercial (product-type) orientada a comparar y elegir TroyStudio Cabina Portátil Acústica, Neewer Escudo Reflexión 5 Paneles, sE Electronics Reflexion Filter X en Amazon.",
+  "amazonBrandsModels": [
+    "TroyStudio Cabina Portátil Acústica",
+    "Neewer Escudo Reflexión 5 Paneles",
+    "sE Electronics Reflexion Filter X",
+    "Alctron PF8"
+  ],
+  "gearSpecBadge": {
+    "category": "Filtros de Reflexión y Cabinas Portátiles",
+    "connectivity": "Rosca 5/8\" y 3/8\" en pie o mesa · Compatibles con condensador y dinámico",
+    "gainOrResolution": "Atenuación útil: 2–6 dB en medias/altas frecuencias frontales",
+    "idealRoom": "Habitaciones sin tratamiento donde grabas en solitario con condensador",
+    "keyAlert": "No reemplazan el tratamiento detrás de ti: la pared a tu espalda es la que más entra en un cardioide"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-09",
+  "publishedAt": "2027-04-09",
+  "updatedAt": "2027-04-09",
+  "readTime": "9 min de lectura",
+  "wordCount": 1725,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Las pantallas acústicas de micrófono reducen las reflexiones tempranas que rebotan en el monitor y la pared frente a ti, pero no hacen milagros porque la mayor parte del eco en un micrófono cardioide entra por la pared situada detrás de tu espalda. Funcionan mejor las cabinas cerradas de escritorio como la TroyStudio o bolas de espuma tipo Alctron PF8 cuando grabas audio puro; en videopodcast tapan la cara y conviene cambiar a un micrófono dinámico.",
+  "comparisonTable": {
+    "caption": "Comparativa de pantallas acústicas y filtros de reflexión en Amazon",
+    "headers": [
+      "Modelo",
+      "Formato",
+      "Peso aprox.",
+      "Reducción real de eco",
+      "Apto para videopodcast"
+    ],
+    "rows": [
+      [
+        "TroyStudio Cabina Portátil Acústica",
+        "Cubo plegable 3 caras + techo",
+        "1,6 kg",
+        "Alta (cubre frente, lados y arriba)",
+        "No (oculta micrófono y cara en plano)"
+      ],
+      [
+        "Neewer Escudo Reflexión 5 Paneles",
+        "Semicírculo metálico + espuma",
+        "1,4 kg",
+        "Media-Baja (solo frena rebote frontal)",
+        "No (muy voluminoso en escritorio)"
+      ],
+      [
+        "sE Electronics Reflexion Filter X",
+        "Escudo multicapa curvo",
+        "1,65 kg",
+        "Media (buen equilibrio sin efecto caja)",
+        "Poco (tapa parte del torso/cuello)"
+      ],
+      [
+        "Alctron PF8",
+        "Cilindro de espuma sobre el micro",
+        "120 g",
+        "Media-Alta (aísla toda la cápsula)",
+        "No (esconde el micrófono)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "TroyStudio Cabina Portátil Acústica",
+      "badge": "Más Efectiva en Audio Puro",
+      "bestFor": "Locutores de voz en off, audiolibros y podcasts solo audio en habitaciones vacías o de hotel.",
+      "category": "Cabina Portátil Plegable",
+      "connectivity": "Espuma de alta densidad de 5 cm · Entrada trasera para cable",
+      "keySpecHighlight": "Cubre 3 laterales + techo · Plegable en segundos",
+      "priceRange": "55 € – 75 €",
+      "keySpecs": [
+        "Estructura de espuma acústica de 5 cm de grosor en paredes laterales, trasera y superior",
+        "Paneles rígidos exteriores que mantienen la forma sobre cualquier mesa",
+        "Paso trasero para cable XLR o USB y soporte para pie de mesa incluido",
+        "Se pliega plana para guardarla en un armario o maleta"
+      ],
+      "pros": [
+        "Al tener techo y laterales profundos, frena mucho más eco que un escudo abierto",
+        "No pesa apenas y no sobrecarga un brazo articulado porque apoya sobre la mesa"
+      ],
+      "cons": [
+        "Imposible usarla si grabas videopodcast mirando a cámara",
+        "Si hablas demasiado metido dentro puede generar un ligero tono encajonado en graves"
+      ],
+      "analysis": "A diferencia de los escudos semicirculares finos, la cabina portátil de TroyStudio rodea el micrófono por tres lados y por arriba con espuma gruesa de 5 cm. En pruebas prácticas dentro de un salón con eco, reduce de forma perceptible la cola de reverberación en voces habladas con micrófonos de condensador. Es la solución portátil más eficaz si no puedes colgar paneles en las paredes ni grabar dentro de un armario.",
+      "queryES": "TroyStudio cabina portatil acustica microfono",
+      "queryUS": "TroyStudio portable vocal booth acoustic"
+    },
+    {
+      "name": "Neewer Escudo Reflexión 5 Paneles",
+      "badge": "Opción Económica Clásica",
+      "bestFor": "Estudios domésticos con presupuesto ajustado que ya tienen pie de suelo robusto y graban cerca de una pared.",
+      "category": "Escudo de Reflexión Plegable",
+      "connectivity": "Roscas 3/8\" y 5/8\" · Barra deslizante de montaje",
+      "keySpecHighlight": "5 paneles plegables · Espuma piramidal + chapa perforada",
+      "priceRange": "38 € – 52 €",
+      "keySpecs": [
+        "Cinco paneles articulados de acero perforado con espuma piramidal interior",
+        "Compatible con pies de micrófono de suelo y soportes de mesa incluidos",
+        "Permite cerrar o abrir el ángulo lateral según el tamaño del micrófono",
+        "Barra de montaje con ajuste de profundidad para centrar la cápsula"
+      ],
+      "pros": [
+        "Precio muy accesible y construcción metálica bastante sólida",
+        "Se pliega hacia adentro para ocupar menos espacio al guardarlo"
+      ],
+      "cons": [
+        "En un brazo de escritorio económico hace demasiado peso y lo vence hacia adelante",
+        "Apenas atenúa el eco que viene desde la espalda del locutor"
+      ],
+      "analysis": "El escudo de cinco paneles de Neewer es uno de los productos más vendidos en Amazon, pero conviene comprarlo sabiendo sus límites: su espuma es relativamente fina (unos 3–4 cm) y solo actúa sobre las frecuencias medias-altas que rebotan delante del micrófono. Úsalo sobre un pie de suelo firme o apoyado en la mesa, y combínalo con una manta o cortina detrás de ti para notar una mejora real.",
+      "queryES": "Neewer escudo reflexion microfono 5 paneles",
+      "queryUS": "Neewer microphone isolation shield 5 panels"
+    },
+    {
+      "name": "sE Electronics Reflexion Filter X",
+      "badge": "Diseño Multicapa Sin Coloración",
+      "bestFor": "Locutores y cantantes que usan micrófonos de condensador sensibles y quieren evitar el sonido 'a caja' de la espuma barata.",
+      "category": "Filtro de Reflexión Profesional",
+      "connectivity": "Abrazadera para pie vertical estándar",
+      "keySpecHighlight": "Tecnología multicapa con cámara de aire patentada",
+      "priceRange": "95 € – 120 €",
+      "keySpecs": [
+        "Cuatro capas acústicas: compuesto exterior, lana acústica, cámara de aire y espuma",
+        "Diseño ligero pensado específicamente para pies de micrófono estándar",
+        "Abrazadera metálica de sujeción vertical incluida",
+        "Evita la acumulación excesiva de medios-graves dentro del arco"
+      ],
+      "pros": [
+        "Colorea muchísimo menos el timbre natural de la voz que las espumas cerradas",
+        "Fabricación robusta de marca de estudio reconocida"
+      ],
+      "cons": [
+        "No incluye filtro antipop ni pie de micrófono",
+        "Cuesta casi el doble que alternativas genéricas de cinco paneles"
+      ],
+      "analysis": "sE Electronics inventó el concepto de Reflexion Filter y la versión X es su modelo más equilibrado para estudios caseros. En lugar de depender de una espuma gruesa que absorbe solo agudos y deja la voz nasal, combina una cámara de aire interna con lana acústica y un panel compuesto. Si grabas con un condensador de calidad como el Røde NT1 o el Audio-Technica AT2020 y buscas transparencia vocal, es superior a cualquier escudo genérico.",
+      "queryES": "sE Electronics Reflexion Filter X",
+      "queryUS": "sE Electronics Reflexion Filter X"
+    },
+    {
+      "name": "Alctron PF8",
+      "badge": "Compacto y Ultraligero",
+      "bestFor": "Brazos articulados que no soportan peso extra y viajeros que graban en habitaciones con mucho eco.",
+      "category": "Pantalla Cilíndrica de Espuma",
+      "connectivity": "Encaje directo sobre micrófonos de 45–60 mm de diámetro",
+      "keySpecHighlight": "Solo 120 g · Filtro antipop integrado en el frontal",
+      "priceRange": "25 € – 38 €",
+      "keySpecs": [
+        "Cilindro de espuma acústica de alta densidad que envuelve toda la cápsula",
+        "Incluye rejilla antipop frontal desmontable en la abertura de voz",
+        "Peso pluma de 120 gramos apto para cualquier brazo de micrófono",
+        "Compatible con la mayoría de micrófonos de condensador cilíndricos"
+      ],
+      "pros": [
+        "Aísla la cápsula por los 360 grados con un peso mínimo",
+        "Muy barato, portátil y reemplaza también al filtro antipop"
+      ],
+      "cons": [
+        "Puede sonar ligeramente nasal o cerrado en frecuencias de 300–500 Hz",
+        "No sirve para micrófonos de dirección frontal anchos como el Shure SM7B o Blue Yeti"
+      ],
+      "analysis": "El Alctron PF8 sigue la misma idea que el famoso Kaotica Eyeball por una fracción de su precio. Al rodear completamente la cápsula de tu micrófono de condensador, bloquea el eco que viene tanto de delante como de detrás. A cambio, introduce un ligero efecto de proximidad y coloración en medios que requiere un toque de ecualización sustractiva en edición, pero en cuartos muy vacíos salva grabaciones que de otro modo serían inutilizables.",
+      "queryES": "Alctron PF8 filtro acustico microfono",
+      "queryUS": "Alctron PF8 acoustic microphone screen"
+    }
+  ],
+  "sections": [
+    {
+      "id": "la-fisica-del-patron-cardioide",
+      "heading": "La física que nadie te cuenta: dónde captan realmente los micrófonos",
+      "level": 2,
+      "paragraphs": [
+        "Casi todos los micrófonos de podcast y locución tienen un patrón polar cardioide. Eso significa que son más sensibles a lo que ocurre justo delante de la cápsula (donde está tu boca) y rechazan los sonidos que llegan por la parte trasera del micrófono. Cuando montas un escudo semicircular detrás del micrófono, estás tapando precisamente el lado por donde el micrófono ya es menos sensible.",
+        "El eco molesto que arruina un podcast casero sale de tu boca hacia el micrófono, pasa de largo, rebota en la pared situada detrás de tu cabeza y vuelve directo hacia el frontal del micrófono. Por eso, si tu espalda da a una pared lisa y vacía a un metro de distancia, un escudo metálico frente al micrófono apenas resolverá el problema."
+      ],
+      "callout": {
+        "label": "El truco gratuito más efectivo",
+        "text": "Antes de gastar dinero en un escudo metálico, coloca un perchero con abrigos, una cortina gruesa o una estantería llena de libros justo detrás de tu espalda. Absorber el rebote que vuelve hacia la cara frontal del micrófono reduce más eco que cualquier filtro de 5 paneles."
+      }
+    },
+    {
+      "id": "cuando-si-ayuda-una-pantalla",
+      "heading": "Cuándo sí merece la pena comprar una pantalla acústica",
+      "level": 2,
+      "paragraphs": [
+        "A pesar de esa limitación física, las pantallas acústicas sí aportan un beneficio medible en tres escenarios concretos. Primero, cuando grabas muy cerca de una pared dura o de un monitor grande de cristal que genera reflexiones tempranas muy rápidas (slapback) justo detrás del micrófono.",
+        "Segundo, cuando utilizas un micrófono de condensador de alta sensibilidad en un dormitorio temporal o habitación de hotel donde no puedes pegar paneles a la pared: una cabina cerrada como la TroyStudio o una bola tipo Alctron PF8 rodea la cápsula por todos los ángulos posibles. Tercero, cuando combinas el escudo delantero con algo de absorción detrás de ti."
+      ]
+    },
+    {
+      "id": "peso-en-brazos-y-videopodcast",
+      "heading": "Problemas prácticos: peso en brazos articulados y estorbo en vídeo",
+      "level": 2,
+      "paragraphs": [
+        "Muchos compradores cometen el error de atornillar un escudo metálico de 1,5 kg en la punta de un brazo articulado de escritorio económico. El resultado es un brazo que cede y baja lentamente durante el episodio o que tiembla ante cualquier roce. Los escudos pesados como el Neewer o el sE Reflexion Filter X deben ir montados sobre pies de suelo verticales firmes o directamente sobre su base de escritorio.",
+        "Además, si grabas videopodcast para YouTube, piensa en el encuadre: un escudo de cinco paneles delante de tu pecho tapa parte de tu rostro, oculta el micrófono y bloquea la luz clave que llega desde los monitores. Para vídeo es mucho más limpio invertir ese dinero en un buen micrófono dinámico cardioide o en paneles acústicos en las paredes fuera de plano."
+      ]
+    },
+    {
+      "id": "como-evitar-el-sonido-encajonado",
+      "heading": "Cómo evitar el efecto 'caja de zapatos' al usar cabinas de espuma",
+      "level": 2,
+      "paragraphs": [
+        "Meter un micrófono demasiado profundo dentro de un arco cerrado o una cabina cúbica provoca que las frecuencias medias-bajas (entre 250 Hz y 500 Hz) reboten en el interior reducido y generen una voz nasal o encajonada. Para evitarlo, coloca la cápsula cerca del borde delantero del escudo y nunca pegada al fondo.",
+        "Si usas un cilindro tipo Alctron PF8, aplica en edición un recorte suave de 2 a 3 dB alrededor de 350 Hz y compensa con un pequeño realce en 4–6 kHz si notas que la espuma resta algo de aire natural."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Guía de compra rápida: escudo, cabina o cambio de micrófono",
+    "paragraphs": [
+      "Si grabas únicamente audio en una habitación sin tratar con un micrófono de condensador que ya tienes, la cabina plegable TroyStudio o el cilindro ligero Alctron PF8 ofrecen la mayor reducción de eco por euro invertido.",
+      "Si buscas una solución más refinada para voz cantada o locución profesional con condensador sobre un pie de suelo, el sE Electronics Reflexion Filter X evita el sonido encajonado de las espumas baratas. Pero si tu objetivo es un videopodcast en YouTube, ahórrate el escudo: un micrófono dinámico a 10 cm de la boca limpiará mejor el cuarto sin tapar la cámara."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Sirve una pantalla acústica si ya uso un micrófono dinámico como el Shure SM7B o PodMic?",
+      "answer": "En la mayoría de casos no merece la pena. Los micrófonos dinámicos requieren hablar muy cerca y ya rechazan gran parte del ruido de sala; añadir un escudo grande alrededor suele ser aparatoso y apenas cambia el resultado final."
+    },
+    {
+      "question": "¿Una pantalla acústica evita que se oiga el tráfico de la calle o a mis vecinos?",
+      "answer": "No. Las pantallas acústicas sirven para acondicionar (reducir el eco interno de tu propia voz en la habitación), no para insonorizar. Los ruidos graves de coches, obras o voces en la calle atraviesan fácilmente la espuma abierta."
+    },
+    {
+      "question": "¿Puedo poner un Neewer de 5 paneles en un brazo articulado de escritorio?",
+      "answer": "No es recomendable salvo que sea un brazo de alta carga como el Elgato Wave Mic Arm LP o Røde PSA1+, y aun así quedará muy voluminoso. Es mucho más estable sobre un pie de micrófono vertical de suelo con base pesada."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-kits-completos-estudio-podcast",
+    "mejores-paneles-acusticos-estudio-podcast",
+    "insonorizar-vs-acondicionar-habitacion-podcast",
+    "como-quitar-eco-habitacion-podcast-sin-obras",
+    "mejores-microfonos-podcast",
+    "mejores-microfonos-inalambricos-solapa-podcast"
+  ]
+}

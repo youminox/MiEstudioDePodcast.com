@@ -1,0 +1,261 @@
+{
+  "id": 247,
+  "slug": "amplificadores-auriculares-4-canales-podcast",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "auriculares-monitorizacion",
+  "title": "Mejores Amplificadores de Auriculares de 4 Canales para Podcast",
+  "metaDescription": "Cómo dar volumen individual a cada invitado cuando tu interfaz solo tiene 1 salida: Behringer MicroAMP HA400, Mackie HM-4 y PreSonus HP4.",
+  "primaryKeyword": "amplificador distribuidor auriculares 4 canales",
+  "secondaryKeywords": [
+    "amplificador distribuidor auriculares 4 canales amazon",
+    "amplificador distribuidor auriculares 4 canales espana",
+    "amplificador distribuidor auriculares 4 canales precio",
+    "auriculares monitorizacion"
+  ],
+  "searchIntentSummary": "Intención comercial (product-type) orientada a comparar y elegir Behringer MicroAMP HA400, Mackie HM-4, PreSonus HP4 en Amazon.",
+  "amazonBrandsModels": [
+    "Behringer MicroAMP HA400",
+    "Mackie HM-4",
+    "PreSonus HP4",
+    "Behringer Powerplay P1"
+  ],
+  "gearSpecBadge": {
+    "category": "Distribuidores y Amplificadores de Auriculares",
+    "connectivity": "Entrada Jack TRS 6,35 mm estéreo · 4x Salidas Jack 6,35 mm",
+    "gainOrResolution": "Control de volumen individual por canal · Alimentación AC dedicada",
+    "idealRoom": "Mesas de tertulia de 2 a 4 locutores con interfaz de 1 sola salida",
+    "keyAlert": "Nunca uses un divisor pasivo en Y para 3–4 auriculares: cae el volumen y dañas la impedancia"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-30",
+  "publishedAt": "2027-03-30",
+  "updatedAt": "2027-03-30",
+  "readTime": "9 min de lectura",
+  "wordCount": 1681,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Si tu interfaz de audio tiene una sola salida de auriculares y grabas con dos, tres o cuatro personas, necesitas un amplificador distribuidor de 4 canales con alimentación propia. El Behringer MicroAMP HA400 es la opción más económica y suficiente para auriculares de 32–80 ohmios; el Mackie HM-4 aporta chasis de acero indestructible por un poco más; y el PreSonus HP4 es la referencia profesional si usas auriculares de 250 ohmios o necesitas entradas balanceadas L/R con botón Mono.",
+  "comparisonTable": {
+    "caption": "Comparativa de los mejores amplificadores y distribuidores de auriculares para podcast",
+    "headers": [
+      "Modelo",
+      "Canales de salida",
+      "Entradas de audio",
+      "Construcción y extras",
+      "Precio aproximado"
+    ],
+    "rows": [
+      [
+        "Behringer MicroAMP HA400",
+        "4x Jack 6,35 mm estéreo",
+        "1x Jack 6,35 mm TRS estéreo",
+        "Ultracompacto metálico, 4 diales",
+        "25 € – 32 €"
+      ],
+      [
+        "Mackie HM-4",
+        "4x Jack 6,35 mm estéreo",
+        "1x Jack 6,35 mm TRS estéreo",
+        "Acero pesado Mackie, fuente 12V incluida",
+        "35 € – 45 €"
+      ],
+      [
+        "PreSonus HP4",
+        "4x Jack 6,35 mm estéreo",
+        "2x Jack TRS balanceados L/R",
+        "130 mW/canal, botón Mono y Monitor Out",
+        "130 € – 155 €"
+      ],
+      [
+        "Behringer Powerplay P1",
+        "1x Mini-Jack 3,5 mm (personal)",
+        "2x XLR balanceados (Dual Mono/Estéreo)",
+        "Pinza de cinturón y pila 9V (uso individual)",
+        "40 € – 50 €"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Behringer MicroAMP HA400",
+      "badge": "Mejor Económico",
+      "bestFor": "Podcasts de 2 a 4 personas con presupuesto ajustado que usan auriculares estándar de 32 a 80 ohmios.",
+      "category": "Amplificador Auriculares 4 Canales",
+      "connectivity": "1x Entrada TRS 6,35 mm, 4x Salidas TRS 6,35 mm, fuente DC 12V",
+      "keySpecHighlight": "4 diales independientes · Tamaño de bolsillo · ~28 €",
+      "priceRange": "25 € – 32 €",
+      "keySpecs": [
+        "Cuatro amplificadores estéreo de alta potencia independientes",
+        "Entrada única TRS de 6,35 mm compatible con la salida de cualquier interfaz",
+        "Incluye adaptador de corriente DC de 12V",
+        "Chasis metálico ultracompacto que cabe en cualquier esquina de la mesa"
+      ],
+      "pros": [
+        "Imbatible en precio para resolver de inmediato una mesa de 4 invitados",
+        "Cada persona regula su volumen sin afectar al resto"
+      ],
+      "cons": [
+        "Ligero ruido de fondo si subes el dial por encima del 80 % con auriculares muy sensibles",
+        "Requiere un cable TRS macho-macho de 6,35 mm estéreo que no viene en la caja"
+      ],
+      "analysis": "El Behringer MicroAMP HA400 es el accesorio más vendido en estudios de podcast modestos porque resuelve un problema real por menos de 30 euros. Lo conectas con un cable Jack estéreo TRS desde la salida de auriculares de tu Scarlett 2i2 o grabadora hasta su entrada trasera, y obtienes cuatro tomas independientes. Con auriculares habituales de estudio de 32 a 80 ohmios entrega volumen de sobra sin distorsionar.",
+      "queryES": "Behringer MicroAMP HA400 amplificador auriculares",
+      "queryUS": "Behringer MicroAMP HA400 4-channel headphone amplifier"
+    },
+    {
+      "name": "Mackie HM-4",
+      "badge": "Más Robusto en Mesa",
+      "bestFor": "Estudios fijos o mesas móviles que buscan mayor durabilidad física y conectores firmes por poco dinero extra.",
+      "category": "Amplificador Auriculares 4 Canales",
+      "connectivity": "1x Entrada TRS 6,35 mm, 4x Salidas TRS 6,35 mm, fuente DC 12V",
+      "keySpecHighlight": "Chasis acero 'Built-Like-A-Tank' · Potenciómetros firmes",
+      "priceRange": "35 € – 45 €",
+      "keySpecs": [
+        "Cuatro salidas de auriculares de 6,35 mm con control de nivel individual",
+        "Circuitos analógicos silenciosos con amplio margen dinámico",
+        "Construcción pesada en acero que no se desliza por la mesa al tirar de los cables"
+      ],
+      "pros": [
+        "Mucho más pesado y estable que el HA400: no se mueve al enchufar cables",
+        "Conectores jack más firmes y potenciómetros con mejor tacto"
+      ],
+      "cons": [
+        "Tampoco incluye el cable TRS de conexión a la interfaz",
+        "Sin botón de suma Mono ni salidas de paso para monitores"
+      ],
+      "analysis": "Por apenas diez o quince euros más que el Behringer HA400, el Mackie HM-4 ofrece la misma arquitectura sencilla de 1 entrada y 4 salidas, pero en un chasis de acero pesado que resiste golpes, traslados y tirones diarios de invitados distraídos. Es la recomendación directa si quieres olvidarte de falsos contactos en los conectores jack con el paso del tiempo.",
+      "queryES": "Mackie HM-4 amplificador auriculares 4 canales",
+      "queryUS": "Mackie HM-4 4-way headphone amplifier"
+    },
+    {
+      "name": "PreSonus HP4",
+      "badge": "Referencia Profesional",
+      "bestFor": "Estudios con auriculares de alta impedancia (250 ohmios), monitores activos y exigencia máxima de limpieza sonora.",
+      "category": "Amplificador Auriculares Estudio",
+      "connectivity": "2x Entradas TRS balanceadas L/R, 2x Salidas Monitor TRS, 4x Auriculares",
+      "keySpecHighlight": "130 mW por canal · Botón Mono · Control de monitores",
+      "priceRange": "130 € – 155 €",
+      "keySpecs": [
+        "Potencia real de 130 mW por canal capaz de mover auriculares de hasta 600 ohmios",
+        "Entradas balanceadas L/R y salidas Monitor Out con dial de volumen y Mute independiente",
+        "Interruptor Mono por si recibes señal por un solo canal o quieres comprobar fase",
+        "Chasis metálico de formato 1/3 rack conectable en cadena para ampliar a más canales"
+      ],
+      "pros": [
+        "Piso de ruido prácticamente inaudible y potencia sobrada para Beyerdynamic DT 770 de 250 ohmios",
+        "Sirve además como controlador de volumen y mute para tus altavoces de estudio"
+      ],
+      "cons": [
+        "Cuesta tres veces más que el Mackie HM-4",
+        "Se conecta a las salidas principales L/R de tu interfaz (cables TRS dobles), no a la toma de auriculares"
+      ],
+      "analysis": "El PreSonus HP4 juega en una categoría superior frente a los distribuidores de 30 euros. Al recibir señal balanceada de línea desde las salidas traseras de tu interfaz y entregar 130 mW limpios por canal, mueve sin esfuerzo auriculares exigentes de 250 ohmios sin ruido de fondo. Su botón Mono es oro puro si alguna vez mezclas o grabas señales que llegan solo por el canal izquierdo.",
+      "queryES": "PreSonus HP4 amplificador auriculares",
+      "queryUS": "PreSonus HP4 4-channel headphone distribution amplifier"
+    },
+    {
+      "name": "Behringer Powerplay P1",
+      "badge": "Alternativa Personal XLR",
+      "bestFor": "Invitados sentados lejos de la mesa que necesitan su propio control de volumen enganchado al cinturón o pie de micro.",
+      "category": "Amplificador Personal In-Ear / Auriculares",
+      "connectivity": "2x Entradas XLR, 1x Salida Minijack 3,5 mm estéreo",
+      "keySpecHighlight": "Modo Dual Mono/Estéreo · Pila 9V o DC · Pinza cinturón",
+      "priceRange": "40 € – 50 €",
+      "keySpecs": [
+        "Amplificador personal de 1 salida (3,5 mm) con limitador integrado de protección auditiva",
+        "Dos entradas XLR balanceadas que permiten mezclar tu voz con el resto del programa",
+        "Funciona hasta 12 horas con una pila de 9V o adaptador DC"
+      ],
+      "pros": [
+        "Evita cruzar cables largos de auriculares por toda la mesa hasta un distribuidor central",
+        "Incluye rosca para atornillarlo directamente a un soporte de micrófono"
+      ],
+      "cons": [
+        "Solo da servicio a una persona por unidad (no es un distribuidor de 4 canales)"
+      ],
+      "analysis": "Aunque no es un distribuidor de 4 canales, el Behringer Powerplay P1 es la solución inteligente cuando grabas en un sofá o una mesa grande y no quieres que cuatro cables de auriculares crucen por delante de las cámaras. Cada invitado lleva su propio receptor conectado por XLR largo.",
+      "queryES": "Behringer Powerplay P1 amplificador personal",
+      "queryUS": "Behringer Powerplay P1 personal in-ear monitor amplifier"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-no-usar-divisor-pasivo",
+      "heading": "Por qué un cable divisor en Y pasivo arruina la monitorización",
+      "level": 2,
+      "paragraphs": [
+        "Cuando empiezas a grabar con más personas, la tentación rápida es comprar un adaptador barato en Y de 5 euros para dividir la única salida de auriculares de tu interfaz. El problema es eléctrico: al conectar dos, tres o cuatro auriculares en paralelo sin amplificación activa, la impedancia total cae en picado, obligando al circuito de tu interfaz a entregar mucha más corriente.",
+        "El resultado inmediato es una caída brusca de volumen, pérdida de graves, distorsión en los picos de risa y un problema práctico aún peor: si un invitado lleva auriculares de 32 ohmios y otro unos de 250 ohmios, el primero se quedará sordo mientras el segundo apenas escucha un susurro. Un amplificador activo de 4 canales aísla cada salida con su propia etapa y su propio potenciómetro."
+      ]
+    },
+    {
+      "id": "cable-trs-correcto-para-conectar-interfaz",
+      "heading": "El error del cable al conectarlo: necesitas un TRS estéreo, nunca TS",
+      "level": 2,
+      "paragraphs": [
+        "Más del 80 % de las devoluciones de amplificadores como el Behringer HA400 o el Mackie HM-4 se deben a usar el cable equivocado. Si conectas la salida de auriculares de tu interfaz al distribuidor usando un cable de guitarra estándar (TS mono, con una sola raya negra en la punta), escucharás el audio únicamente por el oído izquierdo.",
+        "Debes comprar un cable Jack de 6,35 mm TRS estéreo (reconocible por tener dos rayas negras en el conector metálico) para transportar tanto el canal izquierdo como el derecho. Si conectas un PreSonus HP4 a las salidas traseras L/R de tu interfaz, necesitarás dos cables TRS balanceados cortos."
+      ],
+      "callout": {
+        "label": "Ajuste de nivel en la interfaz",
+        "text": "Pon el volumen de auriculares de tu interfaz al 60–75 % (donde la señal es limpia sin saturar) y deja que cada invitado ajuste su volumen final directamente desde su dial en el amplificador de 4 canales."
+      }
+    },
+    {
+      "id": "impedancia-y-potencia-de-auriculares",
+      "heading": "Impedancia de tus auriculares: cuándo basta el HA400 y cuándo ir al HP4",
+      "level": 2,
+      "paragraphs": [
+        "No todos los amplificadores mueven igual cualquier auricular. Si en tu estudio usas modelos estándar de podcast como Sony MDR-7506 (63 ohmios), Audio-Technica ATH-M50x (38 ohmios) o Rode NTH-100 (32 ohmios), tanto el Behringer HA400 como el Mackie HM-4 los alimentan sobradamente con el dial a la mitad.",
+        "En cambio, si tu equipo incluye auriculares de estudio de alta impedancia como los Beyerdynamic DT 770 Pro de 250 ohmios o Sennheiser HD 600 (300 ohmios), los distribuidores económicos de 30 euros se quedarán cortos de volumen y empezarán a soplar. En ese escenario, la potencia de 130 mW por canal del PreSonus HP4 es imprescindible."
+      ],
+      "bullets": [
+        "Recuerda tener a mano adaptadores de rosca de 3,5 mm a 6,35 mm si tus invitados traen auriculares pequeños.",
+        "Coloca el amplificador en el centro de la mesa para que los cables de 2–3 metros lleguen cómodos sin cruzarse frente a las cámaras."
+      ]
+    },
+    {
+      "id": "distribuidor-frente-a-grabadora-de-4-salidas",
+      "heading": "Cuándo comprar un amplificador de 4 canales frente a una grabadora multipista",
+      "level": 2,
+      "paragraphs": [
+        "Si ya tienes una interfaz de dos canales de alta calidad pero de vez en cuando invitas a una tercera persona, o si grabas con una Focusrite Scarlett 2i2 de una sola salida, un distribuidor como el Mackie HM-4 o el HA400 es la ampliación más barata posible.",
+        "En cambio, si grabas habitualmente mesas de 3 o 4 micrófonos presenciales y todavía no has comprado interfaz, valora dar el salto directo a una consola o grabadora con cuatro salidas de auriculares integradas como el Zoom PodTrak P4 o la RødeCaster Pro II para reducir fuentes de alimentación y cables sobre la mesa."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Guía de compra: cuál elegir según el tamaño y nivel de tu estudio",
+    "paragraphs": [
+      "Elige el Behringer MicroAMP HA400 si buscas la solución más barata que funcione bien desde el minuto uno con auriculares de 32 a 80 ohmios en grabaciones ocasionales.",
+      "Elige el Mackie HM-4 si grabas todas las semanas y prefieres pagar unos 12 euros más por una caja de acero pesada que no resbale por la mesa ni coja holgura en los conectores.",
+      "Elige el PreSonus HP4 si ya tienes un estudio consolidado, usas auriculares de 250 ohmios o quieres controlar también tus monitores de estudio desde el mismo aparato."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El amplificador de auriculares de 4 canales permite escuchar cosas distintas en cada auricular?",
+      "answer": "No en los modelos estándar como el HA400, HM-4 o HP4: todos los invitados escuchan exactamente la misma mezcla general, pero cada uno regula su propio volumen de forma independiente."
+    },
+    {
+      "question": "¿Puedo conectar el HA400 o Mackie HM-4 sin adaptador de corriente?",
+      "answer": "No. Al ser amplificadores activos con cuatro etapas de ganancia independientes, necesitan estar enchufados a la corriente con la fuente de 12V incluida."
+    },
+    {
+      "question": "¿Qué hago si mi interfaz solo tiene 1 salida y quiero conectar 4 auriculares de 3,5 mm?",
+      "answer": "Usa cualquiera de estos amplificadores de 4 canales junto con cuatro adaptadores simples de Jack 6,35 mm macho a minijack 3,5 mm hembra."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-auriculares-estudio-podcast",
+    "impedancia-auriculares-estudio-32-80-250-ohmios",
+    "auriculares-cerrados-vs-abiertos-podcast",
+    "que-son-lufs-volumen-estandar-podcast-spotify-youtube",
+    "mejores-microfonos-podcast",
+    "mejores-microfonos-inalambricos-solapa-podcast"
+  ]
+}

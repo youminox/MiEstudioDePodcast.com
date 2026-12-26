@@ -1,0 +1,189 @@
+{
+  "id": 276,
+  "slug": "calendario-editorial-grabacion-lotes-batch-recording",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "acustica-kits-produccion",
+  "title": "Grabación por Lotes (Batch Recording) y Temporadas de Podcast",
+  "metaDescription": "Cómo grabar 4 episodios en un solo día con el estudio ya montado y mantener tu calendario semanal sin estrés ni imprevistos.",
+  "primaryKeyword": "batch recording grabar podcast por lotes",
+  "secondaryKeywords": [
+    "batch recording grabar podcast por lotes guia",
+    "batch recording grabar podcast por lotes estudio podcast",
+    "acustica kits produccion"
+  ],
+  "searchIntentSummary": "Intención educativa y técnica paso a paso para resolver: batch recording grabar podcast por lotes.",
+  "amazonBrandsModels": [],
+  "gearSpecBadge": {
+    "category": "Flujo de Producción y Calendario",
+    "connectivity": "Aplicable a estudios presenciales y remotos",
+    "gainOrResolution": "4 episodios / jornada · Margen de colchón de 3 semanas",
+    "idealRoom": "Creadores con despacho compartido o tiempo limitado",
+    "keyAlert": "Sin colchón de episodios, un resfriado o viaje rompe la constancia del feed"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-13",
+  "publishedAt": "2027-04-13",
+  "updatedAt": "2027-04-13",
+  "readTime": "5 min de lectura",
+  "wordCount": 1049,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El batch recording consiste en agrupar todas las tareas de un mismo tipo en bloques cerrados: investigar y guionizar 4 episodios un día, grabar los 4 seguidos en una sola sesión con focos y micrófonos ya calibrados, y editar todo en bloque otro día. Así reduces a una cuarta parte el tiempo perdido montando el estudio y mantienes siempre 3 o 4 episodios en reserva.",
+  "comparisonTable": {
+    "caption": "Producción semana a semana frente a grabación por lotes (Batch Recording)",
+    "headers": [
+      "Fase del proceso",
+      "Flujo semanal tradicional",
+      "Flujo por lotes (4 episodios/mes)"
+    ],
+    "rows": [
+      [
+        "Montaje de luces, trípodes y cables",
+        "4 veces al mes (80–120 min perdidos)",
+        "1 vez al mes (25 min en total)"
+      ],
+      [
+        "Pruebas de ganancia y enfoque 4K",
+        "Cada semana desde cero",
+        "Una sola calibración para toda la sesión"
+      ],
+      [
+        "Colchón ante enfermedad o viaje",
+        "0 semanas (riesgo alto de fallo)",
+        "3–4 semanas de margen constante"
+      ],
+      [
+        "Edición y exportación en DAW/NLE",
+        "Abrir proyecto y buscar plantillas 4 veces",
+        "Edición en cadena con misma plantilla y LUT"
+      ],
+      [
+        "Frescura en temas de última hora",
+        "Inmediata (noticias del día)",
+        "Enfocada en contenido evergreen o atemporal"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Elgato Stream Deck MK.2",
+      "badge": "Acelerador de Flujo",
+      "bestFor": "Creadores que graban varios episodios seguidos y quieren automatizar escenas, marcadores y carpetas.",
+      "category": "Controlador de Producción",
+      "connectivity": "USB-C compatible con macOS y Windows",
+      "keySpecHighlight": "15 teclas LCD · Acciones múltiples",
+      "priceRange": "135 € – 160 €",
+      "keySpecs": [
+        "15 teclas LCD personalizables para lanzar OBS, DAW, luces y grabaciones con un toque",
+        "Función Multi-Acción para encender focos Key Light, abrir guion y empezar a grabar a la vez",
+        "Botón físico para insertar marcadores de error durante la grabación por lotes"
+      ],
+      "pros": [
+        "Elimina clics repetitivos entre episodio y episodio durante maratones de grabación",
+        "Permite marcar errores en tiempo real para editar cuatro capítulos en la mitad de tiempo"
+      ],
+      "cons": [
+        "Requiere dedicar una tarde a configurar tus perfiles y atajos"
+      ],
+      "analysis": "Cuando grabas cuatro episodios en una mañana, cada segundo que ahorras cambiando de escena, silenciando alertas del sistema o marcando un fallo de lectura multiplica tu ritmo de producción y reduce el cansancio mental.",
+      "queryES": "Elgato Stream Deck MK.2 controlador estudio",
+      "queryUS": "Elgato Stream Deck MK.2 studio controller"
+    },
+    {
+      "name": "Samsung T7 Shield SSD 2TB",
+      "badge": "Almacenamiento Seguro",
+      "bestFor": "Guardar grabaciones multipista 4K de sesiones largas por lotes sin llenar el disco del portátil.",
+      "category": "SSD Externo USB 3.2",
+      "connectivity": "USB-C (hasta 1050 MB/s)",
+      "keySpecHighlight": "2 TB · Resistente a golpes y polvo IP65",
+      "priceRange": "165 € – 210 €",
+      "keySpecs": [
+        "Velocidad sostenida de hasta 1050 MB/s para editar vídeo 4K directamente desde el disco",
+        "Carcasa de goma resistente a caídas de hasta 3 metros",
+        "Capacidad de 2 TB suficiente para varias temporadas completas de videopodcast"
+      ],
+      "pros": [
+        "Permite grabar cuatro episodios seguidos en 4K sin preocuparse por espacio libre",
+        "Transferencia rápida de tarjetas SD al acabar la jornada"
+      ],
+      "cons": [
+        "Necesitas mantener una segunda copia en la nube o NAS para respaldo real"
+      ],
+      "analysis": "Una sola jornada de batch recording con dos cámaras 4K y audio multipista WAV puede generar más de 180 GB de archivos brutos; trabajar con un SSD rápido y dedicado evita cuellos de botella.",
+      "queryES": "Samsung T7 Shield 2TB SSD externo",
+      "queryUS": "Samsung T7 Shield 2TB portable SSD"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-falla-el-ritmo-semanal",
+      "heading": "Por qué el ritmo semanal sin colchón quema al podcaster",
+      "level": 2,
+      "paragraphs": [
+        "La mayoría de podcasts independientes no abandonan por falta de ideas, sino por fricción logística. Si cada martes tienes que despejar la mesa, sacar el trípode del armario, ajustar el brazo del micrófono, conectar dos cámaras y probar que no haya zumbido en la interfaz, la energía creativa se agota antes de decir la primera palabra.",
+        "Además, trabajar al día elimina cualquier margen ante imprevistos: un catarro que te deja sin voz, una semana de sobrecarga laboral o una cancelación de última hora de un invitado rompen la regularidad de publicación, que es uno de los factores que más fidelizan a la audiencia."
+      ]
+    },
+    {
+      "id": "regla-de-los-cuatro-bloques",
+      "heading": "La regla de los cuatro bloques: separar preproducción, grabación y edición",
+      "level": 2,
+      "paragraphs": [
+        "El secreto del batch recording no es hacer más horas, sino evitar el cambio constante de contexto cerebral. Escribir un guion, hablar frente a la cámara y editar frecuencias en un DAW activan habilidades completamente distintas.",
+        "Organiza tu mes en cuatro bloques separados. Semana 1: investigación, búsqueda de invitados y escaletas de 4 episodios. Semana 2 (media jornada intensiva): montaje único del estudio, calibración de luz y grabación de los 4 capítulos seguidos. Semana 3: edición en cadena usando la misma plantilla de audio y vídeo. Semana 4: creación de miniaturas, clips verticales, notas del programa y programación en tu hosting RSS y YouTube."
+      ],
+      "callout": {
+        "label": "Regla de oro para videopodcast",
+        "text": "Si grabas 4 episodios seguidos el mismo día, ten preparadas 3 o 4 camisetas o chaquetas distintas junto a la silla para cambiar de aspecto visual en 30 segundos entre capítulo y capítulo."
+      }
+    },
+    {
+      "id": "logistica-tecnica-en-maratones",
+      "heading": "Logística técnica para grabar cuatro episodios sin fallos",
+      "level": 2,
+      "paragraphs": [
+        "Grabar tres horas seguidas exige preparar el equipo para que no se detenga a mitad de la tercera charla. En videopodcast, utiliza baterías falsas (dummy batteries) conectadas a la corriente o cargadores USB-C PD en lugar de baterías internas, y revisa que tus tarjetas SD tengan espacio libre de sobra.",
+        "Entre episodio y episodio, tómate diez minutos obligatorios para beber agua templada, ventilar la habitación si hace calor y escuchar 15 segundos de la grabación anterior con auriculares para confirmar que ningún cable rozó ni se movió el foco."
+      ],
+      "bullets": [
+        "Formatea las tarjetas SD en la cámara el día anterior y haz una prueba de 30 segundos.",
+        "Anota en una pizarra o libreta la claqueta verbal del episodio ('Episodio 42, toma 1') al inicio.",
+        "Cierra notificaciones del móvil y ordenador antes de empezar la primera ronda."
+      ]
+    },
+    {
+      "id": "formato-por-temporadas",
+      "heading": "Trabajar por temporadas cerradas frente a emisión continua",
+      "level": 2,
+      "paragraphs": [
+        "Si tu proyecto es exigente en documentación o entrevistas presenciales, combinar el batch recording con temporadas cerradas de 8 o 12 episodios es la estrategia más sostenible. Grabas toda la temporada en dos o tres jornadas intensivas, la dejas editada y programada, y disfrutas de seis semanas libres para descansar o preparar la siguiente tanda sin desaparecer de los algoritmos."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuántos episodios seguidos es recomendable grabar en un solo día?",
+      "answer": "Para formatos en solitario de 20 a 35 minutos, grabar 4 episodios en una mañana es muy asumible sin perder frescura vocal. En entrevistas largas de una hora, el límite saludable suele estar en 2 o máximo 3 conversaciones al día."
+    },
+    {
+      "question": "¿Sirve el batch recording si mi podcast trata noticias de actualidad?",
+      "answer": "Para actualidad pura no puedes grabar con un mes de antelación, pero sí puedes grabar por lotes secciones atemporales, entrevistas de fondo o episodios especiales y dejar únicamente un bloque breve semanal para las noticias de última hora."
+    },
+    {
+      "question": "¿Cómo evito que los episodios grabados el mismo día suenen cansados al final?",
+      "answer": "Hidratación constante con agua a temperatura ambiente, pausas de 10 minutos cada episodio, una silla ergonómica y empezar la jornada grabando primero el guion más complejo cuando la voz está más fresca."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-kits-completos-estudio-podcast",
+    "mejores-paneles-acusticos-estudio-podcast",
+    "trampas-graves-paneles-madera-acusticos",
+    "kits-podcast-2-personas-amazon",
+    "mejores-microfonos-podcast",
+    "mejores-microfonos-inalambricos-solapa-podcast"
+  ]
+}

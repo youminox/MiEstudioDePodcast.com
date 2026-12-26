@@ -1,0 +1,271 @@
+{
+  "id": 143,
+  "slug": "elgato-cam-link-4k",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "camaras-capturadoras-videopodcast",
+  "title": "Elgato Cam Link 4K: Análisis Capturadora HDMI para Cámaras",
+  "metaDescription": "Todo sobre la Elgato Cam Link 4K: cómo conectar tu cámara Sony, Canon o Lumix al PC con latencia ultrabaja para OBS, Zoom y Riverside.",
+  "primaryKeyword": "elgato cam link 4k analisis",
+  "secondaryKeywords": [
+    "elgato cam link 4k analisis amazon",
+    "elgato cam link 4k analisis espana",
+    "elgato cam link 4k analisis precio",
+    "camaras capturadoras videopodcast"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product) orientada a comparar y elegir Elgato Cam Link 4K, Elgato HD60 X, Blackmagic ATEM Mini Pro en Amazon.",
+  "amazonBrandsModels": [
+    "Elgato Cam Link 4K",
+    "Elgato HD60 X",
+    "Blackmagic ATEM Mini Pro",
+    "Sony ZV-E10"
+  ],
+  "gearSpecBadge": {
+    "category": "Capturadora HDMI USB 3.0 UVC",
+    "connectivity": "Entrada HDMI · Salida USB-A 3.0 (adaptable a USB-C)",
+    "gainOrResolution": "Hasta 4K a 30 fps o 1080p a 60 fps sin compresión",
+    "idealRoom": "Escritorios de videopodcast de 1 cámara con OBS o Riverside",
+    "keyAlert": "No incluye salida HDMI passthrough ni funciona en puertos USB 2.0"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-06",
+  "publishedAt": "2027-02-06",
+  "updatedAt": "2027-02-06",
+  "readTime": "9 min de lectura",
+  "wordCount": 1794,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La Elgato Cam Link 4K es la capturadora HDMI más sencilla y fiable para convertir una cámara mirrorless o DSLR (Sony, Canon, Lumix o Fujifilm) en una webcam 4K a 30 fps o 1080p a 60 fps sin drivers complejos. Su formato pendrive se enchufa por USB 3.0 y aparece al instante en OBS, Zoom y Riverside con latencia mínima.",
+  "comparisonTable": {
+    "caption": "Elgato Cam Link 4K frente a sus alternativas para videopodcast en Amazon",
+    "headers": [
+      "Modelo",
+      "Resolución captura",
+      "Entradas HDMI",
+      "Passthrough HDMI",
+      "Uso ideal en videopodcast"
+    ],
+    "rows": [
+      [
+        "Elgato Cam Link 4K",
+        "4K30 / 1080p60",
+        "1x HDMI",
+        "No",
+        "1 cámara mirrorless directa a OBS/Riverside"
+      ],
+      [
+        "Elgato HD60 X",
+        "4K30 / 1080p60 (HDR)",
+        "1x HDMI",
+        "Sí (hasta 4K60 HDR)",
+        "Cámaras + consolas/PC gaming con monitor externo"
+      ],
+      [
+        "Blackmagic ATEM Mini Pro",
+        "1080p60 (streaming)",
+        "4x HDMI",
+        "Sí (Multiview HDMI)",
+        "Podcast multicámara (2–4 ángulos) con realización en vivo"
+      ],
+      [
+        "Conexión USB directa (ej. Sony ZV-E10)",
+        "720p o 1080p30/4K15",
+        "Ninguna (cable USB)",
+        "No",
+        "Alternativa sin gasto extra pero menor nitidez"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Elgato Cam Link 4K",
+      "badge": "Producto Analizado",
+      "bestFor": "Creadores de videopodcast de plano único que quieren exprimir la máxima nitidez HDMI de su cámara sin cables voluminosos.",
+      "category": "Capturadora HDMI Tipo Pendrive",
+      "connectivity": "HDMI hembra, USB 3.0 Tipo A (incluye alargador)",
+      "keySpecHighlight": "UVC Plug & Play · 4K30 / 1080p60 sin compresión",
+      "priceRange": "95 € – 120 €",
+      "keySpecs": [
+        "Captura de señal HDMI limpia sin compresión en 3840x2160 a 30 fps o 1920x1080 a 60 fps",
+        "Estándar UVC nativo: funciona sin instalar drivers en Windows, macOS e iPadOS",
+        "Latencia ultrabaja ideal para sincronizar con micrófonos XLR en tiempo real",
+        "Incluye cable alargador USB 3.0 flexible para evitar forzar puertos traseros del PC"
+      ],
+      "pros": [
+        "Imagen infinitamente más nítida que la webcam USB integrada de la propia cámara",
+        "Tamaño diminuto que desaparece detrás del ordenador o portátil",
+        "Estabilidad probada durante sesiones largas de varias horas en OBS y Riverside"
+      ],
+      "cons": [
+        "Exige un puerto USB 3.0 real (no funciona en USB 2.0 ni en hubs lentos saturados)",
+        "No incluye cable Micro-HDMI o Mini-HDMI hacia tu cámara: debes comprarlo aparte"
+      ],
+      "analysis": "La Elgato Cam Link 4K lleva años siendo el estándar silencioso de los estudios de videopodcast porque resuelve un problema concreto sin fricción. Muchas cámaras modernas permiten conectarse por cable USB directo al ordenador, pero limitan la resolución a 720p o 1080p muy comprimido. Al extraer la señal pura por el puerto HDMI mediante Cam Link 4K, OBS Studio y Riverside reciben todo el detalle del sensor en 1080p60 o 4K30 con latencia mínima. Su único requisito es verificar que tu cámara tenga salida HDMI limpia (sin los iconos de batería y enfoque sobre tu cara) y añadir un cable HDMI a Micro/Mini-HDMI de buena calidad.",
+      "queryES": "Elgato Cam Link 4K capturadora HDMI",
+      "queryUS": "Elgato Cam Link 4K capture card"
+    },
+    {
+      "name": "Elgato HD60 X",
+      "badge": "Alternativa con Passthrough",
+      "bestFor": "Creadores que alternan videopodcast con captura de consolas PS5/Xbox o necesitan salida HDMI hacia un monitor.",
+      "category": "Capturadora Externa USB 3.0",
+      "connectivity": "HDMI In, HDMI Out (Passthrough), USB-C, Jack 3,5 mm",
+      "keySpecHighlight": "Passthrough 4K60 HDR · VRR · Entrada de audio analógico",
+      "priceRange": "165 € – 195 €",
+      "keySpecs": [
+        "Captura hasta 4K30 o 1080p60 HDR10 con passthrough hasta 4K60 HDR",
+        "Entrada de línea de 3,5 mm frontal para inyectar audio analógico",
+        "Puerto USB-C con cable incluido y formato sobremesa plano",
+        "Compatible con Windows, Mac y iPad con USB-C"
+      ],
+      "pros": [
+        "Permite ver la señal sin retardo en un monitor externo mientras capturas en el PC",
+        "Sirve tanto para cámara de podcast como para streaming de videojuegos"
+      ],
+      "cons": [
+        "Cuesta unos 70 euros más que la Cam Link 4K si solo vas a conectar una cámara"
+      ],
+      "analysis": "La Elgato HD60 X comparte la misma resolución máxima de captura para cámara (4K30 / 1080p60), pero añade un cuerpo de sobremesa con salida HDMI passthrough y toma de audio de 3,5 mm. Si solo grabas entrevistas sentado frente a una cámara Sony o Canon, la Cam Link 4K hace exactamente lo mismo ocupando menos espacio y por mucho menos dinero.",
+      "queryES": "Elgato HD60 X capturadora",
+      "queryUS": "Elgato HD60 X capture card"
+    },
+    {
+      "name": "Blackmagic ATEM Mini Pro",
+      "badge": "Salto Multicámara (4 Ángulos)",
+      "bestFor": "Estudios presenciales de podcast con 2 a 4 cámaras que quieren cambiar de plano en directo con botones físicos.",
+      "category": "Mezclador de Vídeo HDMI",
+      "connectivity": "4x HDMI In, HDMI Multiview Out, USB-C Webcam, Ethernet",
+      "keySpecHighlight": "4 entradas HDMI · Grabación directa a disco SSD",
+      "priceRange": "295 € – 340 €",
+      "keySpecs": [
+        "Cuatro entradas HDMI con conversión automática de formato y sincronización",
+        "Salida USB-C reconocida como webcam 1080p60 por OBS, Zoom y Riverside",
+        "Grabación directa en formato H.264 a disco duro USB externo",
+        "Salida HDMI Multiview para supervisar las cuatro cámaras y niveles en un televisor"
+      ],
+      "pros": [
+        "Sustituye a cuatro Cam Link 4K a la vez sin saturar los puertos USB del ordenador",
+        "Permite realizar cambios de plano en vivo sin gastar recursos de CPU en OBS"
+      ],
+      "cons": [
+        "Limitado a resolución 1080p60 (no graba en 4K)"
+      ],
+      "analysis": "Cuando tu videopodcast pasa de una sola cámara a dos o tres planos simultáneos, comprar varias Cam Link 4K suele saturar la controladora USB del ordenador. El Blackmagic ATEM Mini Pro conecta hasta cuatro cámaras por HDMI y entrega una única señal ya conmutada por un solo cable USB-C hacia el PC.",
+      "queryES": "Blackmagic ATEM Mini Pro mezclador",
+      "queryUS": "Blackmagic Design ATEM Mini Pro"
+    },
+    {
+      "name": "Sony ZV-E10",
+      "badge": "Cámara Ideal para Cam Link",
+      "bestFor": "Podcasters que buscan una cámara mirrorless APS-C con salida HDMI limpia y sin límite de grabación.",
+      "category": "Cámara Mirrorless APS-C",
+      "connectivity": "Micro-HDMI (4K limpio), USB-C, Jack Micro + Auriculares",
+      "keySpecHighlight": "Sensor APS-C · Enfoque al ojo · HDMI limpio 4K",
+      "priceRange": "640 € – 730 € (con objetivo 16-50 mm)",
+      "keySpecs": [
+        "Sensor APS-C de 24,2 MP con desenfoque de fondo cinematográfico real",
+        "Salida Micro-HDMI limpia configurable en 4K o 1080p para Cam Link 4K",
+        "Enfoque automático continuo al ojo y modo de presentación de productos",
+        "Alimentación continua mediante batería falsa o USB-C en sesiones largas"
+      ],
+      "pros": [
+        "La combinación Sony ZV-E10 + Cam Link 4K ofrece nitidez brutal por debajo de 850 euros",
+        "Sin corte automático por límite de 30 minutos"
+      ],
+      "cons": [
+        "Por USB directo sin Cam Link baja a 720p; necesita la capturadora para rendir al 100 %"
+      ],
+      "analysis": "La Sony ZV-E10 es la pareja más popular de la Elgato Cam Link 4K en estudios domésticos. Mientras su modo webcam USB nativo se queda muy corto en resolución, conectarla por Micro-HDMI a la Cam Link 4K desbloquea imagen 4K limpia con desenfoque natural del fondo y enfoque automático instantáneo.",
+      "queryES": "Sony ZV-E10 camara mirrorless",
+      "queryUS": "Sony ZV-E10 mirrorless camera"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-capturadora-y-no-usb-directo",
+      "heading": "Por qué usar Elgato Cam Link 4K en vez del cable USB de tu cámara",
+      "level": 2,
+      "paragraphs": [
+        "Casi todas las marcas de cámaras lanzaron utilidades para usar sus cuerpos por USB sin capturadora (Sony Imaging Edge Webcam, Canon EOS Webcam Utility, Fujifilm X Webcam). Aunque sirven para salir de un apuro en una videollamada de trabajo, la mayoría recortan la imagen a 720p o 1080p muy comprimido y sufren tirones cuando el procesador del PC va cargado.",
+        "La Elgato Cam Link 4K toma la señal de vídeo sin compresión directamente desde el puerto HDMI de la cámara y la traduce en hardware a un flujo UVC estándar de USB 3.0. El resultado es una imagen cristalina en 1080p a 60 fps o 4K a 30 fps, con colores fieles y sin consumir procesador extra para decodificar."
+      ]
+    },
+    {
+      "id": "requisitos-camara-hdmi-limpio",
+      "heading": "Tres requisitos que debe cumplir tu cámara antes de comprarla",
+      "level": 2,
+      "paragraphs": [
+        "Antes de pedir la Cam Link 4K, comprueba tres detalles técnicos en el menú de tu cámara para evitar sorpresas:",
+        "Primero, salida HDMI limpia (Clean HDMI): debes poder desactivar los iconos de batería, ISO y recuadro de enfoque en la salida HDMI. Segundo, desactivar el apagado automático por ahorro de energía (Auto Power Off) para que la cámara no se duerma a los 30 minutos en mitad de una entrevista. Y tercero, contar con una batería falsa (Dummy Battery) conectada a la red eléctrica si grabas episodios de más de una hora."
+      ],
+      "callout": {
+        "label": "Nota sobre el cable",
+        "text": "La Cam Link 4K tiene entrada HDMI tamaño estándar (Tipo A), pero casi todas las cámaras compactas y mirrorless usan Micro-HDMI (Tipo D) o Mini-HDMI (Tipo C). Necesitarás ese cable adaptador aparte."
+      }
+    },
+    {
+      "id": "latencia-y-sincronizacion-audio",
+      "heading": "Latencia ultrabaja y cómo sincronizar tu micrófono XLR sin desfase",
+      "level": 2,
+      "paragraphs": [
+        "Toda capturadora HDMI introduce un retardo diminuto al convertir la señal de vídeo, que en la Cam Link 4K ronda apenas entre 45 y 70 milisegundos (aproximadamente 2 o 3 fotogramas a 60 fps). En cambio, tu micrófono conectado a una interfaz de audio USB llega prácticamente a 0 milisegundos.",
+        "En grabaciones normales apenas se nota, pero si ves que los labios van dos fotogramas por detrás de tu voz en OBS Studio, la solución tarda diez segundos: abre las Propiedades de audio avanzadas en OBS y añade un 'Desfase de sincronización' (Sync Offset) de +50 ms a la pista de tu micrófono."
+      ]
+    },
+    {
+      "id": "puertos-usb-y-problemas-comunes",
+      "heading": "Cuidado con los puertos USB y el calor en grabaciones largas",
+      "level": 2,
+      "paragraphs": [
+        "El 90 % de incidencias con la Cam Link 4K (imagen congelada, parpadeo negro o caídas de fotogramas) no vienen del dispositivo, sino de enchufarlo en un puerto USB 2.0 o en un hub barato compartido con discos duros y cámaras web.",
+        "Conéctala siempre directamente a un puerto USB 3.0 azul o USB-C nativo de la placa base usando el alargador corto que trae la caja. Ese alargador no solo evita golpes físicos al conector rígido, sino que permite que el cuerpo de aluminio disipe mejor el calor lejos de la trasera caliente del ordenador."
+      ],
+      "bullets": [
+        "No conectes dos Cam Link 4K al mismo controlador USB interno si tu placa base no tiene buses separados.",
+        "En Riverside o Zoom, selecciona 1080p en la cámara si tu conexión a internet o CPU va justa.",
+        "Comprueba en el sitio web oficial de Elgato (Camera Check) si tu modelo concreto de cámara soporta HDMI limpio 4K."
+      ]
+    },
+    {
+      "id": "cam-link-4k-o-alternativas",
+      "heading": "Cuándo te conviene la Cam Link 4K frente a HD60 X o ATEM Mini",
+      "level": 2,
+      "paragraphs": [
+        "Elige la Elgato Cam Link 4K si grabas con una sola cámara dedicada al videopodcast o al streaming y quieres la solución más compacta, fiable y económica de marca contrastada.",
+        "Sube a la Elgato HD60 X únicamente si necesitas ver la señal en un monitor adicional por passthrough o capturar consolas. Y si tu proyecto crece hacia dos, tres o cuatro cámaras grabando a varios invitados en mesa, olvídate de apilar capturadoras USB individuales y pasa directamente al Blackmagic ATEM Mini Pro."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Guía de compra: qué añadir al carrito junto a la Cam Link 4K",
+    "paragraphs": [
+      "Aunque la Cam Link 4K es muy asequible comparada con mesas de vídeo profesionales, recuerda presupuestar dos accesorios imprescindibles para no quedarte bloqueado el primer día: un cable HDMI de alta velocidad (HDMI a Micro-HDMI para Sony/Fujifilm/Lumix recientes, o HDMI a Mini-HDMI para Canon/Nikon) y una batería falsa con adaptador de corriente para tu modelo de cámara.",
+      "Evita los cables Micro-HDMI ultrafinos y rígidos que tiran de la clavija de la cámara; busca un cable trenzado flexible de 1,5 a 2 metros y sujétalo con una brida pequeña a la jaula o al trípode para proteger el puerto de la cámara."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Funciona la Elgato Cam Link 4K en Mac con chip M1, M2, M3 o M4?",
+      "answer": "Sí, es totalmente compatible de forma nativa (Plug & Play) en macOS Apple Silicon mediante un adaptador simple de USB-A a USB-C o conectándola a un dock Thunderbolt con ancho de banda USB 3.0."
+    },
+    {
+      "question": "¿Puedo usar una capturadora HDMI genérica de 15 euros en lugar de la Cam Link 4K?",
+      "answer": "Las capturadoras baratas de 15 euros suelen comprimir la señal a MJPEG borroso, limitan los fotogramas reales a 30 fps en 1080p y sufren calentamientos o desincronización de audio en sesiones de más de 40 minutos. Para podcast semanal serio, la estabilidad de Elgato compensa la diferencia."
+    },
+    {
+      "question": "¿La Elgato Cam Link 4K también captura el audio que entra por el HDMI de la cámara?",
+      "answer": "Sí, aparece en tu ordenador como dispositivo de vídeo y también como fuente de audio digital HDMI. En videopodcast lo habitual es silenciar ese audio de cámara en OBS y usar únicamente tu micrófono XLR principal."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-camaras-videopodcast-4k",
+    "mejores-webcams-4k-podcast-streaming",
+    "mejores-capturadoras-video-hdmi-videopodcast",
+    "como-configurar-obs-studio-videopodcast",
+    "mejores-microfonos-podcast",
+    "mejores-microfonos-inalambricos-solapa-podcast"
+  ]
+}

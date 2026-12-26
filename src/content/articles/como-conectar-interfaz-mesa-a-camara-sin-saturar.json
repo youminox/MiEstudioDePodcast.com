@@ -1,0 +1,200 @@
+{
+  "id": 130,
+  "slug": "como-conectar-interfaz-mesa-a-camara-sin-saturar",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "interfaces-mezcladoras-audio",
+  "title": "Cómo Conectar tu Mesa de Audio a una Cámara sin Saturar",
+  "metaDescription": "Cómo igualar salida de línea (+4 dBu) con entrada de micro de cámara (-40 dBu) usando un cable atenuador -25 dB y ajustar el previo de cámara.",
+  "primaryKeyword": "conectar mesa mezclas interfaz a camara audio",
+  "secondaryKeywords": [
+    "conectar mesa mezclas interfaz a camara audio guia",
+    "conectar mesa mezclas interfaz a camara audio estudio podcast",
+    "interfaces mezcladoras audio"
+  ],
+  "searchIntentSummary": "Intención educativa y técnica paso a paso para resolver: conectar mesa mezclas interfaz a camara audio.",
+  "amazonBrandsModels": [],
+  "gearSpecBadge": {
+    "category": "Enrutamiento Analógico Línea -> Entrada de Cámara",
+    "connectivity": "Salida Línea / Auriculares -> Cable Atenuador -25 dB TRS 3,5 mm",
+    "gainOrResolution": "+4 dBu / -10 dBV atenuados a nivel de micrófono (-40 dBV)",
+    "idealRoom": "Videopodcasts con Sony Alpha, Canon EOS R, Panasonic Lumix o Blackmagic",
+    "keyAlert": "Un cable TRS normal sin atenuación distorsiona de golpe el previo de la cámara aunque bajes el volumen"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-30",
+  "publishedAt": "2027-01-30",
+  "updatedAt": "2027-01-30",
+  "readTime": "7 min de lectura",
+  "wordCount": 1450,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para conectar una mesa de mezclas o interfaz de audio directamente a una cámara DSLR o mirrorless sin distorsión debes intercalar un cable atenuador de -25 dB a -35 dB entre la salida de línea o auriculares de la mesa y la entrada de micrófono de 3,5 mm de la cámara, desactivar la alimentación plug-in en la cámara si existe y fijar el nivel de grabación manual de la cámara al mínimo útil (nivel 1 o 2 sobre 30) para evitar el ruido del previo interno.",
+  "comparisonTable": {
+    "caption": "Qué conexión y cable necesitas según la salida de tu interfaz o mesa",
+    "headers": [
+      "Salida disponible en tu equipo",
+      "Nivel de señal nativo",
+      "Cable necesario hacia cámara",
+      "Ajuste recomendado en cámara"
+    ],
+    "rows": [
+      [
+        "Salida dedicada Camera Out (ej. Vocaster Two)",
+        "Ya atenuada a nivel micro",
+        "Cable TRS 3,5 mm estándar (sin atenuador)",
+        "Nivel manual bajo (2–5 / 30)"
+      ],
+      [
+        "Salida de línea TRS / RCA (+4 dBu o -10 dBV)",
+        "Muy alta (100x más fuerte que micro)",
+        "Cable atenuador -25 dB o -35 dB (ej. Movo/Sescom)",
+        "Nivel manual mínimo (1–3 / 30)"
+      ],
+      [
+        "Salida de auriculares (Headphone Out)",
+        "Variable según potenciómetro",
+        "Cable atenuador -25 dB (o TRS con volumen al 15 %)",
+        "Nivel manual 1–2 / 30 y prueba de picos"
+      ],
+      [
+        "Entrada de cámara con conmutador Line/Mic",
+        "Acepta nivel de línea directo",
+        "Cable TRS estándar o XLR según cámara",
+        "Cambiar menú de cámara a modo LINE"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Movo MV-RC100",
+      "badge": "Cable Atenuador Esencial",
+      "bestFor": "Conectar la salida de auriculares o línea de cualquier grabadora o mesa directamente a la entrada de micro de una cámara.",
+      "category": "Cable Atenuador TRS -25 dB",
+      "connectivity": "Jack 3,5 mm TRS macho a Jack 3,5 mm TRS macho",
+      "keySpecHighlight": "Atenuación pasiva fija de -25 dB",
+      "priceRange": "15 € – 22 €",
+      "keySpecs": [
+        "Resistencia interna calibrada que reduce la señal de línea en -25 dB",
+        "Conectores TRS de 3,5 mm chapados en oro compatibles con DSLR y mirrorless",
+        "Longitud compacta de unos 30 cm ideal para montar la grabadora sobre la zapata",
+        "No requiere pilas ni alimentación externa"
+      ],
+      "pros": [
+        "Evita la saturación instantánea al conectar salidas de línea a entradas de micrófono",
+        "Permite que la mesa trabaje a su volumen óptimo sin perder relación señal-ruido"
+      ],
+      "cons": [
+        "Si tu interfaz solo tiene salidas principales TRS de 6,35 mm necesitarás un adaptador previo de 6,35 mm a 3,5 mm hembra"
+      ],
+      "analysis": "Un cable atenuador pasivo como el Movo MV-RC100 (o su equivalente Sescom) es la pieza de 18 euros que resuelve el clásico problema de audio reventado en cámara. Al reducir la tensión eléctrica antes de que toque el diminuto preamplificador de la cámara, te permite enviar una mezcla limpia con margen dinámico suficiente para risas o gritos sin que el vúmetro de la cámara llegue al rojo.",
+      "queryES": "cable atenuador 25db camara microfono",
+      "queryUS": "Movo MV-RC100 3.5mm attenuator cable"
+    },
+    {
+      "name": "Focusrite Vocaster Two",
+      "badge": "Interfaz con Salida Cámara Nativa",
+      "bestFor": "Creadores que quieren enviar el audio mezclado a la cámara sin comprar cables atenuadores ni hacer cuentas de ganancia.",
+      "category": "Interfaz USB-C con Salida Cámara",
+      "connectivity": "2x XLR · USB-C · Salida Cámara TRS 3,5 mm dedicada",
+      "keySpecHighlight": "Camera Out atenuada de fábrica · 70 dB",
+      "priceRange": "150 € – 200 €",
+      "keySpecs": [
+        "Toma trasera Camera Out de 3,5 mm calibrada específicamente para entradas de cámara",
+        "Dos previos XLR con 70 dB de ganancia limpia y botón Enhance vocal",
+        "Doble salida de auriculares independiente y Bluetooth con Mix-Minus",
+        "Mezclador por software Vocaster Hub para elegir qué pistas van a la cámara"
+      ],
+      "pros": [
+        "Funciona con un cable TRS 3,5 mm normal sin atenuadores externos",
+        "Te permite silenciar la sintonía o tu retorno si solo quieres enviar las voces a la cámara"
+      ],
+      "cons": [
+        "Requiere estar conectada a un ordenador o teléfono USB-C para funcionar"
+      ],
+      "analysis": "La Focusrite Vocaster Two elimina el dolor de cabeza de adaptar impedancias gracias a su puerto dedicado Camera Out, que entrega el nivel exacto que esperan las cámaras Sony, Canon o Fujifilm. Es el ejemplo perfecto de hardware moderno diseñado pensando en el flujo híbrido de audio y vídeo.",
+      "queryES": "Focusrite Vocaster Two interfaz podcast",
+      "queryUS": "Focusrite Vocaster Two podcast audio interface"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-satura-linea-en-camara",
+      "heading": "El problema físico: por qué +4 dBu destroza una entrada de -40 dBV",
+      "level": 2,
+      "paragraphs": [
+        "La entrada de micrófono de 3,5 mm de una cámara mirrorless está diseñada para recibir señales diminutas procedentes de un micro de cañón o de solapa, situadas alrededor de -50 a -35 dBV (unos pocos milivoltios). En cambio, las salidas principales de una mesa de mezclas o una interfaz de audio entregan señal de línea profesional (+4 dBu, equivalente a 1,23 voltios) o señal de auriculares amplificada.",
+        "Esa diferencia supera los 40 decibelios de empuje eléctrico. Si enchufas un cable TRS normal directamente desde la salida de línea hasta la cámara, el circuito de entrada de la cámara se satura antes siquiera de llegar al control digital de volumen, produciendo un audio cuadrado y distorsionado incluso aunque bajes el nivel en el menú de la cámara."
+      ]
+    },
+    {
+      "id": "como-usar-cable-atenuador",
+      "heading": "Paso 1: Usar un cable atenuador de -25 dB (o salida Camera Out)",
+      "level": 2,
+      "paragraphs": [
+        "La solución más limpia es colocar un cable atenuador pasivo de -25 dB o -35 dB entre la salida de la mesa (o su toma de auriculares si no tienes salidas libres) y la entrada roja/negra de micrófono de la cámara. Ese cable contiene pequeñas resistencias internas que reducen la tensión sin degradar la respuesta en frecuencia.",
+        "Si utilizas una consola moderna pensada para creadores —como la Focusrite Vocaster Two, la RødeCaster Duo o grabadoras Zoom con salida Line/Phones regulable— revisa primero si dispone de una salida marcada como Camera Out. En esos puertos el fabricante ya incluye la atenuación dentro del chasis y basta un cable TRS de 3,5 mm convencional."
+      ],
+      "callout": {
+        "label": "Cuidado con los cables TRRS",
+        "text": "Las cámaras DSLR y mirrorless utilizan conectores TRS (dos rayas negras en la clavija). Si usas por error un cable TRRS de móvil (tres rayas negras), perderás un canal o escucharás solo un zumbido continuo."
+      }
+    },
+    {
+      "id": "ajuste-previo-camara",
+      "heading": "Paso 2: Cómo ajustar el previo interno de la cámara (Sony, Canon, Lumix)",
+      "level": 2,
+      "paragraphs": [
+        "Los preamplificadores integrados en la mayoría de cámaras fotográficas generan bastante ruido de fondo en cuanto subes la ganancia por encima de la mitad. Por eso la regla de oro es hacer que el volumen fuerte salga desde la mesa o interfaz (donde los previos son limpios) y dejar el previo de la cámara casi al mínimo.",
+        "Entra en el menú de audio de tu cámara, cambia el nivel de grabación de Automático (AGC) a Manual y sitúalo en el valor 1, 2 o 3 sobre 30 (en Canon o Panasonic suele equivaler a -12 dB o el primer punto por encima del silencio). Luego habla frente al micrófono con tu tono más enérgico y sube poco a poco el envío de la mesa hasta que las barras de la cámara bailen entre -12 dB y -6 dB sin tocar nunca el cero."
+      ],
+      "bullets": [
+        "Desactiva siempre el Control Automático de Ganancia (AGC) en la cámara para evitar subidas de ruido en los silencios.",
+        "Desactiva el filtro cortavientos electrónico y la alimentación Plug-in Power si el menú de tu cámara permite apagarla.",
+        "Conecta unos auriculares en la cámara durante 20 segundos para verificar que el audio grabado suena nítido."
+      ]
+    },
+    {
+      "id": "evitar-bucle-de-masa",
+      "heading": "Cómo eliminar zumbidos eléctricos (bucle de masa) al enchufar a corriente",
+      "level": 2,
+      "paragraphs": [
+        "Si tanto tu mesa de audio como tu cámara (mediante batería falsa AC) y tu ordenador están conectados a enchufes distintos de la pared, es frecuente escuchar un zumbido grave continuo de 50 Hz o 60 Hz llamado bucle de masa (ground loop).",
+        "Para eliminarlo, alimenta la cámara con su batería interna o mediante un powerbank USB-C aislado, o conecta todos los equipos a la misma regleta. Si el ruido persiste en tiradas largas, intercala un transformador aislador de bucle de masa de 3,5 mm (cuesta unos 12 euros) justo antes de entrar en la cámara."
+      ]
+    },
+    {
+      "id": "alternativa-sincronizacion-onda",
+      "heading": "Cuándo conviene grabar separado y sincronizar por onda",
+      "level": 2,
+      "paragraphs": [
+        "Enviar la mezcla a la cámara es fantástico para entregar un episodio rápido en un solo archivo o emitir en directo, pero tiene una limitación: la cámara fusiona todas las voces en una única pista estéreo comprimida. Si quieres editar en multipista real (limpiar toses de un invitado mientras el otro habla), graba igualmente las pistas independientes en tu ordenador o tarjeta SD y usa el audio de la cámara únicamente como pista guía para sincronizar automáticamente en DaVinci Resolve o Premiere en un clic."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo conectar la salida de auriculares de mi interfaz a la cámara sin cable atenuador?",
+      "answer": "Funciona como solución de emergencia si pones el dial de auriculares muy bajo (al 10–15 %), pero perderás resolución y cualquier roce accidental en la rueda reventará el audio del vídeo. Un cable atenuador de -25 dB es mucho más seguro."
+    },
+    {
+      "question": "¿Por qué solo se escucha mi voz por el lado izquierdo en el vídeo de la cámara?",
+      "answer": "Probablemente conectaste una salida mono de un solo canal a la entrada estéreo de la cámara, o usaste un cable TS (una sola raya) en lugar de TRS (dos rayas). Asegúrate de enviar una mezcla estéreo balanceada o duplicar la pista mono en edición."
+    },
+    {
+      "question": "¿La calidad del audio grabado dentro de la cámara es igual que en la interfaz?",
+      "answer": "No del todo: la mayoría de cámaras graban audio comprimido (AAC o PCM de 16 bits/48 kHz) con menor rango dinámico que una interfaz de 24 bits. Sin embargo, bien ajustado sin saturar, suena suficientemente limpio para YouTube."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-interfaces-audio-podcast",
+    "mejores-consolas-mezcladoras-podcast",
+    "rodecaster-pro-ii",
+    "focusrite-scarlett-2i2-4th-gen",
+    "mejores-microfonos-podcast",
+    "mejores-microfonos-inalambricos-solapa-podcast"
+  ]
+}

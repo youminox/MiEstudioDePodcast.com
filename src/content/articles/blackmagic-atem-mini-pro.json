@@ -1,0 +1,268 @@
+{
+  "id": 151,
+  "slug": "blackmagic-atem-mini-pro",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "camaras-capturadoras-videopodcast",
+  "title": "Blackmagic ATEM Mini Pro: Análisis Switcher Multicámara",
+  "metaDescription": "Reseña del ATEM Mini Pro: mezcla hasta 4 cámaras HDMI en directo, grabación H.264 a SSD USB-C y salida Multiview para platós de videopodcast.",
+  "primaryKeyword": "blackmagic atem mini pro analisis",
+  "secondaryKeywords": [
+    "blackmagic atem mini pro analisis amazon",
+    "blackmagic atem mini pro analisis espana",
+    "blackmagic atem mini pro analisis precio",
+    "camaras capturadoras videopodcast"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product) orientada a comparar y elegir Blackmagic ATEM Mini Pro, RødeCaster Video, Elgato Cam Link 4K en Amazon.",
+  "amazonBrandsModels": [
+    "Blackmagic ATEM Mini Pro",
+    "RødeCaster Video",
+    "Elgato Cam Link 4K",
+    "ATEM Mini Pro ISO"
+  ],
+  "gearSpecBadge": {
+    "category": "Mezclador de Vídeo HDMI Multicámara",
+    "connectivity": "4x HDMI In · 1x HDMI Out · USB-C · Ethernet RJ45 · 2x Audio 3,5 mm",
+    "gainOrResolution": "1080p60 máx. · Grabación H.264 directa a SSD USB-C",
+    "idealRoom": "Platós de videopodcast de 2 a 4 cámaras sin operador dedicado",
+    "keyAlert": "No graba pistas de cámara aisladas (ISO) ni admite entradas XLR nativas"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-10",
+  "publishedAt": "2027-02-10",
+  "updatedAt": "2027-02-10",
+  "readTime": "9 min de lectura",
+  "wordCount": 1743,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Blackmagic ATEM Mini Pro es el mezclador multicámara más rentable para platós de videopodcast en 1080p60: conecta hasta cuatro cámaras HDMI, muestra todas en un solo monitor mediante Multiview y graba el programa editado en H.264 directamente en un SSD por USB-C. Si necesitas grabar cada cámara por separado para corregir cortes después, tendrás que subir al ATEM Mini Pro ISO.",
+  "comparisonTable": {
+    "caption": "Blackmagic ATEM Mini Pro frente a sus alternativas clave en videopodcast",
+    "headers": [
+      "Modelo",
+      "Entradas de vídeo",
+      "Grabación autónoma",
+      "Audio XLR integrado",
+      "Enfoque principal"
+    ],
+    "rows": [
+      [
+        "Blackmagic ATEM Mini Pro",
+        "4x HDMI (hasta 1080p60)",
+        "Sí (mezcla H.264 a SSD USB-C)",
+        "No (2x minijack 3,5 mm)",
+        "Realización en directo económica con Multiview"
+      ],
+      [
+        "ATEM Mini Pro ISO",
+        "4x HDMI (hasta 1080p60)",
+        "Sí (5 flujos: mezcla + 4 ISO + proyecto DaVinci)",
+        "No (2x minijack 3,5 mm)",
+        "Videopodcast con montaje fino en posproducción"
+      ],
+      [
+        "RødeCaster Video",
+        "4x HDMI + 2x USB-C",
+        "Sí (mezcla o ISO a SSD/microSD)",
+        "Sí (2x combo Neutrik con previos 76 dB)",
+        "Estudio híbrido audio+vídeo todo en uno"
+      ],
+      [
+        "Elgato Cam Link 4K",
+        "1x HDMI (hasta 4K30 / 1080p60)",
+        "No (depende de OBS en PC)",
+        "No (solo audio embebido HDMI)",
+        "Grabación de 1 sola cámara directamente en ordenador"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Blackmagic ATEM Mini Pro",
+      "badge": "Producto Analizado",
+      "bestFor": "Creadores de videopodcast con 2 a 4 cámaras HDMI que realizan el cambio de plano en directo y publican rápido.",
+      "category": "Switcher de Vídeo HDMI",
+      "connectivity": "4x HDMI, 1x HDMI Out, USB-C, Ethernet RJ45, 2x 3,5 mm",
+      "keySpecHighlight": "Multiview + Grabación H.264 a SSD + Streaming RJ45",
+      "priceRange": "295 € – 345 €",
+      "keySpecs": [
+        "Cuatro entradas HDMI Tipo A con re-sincronizador de fotogramas y escalador automático a 1080p60",
+        "Salida HDMI configurable para vista Multiview (4 cámaras, previo, programa, niveles y estado de disco)",
+        "Puerto USB-C dual: funciona como webcam UVC para OBS/Zoom o graba H.264 directamente en disco SSD externo",
+        "Motor de emisión directa por Ethernet (RTMP) hacia YouTube, Twitch o Facebook sin ordenador"
+      ],
+      "pros": [
+        "Elimina horas de sincronización y renderizado multicámara cuando el cambio de plano se hace bien en directo",
+        "La vista Multiview en un único monitor ahorra comprar cuatro pantallas pequeñas para encuadrar",
+        "Botones físicos grandes retroiluminados que se operan sin mirar durante la charla"
+      ],
+      "cons": [
+        "Solo graba la señal de programa final; si te equivocas de cámara al pulsar, no hay vuelta atrás",
+        "Sus dos entradas de audio de 3,5 mm no tienen alimentación phantom +48V ni previos XLR"
+      ],
+      "analysis": "El ATEM Mini Pro dio un salto clave frente al ATEM Mini original al añadir salida Multiview y grabación directa a SSD por USB-C. Ver las cuatro cámaras, el estado de grabación y los vúmetros en un solo monitor aporta seguridad cuando grabas sin técnico. Su puerto USB-C registra un archivo MP4 H.264 listo para subir o entrega señal como webcam en Riverside y OBS. Su límite aparece si necesitas reencuadrar o corregir un plano fallido en edición: al no guardar pistas aisladas (ISO), cualquier error de conmutación queda fijado en el vídeo.",
+      "queryES": "Blackmagic ATEM Mini Pro switcher HDMI",
+      "queryUS": "Blackmagic Design ATEM Mini Pro HDMI live stream switcher"
+    },
+    {
+      "name": "ATEM Mini Pro ISO",
+      "badge": "Mejora Recomendada para Edición",
+      "bestFor": "Productoras y podcasters que graban multicámara pero prefieren afinar los cortes en DaVinci Resolve.",
+      "category": "Switcher HDMI con Grabación ISO",
+      "connectivity": "4x HDMI, 1x HDMI Out, USB-C, Ethernet RJ45, 2x 3,5 mm",
+      "keySpecHighlight": "Graba 4 pistas limpias + archivo .drp de DaVinci",
+      "priceRange": "495 € – 560 €",
+      "keySpecs": [
+        "Graba simultáneamente las cuatro señales HDMI limpias más el archivo de programa editado",
+        "Genera automáticamente un proyecto de DaVinci Resolve con todos los cortes y pistas de audio",
+        "Misma interfaz física, salida Multiview y motor de streaming Ethernet que el modelo Pro"
+      ],
+      "pros": [
+        "Permite corregir errores de conmutación y ajustar planos en posproducción en minutos",
+        "Registra también archivos WAV independientes de las entradas de audio"
+      ],
+      "cons": [
+        "Cuesta alrededor de 200 euros más y exige discos SSD rápidos para sostener cinco flujos a la vez"
+      ],
+      "analysis": "Idéntico en chasis al ATEM Mini Pro, el modelo ISO graba cada cámara por separado y genera un proyecto de DaVinci Resolve con los cortes ya marcados. Si grabas entrevistas rápidas sin operador y no quieres arriesgarte a dejar un corte a destiempo en el máster, la diferencia se amortiza enseguida.",
+      "queryES": "Blackmagic ATEM Mini Pro ISO",
+      "queryUS": "Blackmagic Design ATEM Mini Pro ISO"
+    },
+    {
+      "name": "RødeCaster Video",
+      "badge": "Todo en Uno Audio + Vídeo",
+      "bestFor": "Estudios que quieren eliminar la interfaz de audio aparte y controlar cámaras y micros XLR desde una sola mesa.",
+      "category": "Consola Integrada de Audio y Vídeo",
+      "connectivity": "4x HDMI, 2x USB-C (vídeo), 2x Combo XLR/TRS, Bluetooth, microSD",
+      "keySpecHighlight": "2 previos Revolution 76 dB + conmutación automática por voz",
+      "priceRange": "1.150 € – 1.290 €",
+      "keySpecs": [
+        "Cuatro entradas HDMI y dos entradas USB-C compatibles con cámaras UVC o dispositivos Røde",
+        "Dos entradas combo Neutrik XLR/TRS con 76 dB de ganancia y procesamiento APHEX integrado",
+        "Cambio automático de cámara activado por quién está hablando al micrófono"
+      ],
+      "pros": [
+        "Sustituye en un solo chasis al ATEM Mini y a una interfaz de audio tipo RødeCaster Duo",
+        "La conmutación automática por voz funciona muy bien en podcasts sin realizador"
+      ],
+      "cons": [
+        "Precio muy superior al del ATEM Mini Pro",
+        "Solo incorpora dos entradas XLR físicas si grabas mesas de tres o cuatro personas"
+      ],
+      "analysis": "La RødeCaster Video ataca el punto débil de la serie ATEM: el audio XLR. Mientras Blackmagic exige una consola de audio externa conectada por línea al minijack de 3,5 mm, Røde integra previos de 76 dB y conmutación automática por voz. Cuesta más del triple, así que solo compensa si empiezas sin mesa de audio o priorizas automatizar planos.",
+      "queryES": "RodeCaster Video consola videopodcast",
+      "queryUS": "RodeCaster Video all-in-one video and audio production console"
+    },
+    {
+      "name": "Elgato Cam Link 4K",
+      "badge": "Alternativa Compacta 1 Cámara",
+      "bestFor": "Creadores en solitario que graban una única cámara en 4K directamente en OBS o Riverside.",
+      "category": "Capturadora HDMI a USB",
+      "connectivity": "1x HDMI In, 1x USB 3.0",
+      "keySpecHighlight": "Captura hasta 4K30 sin comprimir hacia PC",
+      "priceRange": "105 € – 130 €",
+      "keySpecs": [
+        "Entrada HDMI compatible con cámaras mirrorless y DSLR en 4K a 30 fps o 1080p a 60 fps",
+        "Latencia ultrabaja por USB 3.0 reconocida como webcam nativa en Windows y macOS",
+        "Tamaño de llave USB sin necesidad de fuente de alimentación externa"
+      ],
+      "pros": [
+        "Permite grabar en resolución 4K real si tu flujo trabaja con una sola cámara",
+        "Muy económica y transportable frente a un switcher de escritorio"
+      ],
+      "cons": [
+        "Solo admite una cámara; escalar a tres cámaras exige tres capturadoras y saturar buses USB"
+      ],
+      "analysis": "Si tu videopodcast usa una única cámara frontal en solitario, el ATEM Mini Pro sobra y te limita a 1080p. La Elgato Cam Link 4K cuesta un tercio, captura en 4K30 para recortar en formato vertical sin perder nitidez y cabe en el bolsillo.",
+      "queryES": "Elgato Cam Link 4K capturadora HDMI",
+      "queryUS": "Elgato Cam Link 4K USB capture card"
+    }
+  ],
+  "sections": [
+    {
+      "id": "arquitectura-hdmi-y-multiview",
+      "heading": "Cuatro entradas HDMI con escalador y salida Multiview en un monitor",
+      "level": 2,
+      "paragraphs": [
+        "Al montar un plató multicámara es habitual mezclar modelos distintos: una Sony a6400 en 1080p25, una Canon en 1080p50 y un portátil por HDMI para gráficos. El Blackmagic ATEM Mini Pro incluye un conversor en cada entrada HDMI que iguala automáticamente resolución y cadencia de fotogramas al proyecto sin cortes ni pantallas negras.",
+        "La salida HDMI trasera muestra la vista Multiview en un único monitor: cuadrícula con las cuatro cámaras, previo, programa en emisión, vúmetros de audio y tiempo restante en el SSD. Para un equipo sin realizador, revisar esa pantalla antes de grabar evita encuadres cortados o baterías agotadas."
+      ]
+    },
+    {
+      "id": "grabacion-usb-c-y-streaming",
+      "heading": "Grabación directa en SSD por USB-C o uso como webcam para OBS y Riverside",
+      "level": 2,
+      "paragraphs": [
+        "El puerto USB-C graba la mezcla en MP4 H.264 directamente a un SSD portátil (como un Samsung T7) sin encender el ordenador, eliminando ruido de ventiladores y cuelgues de software.",
+        "Si conectas ese USB-C a un Mac o PC, el ATEM actúa como webcam UVC 1080p para OBS, Zoom o Riverside cambiando planos desde los botones físicos. Además, su puerto Ethernet RJ45 permite emitir por RTMP directamente a YouTube o Twitch."
+      ],
+      "callout": {
+        "label": "Aviso de almacenamiento",
+        "text": "Evita usar pendrives USB lentos para grabar desde el ATEM Mini Pro: suelen provocar pérdida de fotogramas tras 10 minutos. Usa siempre un SSD NVMe externo con cable USB-C certificado."
+      }
+    },
+    {
+      "id": "audio-fairlight-y-flujo-podcast",
+      "heading": "Cómo gestionar el audio en videopodcast sin arruinar la grabación",
+      "level": 2,
+      "paragraphs": [
+        "Aunque incluye un procesador Fairlight (EQ paramétrico, compresor y retardo de sincronización) en ATEM Software Control, sus dos entradas físicas son minijacks de 3,5 mm sin previos XLR ni +48V.",
+        "En videopodcast nunca conectes micrófonos directos al ATEM: enchúfalos a tu interfaz o consola de podcast, graba las pistas multipista limpias y envía una salida de línea estéreo atenuada a Mic 1 en modo Línea."
+      ]
+    },
+    {
+      "id": "limitacion-1080p-y-ausencia-iso",
+      "heading": "Sus dos límites reales: resolución máxima 1080p y sin pistas ISO",
+      "level": 2,
+      "paragraphs": [
+        "Antes de comprar el ATEM Mini Pro debes asumir dos limitaciones de diseño. La primera es que toda la serie ATEM Mini trabaja exclusivamente en Full HD hasta 1080p60: si tus cámaras graban en 4K para reencuadrar en formato vertical 9:16 sin perder detalle, el flujo HDMI del ATEM reducirá la señal a 1080p. La solución habitual si quieres clips verticales 4K es grabar internamente en las tarjetas SD de cada cámara y usar el ATEM para el máster panorámico de YouTube.",
+        "La segunda limitación es que el modelo Pro estándar solo registra la mezcla final de programa. Si durante una charla animada pulsas la cámara del invitado cuando quien habla es el presentador, ese fallo queda quemado en el archivo MP4. Si trabajas sin operador dedicado o quieres poder afinar el ritmo en edición, el ATEM Mini Pro ISO resuelve el problema guardando cada cámara limpia."
+      ]
+    },
+    {
+      "id": "para-quien-compensa",
+      "heading": "Cuándo merece la pena el Blackmagic ATEM Mini Pro frente a OBS",
+      "level": 2,
+      "paragraphs": [
+        "Muchos creadores dudan entre comprar cuatro capturadoras USB baratas para usarlas en OBS o invertir en un ATEM Mini Pro. A partir de dos cámaras HDMI, el switcher de Blackmagic resulta mucho más estable: no satura los controladores USB del ordenador, no consume CPU escalando vídeo y evita desincronizaciones progresivas entre audio y boca tras cuarenta minutos de charla.",
+        "Es la compra exacta para estudios de 2 a 4 cámaras que emiten en directo, graban programas largos de tertulia donde el cambio de plano en vivo agiliza la entrega el mismo día, o buscan liberar al ordenador del peso de capturar vídeo."
+      ],
+      "bullets": [
+        "Incluye conmutación por botones físicos sin latencia perceptible y generador de rótulos PNG en memoria.",
+        "Permite controlar parámetros básicos de cámaras Blackmagic Pocket directamente por el cable HDMI."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Veredicto de compra: ¿ATEM Mini normal, Pro o Pro ISO?",
+    "paragraphs": [
+      "Descarta el ATEM Mini básico salvo presupuesto extremo: no tiene salida Multiview ni grabación directa a SSD por USB-C, dos funciones que cambian por completo la fiabilidad de un rodaje de podcast. El Blackmagic ATEM Mini Pro es el punto dulce si realizas el programa en vivo con dos o tres cámaras y quieres salir del estudio con un MP4 listo para subir.",
+      "Si grabas entrevistas de alto valor donde no hay operador mirando el monitor y quieres seguridad absoluta para corregir planos en posproducción, estira el presupuesto al ATEM Mini Pro ISO. Y si todavía no tienes mesa de audio ni cámaras y quieres simplificar cables, valora comparar el coste conjunto frente a la RødeCaster Video."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El Blackmagic ATEM Mini Pro graba en 4K?",
+      "answer": "No. Tanto sus entradas como la salida HDMI y la grabación H.264 por USB-C trabajan hasta un máximo de 1080p a 60 fotogramas por segundo."
+    },
+    {
+      "question": "¿Puedo usar micrófonos XLR profesionales con el ATEM Mini Pro?",
+      "answer": "No directamente, porque solo dispone de dos entradas minijack de 3,5 mm sin alimentación phantom. Debes conectar los micrófonos XLR a una interfaz o consola de podcast y pasar su salida de línea al ATEM."
+    },
+    {
+      "question": "¿Necesita ordenador para funcionar durante la grabación?",
+      "answer": "No. Puedes grabar en un SSD por USB-C y ver las cuatro cámaras en Multiview sin ordenador encendido."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-camaras-videopodcast-4k",
+    "mejores-webcams-4k-podcast-streaming",
+    "mejores-capturadoras-video-hdmi-videopodcast",
+    "como-configurar-obs-studio-videopodcast",
+    "mejores-microfonos-podcast",
+    "mejores-microfonos-inalambricos-solapa-podcast"
+  ]
+}

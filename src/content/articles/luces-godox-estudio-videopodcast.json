@@ -1,0 +1,262 @@
+{
+  "id": 233,
+  "slug": "luces-godox-estudio-videopodcast",
+  "type": "transactional",
+  "transactionalSubtype": "brand",
+  "cluster": "iluminacion-estudio-podcast",
+  "title": "Mejores Focos LED y Softboxes Godox para Videopodcast",
+  "metaDescription": "Analizamos los focos COB Godox SL60IID, ML60II Bi, SL100Bi y softboxes Octabox para montar iluminación de cine con presupuesto contenido.",
+  "primaryKeyword": "mejores focos godox para estudio video",
+  "secondaryKeywords": [
+    "mejores focos godox para estudio video amazon",
+    "mejores focos godox para estudio video espana",
+    "mejores focos godox para estudio video precio",
+    "iluminacion estudio podcast"
+  ],
+  "searchIntentSummary": "Intención comercial (brand) orientada a comparar y elegir Godox SL60IID, Godox ML60II Bi, Godox SL100Bi en Amazon.",
+  "amazonBrandsModels": [
+    "Godox SL60IID",
+    "Godox ML60II Bi",
+    "Godox SL100Bi",
+    "Godox Softbox Bowens 60cm"
+  ],
+  "gearSpecBadge": {
+    "category": "Iluminación LED COB Montura Bowens",
+    "connectivity": "Red AC · App Godox Light Bluetooth · DMX (según modelo)",
+    "gainOrResolution": "CRI ≥ 96 · TLCI ≥ 97 · 60W a 100W continuos",
+    "idealRoom": "Estudios de videopodcast de 1 a 3 planos de cámara",
+    "keyAlert": "Un foco COB desnudo crea sombras duras: requiere softbox o octabox Bowens"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-23",
+  "publishedAt": "2027-03-23",
+  "updatedAt": "2027-03-23",
+  "readTime": "9 min de lectura",
+  "wordCount": 1768,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Dentro del catálogo de Godox para videopodcast, el Godox SL60IID es la compra más equilibrada para un estudio fijo por su silencio mejorado, montura Bowens estándar y 70 W reales a precio contenido. Si grabas en pisos con luz de ventana variable o viajas, el Godox ML60II Bi bicolor compacto aporta máxima flexibilidad, mientras que el SL100Bi ofrece potencia extra para mesas amplias de dos o tres invitados.",
+  "comparisonTable": {
+    "caption": "Comparativa de los principales focos LED Godox y modificador recomendado",
+    "headers": [
+      "Modelo Godox",
+      "Potencia / Temperatura",
+      "Montura modificador",
+      "Ruido / Alimentación",
+      "Uso ideal en videopodcast"
+    ],
+    "rows": [
+      [
+        "Godox SL60IID",
+        "70W · 5600K fijo (Daylight)",
+        "Bowens estándar",
+        "Ventilador muy silencioso · Cable AC",
+        "Luz principal fija para 1–2 locutores"
+      ],
+      [
+        "Godox ML60II Bi",
+        "70W · 2800K–6500K (Bicolor)",
+        "Godox Mount (adaptable a Bowens)",
+        "Ultrasilencioso · AC o baterías NP-F",
+        "Estudios pequeños y grabaciones fuera"
+      ],
+      [
+        "Godox SL100Bi",
+        "100W · 2800K–6500K (Bicolor)",
+        "Bowens estándar",
+        "Ventilador discreto · Cable AC",
+        "Planos abiertos o softboxes grandes (90 cm)"
+      ],
+      [
+        "Godox Softbox Bowens 60cm (Octabox)",
+        "Modificador difusor + grid",
+        "Bowens metálica",
+        "Pasivo (plegable tipo paraguas)",
+        "Suavizar sombras y controlar derrame de luz"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Godox SL60IID",
+      "badge": "Mejor Calidad-Precio Estudio",
+      "bestFor": "Estudios fijos de una o dos personas que controlan las persianas y buscan luz potente y silenciosa.",
+      "category": "Foco LED COB Daylight",
+      "connectivity": "Cable AC, Bluetooth (App Godox Light), Mando RC-A6 opcional",
+      "keySpecHighlight": "70W reales · CRI 96+ · Montura Bowens",
+      "priceRange": "135 € – 165 €",
+      "keySpecs": [
+        "Potencia mejorada de 70 W (18.600 lux a 1 metro con reflector incluido)",
+        "Temperatura fija 5600K ± 200K con índices CRI 96+ y TLCI 97+ para tonos de piel fieles",
+        "Montura Bowens nativa compatible con miles de softboxes y octaboxes económicos",
+        "Modo silencioso con disipación rediseñada respecto al antiguo SL60W"
+      ],
+      "pros": [
+        "Corrige el mayor defecto del antiguo SL60W: ahora el ventilador apenas se percibe en sala",
+        "Control completo desde el móvil por Bluetooth sin levantarte de la silla",
+        "Relación potencia/euro difícil de igualar en iluminación continua"
+      ],
+      "cons": [
+        "Es Daylight fijo (5600K): no permite igualar bombillas cálidas de 3200K sin geles",
+        "No incluye bolsa de transporte ni adaptador para baterías externas"
+      ],
+      "analysis": "El Godox SL60IID actualiza el foco más vendido de la marca manteniendo su atractivo precio pero resolviendo de raíz el zumbido del ventilador que antes obligaba a alejarlo del micrófono. Sus 70 W de luz blanca a 5600K atraviesan sin esfuerzo un softbox con doble tela difusora y rejilla panal de abeja, permitiéndote grabar a ISO bajo (100–400) con imagen limpia y nítida. Si grabas en una habitación donde puedes bajar la persiana o ya usas luz fría de día, no necesitas pagar de más por la versión bicolor.",
+      "queryES": "Godox SL60IID foco LED estudio",
+      "queryUS": "Godox SL60IID LED video light"
+    },
+    {
+      "name": "Godox ML60II Bi",
+      "badge": "Mejor Compacto y Bicolor",
+      "bestFor": "Escritorios estrechos, creadores que viajan a entrevistar o habitaciones con mezcla de luz cálida.",
+      "category": "Foco LED COB Bicolor Portátil",
+      "connectivity": "AC, Baterías NP-F/V-Mount (con accesorio), App Bluetooth",
+      "keySpecHighlight": "70W Bicolor (2800K–6500K) · 526 gramos",
+      "priceRange": "195 € – 240 €",
+      "keySpecs": [
+        "Cuerpo ultracompacto de poco más de medio kilo con 70 W de potencia",
+        "Rango bicolor continuo de 2800K a 6500K con CRI 96+ y TLCI 97+",
+        "Compatible con modificadores compactos Godox Mount o Bowens mediante adaptador",
+        "Alimentación versátil por red eléctrica o baterías externas para rodajes sin enchufe"
+      ],
+      "pros": [
+        "Cabe en cualquier mochila y no vence trípodes ligeros de estudio doméstico",
+        "Te permite igualar el tono cálido de lámparas decorativas del fondo en segundos",
+        "Ventilador prácticamente inaudible incluso a menos de un metro del micrófono"
+      ],
+      "cons": [
+        "Para usar softboxes Bowens grandes necesitas el adaptador ML-GB aparte",
+        "Cuesta más por vatio que la serie SL tradicional"
+      ],
+      "analysis": "El Godox ML60II Bi está pensado para quienes no tienen un cuarto dedicado exclusivamente al podcast y montan o desmontan el equipo, o tienen el trípode pegado a la librería. Su peso pluma facilita colgarlo de brazos articulados de pared o pinzas de escritorio sin peligro de vuelco. Al ser bicolor, resuelve uno de los mayores dolores de cabeza del videopodcast doméstico: combinar tu luz principal con la lámpara de pie cálida que decora el fondo para que tu piel no parezca azulada ni anaranjada.",
+      "queryES": "Godox ML60II Bi foco LED bicolor",
+      "queryUS": "Godox ML60II Bi bi-color LED video light"
+    },
+    {
+      "name": "Godox SL100Bi",
+      "badge": "Mejor Potencia Bicolor",
+      "bestFor": "Mesas de videopodcast de 2 o 3 locutores y softboxes grandes de 80 a 120 cm.",
+      "category": "Foco LED COB Bicolor Estudio",
+      "connectivity": "Cable AC, App Godox Light Bluetooth, Panel trasero LCD",
+      "keySpecHighlight": "100W Bicolor (2800K–6500K) · Montura Bowens",
+      "priceRange": "205 € – 245 €",
+      "keySpecs": [
+        "100 W de potencia continua con hasta 32.100 lux a 1 metro con reflector",
+        "Ajuste bicolor de 2800K a 6500K y 11 efectos FX integrados",
+        "Montura Bowens metálica preparada para octaboxes pesados de hasta 120 cm",
+        "Doble dial trasero intuitivo y control inalámbrico por aplicación móvil"
+      ],
+      "pros": [
+        "Suficiente reserva de luz para iluminar a dos personas a la vez con un solo difusor grande",
+        "Permite cerrar el diafragma de la cámara (f/4 o f/5.6) para mantener a todos enfocados",
+        "Equilibrio excelente entre potencia, temperatura variable y coste"
+      ],
+      "cons": [
+        "Con el ventilador al máximo en días calurosos puede notarse si colocas el foco muy cerca del micro",
+        "Más voluminoso y pesado que el ML60II Bi"
+      ],
+      "analysis": "Cuando pasas de un plano individual a una mesa con dos invitados, un foco de 60 W se queda corto en cuanto alejas el softbox para cubrir a ambos y metes una rejilla de control. El Godox SL100Bi aporta ese 40 % extra de empuje luminoso junto con ajuste bicolor, permitiéndote trabajar al 50 o 60 % de intensidad —donde el ventilador apenas gira— y conservar tonos de piel naturales sea cual sea la luz ambiental de la sala.",
+      "queryES": "Godox SL100Bi foco LED estudio",
+      "queryUS": "Godox SL100Bi bi-color LED video light"
+    },
+    {
+      "name": "Godox Softbox Bowens 60cm",
+      "badge": "Modificador Esencial",
+      "bestFor": "Transformar la luz dura de cualquier foco SL60IID o SL100Bi en una fuente envolvente y cinematográfica.",
+      "category": "Octabox / Softbox Plegable",
+      "connectivity": "Montura Bowens universal",
+      "keySpecHighlight": "Apertura rápida · Doble difusor + Grid panal de abeja",
+      "priceRange": "55 € – 85 €",
+      "keySpecs": [
+        "Diámetro de 60 cm (o versión 80 cm) con interior plateado de alta reflectividad",
+        "Sistema de apertura rápida tipo paraguas que se monta en menos de 20 segundos",
+        "Incluye tela difusora interna, externa y rejilla (grid) desmontable de 45 grados",
+        "Anillo Bowens metálico compatible con toda la gama Godox SL, UL y SZ"
+      ],
+      "pros": [
+        "Elimina las sombras duras bajo la barbilla y suaviza brillos en la piel",
+        "La rejilla (grid) evita que la luz lave el fondo oscuro o los paneles acústicos",
+        "Se pliega plano en una funda si necesitas guardarlo tras grabar"
+      ],
+      "cons": [
+        "Exige un pie de foco sólido o saco de contrapeso para no cabecear hacia delante"
+      ],
+      "analysis": "Comprar un foco LED COB sin softbox es como comprar una cámara sin objetivo. El Godox Octabox Bowens de 60 cm (como el popular SB-FW6090 o la serie QR-P60/P70 de apertura rápida) amplía la superficie aparente de la luz: cuanto más grande y cercana esté la tela difusora respecto a tu cara, más suaves serán las transiciones de sombra. Además, el grid incluido dirige el haz solo hacia los locutores, manteniendo el contraste y el ambiente del fondo.",
+      "queryES": "Godox Softbox Octabox Bowens 60cm grid",
+      "queryUS": "Godox Bowens softbox octabox 60cm grid"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-focos-cob-en-lugar-de-paneles",
+      "heading": "Por qué elegir un foco COB Godox frente a un panel LED plano",
+      "level": 2,
+      "paragraphs": [
+        "Muchos creadores empiezan con paneles LED rectangulares baratos de 20 × 30 cm y descubren pronto dos problemas: las sombras siguen siendo relativamente duras y los reflejos en las gafas resultan molestos. Un foco COB (Chip on Board) concentra toda la potencia en un único punto emisor muy intenso y permite acoplar modificadores profundos con montura Bowens.",
+        "Al meter ese foco dentro de un octabox de 60 u 80 cm con doble tela difusora y rejilla panal de abeja, consigues esa calidad de imagen de estudio televisivo: piel uniforme, ojos con un punto de brillo circular natural y un fondo que conserva sus luces LED decorativas sin quedar lavado."
+      ]
+    },
+    {
+      "id": "daylight-5600k-vs-bicolor",
+      "heading": "5600K fijo (SL60IID) vs Bicolor (ML60II Bi / SL100Bi)",
+      "level": 2,
+      "paragraphs": [
+        "Los focos Daylight fijos a 5600K, como el Godox SL60IID, ofrecen más potencia bruta por euro porque el 100 % de sus diodos están dedicados al espectro blanco frío. Son la opción más inteligente si tu habitación tiene cortinas opacas o si grabas de día con luz de ventana.",
+        "Los modelos bicolor sacrifican algo de rendimiento máximo en los extremos, pero te dejan girar una rueda entre 2800K y 6500K. Si grabas al atardecer con lámparas cálidas de salón en el plano o compartes estudio con otros creadores que prefieren un ambiente más acogedor a 4000K, el ajuste bicolor te ahorra corregir dominantes raras de color en edición."
+      ],
+      "callout": {
+        "label": "Consejo de color",
+        "text": "Fija siempre el balance de blancos de tu cámara en modo manual (por ejemplo, exactamente a 5600K si usas el SL60IID) para evitar que el color de tu piel cambie a mitad del episodio."
+      }
+    },
+    {
+      "id": "ruido-del-ventilador-y-microfonos",
+      "heading": "Ruido del ventilador: cómo afecta a tus micrófonos de podcast",
+      "level": 2,
+      "paragraphs": [
+        "En fotografía el ventilador de un foco da igual; en un videopodcast puede arruinar una pista de audio. La antigua generación SL60W era famosa por su ventilador ruidoso, algo que Godox ha corregido en los SL60IID, ML60II Bi y SL100Bi con disipadores más eficientes.",
+        "Aun así, nunca pegues un foco refrigerado activamente a medio metro de un micrófono de condensador sensible. Usa un octabox que te permita trabajar con el foco al 40–60 % de potencia (donde el ventilador gira muy lento o entra en modo silencioso) y colócalo a 1,2–1,5 metros ligeramente por encima de la línea de mirada."
+      ]
+    },
+    {
+      "id": "tamano-de-softbox-y-espacio",
+      "heading": "Qué tamaño de softbox cabe realmente en tu habitación",
+      "level": 2,
+      "paragraphs": [
+        "Un octabox de 90 o 120 cm da una luz preciosa, pero en una habitación de 3 × 3 metros se come todo el paso y golpea los brazos de micrófono. Para mesas de una sola persona en despachos pequeños, un softbox de 60 cm (o una linterna china Godox CS-65D si quieres luz ambiental suave) es el tamaño más manejable.",
+        "Si tienes un estudio más desahogado con dos locutores sentados en ángulo, sube al formato de 80 o 90 cm junto al Godox SL100Bi para que la caída de luz (fall-off) entre el invitado más cercano y el más lejano sea progresiva."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo acertar con tu primer kit Godox en Amazon sin gastar de más",
+    "paragraphs": [
+      "Si tu presupuesto es ajustado y grabas en una habitación donde controlas la luz exterior, la combinación ganadora es un Godox SL60IID junto con un softbox Bowens de 60 cm con grid y un pie de iluminación robusto de 2 metros con tubo de acero. Con menos de 260 euros resuelves la luz principal durante años.",
+      "Si necesitas movilidad o quieres igualar lámparas cálidas sin complicarte, elige el Godox ML60II Bi (con el adaptador Bowens si vas a usar modificadores estándar) para un escritorio individual, o da el salto directo al Godox SL100Bi si vas a iluminar a dos o tres personas en plano abierto."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El Godox SL60IID hace suficiente ruido como para colarse en el micrófono?",
+      "answer": "En condiciones normales de grabación a 1,2 metros de distancia, su nuevo ventilador es muy discreto y queda por debajo del ruido ambiente de la sala, especialmente si usas un micrófono dinámico de podcast."
+    },
+    {
+      "question": "¿Sirven los softboxes de otras marcas en los focos Godox?",
+      "answer": "Sí. Tanto el SL60IID como el SL100Bi utilizan montura Bowens S-Type universal, por lo que son compatibles con softboxes de Neewer, SmallRig, Aputure o cualquier marca con anillo Bowens."
+    },
+    {
+      "question": "¿Necesito dos o tres focos Godox para empezar un videopodcast?",
+      "answer": "No. Empieza con un solo foco COB potente con softbox como luz principal (Key Light) a 45 grados de tu cara; puedes usar una pared clara o un reflector barato como relleno y una tira LED o lámpara económica detrás para separar tu silueta del fondo."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-kits-iluminacion-led-videopodcast",
+    "esquema-iluminacion-3-puntos-videopodcast",
+    "como-iluminar-videopodcast-sin-reflejos-gafas",
+    "como-disenar-decorar-fondo-estudio-podcast",
+    "mejores-microfonos-podcast",
+    "mejores-microfonos-inalambricos-solapa-podcast"
+  ]
+}

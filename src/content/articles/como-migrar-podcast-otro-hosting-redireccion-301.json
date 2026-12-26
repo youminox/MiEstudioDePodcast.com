@@ -1,0 +1,162 @@
+{
+  "id": 292,
+  "slug": "como-migrar-podcast-otro-hosting-redireccion-301",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "acustica-kits-produccion",
+  "title": "Cómo Migrar tu Podcast de Hosting con Redirección 301 RSS",
+  "metaDescription": "Paso a paso seguro para cambiar de plataforma de alojamiento sin perder suscriptores, reseñas ni estadísticas en Apple y Spotify.",
+  "primaryKeyword": "como cambiar hosting podcast redireccion 301 rss",
+  "secondaryKeywords": [
+    "como cambiar hosting podcast redireccion 301 rss guia",
+    "como cambiar hosting podcast redireccion 301 rss estudio podcast",
+    "acustica kits produccion"
+  ],
+  "searchIntentSummary": "Intención educativa y técnica paso a paso para resolver: como cambiar hosting podcast redireccion 301 rss.",
+  "amazonBrandsModels": [],
+  "gearSpecBadge": {
+    "category": "Distribución RSS y Alojamiento de Podcast",
+    "connectivity": "Redirección HTTP 301 Permanente · Apple Podcasts · Spotify · iVoox",
+    "gainOrResolution": "Tiempo de propagación: 24–72 horas · Mantener 301 activo: mínimo 30 días",
+    "idealRoom": "Podcasters que cambian de Spotify/iVoox/Anchor a Buzzsprout, Captivate o Transistor",
+    "keyAlert": "Nunca borres tu cuenta ni tu feed antiguo antes de verificar la redirección 301"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-21",
+  "publishedAt": "2027-04-21",
+  "updatedAt": "2027-04-21",
+  "readTime": "6 min de lectura",
+  "wordCount": 1107,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para migrar tu podcast a otro hosting sin perder suscriptores ni reseñas, debes importar primero todos tus episodios al nuevo alojamiento mediante tu URL RSS actual, verificar que los audios, carátula y metadatos se hayan copiado bien, y activar una redirección permanente HTTP 301 desde el hosting antiguo hacia el nuevo feed RSS. Mantén la cuenta antigua abierta con el 301 activo durante al menos 30 días antes de cancelar.",
+  "comparisonTable": {
+    "caption": "Fases críticas de una migración RSS con redirección 301 sin pérdida de audiencia",
+    "headers": [
+      "Fase",
+      "Acción técnica obligatoria",
+      "Error grave a evitar"
+    ],
+    "rows": [
+      [
+        "1. Copia de seguridad",
+        "Descargar todos los MP3/WAV y exportar el XML del RSS",
+        "Confiar en que el importador no fallará con archivos antiguos"
+      ],
+      [
+        "2. Importación al nuevo host",
+        "Importar por URL RSS y revisar GUID, fechas y carátula",
+        "Subir episodios a mano creando GUIDs nuevos (duplica capítulos)"
+      ],
+      [
+        "3. Redirección 301",
+        "Pegar la nueva URL RSS en el panel del hosting antiguo",
+        "Usar redirección temporal 302 o cambiar URLs a mano sin 301"
+      ],
+      [
+        "4. Validación y espera",
+        "Comprobar código 301 y esperar 30 días en directorios",
+        "Cerrar el hosting antiguo al día siguiente de activar el cambio"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "SanDisk Extreme Portable SSD 1TB",
+      "badge": "Respaldo de Archivo Maestro",
+      "bestFor": "Guardar copias locales de todos los episodios exportados, proyectos multipista y carátulas antes de migrar de hosting.",
+      "category": "Almacenamiento SSD Portátil USB-C",
+      "connectivity": "USB-C 3.2 Gen 2 (hasta 1050 MB/s)",
+      "keySpecHighlight": "1 TB · Resistencia IP65 · Copia segura local",
+      "priceRange": "95 € – 120 €",
+      "keySpecs": [
+        "1 TB de capacidad suficiente para cientos de episodios en WAV/MP3 y proyectos de vídeo",
+        "Velocidades de lectura de hasta 1050 MB/s para descargar y archivar temporadas completas rápido",
+        "Carcasa resistente a salpicaduras y caídas de hasta 3 metros"
+      ],
+      "pros": [
+        "Evita depender al 100 % de la nube de tu antiguo proveedor de hosting",
+        "Sirve además como disco directo de grabación en consolas como RødeCaster Pro II"
+      ],
+      "cons": [
+        "Requiere disciplina para mantener la copia actualizada tras cada episodio"
+      ],
+      "analysis": "Antes de tocar una sola línea de tu feed RSS, tener descargados todos tus archivos de audio originales y el XML del programa en un disco local fiable como el SanDisk Extreme Portable SSD elimina cualquier riesgo de pérdida permanente si una plataforma cierra o bloquea tu cuenta.",
+      "queryES": "SanDisk Extreme Portable SSD 1TB",
+      "queryUS": "SanDisk Extreme Portable SSD 1TB"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-funciona-redireccion-301",
+      "heading": "Qué es una redirección 301 RSS y por qué protege tus suscriptores",
+      "level": 2,
+      "paragraphs": [
+        "Las aplicaciones de podcast como Apple Podcasts, Spotify, Pocket Casts o Overcast no alojan tus archivos de audio ni saben en qué empresa pagas tu suscripción; lo único que hacen es leer periódicamente una dirección web XML llamada feed RSS. Cuando un oyente pulsa 'Seguir', su aplicación guarda esa URL exacta.",
+        "Una redirección HTTP 301 (Moved Permanently) le comunica de forma automática a todos los reproductores y directorios que el feed se ha mudado definitivamente a una nueva dirección. En un plazo de 24 a 72 horas, Apple Podcasts y Spotify actualizan en silencio la dirección de origen sin borrar tu historial de reseñas, sin duplicar el programa y sin que tus oyentes tengan que volver a suscribirse."
+      ]
+    },
+    {
+      "id": "paso-a-paso-migracion-segura",
+      "heading": "Paso a paso para migrar tu podcast sin sustos ni capítulos duplicados",
+      "level": 2,
+      "paragraphs": [
+        "Sigue este orden estricto para realizar la transferencia en una tarde:",
+        "Primero, descarga una copia local de tus audios y guarda la URL de tu feed RSS actual. Segundo, crea tu cuenta en el nuevo hosting (por ejemplo Buzzsprout, Captivate, Transistor o Spreaker) y utiliza su herramienta automática de 'Importar podcast existente' pegando el RSS antiguo. Nunca subas los episodios uno a uno manualmente si puedes evitarlo, porque cambiarían los identificadores únicos (GUID) y las apps los marcarían como capítulos nuevos sin escuchar.",
+        "Tercero, revisa en el nuevo panel que la carátula (mínimo 1400 × 1400 px), el correo de propietario (`itunes:email`), las notas de cada capítulo y los archivos MP3 reproducen bien. Cuarto, entra en tu hosting antiguo, busca la sección de 'Redirect / Redirección 301' (o solicita el cambio al soporte si estás en plataformas como iVoox o Spotify for Creators) y pega la nueva URL RSS."
+      ],
+      "callout": {
+        "label": "Regla de oro antes de cancelar",
+        "text": "Deja tu hosting antiguo activo con la redirección 301 funcionando durante al menos 30 días completos. Hay oyentes cuyas aplicaciones solo refrescan el feed antiguo cuando abren la app semanas después."
+      }
+    },
+    {
+      "id": "comprobar-apple-spotify-y-estadisticas",
+      "heading": "Cómo verificar que Apple Podcasts y Spotify han leído el nuevo feed",
+      "level": 2,
+      "paragraphs": [
+        "Una vez activada la redirección 301, puedes comprobar al instante si funciona pegando tu URL RSS antigua en un verificador de cabeceras HTTP online (o con `curl -I` en terminal): debe devolver `HTTP/1.1 301 Moved Permanently` apuntando en el campo `Location:` a tu nuevo RSS.",
+        "En Apple Podcasts Connect, inicia sesión tras 48 horas y confirma que en el campo 'RSS Feed URL' ya aparece la dirección del nuevo hosting. En Spotify for Podcasters (ahora Spotify for Creators), el cambio suele reflejarse también en menos de 48 horas. Ten en cuenta que las estadísticas históricas de descargas no se transfieren de un hosting a otro, por lo que conviene exportar tus CSV de métricas del proveedor anterior antes de dar de baja el plan."
+      ],
+      "bullets": [
+        "Publica el siguiente episodio ya desde el nuevo hosting una vez confirmada la redirección 301.",
+        "Comprueba en tu web o enlaces de redes sociales que el enlace RSS directo también apunte al nuevo feed.",
+        "No cambies el título del podcast ni el correo de propietario durante la semana de la migración para evitar bloqueos de seguridad."
+      ]
+    },
+    {
+      "id": "casos-especiales-spotify-ivoox",
+      "heading": "Matices importantes al salir de Spotify for Creators o iVoox",
+      "level": 2,
+      "paragraphs": [
+        "Si migras desde Spotify for Creators (antiguo Anchor), el apartado de disponibilidad del RSS permite introducir la nueva URL de redirección directamente desde la configuración avanzada, aunque primero debes asegurarte de que tu correo electrónico aparezca visible en el feed XML para que el nuevo hosting pueda verificar que eres el dueño real.",
+        "En plataformas cerradas o mixtas como iVoox, recuerda que las escuchas nativas dentro de la app de iVoox funcionan de forma independiente a la distribución externa en Apple y Spotify; verifica en tu panel si tu plan permite activar redirección 301 saliente o si debes mantener el feed sincronizado mientras trasladas tu audiencia principal."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Perderé las reseñas y estrellas de Apple Podcasts al cambiar de hosting?",
+      "answer": "No. Las valoraciones y reseñas pertenecen a tu ficha dentro del directorio de Apple Podcasts, no al proveedor de hosting. Al usar una redirección 301, tu ficha sigue intacta con todas sus reseñas."
+    },
+    {
+      "question": "¿Qué ocurre con las estadísticas de descargas anteriores?",
+      "answer": "Las cifras pasadas no se migran al nuevo panel porque cada hosting mide las peticiones a sus propios servidores. Exporta siempre tus informes en CSV o PDF antes de cerrar la cuenta antigua."
+    },
+    {
+      "question": "¿Puedo migrar el podcast justo el mismo día que publico un episodio nuevo?",
+      "answer": "Es mejor evitarlo. Realiza la migración 3 o 4 días antes o después de tu día habitual de publicación para dar margen de 48–72 horas a que Apple y Spotify actualicen el nuevo feed sin retrasar la salida del capítulo."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-kits-completos-estudio-podcast",
+    "mejores-paneles-acusticos-estudio-podcast",
+    "trampas-graves-paneles-madera-acusticos",
+    "kits-podcast-2-personas-amazon",
+    "mejores-microfonos-podcast",
+    "mejores-microfonos-inalambricos-solapa-podcast"
+  ]
+}

@@ -1,0 +1,257 @@
+{
+  "id": 219,
+  "slug": "auriculares-beyerdynamic-estudio-podcast",
+  "type": "transactional",
+  "transactionalSubtype": "brand",
+  "cluster": "auriculares-monitorizacion",
+  "title": "Mejores Auriculares Beyerdynamic para Podcast y Edición",
+  "metaDescription": "Comparamos DT 770 Pro, DT 700 Pro X, DT 990 Pro y DT 900 Pro X: diferencias entre cerrados y abiertos, impedancias y cuál elegir para voz.",
+  "primaryKeyword": "mejores auriculares beyerdynamic podcast",
+  "secondaryKeywords": [
+    "mejores auriculares beyerdynamic podcast amazon",
+    "mejores auriculares beyerdynamic podcast espana",
+    "mejores auriculares beyerdynamic podcast precio",
+    "auriculares monitorizacion"
+  ],
+  "searchIntentSummary": "Intención comercial (brand) orientada a comparar y elegir Beyerdynamic DT 770 Pro, Beyerdynamic DT 700 Pro X, Beyerdynamic DT 990 Pro en Amazon.",
+  "amazonBrandsModels": [
+    "Beyerdynamic DT 770 Pro",
+    "Beyerdynamic DT 700 Pro X",
+    "Beyerdynamic DT 990 Pro",
+    "Beyerdynamic DT 900 Pro X"
+  ],
+  "gearSpecBadge": {
+    "category": "Auriculares de Estudio Beyerdynamic",
+    "connectivity": "Cable fijo o mini-XLR desmontable (3,5 mm + 6,35 mm)",
+    "gainOrResolution": "Impedancias de 32 Ω, 48 Ω (Pro X), 80 Ω y 250 Ω",
+    "idealRoom": "Cerrados (DT 770 / 700) para grabar · Abiertos (DT 990 / 900) para mezclar",
+    "keyAlert": "Evita los modelos abiertos delante de un micrófono o el retorno se colará en la pista"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-16",
+  "publishedAt": "2027-03-16",
+  "updatedAt": "2027-03-16",
+  "readTime": "8 min de lectura",
+  "wordCount": 1602,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para grabar un podcast delante del micrófono, los mejores Beyerdynamic son los cerrados DT 770 Pro (80 ohmios) por su relación calidad-precio o los DT 700 Pro X (48 ohmios) si buscas cable desmontable y sonido más neutro. Si solo editas y mezclas en silencio sin grabar voz a la vez, los abiertos DT 990 Pro o DT 900 Pro X ofrecen mayor amplitud y menos fatiga.",
+  "comparisonTable": {
+    "caption": "Gama Beyerdynamic de estudio: cerrados para grabar vs abiertos para mezclar",
+    "headers": [
+      "Modelo",
+      "Diseño acústico",
+      "Impedancia",
+      "Cable desmontable",
+      "Uso ideal en podcast"
+    ],
+    "rows": [
+      [
+        "Beyerdynamic DT 770 Pro",
+        "Cerrado",
+        "32 / 80 / 250 Ω",
+        "No (fijo de 3 m)",
+        "Grabación y edición diaria (versión 80 Ω)"
+      ],
+      [
+        "Beyerdynamic DT 700 Pro X",
+        "Cerrado",
+        "48 Ω (STELLAR.45)",
+        "Sí (mini-XLR)",
+        "Grabación híbrida portátil/estudio con perfil neutro"
+      ],
+      [
+        "Beyerdynamic DT 990 Pro",
+        "Abierto",
+        "250 Ω (o 80 Ω)",
+        "No (fijo en espiral)",
+        "Mezcla y masterización económica (nunca para grabar)"
+      ],
+      [
+        "Beyerdynamic DT 900 Pro X",
+        "Abierto",
+        "48 Ω (STELLAR.45)",
+        "Sí (mini-XLR)",
+        "Edición prolongada y control preciso de sibilancias"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Beyerdynamic DT 770 Pro",
+      "badge": "Estándar de Radio y Estudio",
+      "bestFor": "Locutores y editores que buscan aislamiento sólido, almohadillas de terciopelo comodísimas y precio contenido.",
+      "category": "Auriculares Cerrados de Estudio",
+      "connectivity": "Jack 3,5 mm con adaptador 6,35 mm roscado (cable fijo)",
+      "keySpecHighlight": "Versión 80 Ω recomendada · Aislamiento ~18 dBA",
+      "priceRange": "135 € – 155 €",
+      "keySpecs": [
+        "Diseño circumaural cerrado con almohadillas de terciopelo gris reemplazables",
+        "Disponible en 32 Ω (móvil/portátil), 80 Ω (interfaz de estudio) y 250 Ω (amplificador potente)",
+        "Construcción alemana reparable pieza a pieza con repuestos oficiales disponibles"
+      ],
+      "pros": [
+        "Comodidad sobresaliente en sesiones de grabación de dos o tres horas",
+        "Aíslan muy bien la voz para que no se cuele en micrófonos sensibles",
+        "Durabilidad legendaria y repuestos fáciles de encontrar en Amazon"
+      ],
+      "cons": [
+        "El cable de 3 metros no es desmontable",
+        "Tienen un ligero realce en agudos (8 kHz) que conviene conocer al ecualizar"
+      ],
+      "analysis": "Los Beyerdynamic DT 770 Pro llevan décadas presentes en emisoras de radio y estudios de doblaje por una mezcla difícil de igualar: comodidad extrema gracias a sus almohadillas de terciopelo y un aislamiento cerrado que mantiene el clic de la claqueta o la voz del invitado remoto dentro de tus oídos. Para podcast, la versión de 80 ohmios es el punto dulce: funciona con soltura en cualquier interfaz Focusrite, RødeCaster o portátil moderno sin exigir un amplificador dedicado, mientras que el modelo de 250 ohmios puede quedarse corto de volumen en grabadoras portátiles a pilas.",
+      "queryES": "Beyerdynamic DT 770 Pro 80 Ohm auriculares",
+      "queryUS": "Beyerdynamic DT 770 Pro 80 Ohm headphones"
+    },
+    {
+      "name": "Beyerdynamic DT 700 Pro X",
+      "badge": "Evolución Moderna Cerrada",
+      "bestFor": "Podcasters que alternan estudio y viajes, quieren cable intercambiable y una respuesta más plana para editar.",
+      "category": "Auriculares Cerrados Pro X",
+      "connectivity": "Mini-XLR desmontable (incluye cables de 3 m y 1,8 m)",
+      "keySpecHighlight": "Transductor STELLAR.45 · 48 Ω universales",
+      "priceRange": "225 € – 250 €",
+      "keySpecs": [
+        "Nuevo transductor STELLAR.45 de 48 ohmios fácil de mover desde cualquier salida",
+        "Cable mini-XLR desmontable con dos longitudes incluidas en la caja",
+        "Aislamiento pasivo ligeramente superior al DT 770 Pro y agudos más controlados"
+      ],
+      "pros": [
+        "Suenan igual de bien en un MacBook, un iPad, una Zoom P4 o una consola de estudio",
+        "Si se rompe o pisas el cable, lo cambias en cinco segundos sin soldar",
+        "Respuesta más lineal en medios y agudos menos punzantes que el 770"
+      ],
+      "cons": [
+        "Cuestan alrededor de 90 euros más que los DT 770 Pro",
+        "La diadema ejerce algo más de presión inicial los primeros días"
+      ],
+      "analysis": "Los DT 700 Pro X corrigen los dos únicos puntos débiles del clásico DT 770 Pro: añaden cable desmontable mediante conector mini-XLR y suavizan ese pico en agudos que a algunos editores les resultaba brillante. Gracias a su impedancia de 48 ohmios y alta sensibilidad, no tienes que elegir entre versión portátil o de estudio: entregan volumen de sobra en cualquier dispositivo y mantienen un aislamiento excelente frente al micrófono.",
+      "queryES": "Beyerdynamic DT 700 Pro X auriculares",
+      "queryUS": "Beyerdynamic DT 700 Pro X studio headphones"
+    },
+    {
+      "name": "Beyerdynamic DT 990 Pro",
+      "badge": "Abiertos Económicos para Mezcla",
+      "bestFor": "Editores dedicados que solo mezclan y masterizan episodios en una habitación silenciosa.",
+      "category": "Auriculares Abiertos de Estudio",
+      "connectivity": "Jack 3,5 mm / 6,35 mm (cable en espiral fijo)",
+      "keySpecHighlight": "Diseño abierto · Escena amplia · 250 Ω",
+      "priceRange": "135 € – 155 €",
+      "keySpecs": [
+        "Carcasa trasera abierta que ventila el oído y evita el sonido encajonado",
+        "Impedancia estándar de 250 ohmios pensada para interfaces de mesa",
+        "Gran precisión para detectar reverberación residual y errores de edición"
+      ],
+      "pros": [
+        "Mucho menos fatiga auditiva en jornadas largas de montaje",
+        "Permiten juzgar con claridad la compresión y el espacio estéreo"
+      ],
+      "cons": [
+        "Dejan escapar el sonido hacia fuera: inutilizables delante de un micrófono abierto",
+        "La versión de 250 Ω necesita buena salida de auriculares en la interfaz"
+      ],
+      "analysis": "Los DT 990 Pro no son auriculares para locutar: al ser abiertos, quien esté cerca escuchará lo que suena en tus oídos y tu micrófono grabará el retorno. Sin embargo, si otra persona edita el podcast en un despacho silencioso o tú haces la postproducción aparte, su escena abierta facilita detectar cortes mal disimulados, ruidos de respiración y excesos de graves.",
+      "queryES": "Beyerdynamic DT 990 Pro 250 Ohm",
+      "queryUS": "Beyerdynamic DT 990 Pro 250 Ohm"
+    },
+    {
+      "name": "Beyerdynamic DT 900 Pro X",
+      "badge": "Tope de Gama para Edición",
+      "bestFor": "Productores de audio y podcasters que editan muchas horas buscando fidelidad neutra sin amplificador externo.",
+      "category": "Auriculares Abiertos Pro X",
+      "connectivity": "Mini-XLR desmontable (cables 3 m y 1,8 m)",
+      "keySpecHighlight": "Abiertos · 48 Ω STELLAR.45 · Perfil neutro",
+      "priceRange": "230 € – 255 €",
+      "keySpecs": [
+        "Diseño abierto con transductor STELLAR.45 de 48 ohmios",
+        "Perfil tonal mucho más equilibrado que el DT 990 Pro clásico",
+        "Almohadillas de terciopelo negro suaves y cable intercambiable"
+      ],
+      "pros": [
+        "Revelan sibilancias y resonancias vocales con precisión quirúrgica",
+        "Funcionan sin esfuerzo directamente en la salida de un portátil"
+      ],
+      "cons": [
+        "No sirven para monitorizar mientras grabas voz por su fuga acústica",
+        "Precio elevado si solo haces edición básica de voz"
+      ],
+      "analysis": "Los DT 900 Pro X trasladan las mejoras de la serie Pro X al mundo abierto. Frente a los DT 990 Pro, doman la brillantez excesiva de los agudos y permiten trabajar durante horas editando diálogos, ajustando LUFS y limpiando pistas sin que los oídos acaben cansados.",
+      "queryES": "Beyerdynamic DT 900 Pro X auriculares",
+      "queryUS": "Beyerdynamic DT 900 Pro X studio headphones"
+    }
+  ],
+  "sections": [
+    {
+      "id": "cerrados-vs-abiertos-beyerdynamic",
+      "heading": "Cerrados (770 / 700) frente a abiertos (990 / 900): la regla del micrófono",
+      "level": 2,
+      "paragraphs": [
+        "La primera decisión dentro del catálogo de Beyerdynamic es acústica, no de precio. Los modelos terminados en 7 (DT 770 Pro y DT 700 Pro X) tienen copas cerradas que sellan alrededor de la oreja para impedir que el sonido salga hacia el micrófono o que entre el ruido del ordenador.",
+        "Los modelos terminados en 9 (DT 990 Pro y DT 900 Pro X) tienen rejillas abiertas en la parte exterior. Eso proporciona una escucha más natural y fresca para mezclar durante cuatro horas seguidas, pero actúa como un pequeño altavoz junto a tu cara: si los usas mientras grabas con un condensador o un dinámico con mucha ganancia, la voz de tu invitado remoto se filtrará por tu micrófono creando un eco imposible de limpiar."
+      ],
+      "callout": {
+        "label": "Si solo vas a comprar unos",
+        "text": "Elige siempre un modelo cerrado (DT 770 Pro o DT 700 Pro X). Te servirá tanto para grabar en directo como para editar después."
+      }
+    },
+    {
+      "id": "que-impedancia-elegir",
+      "heading": "Impedancia en Beyerdynamic: 32, 48, 80 o 250 ohmios",
+      "level": 2,
+      "paragraphs": [
+        "En la serie clásica DT 770 Pro encontrarás tres variantes de impedancia que generan dudas constantes al comprar en Amazon. La de 32 ohmios está pensada para teléfonos, portátiles y grabadoras pequeñas, e incluye cable recto más corto (1,6 m) y almohadillas de polipiel en algunas ediciones. La de 250 ohmios exige amplificadores dedicados o interfaces con salida de auriculares potente.",
+        "Para el 90 % de los podcasters, la versión de 80 ohmios del DT 770 Pro es la más equilibrada: ofrece suficiente resistencia para evitar silbidos de fondo en interfaces económicas, pero mantiene un volumen alto en cualquier Focusrite, Audient o RødeCaster. Si optas por la gama Pro X (DT 700 o DT 900), te ahorras esta decisión porque ambos integran el transductor STELLAR.45 de 48 ohmios válido para cualquier equipo."
+      ]
+    },
+    {
+      "id": "comodidad-en-sesiones-largas",
+      "heading": "Almohadillas de terciopelo, gafas y durabilidad a largo plazo",
+      "level": 2,
+      "paragraphs": [
+        "Una ventaja clave de Beyerdynamic frente a rivales como el Audio-Technica ATH-M50x es la transpirabilidad de sus almohadillas de terciopelo (velour). Mientras la polipiel tiende a dar calor y agrietarse al cabo de dos años, el terciopelo reparte la presión de forma uniforme incluso si grabas con gafas y evita esa sensación de sudor tras episodios largos.",
+        "Además, toda la tornillería, las horquillas metálicas, la espuma interior y el acolchado de la diadema se venden como repuestos oficiales. Es habitual ver auriculares DT 770 Pro funcionando perfectamente tras ocho o diez años de uso diario en estudios de radio simplemente cambiando las almohadillas cada par de temporadas."
+      ]
+    },
+    {
+      "id": "perfil-sonoro-para-voz",
+      "heading": "Cómo suena la voz hablada en cada serie",
+      "level": 2,
+      "paragraphs": [
+        "Los DT 770 Pro presentan un perfil ligeramente en V: unos subgraves firmes que ayudan a detectar golpes en la mesa y un pico en agudos que deja al descubierto sibilancias y clics de saliva. Esa característica es muy útil para limpiar defectos, aunque si editas muchas horas a volumen alto puede cansar.",
+        "La serie Pro X (700 y 900) adopta una afinación más neutra en medios, donde reside el cuerpo real de la voz humana. Esto facilita tomar decisiones precisas de ecualización y compresión sin exagerar los graves ni recortar en exceso las frecuencias altas."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Veredicto de compra: qué Beyerdynamic elegir para tu estudio",
+    "paragraphs": [
+      "Si quieres la apuesta segura en relación calidad-precio para grabar y editar un podcast, compra los Beyerdynamic DT 770 Pro de 80 ohmios. Rondan los 140 euros, aíslan bien delante del micrófono, son comodísimos con gafas y funcionan en cualquier interfaz moderna.",
+      "Si tu presupuesto supera los 220 euros y valoras llevar los auriculares en la mochila con un cable desmontable que puedas sustituir si se daña, da el salto a los DT 700 Pro X. Y reserva los abiertos DT 990 Pro o DT 900 Pro X únicamente como segundo par dedicado a la mesa de mezcla en una sala silenciosa."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Funcionan los DT 770 Pro de 250 ohmios en una Focusrite Scarlett o Vocaster?",
+      "answer": "Funcionan, pero tendrás que subir el dial de volumen casi al máximo si grabas voces suaves. La versión de 80 ohmios ofrece mucho más margen de volumen y versatilidad sin perder calidad."
+    },
+    {
+      "question": "¿Se puede cambiar el cable de los Beyerdynamic DT 770 Pro?",
+      "answer": "No de forma sencilla: el cable viene soldado de fábrica. Si buscas cable intercambiable mediante conector mini-XLR, necesitas el modelo DT 700 Pro X."
+    },
+    {
+      "question": "¿Las almohadillas de terciopelo aíslan menos que las de cuero?",
+      "answer": "Aíslan ligeramente menos en frecuencias muy graves, pero en entornos domésticos de podcast siguen sellando de sobra para evitar fugas al micrófono y resultan mucho más cómodas en sesiones largas."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-auriculares-estudio-podcast",
+    "impedancia-auriculares-estudio-32-80-250-ohmios",
+    "auriculares-cerrados-vs-abiertos-podcast",
+    "que-son-lufs-volumen-estandar-podcast-spotify-youtube",
+    "mejores-microfonos-podcast",
+    "mejores-microfonos-inalambricos-solapa-podcast"
+  ]
+}

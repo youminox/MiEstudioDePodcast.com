@@ -1,0 +1,265 @@
+{
+  "id": 18,
+  "slug": "focusrite-scarlett-2i2-4th-gen",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "interfaces-mezcladoras-audio",
+  "title": "Focusrite Scarlett 2i2 4ª Gen: Análisis, 69 dB y Opiniones",
+  "metaDescription": "Reseña de la Focusrite Scarlett 2i2 4th Gen: previos de 69 dB capaces con Shure SM7B, Auto Gain, Clip Safe, modo Air y Loopback integrado.",
+  "primaryKeyword": "focusrite scarlett 2i2 4th gen analisis",
+  "secondaryKeywords": [
+    "focusrite scarlett 2i2 4th gen analisis amazon",
+    "focusrite scarlett 2i2 4th gen analisis espana",
+    "focusrite scarlett 2i2 4th gen analisis precio",
+    "interfaces mezcladoras audio"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product) orientada a comparar y elegir Focusrite Scarlett 2i2 4th Gen, Focusrite Scarlett Solo 4th Gen, Focusrite Vocaster Two en Amazon.",
+  "amazonBrandsModels": [
+    "Focusrite Scarlett 2i2 4th Gen",
+    "Focusrite Scarlett Solo 4th Gen",
+    "Focusrite Vocaster Two",
+    "Audient iD4 MKII"
+  ],
+  "gearSpecBadge": {
+    "category": "Interfaz de Audio USB-C Híbrida",
+    "connectivity": "2x XLR traseros · 2x Línea/Hi-Z frontales · USB-C · 1x Auriculares",
+    "gainOrResolution": "69 dB de ganancia · 24-bit / 192 kHz · 120 dB rango dinámico",
+    "idealRoom": "Home studios de 1–2 locutores, locución comercial y música",
+    "keyAlert": "Solo incluye 1 salida de auriculares; para 2 personas requiere divisor"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-26",
+  "publishedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "readTime": "9 min de lectura",
+  "wordCount": 1696,
+  "requiresImage": true,
+  "image": "/images/articles/focusrite-scarlett-2i2-4th-gen.webp",
+  "imageAlt": "Interfaz de audio USB-C Focusrite Scarlett 2i2 4ª Generación en aluminio rojo anodizado con halos LED de ganancia sobre mesa de podcast",
+  "imageWidth": 840,
+  "imageHeight": 560,
+  "directAnswer": "La Focusrite Scarlett 2i2 4ª Generación da un salto decisivo frente a la tercera generación al elevar la ganancia de sus previos hasta los 69 dB, suficientes para mover un Shure SM7B sin amplificador externo. Añade Auto Gain, protección Clip Safe contra saturaciones, modo Air con doble carácter y Loopback nativo, convirtiéndose en la interfaz más versátil si combinas podcast, locución y grabación musical.",
+  "comparisonTable": {
+    "caption": "Focusrite Scarlett 2i2 4th Gen frente a sus rivales directos en Amazon",
+    "headers": [
+      "Modelo",
+      "Entradas XLR / Ganancia",
+      "Salidas Auriculares",
+      "Loopback / Auto Gain",
+      "Enfoque principal"
+    ],
+    "rows": [
+      [
+        "Focusrite Scarlett 2i2 4th Gen",
+        "2 XLR · 69 dB",
+        "1x 6,35 mm",
+        "Sí + Clip Safe",
+        "Podcast de alta calidad + música e instrumentos"
+      ],
+      [
+        "Focusrite Scarlett Solo 4th Gen",
+        "1 XLR · 57 dB",
+        "1x 6,35 mm",
+        "Sí (sin Auto Gain ni Clip Safe)",
+        "Voz individual + guitarra con micrófono sensible"
+      ],
+      [
+        "Focusrite Vocaster Two",
+        "2 XLR · 70 dB",
+        "2x 6,35 mm",
+        "Sí + Bluetooth + Enhance",
+        "Podcast puro de 2 personas con llamadas"
+      ],
+      [
+        "Audient iD4 MKII",
+        "1 XLR · 58 dB",
+        "2x (6,35 mm + 3,5 mm)",
+        "Sí (sin Auto Gain)",
+        "Locución individual y sonido analógico de consola"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Focusrite Scarlett 2i2 4th Gen",
+      "badge": "Producto Analizado",
+      "bestFor": "Creadores que buscan una interfaz robusta de 2 canales para podcast, locución profesional, streaming y música.",
+      "category": "Interfaz de Estudio USB-C",
+      "connectivity": "USB-C, 2x XLR traseros, 2x Jack 6,35 mm frontales, 1x Auriculares, Salidas Monitor L/R",
+      "keySpecHighlight": "69 dB de ganancia · Auto Gain + Clip Safe",
+      "priceRange": "185 € – 215 €",
+      "keySpecs": [
+        "Dos previos de micrófono controlados digitalmente con 69 dB de rango de ganancia",
+        "Conversión de grado estudio heredada de la gama RedNet con 120 dB de rango dinámico (24-bit / 192 kHz)",
+        "Botones físicos Auto Gain y Clip Safe para calibrar niveles y evitar distorsión digital",
+        "Modo Air con dos ajustes (Presence y Harmonic Drive) y función Loopback integrada"
+      ],
+      "pros": [
+        "Por fin mueve micrófonos dinámicos exigentes (Shure SM7B, RE20) sin Cloudlifter",
+        "Auto Gain y Clip Safe eliminan el miedo a saturar cuando un invitado se ríe o grita",
+        "Chasis metálico indestructible con entradas XLR traseras para despejar el escritorio"
+      ],
+      "cons": [
+        "Una única salida de auriculares: si grabas con otra persona presencial necesitas un divisor o ampli",
+        "No incluye Bluetooth ni botones de mute físico por canal como la Vocaster Two"
+      ],
+      "analysis": "La cuarta generación de la Scarlett 2i2 corrige la mayor limitación histórica de la serie para podcasters: sus antiguos 56 dB de ganancia. Con 69 dB reales y un piso de ruido muy contenido, ahora puedes conectar un Shure SM7B o un Røde PodMic directamente por XLR y grabar voces limpias sin hardware intermedio. Además, Focusrite ha separado las entradas XLR (ahora detrás) de las tomas de instrumento (delante), logrando una mesa mucho más ordenada. Sus funciones Auto Gain y Clip Safe actúan como un técnico de sonido invisible: calibran tu nivel en diez segundos y bajan automáticamente la ganancia si detectan un pico inesperado durante la charla.",
+      "queryES": "Focusrite Scarlett 2i2 4th Gen interfaz audio",
+      "queryUS": "Focusrite Scarlett 2i2 4th Gen audio interface"
+    },
+    {
+      "name": "Focusrite Scarlett Solo 4th Gen",
+      "badge": "Alternativa Económica",
+      "bestFor": "Creadores en solitario que usan micrófonos de condensador o dinámicos fáciles de mover.",
+      "category": "Interfaz USB-C 1 Micrófono",
+      "connectivity": "USB-C, 1x XLR trasero, 1x Instrumento frontal, 1x Auriculares",
+      "keySpecHighlight": "1 XLR · 57 dB · Modo Air + Loopback",
+      "priceRange": "125 € – 145 €",
+      "keySpecs": [
+        "Un previo de micrófono de cuarta generación con hasta 57 dB de ganancia",
+        "Conversión de 24-bit / 192 kHz con 120 dB de rango dinámico",
+        "Modo Air y función Loopback integrados",
+        "Alimentación directa por bus USB-C"
+      ],
+      "pros": [
+        "Muy compacta y unos 60 euros más barata que la 2i2",
+        "Excelente calidad de conversión y amplificador de auriculares mejorado"
+      ],
+      "cons": [
+        "No hereda los 69 dB ni Auto Gain ni Clip Safe de la 2i2 (se queda en 57 dB)",
+        "Un único canal XLR limita cualquier ampliación futura a entrevistas presenciales"
+      ],
+      "analysis": "Muchos compradores asumen que la Scarlett Solo 4th Gen es idéntica a la 2i2 pero con un solo micrófono, y ahí está la trampa: la Solo mantiene 57 dB de ganancia y prescinde de Auto Gain y Clip Safe. Si utilizas un micrófono de condensador como el Audio-Technica AT2020 o un Røde NT1, rinde de maravilla; pero si planeas usar un Shure SM7B o invitar a alguien algún día, la Scarlett 2i2 4th Gen compensa con creces la diferencia de precio.",
+      "queryES": "Focusrite Scarlett Solo 4th Gen",
+      "queryUS": "Focusrite Scarlett Solo 4th Gen audio interface"
+    },
+    {
+      "name": "Focusrite Vocaster Two",
+      "badge": "Alternativa 100% Podcast",
+      "bestFor": "Podcasts de dos locutores presenciales que necesitan 2 auriculares y llamadas por Bluetooth.",
+      "category": "Interfaz Especializada Podcast",
+      "connectivity": "USB-C, 2x XLR, 2x Auriculares, Bluetooth, TRRS, Salida Cámara",
+      "keySpecHighlight": "70 dB · 2 Auriculares · Bluetooth Mix-Minus",
+      "priceRange": "150 € – 200 €",
+      "keySpecs": [
+        "Dos previos de 70 dB con Auto Gain y botón Enhance con 4 perfiles vocales",
+        "Dos salidas independientes de auriculares para anfitrión e invitado",
+        "Bluetooth bidireccional con Mix-Minus y salida TRS para cámara",
+        "Resolución fija a 24-bit / 48 kHz orientada a voz"
+      ],
+      "pros": [
+        "Doble salida de auriculares y botones físicos de mute instantáneo",
+        "Bluetooth nativo para meter llamadas sin eco"
+      ],
+      "cons": [
+        "Construcción en policarbonato en lugar de aluminio",
+        "Sin entradas de instrumento ni grabación a 96/192 kHz para música"
+      ],
+      "analysis": "Dentro de la propia Focusrite, la Vocaster Two es el espejo especializado de la Scarlett 2i2 4th Gen. Si tu proyecto es exclusivamente voz hablada entre dos personas y valoras tener dos tomas de auriculares separadas, botones físicos de mute y Bluetooth para llamadas, la Vocaster Two te ahorra accesorios extra. Si además grabas guitarra, cantas o prefieres el chasis metálico y la resolución de 192 kHz, la Scarlett 2i2 4th Gen es superior.",
+      "queryES": "Focusrite Vocaster Two interfaz podcast",
+      "queryUS": "Focusrite Vocaster Two podcast audio interface"
+    },
+    {
+      "name": "Audient iD4 MKII",
+      "badge": "Alternativa Locución",
+      "bestFor": "Locutores solistas, doblaje y músicos que priorizan un previo de consola analógica y doble toma de auriculares.",
+      "category": "Interfaz USB-C de Escritorio",
+      "connectivity": "USB-C, 1x Combo XLR/TRS, 1x JFET Instrumento, 2x Auriculares",
+      "keySpecHighlight": "Previo consola ASP8024 · Doble jack auriculares",
+      "priceRange": "145 € – 170 €",
+      "keySpecs": [
+        "Un previo Audient Class-A con 58 dB de ganancia y ruido ultrabajo (-129 dBu)",
+        "Doble salida de auriculares frontal (6,35 mm y 3,5 mm simultáneos)",
+        "Control ScrollControl para manejar parámetros del DAW con la rueda principal",
+        "Función Loopback y entrada de instrumento JFET"
+      ],
+      "pros": [
+        "Sonido de previo cálido y extremadamente limpio con micrófonos de condensador",
+        "Permite conectar auriculares de 3,5 mm y 6,35 mm sin adaptadores"
+      ],
+      "cons": [
+        "Solo un canal XLR y 58 dB de ganancia (más justa con un SM7B)",
+        "Sin Auto Gain ni protección Clip Safe"
+      ],
+      "analysis": "La Audient iD4 MKII sigue siendo una favorita en estudios de locución y voz en off gracias a su previo Clase A heredado de consolas profesionales y a su comodísima rueda de volumen metálica. Sin embargo, para podcast de dos voces o micrófonos dinámicos de baja sensibilidad, la Scarlett 2i2 4th Gen ofrece el doble de canales XLR y 11 dB adicionales de ganancia limpia.",
+      "queryES": "Audient iD4 MKII interfaz audio",
+      "queryUS": "Audient iD4 MKII audio interface"
+    }
+  ],
+  "sections": [
+    {
+      "id": "novedades-cuarta-generacion",
+      "heading": "Qué cambia realmente en la 4ª Generación frente a la 3ª Gen",
+      "level": 2,
+      "paragraphs": [
+        "El cambio estético es sutil, pero el rediseño interno es profundo. En la tercera generación, los conectores XLR frontales obligaban a tener cables gruesos saliendo hacia ti sobre la mesa; ahora los dos XLR están en la parte trasera y el frontal queda limpio para dos entradas de instrumento/línea y la salida de auriculares.",
+        "Lo más importante para podcasters está en la electrónica: los previos pasan de 56 dB a 69 dB de ganancia controlada digitalmente, el rango dinámico de los convertidores sube a 120 dB y los potenciómetros de ganancia tienen giro infinito con anillos LED precisos para mostrar tanto el nivel de entrada como la salida."
+      ]
+    },
+    {
+      "id": "auto-gain-y-clip-safe",
+      "heading": "Auto Gain y Clip Safe: cómo protegen tu grabación",
+      "level": 2,
+      "paragraphs": [
+        "Uno de los mayores quebraderos de cabeza al empezar un podcast es ajustar la ganancia: si la dejas muy baja, al subir el volumen en edición aparece ruido; si la subes demasiado, una carcajada arruina el audio con distorsión digital irreversible.",
+        "Al pulsar Auto Gain en la Scarlett 2i2 4th Gen y hablar durante diez segundos, la interfaz calcula automáticamente el punto óptimo. Si activas además Clip Safe, el procesador monitoriza la señal 96.000 veces por segundo y reduce la ganancia al instante si detecta riesgo de recorte. Puedes activar ambos canales por separado o enlazarlos en estéreo."
+      ],
+      "callout": {
+        "label": "Prueba práctica",
+        "text": "Con un micrófono dinámico como el Røde PodMic o el Shure SM7B, Auto Gain suele clavar la ganancia entre +55 y +63 dB, dejando margen suficiente para hablar con naturalidad."
+      }
+    },
+    {
+      "id": "modo-air-y-loopback",
+      "heading": "Modo Air renovado y Loopback nativo para directos",
+      "level": 2,
+      "paragraphs": [
+        "El botón Air ahora ofrece dos etapas seleccionables. La primera (Presence) aporta un realce sutil en las frecuencias altas inspirado en los previos ISA de Focusrite, ideal para dar aire a voces grabadas con micrófonos dinámicos oscuros. La segunda suma Harmonic Drive, añadiendo saturación armónica suave para voces cantadas o locuciones con más cuerpo.",
+        "Por su parte, la función Loopback integrada permite capturar en OBS, Riverside o Audition cualquier sonido que reproduzca el ordenador —música de fondo, vídeos de YouTube o llamadas de Discord— sin cables virtuales complejos."
+      ],
+      "bullets": [
+        "Alimentación por bus USB-C desde ordenador o mediante puerto auxiliar de 5V si usas iPad.",
+        "Amplificador de auriculares renovado capaz de mover modelos de estudio de alta impedancia (hasta 300 ohmios).",
+        "Paquete de software incluido con Ableton Live Lite, Pro Tools Intro+ y plugins de Antares, Marshall y Softube."
+      ]
+    },
+    {
+      "id": "limitaciones-para-podcast",
+      "heading": "Sus dos puntos débiles si haces podcast presencial de dos personas",
+      "level": 2,
+      "paragraphs": [
+        "Aunque por calidad de sonido y ganancia es sobresaliente para dos micrófonos XLR, la Scarlett 2i2 4th Gen conserva su ADN musical: solo tiene una salida de auriculares física en el panel frontal. Si grabas entrevistas cara a cara con un invitado, necesitarás un divisor pasivo o un pequeño amplificador de auriculares como el Behringer HA400 (unos 25 euros).",
+        "Tampoco incorpora botones físicos de mute instantáneo por canal ni receptor Bluetooth para meter llamadas desde el móvil. Si esas tres funciones son prioritarias en tu flujo diario, la Focusrite Vocaster Two encaja mejor."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Veredicto de compra: ¿Scarlett 2i2 4ª Gen o Vocaster Two?",
+    "paragraphs": [
+      "Elige la Focusrite Scarlett 2i2 4th Gen si buscas una interfaz metálica todoterreno que sirva igual de bien para grabar un podcast semanal con Shure SM7B, hacer locuciones comerciales, emitir en Twitch y grabar guitarras o voces cantadas a 192 kHz.",
+      "Elige en cambio la Vocaster Two si tu único objetivo es grabar podcast de una o dos personas con botón Enhance, doble salida de auriculares integrada y llamadas por Bluetooth sin añadir accesorios externos."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿La Focusrite Scarlett 2i2 4th Gen mueve un Shure SM7B sin Cloudlifter?",
+      "answer": "Sí. Sus previos de cuarta generación alcanzan 69 dB de ganancia limpia, suficientes para obtener un nivel sólido con el Shure SM7B sin necesitar preamplificadores en línea."
+    },
+    {
+      "question": "¿Qué diferencia hay entre la Scarlett 2i2 4th Gen y la Scarlett Solo 4th Gen?",
+      "answer": "Además de tener dos entradas XLR en lugar de una, la 2i2 ofrece 69 dB de ganancia frente a 57 dB de la Solo, e incluye las funciones Auto Gain y Clip Safe que la Solo no trae."
+    },
+    {
+      "question": "¿Puedo conectar dos auriculares a la Scarlett 2i2 4ª Generación?",
+      "answer": "De forma nativa solo trae una toma de auriculares de 6,35 mm. Para escuchar dos personas a la vez necesitarás un adaptador divisor en Y o un amplificador de auriculares de cuatro canales."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-interfaces-audio-podcast",
+    "mejores-consolas-mezcladoras-podcast",
+    "que-es-funcion-loopback-interfaz-audio",
+    "grabacion-multipista-vs-estereo-podcast",
+    "mejores-microfonos-podcast",
+    "mejores-microfonos-inalambricos-solapa-podcast"
+  ]
+}

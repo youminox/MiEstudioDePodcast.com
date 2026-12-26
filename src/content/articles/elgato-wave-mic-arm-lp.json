@@ -1,0 +1,269 @@
+{
+  "id": 32,
+  "slug": "elgato-wave-mic-arm-lp",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "brazos-tripodes-accesorios",
+  "title": "Elgato Wave Mic Arm LP: Análisis del Brazo Perfil Bajo",
+  "metaDescription": "Reseña del Elgato Wave Mic Arm LP: despeja tu cara y monitor en videopodcast, canal magnético ocultacables y articulaciones metálicas precisas.",
+  "primaryKeyword": "elgato wave mic arm lp analisis",
+  "secondaryKeywords": [
+    "elgato wave mic arm lp analisis amazon",
+    "elgato wave mic arm lp analisis espana",
+    "elgato wave mic arm lp analisis precio",
+    "brazos tripodes accesorios"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product) orientada a comparar y elegir Elgato Wave Mic Arm LP, Røde PSA1+, FIFINE BM88 en Amazon.",
+  "amazonBrandsModels": [
+    "Elgato Wave Mic Arm LP",
+    "Røde PSA1+",
+    "FIFINE BM88",
+    "Elgato Wave Mic Arm"
+  ],
+  "gearSpecBadge": {
+    "category": "Brazo Articulado de Perfil Bajo",
+    "connectivity": "Rosca 1/4\" con adaptadores 3/8\" y 5/8\" · Canal magnético ocultacables",
+    "gainOrResolution": "Carga máx. 2 kg · Alcance horizontal 740 mm · Rotación 360°",
+    "idealRoom": "Escritorios de videopodcast, mesas de entrevistas y setups multimonitor",
+    "keyAlert": "No supera monitores altos por encima; pensado para pasar por debajo de la pantalla"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-26",
+  "publishedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "readTime": "9 min de lectura",
+  "wordCount": 1734,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Elgato Wave Mic Arm LP es el brazo articulado de referencia para videopodcast y streaming cuando no quieres que un tubo metálico cruce por delante de tu cara ni tape tus monitores. Su construcción totalmente metálica soporta micrófonos pesados de hasta 2 kg (como el Shure SM7B), esconde el cable XLR o USB bajo tapas magnéticas y se mantiene firme sin muelles ruidosos.",
+  "comparisonTable": {
+    "caption": "Elgato Wave Mic Arm LP frente a sus tres rivales directos en Amazon",
+    "headers": [
+      "Modelo",
+      "Tipo de brazo",
+      "Carga máxima",
+      "Gestión de cables",
+      "Enfoque principal"
+    ],
+    "rows": [
+      [
+        "Elgato Wave Mic Arm LP",
+        "Perfil bajo (por debajo del hombro)",
+        "2 kg",
+        "Canal integrado con tapas magnéticas",
+        "Despejar cámara y monitores en escritorio"
+      ],
+      [
+        "Røde PSA1+",
+        "Brazo alto de tijera (muelles internos)",
+        "1,2 kg",
+        "Clips integrados en la funda de neopreno",
+        "Máxima suavidad vertical para radio clásica"
+      ],
+      [
+        "FIFINE BM88",
+        "Perfil bajo metálico",
+        "1,5 kg",
+        "Canal superior con clips/tapa",
+        "Alternativa económica de perfil bajo"
+      ],
+      [
+        "Elgato Wave Mic Arm",
+        "Brazo alto con extensor vertical",
+        "1 kg",
+        "Canal oculto integrado",
+        "Superar monitores por arriba sin estorbar"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Elgato Wave Mic Arm LP",
+      "badge": "Producto Analizado",
+      "bestFor": "Creadores de videopodcast y streamers que buscan estética limpia en cámara, solidez metálica y cero muelles.",
+      "category": "Brazo Articulado Perfil Bajo",
+      "connectivity": "Rótula con rosca 1/4\" + adaptadores 3/8\" y 5/8\"",
+      "keySpecHighlight": "Hasta 2 kg · Tapas magnéticas · Alcance 740 mm",
+      "priceRange": "90 € – 105 €",
+      "keySpecs": [
+        "Diseño de perfil bajo que discurre por debajo de la línea de visión y del monitor",
+        "Capacidad de carga de hasta 2 kg compatible con Shure SM7B, Røde PodMic o Blue Yeti",
+        "Canales ocultacables integrados con tapas magnéticas de acceso rápido",
+        "Alcance horizontal de 740 mm, rotación horizontal de 360° y mordaza de hasta 60 mm"
+      ],
+      "pros": [
+        "Deja la cara, el fondo y los monitores completamente libres en cámara",
+        "Mecanismo interno por fricción sin muelles que crujan al mover el micrófono",
+        "Oculta cables XLR gruesos en segundos gracias a las tapas imantadas"
+      ],
+      "cons": [
+        "Si trabajas de pie o usas mesas muy altas, tiene poco recorrido vertical hacia arriba",
+        "Requiere llave Allen (incluida) para reajustar la tensión si cambias de micrófono"
+      ],
+      "analysis": "El Elgato Wave Mic Arm LP cambió por completo la estética de los escritorios de podcast y streaming desde su lanzamiento. En lugar de desplegar un brazo de tijera enorme por encima del monitor que parte tu plano de cámara por la mitad, este brazo nace bajo la línea de los hombros y acerca el micrófono desde un lateral o desde abajo. Al no llevar muelles tensores expuestos, no hay rebotes inesperados ni chirridos metálicos que se cuelen en la grabación cuando ajustas la posición. Además, sus canales con tapas magnéticas resuelven de forma brillante la pelea habitual de meter un cable XLR grueso por dentro de un brazo articulado.",
+      "queryES": "Elgato Wave Mic Arm LP",
+      "queryUS": "Elgato Wave Mic Arm LP low profile"
+    },
+    {
+      "name": "Røde PSA1+",
+      "badge": "Alternativa Brazo Alto",
+      "bestFor": "Locutores que graban por encima de monitores, cambian mucho de altura o prefieren mover el brazo con un dedo.",
+      "category": "Brazo Articulado de Estudio",
+      "connectivity": "Rosca 3/8\" con adaptador 5/8\"",
+      "keySpecHighlight": "Hasta 1,2 kg · Muelles recubiertos en neopreno",
+      "priceRange": "115 € – 135 €",
+      "keySpecs": [
+        "Sistema de paralelogramo con muelles internos totalmente silenciosos",
+        "Funda exterior de neopreno que amortigua ruidos de contacto y sujeta cables",
+        "Soporta micrófonos de 94 g hasta 1,2 kg sin rebotes",
+        "Alcance de 940 mm horizontal y 860 mm vertical"
+      ],
+      "pros": [
+        "Movimiento vertical ultrapreciso con una sola mano sin llaves Allen",
+        "Alcance superior para mesas grandes de entrevistas"
+      ],
+      "cons": [
+        "Tapa parte del monitor o del encuadre si lo usas frente a una cámara baja",
+        "Cuesta más que el Wave Mic Arm LP"
+      ],
+      "analysis": "El Røde PSA1+ sigue siendo el rey indiscutible entre los brazos altos tradicionales: es suave, silencioso y permite subir o bajar el micrófono al instante. Sin embargo, en un plano de videopodcast frontal suele cruzar por delante de la pantalla o del pecho. Si tu prioridad es la limpieza visual en cámara, el Elgato Wave Mic Arm LP gana por diseño.",
+      "queryES": "Rode PSA1+ brazo microfono",
+      "queryUS": "Rode PSA1+ boom arm"
+    },
+    {
+      "name": "FIFINE BM88",
+      "badge": "Alternativa Económica",
+      "bestFor": "Quienes buscan la estética de perfil bajo gastando aproximadamente la mitad.",
+      "category": "Brazo Perfil Bajo Económico",
+      "connectivity": "Roscas 1/4\", 3/8\" y 5/8\"",
+      "keySpecHighlight": "Hasta 1,5 kg · Construcción metálica · Canal de cable",
+      "priceRange": "45 € – 60 €",
+      "keySpecs": [
+        "Brazo metálico de perfil bajo con alcance de unos 73 cm",
+        "Soporta micrófonos de hasta 1,5 kg con adaptadores de rosca incluidos",
+        "Canal ocultacables en el tramo superior con tapa deslizante/clips",
+        "Mordaza de mesa estándar con apertura amplia"
+      ],
+      "pros": [
+        "Precio muy atractivo para montar dos o tres puestos de podcast",
+        "Suficientemente sólido para micrófonos USB y dinámicos medios"
+      ],
+      "cons": [
+        "Articulaciones algo menos finas que las de Elgato al ajustar peso pesado",
+        "Las tapas plásticas del cable encajan con menos precisión que los imanes"
+      ],
+      "analysis": "El FIFINE BM88 copia la fórmula del perfil bajo a mitad de precio y cumple muy bien con micrófonos ligeros o medios como el FIFINE AM8 o el Røde PodMic. Donde el Elgato Wave Mic Arm LP justifica su coste extra es en la suavidad de la rótula superior, las tapas magnéticas que nunca se sueltan y una tolerancia de carga superior (2 kg) si cuelgas un Shure SM7B con soporte antivibración.",
+      "queryES": "FIFINE BM88 brazo perfil bajo",
+      "queryUS": "FIFINE BM88 low profile boom arm"
+    },
+    {
+      "name": "Elgato Wave Mic Arm",
+      "badge": "Alternativa Alta de la Marca",
+      "bestFor": "Mesas con teclado grande o monitores bajos donde necesitas que el micrófono baje desde arriba.",
+      "category": "Brazo Articulado Alto",
+      "connectivity": "Roscas 1/4\", 3/8\" y 5/8\"",
+      "keySpecHighlight": "Extensor vertical 15 cm · Hasta 1 kg",
+      "priceRange": "90 € – 105 €",
+      "keySpecs": [
+        "Brazo elevado con tubo extensor vertical desmontable incluido",
+        "Canales ocultacables integrados y contrapeso interno",
+        "Carga máxima de 1 kg (pensado para Wave:3 y dinámicos estándar)",
+        "Rotación horizontal de 360°"
+      ],
+      "pros": [
+        "Pasa por encima de monitores grandes sin ocupar espacio delante del teclado",
+        "Misma calidad de acabado y canal oculto que la versión LP"
+      ],
+      "cons": [
+        "Carga máxima inferior (1 kg frente a 2 kg del modelo LP)",
+        "Más visible dentro del encuadre de cámara"
+      ],
+      "analysis": "El hermano alto del Wave Mic Arm LP comparte estética y canal ocultacables, pero está pensado para bajar desde arriba por encima del monitor. Si tienes un escritorio con poco fondo donde un brazo bajo chocaría con el teclado o el ratón, es la alternativa natural; en caso contrario, el LP aguanta el doble de peso (2 kg) y desaparece mejor en vídeo.",
+      "queryES": "Elgato Wave Mic Arm brazo alto",
+      "queryUS": "Elgato Wave Mic Arm"
+    }
+  ],
+  "sections": [
+    {
+      "id": "perfil-bajo-y-encuadre-camara",
+      "heading": "Por qué el perfil bajo mejora tu plano de videopodcast al instante",
+      "level": 2,
+      "paragraphs": [
+        "Cualquiera que grabe vídeo frente a un ordenador acaba topándose con el mismo dilema: si colocas un brazo articulado clásico por encima de la pantalla, una barra negra cruza tu encuadre; si lo pones muy bajo, choca con las manos sobre el teclado.",
+        "El Elgato Wave Mic Arm LP resuelve el problema pasando por debajo de la línea de los hombros. Con una altura libre mínima debajo del brazo y una rótula superior giratoria de 360 grados, el micrófono aparece en el tercio inferior del plano apuntando hacia tu boca desde un ángulo lateral. Tus ojos quedan despejados hacia la cámara, el monitor principal permanece libre y el fondo del estudio se ve limpio sin hierros atravesando la imagen."
+      ]
+    },
+    {
+      "id": "capacidad-2kg-y-construccion",
+      "heading": "Construcción metálica para mover hasta 2 kg sin ceder",
+      "level": 2,
+      "paragraphs": [
+        "Muchos brazos baratos prometen compatibilidad universal, pero en cuanto les cuelgas un Shure SM7B (765 g) o un Røde Procaster (745 g) más su filtro o soporte antivibratorio, el brazo empieza a hundirse lentamente a mitad de entrevista.",
+        "El Wave Mic Arm LP está fabricado en aluminio y acero con articulaciones de fricción graduables que aguantan hasta 2 kg reales. El ajuste se realiza con una llave Allen incluida en la propia caja: aprietas los tornillos de tensión una sola vez según el peso de tu micrófono y el brazo se queda clavado exactamente donde lo dejas, sin vibraciones ni rebotes."
+      ],
+      "callout": {
+        "label": "Nota de montaje",
+        "text": "Si usas un micrófono ligero como el Elgato Wave:3 o un Shure MV7, afloja ligeramente el tornillo de tensión del codo central antes de forzar el brazo hacia abajo."
+      }
+    },
+    {
+      "id": "canal-magnetico-y-cables",
+      "heading": "Canal ocultacables con tapas magnéticas: adiós a las bridas",
+      "level": 2,
+      "paragraphs": [
+        "Pasar un cable XLR grueso por dentro de un tubo hueco o sujetarlo con velcros antiestéticos suele ser una tarea ingrata. Elgato integró en ambos tramos del brazo dos canales abiertos cubiertos por tapas metálicas imantadas.",
+        "Solo tienes que levantar las tapas con los dedos, dejar caer el cable USB-C o XLR dentro del carril dejando un pequeño bucle de holgura en la bisagra central y volver a cerrar las tapas. En treinta segundos el escritorio queda visualmente impecable y sin cables colgando delante de la cámara."
+      ]
+    },
+    {
+      "id": "compatibilidad-mesas-y-espacio",
+      "heading": "Qué debes comprobar en tu escritorio antes de comprarlo",
+      "level": 2,
+      "paragraphs": [
+        "Aunque su mordaza acolchada se abre hasta 60 mm para abrazar casi cualquier tablero (incluso encimeras gruesas de madera maciza), el diseño de perfil bajo tiene una condición física importante: necesita un hueco libre lateral o trasero por donde entrar sin chocar con el monitor ni con el reposabrazos de la silla.",
+        "Si tienes un teclado muy ancho pegado al borde y el monitor descansa muy bajo sobre la mesa, comprueba que entre la parte inferior del monitor y el tablero queden al menos 12–15 cm libres si quieres pasar el brazo por debajo. En mesas compartidas de dos locutores cara a cara, dos unidades de Wave Mic Arm LP montadas en extremos opuestos despejan por completo la línea visual entre ambos interlocutores."
+      ]
+    },
+    {
+      "id": "para-quien-si-y-no",
+      "heading": "Quién debería comprar el Elgato Wave Mic Arm LP (y quién no)",
+      "level": 2,
+      "paragraphs": [
+        "Es la mejor inversión si grabas videopodcast, haces directos o trabajas con dos o tres monitores y te molesta que el brazo tape parte de la pantalla o de tu cara.",
+        "Evítalo si grabas de pie con una mesa elevable y necesitas elevar el micrófono muy por encima del nivel del escritorio, o si te mueves constantemente cambiando la altura de la silla durante la sesión y prefieres un brazo con muelles como el Røde PSA1+ que se recoloca con un dedo sin apretar tornillos."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Veredicto de compra: ¿merece la pena frente a alternativas de 50 €?",
+    "paragraphs": [
+      "En Amazon existen clones de perfil bajo por la mitad de precio como el FIFINE BM88 que cumplen dignamente si montas un micrófono USB ligero y no lo mueves demasiado. Sin embargo, si ya has invertido en un buen micrófono dinámico XLR pesado o grabas vídeo a diario, el Elgato Wave Mic Arm LP marca la diferencia en la firmeza de su rótula, la precisión de la mordaza y sus tapas magnéticas.",
+      "Es una de esas piezas de estudio que compras una vez y te acompaña a través de varios cambios de micrófono sin holguras ni ruidos."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El Elgato Wave Mic Arm LP soporta un Shure SM7B o SM7dB sin caerse?",
+      "answer": "Sí. Soporta hasta 2 kg de carga, mientras que el Shure SM7B pesa unos 765 gramos y el SM7dB unos 837 gramos, por lo que va sobrado tras ajustar la tensión con la llave Allen."
+    },
+    {
+      "question": "¿Cabe un cable XLR grueso dentro de las tapas magnéticas?",
+      "answer": "Sí. El canal interior está dimensionado para cables XLR estándar de micrófono y cables USB-C trenzados, dejando espacio suficiente para cerrar las tapas imantadas sin pellizcar la funda."
+    },
+    {
+      "question": "¿Viene con adaptadores de rosca para micrófonos Blue Yeti o Røde?",
+      "answer": "Sí. El brazo trae rosca nativa de 1/4 de pulgada e incluye en la caja los dos adaptadores metálicos a 3/8\" y 5/8\", cubriendo prácticamente cualquier micrófono o araña antivibración del mercado."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-brazos-articulados-microfono-podcast",
+    "mejores-tripodes-soportes-camara-podcast",
+    "como-colocar-brazo-microfono-sin-tapar-cara",
+    "gestion-cables-cable-management-mesa-podcast",
+    "mejores-microfonos-podcast",
+    "mejores-microfonos-inalambricos-solapa-podcast"
+  ]
+}

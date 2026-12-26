@@ -1,0 +1,297 @@
+{
+  "id": 21,
+  "slug": "mejores-capturadoras-video-hdmi-videopodcast",
+  "type": "transactional",
+  "transactionalSubtype": "top-ranking",
+  "cluster": "camaras-capturadoras-videopodcast",
+  "title": "Mejores Capturadoras de Vídeo HDMI para Videopodcast",
+  "metaDescription": "Descubre las mejores capturadoras USB y switchers para conectar cámaras 4K a OBS: Elgato Cam Link 4K, Elgato HD60 X y Blackmagic ATEM Mini Pro.",
+  "primaryKeyword": "mejores capturadoras hdmi videopodcast",
+  "secondaryKeywords": [
+    "mejores capturadoras hdmi videopodcast amazon",
+    "mejores capturadoras hdmi videopodcast espana",
+    "mejores capturadoras hdmi videopodcast precio",
+    "camaras capturadoras videopodcast"
+  ],
+  "searchIntentSummary": "Intención comercial (top-ranking) orientada a comparar y elegir Elgato Cam Link 4K, Elgato HD60 X, Blackmagic ATEM Mini Pro en Amazon.",
+  "amazonBrandsModels": [
+    "Elgato Cam Link 4K",
+    "Elgato HD60 X",
+    "Blackmagic ATEM Mini Pro",
+    "RødeCaster Video",
+    "AVerMedia Live Gamer Ultra"
+  ],
+  "gearSpecBadge": {
+    "category": "Capturadoras HDMI y Switchers",
+    "connectivity": "HDMI 2.0 / 2.1 · USB 3.0 / USB-C · Multientrada",
+    "gainOrResolution": "1080p60 hasta 4K60 sin compresión / Grabación SSD",
+    "idealRoom": "Videopodcasts con cámaras mirrorless de 1 a 4 planos en OBS",
+    "keyAlert": "Tu cámara debe tener salida 'Clean HDMI' para no grabar menús en pantalla"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-26",
+  "publishedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "readTime": "10 min de lectura",
+  "wordCount": 1961,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para conectar una única cámara mirrorless o DSLR en 4K a OBS Studio con la máxima fiabilidad, la Elgato Cam Link 4K sigue siendo la capturadora más práctica y compacta. Si grabas con dos a cuatro cámaras simultáneas y quieres realizar cambios de plano en vivo sin saturar el ordenador, el Blackmagic ATEM Mini Pro (o la RødeCaster Video para audio y vídeo integrados) es la solución definitiva.",
+  "comparisonTable": {
+    "caption": "Comparativa de las mejores capturadoras HDMI y switchers para videopodcast",
+    "headers": [
+      "Modelo",
+      "Entradas HDMI",
+      "Resolución de captura máx.",
+      "Grabación autónoma",
+      "Ideal para"
+    ],
+    "rows": [
+      [
+        "Elgato Cam Link 4K",
+        "1x HDMI",
+        "4K 30p / 1080p 60p",
+        "No (vía PC/Mac)",
+        "1 cámara mirrorless directa a OBS"
+      ],
+      [
+        "Elgato HD60 X",
+        "1x HDMI + Passthrough",
+        "4K 30p / 1080p 60p",
+        "No (vía PC/Mac)",
+        "Videopodcast + captura de consolas o monitorización"
+      ],
+      [
+        "Blackmagic ATEM Mini Pro",
+        "4x HDMI",
+        "1080p 60p (webcam USB-C)",
+        "Sí (SSD USB-C + streaming)",
+        "Estudios multicámara con realización en vivo"
+      ],
+      [
+        "RødeCaster Video",
+        "4x HDMI + 2x USB-C",
+        "1080p 60p (conmutación)",
+        "Sí (SSD multipista + ISO)",
+        "Consola todo en uno de vídeo + audio XLR"
+      ],
+      [
+        "AVerMedia Live Gamer Ultra",
+        "1x HDMI + Passthrough",
+        "4K 30p / 1080p 120p",
+        "No (vía PC/Mac)",
+        "Alternativa USB-C fiable para 1 cámara o gaming"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Elgato Cam Link 4K",
+      "badge": "Mejor para 1 Cámara",
+      "bestFor": "Podcasters con una cámara Sony, Canon o Fujifilm que quieren enchufar por USB y aparecer en OBS o Zoom al instante.",
+      "category": "Capturadora Dongle USB 3.0",
+      "connectivity": "1x Entrada HDMI, Salida USB 3.0 Tipo-A (incluye alargador)",
+      "keySpecHighlight": "4K 30p · Plug & Play UVC · Latencia mínima",
+      "priceRange": "105 € – 125 €",
+      "keySpecs": [
+        "Captura sin compresión hasta 3840x2160 a 30 fps o 1080p a 60 fps",
+        "Estándar UVC: funciona sin drivers en Windows, macOS, OBS, Riverside y Zoom",
+        "Latencia ultrabaja para sincronizar fácilmente con el audio de tu interfaz",
+        "Incluye cable extensor USB 3.0 para no forzar el puerto del portátil"
+      ],
+      "pros": [
+        "Formato compacto tipo pendrive, cero configuración y estabilidad contrastada",
+        "Admite cualquier cámara con salida Clean HDMI (Sony ZV-E10, A7 IV, Canon R50, etc.)"
+      ],
+      "cons": [
+        "Sin salida HDMI passthrough para conectar un monitor externo en paralelo",
+        "Solo admite una cámara por unidad"
+      ],
+      "analysis": "La Elgato Cam Link 4K es el estándar de la industria por una razón sencilla: la conectas, eliges 'Cam Link 4K' como fuente de vídeo en OBS o Riverside y obtienes la señal exacta de tu sensor en 4K30 sin artefactos ni cortes. Al no tener ventiladores ni alimentación externa, no añade ruido al estudio. Si utilizas un portátil con puertos USB-C únicamente, recuerda añadir un adaptador USB-C a USB-A 3.0 de buena calidad o usar un hub alimentado si planeas conectar dos Cam Link simultáneas.",
+      "queryES": "Elgato Cam Link 4K",
+      "queryUS": "Elgato Cam Link 4K capture card"
+    },
+    {
+      "name": "Elgato HD60 X",
+      "badge": "Mejor con Passthrough",
+      "bestFor": "Creadores que además de usar cámara 4K quieren sacar señal hacia un teleprompter o monitor de referencia, o grabar partidas.",
+      "category": "Capturadora Externa USB-C",
+      "connectivity": "1x HDMI In, 1x HDMI Out (Passthrough), USB-C 3.0, Entrada Línea 3,5 mm",
+      "keySpecHighlight": "4K60 HDR Passthrough · Entrada audio 3,5 mm",
+      "priceRange": "170 € – 195 €",
+      "keySpecs": [
+        "Captura en ordenador hasta 4K 30p, 1440p 60p o 1080p 60p sin marca de agua",
+        "Salida HDMI Passthrough sin latencia (hasta 4K60 HDR10 o VRR) hacia monitor externo",
+        "Entrada analógica estéreo de 3,5 mm para inyectar audio directo desde una mezcladora",
+        "Conectividad USB-C desmontable compatible con Windows, Mac e iPadOS"
+      ],
+      "pros": [
+        "La salida HDMI de paso te permite ver la señal en un monitor grande mientras grabas",
+        "La toma de 3,5 mm facilita meter audio de consola o mezcladora sincronizado"
+      ],
+      "cons": [
+        "Más cara y voluminosa que la Cam Link 4K si solo necesitas conectar una cámara"
+      ],
+      "analysis": "Aunque nació orientada al mundo gaming, la Elgato HD60 X resuelve dos necesidades concretas en un estudio de videopodcast: su salida HDMI Passthrough permite enviar la imagen de la cámara hacia un monitor de control en la pared sin latencia, y su entrada de línea de 3,5 mm acepta la mezcla de una interfaz de audio para grabarla incrustada junto al vídeo. Si no vas a usar ninguna de esas dos conexiones, la Cam Link 4K te ofrece la misma calidad de captura por 65 euros menos.",
+      "queryES": "Elgato HD60 X capturadora",
+      "queryUS": "Elgato HD60 X external capture card"
+    },
+    {
+      "name": "Blackmagic ATEM Mini Pro",
+      "badge": "Mejor Multicámara",
+      "bestFor": "Videopodcasts de 2 a 4 cámaras con realización en vivo, cambio de plano por botón y grabación en SSD.",
+      "category": "Switcher / Mezclador HDMI 4 Entradas",
+      "connectivity": "4x HDMI In, 1x HDMI Out (Multiview), USB-C (Webcam + SSD), Ethernet, 2x Micro 3,5 mm",
+      "keySpecHighlight": "4 cámaras HDMI · Multiview · Grabación H.264 directa",
+      "priceRange": "295 € – 340 €",
+      "keySpecs": [
+        "Cuatro entradas HDMI con re-sincronizador de fotogramas automático (admite cámaras distintas)",
+        "Salida USB-C que entrega la mezcla realizada como webcam 1080p60 a OBS o Zoom",
+        "Grabación directa del programa en formato MP4 H.264 a un disco SSD por USB-C",
+        "Salida HDMI Multiview para ver las 4 cámaras, el previo y los niveles de audio en un monitor"
+      ],
+      "pros": [
+        "Cuesta menos que comprar tres Cam Link 4K y no satura los puertos USB del ordenador",
+        "Permite cambiar de plano con botones físicos grandes o automatizar cortes según quién hable"
+      ],
+      "cons": [
+        "La salida y grabación máxima es 1080p 60p (no 4K)",
+        "El modelo Pro graba solo la mezcla final; para pistas separadas (ISO) necesitas el ATEM Mini Pro ISO"
+      ],
+      "analysis": "En cuanto pasas de una cámara a dos o tres planos en un videopodcast, intentar conectar múltiples capturadoras USB al mismo portátil suele provocar cuellos de botella en la controladora USB y desincronización de audio. El Blackmagic ATEM Mini Pro soluciona el problema de raíz: conectas hasta cuatro cámaras por HDMI, ves todas a la vez en una pantalla Multiview, cambias de plano con un botón físico y envías una única señal estable de 1080p60 al PC por USB-C, o grabas directamente en un SSD sin depender del ordenador.",
+      "queryES": "Blackmagic ATEM Mini Pro",
+      "queryUS": "Blackmagic Design ATEM Mini Pro"
+    },
+    {
+      "name": "RødeCaster Video",
+      "badge": "Mejor Todo en Uno A/V",
+      "bestFor": "Estudios que quieren unificar consola de audio XLR de 76 dB y mezclador de 4 cámaras HDMI en un solo equipo.",
+      "category": "Consola Integrada de Audio y Vídeo",
+      "connectivity": "4x HDMI In, 2x USB-C vídeo, 2x HDMI Out, 2x Combo XLR Neutrik, Bluetooth, Wi-Fi",
+      "keySpecHighlight": "4 HDMI + 2 XLR Revolution · Cambio automático por voz",
+      "priceRange": "1.150 € – 1.290 €",
+      "keySpecs": [
+        "Conmutación de hasta 6 fuentes de vídeo (4 HDMI + 2 cámaras USB-C UVC)",
+        "Dos previos Revolution de 76 dB con procesamiento APHEX y receptor inalámbrico Series IV",
+        "Auto-switching inteligente que cambia automáticamente a la cámara del locutor que está hablando",
+        "Grabación multipista de audio e ISO de vídeo independiente en disco SSD USB-C"
+      ],
+      "pros": [
+        "Reemplaza en un solo aparato a una RødeCaster Duo y a un ATEM Mini Pro ISO",
+        "Cambio automático de cámara activado por voz muy preciso para podcasts sin realizador"
+      ],
+      "cons": [
+        "Inversión inicial superior a los 1.100 euros",
+        "Resolución de salida y grabación en 1080p60"
+      ],
+      "analysis": "La RødeCaster Video es la respuesta directa para el podcaster que graba en solitario o con invitados pero no tiene un técnico detrás moviendo las cámaras. Al combinar los previos de 76 dB de Røde con cuatro entradas HDMI y cambio automático por voz, el sistema detecta qué micrófono está hablando y corta al plano correspondiente en tiempo real, guardando además las pistas de vídeo por separado en un SSD por si quieres corregir algún corte en edición.",
+      "queryES": "RodeCaster Video consola",
+      "queryUS": "RodeCaster Video console"
+    },
+    {
+      "name": "AVerMedia Live Gamer Ultra (GC553)",
+      "badge": "Alternativa 4K60 HDR",
+      "bestFor": "Quienes buscan una alternativa sólida a Elgato con captura 4K30, 1080p120 y cable USB-C.",
+      "category": "Capturadora Externa USB 3.1",
+      "connectivity": "1x HDMI In, 1x HDMI Out, USB-C 3.1 Gen 1",
+      "keySpecHighlight": "4K30 / 1080p120 · Sin drivers en Windows/Mac",
+      "priceRange": "140 € – 170 €",
+      "keySpecs": [
+        "Captura hasta 4K 30p HDR o 1080p a 120 fps",
+        "Passthrough hasta 4K 60p HDR",
+        "Compatible con protocolo UVC estándar en OBS y macOS",
+        "Diseño ligero y compacto para llevar en mochila"
+      ],
+      "pros": [
+        "Suele encontrarse en oferta por debajo del precio de la Elgato HD60 X",
+        "Buena estabilidad térmica en sesiones largas de grabación"
+      ],
+      "cons": [
+        "Carece de entrada de audio analógica de 3,5 mm en el frontal",
+        "El software RECentral es menos intuitivo que el ecosistema Elgato"
+      ],
+      "analysis": "Si encuentras la Elgato HD60 X sin stock o buscas ahorrar algo de presupuesto manteniendo salida HDMI Passthrough para un monitor externo, la AVerMedia Live Gamer Ultra cumple con solvencia en OBS Studio gracias a su compatibilidad UVC y su captura en 4K30 sin compresión.",
+      "queryES": "AVerMedia Live Gamer Ultra",
+      "queryUS": "AVerMedia Live Gamer Ultra capture card"
+    }
+  ],
+  "sections": [
+    {
+      "id": "capturadora-vs-usbc-nativo",
+      "heading": "Cuándo necesitas una capturadora HDMI (y cuándo te basta el cable USB-C)",
+      "level": 2,
+      "paragraphs": [
+        "Muchas cámaras modernas como la Sony ZV-E10 II o la Canon EOS R50 permiten conectarse al ordenador directamente por USB-C como webcam. Es una opción genial para empezar, pero tiene tres límites claros en producción seria: suele comprimir la señal más que el HDMI, puede limitar la resolución a 720p/1080p en modelos anteriores y ocupa el puerto USB-C que necesitas para alimentar la cámara de forma continua.",
+        "Una capturadora HDMI dedicada recibe la señal limpia sin compresión de tu sensor, libera el USB-C de la cámara para conectarla a la corriente y permite unificar resoluciones y tasas de fotogramas antes de entrar en OBS Studio."
+      ]
+    },
+    {
+      "id": "que-es-clean-hdmi",
+      "heading": "El requisito imprescindible: salida Clean HDMI y cables fiables",
+      "level": 2,
+      "paragraphs": [
+        "Antes de comprar cualquier capturadora, verifica en el manual de tu cámara que ofrece 'Clean HDMI' (HDMI limpio). Esto garantiza que puedes desactivar los iconos de batería, cuadrícula, tiempo de grabación y recuadros de autoenfoque para que no aparezcan en tu episodio.",
+        "Ten en cuenta también el conector físico de tu cámara. La mayoría de mirrorless compactas utilizan Micro-HDMI (Tipo D), un puerto frágil que puede desconectarse con un tirón accidental. Usa siempre cables flexibles de buena calidad y, si la cámara va fija en brazo, sujeta el cable con una brida o jaula (cage) para evitar holguras."
+      ],
+      "callout": {
+        "label": "Evita cortes de señal",
+        "text": "Desactiva el modo 'Auto Power Off' o ahorro de energía de la cámara y ajusta la resolución de salida HDMI exactamente a la que vayas a usar en OBS (por ejemplo, 1080p25 o 4K30)."
+      }
+    },
+    {
+      "id": "capturadora-usb-vs-switcher",
+      "heading": "Capturadora USB simple vs Switcher multicámara (ATEM / RødeCaster)",
+      "level": 2,
+      "paragraphs": [
+        "Si grabas en solitario con un único plano frontal, una Elgato Cam Link 4K resuelve el trabajo en cinco minutos. El problema aparece cuando sumas una segunda o tercera cámara para entrevistas presenciales.",
+        "Conectar dos o tres capturadoras USB-A/USB-C al mismo portátil suele saturar el ancho de banda del bus USB interno, provocando caídas de fotogramas o retrasos variables entre audio y vídeo. En configuraciones de dos a cuatro cámaras, un switcher HDMI como el Blackmagic ATEM Mini Pro o la RødeCaster Video centraliza todas las señales por HDMI, sincroniza los relojes internamente y entrega una única señal limpia al ordenador —o graba directamente en SSD— sin sobrecargar tu CPU."
+      ],
+      "bullets": [
+        "1 cámara en estudio: Elgato Cam Link 4K (4K30) o HD60 X si necesitas monitor passthrough.",
+        "2 a 4 cámaras con edición en vivo: Blackmagic ATEM Mini Pro (o Pro ISO para pistas separadas).",
+        "2 a 4 cámaras + 2 micrófonos XLR en un solo equipo: RødeCaster Video."
+      ]
+    },
+    {
+      "id": "sincronizacion-audio-video",
+      "heading": "Cómo evitar el desfase entre audio y vídeo en OBS Studio",
+      "level": 2,
+      "paragraphs": [
+        "Incluso las mejores capturadoras HDMI introducen entre 2 y 4 fotogramas de latencia (unos 50 a 120 milisegundos) mientras procesan la señal de la cámara, mientras que tu interfaz de audio XLR entra prácticamente de forma instantánea. El resultado si no lo ajustas es ver los labios moverse ligeramente después de escuchar la voz.",
+        "La solución en OBS Studio es sencilla: haz una palmada seca frente a cámara grabando 10 segundos, revisa cuántos milisegundos llega antes el pico de audio que el choque de manos, y añade ese valor en 'Propiedades de audio avanzadas > Desfase de sincronización' (Sync Offset) sobre la pista de tu micrófono."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Guía rápida de compra según tu número de cámaras",
+    "paragraphs": [
+      "Para un creador individual con una cámara 4K conectada a OBS o Riverside, la Elgato Cam Link 4K ofrece la mejor relación simplicidad-precio y una nitidez impecable en 4K30.",
+      "Para estudios de entrevistas con dos, tres o cuatro planos, evita apilar capturadoras USB baratas y da el salto directamente al Blackmagic ATEM Mini Pro (o a su versión Pro ISO si editas luego plano a plano). Y si todavía no tienes mesa de audio ni mezclador de vídeo y buscas automatización total por voz, la RødeCaster Video sustituye ambos sistemas de una sola vez."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Una capturadora HDMI barata de 20 euros sirve para videopodcast?",
+      "answer": "Sirve para pruebas puntuales en 1080p30 con compresión MJPEG, pero suele introducir latencia inestable, lavado de color, sobrecalentamiento y cortes de señal en episodios largos. Para un estudio regular merece la pena partir de una Elgato Cam Link 4K."
+    },
+    {
+      "question": "¿Puedo conectar dos Elgato Cam Link 4K al mismo ordenador?",
+      "answer": "Técnicamente sí, siempre que las conectes a puertos que pertenezcan a controladoras USB 3.0 independientes en la placa base; de lo contrario pueden saturar el ancho de banda. Para 2 a 4 cámaras es mucho más fiable usar un Blackmagic ATEM Mini Pro."
+    },
+    {
+      "question": "¿Qué cable necesito para conectar mi cámara a la capturadora?",
+      "answer": "La gran mayoría de capturadoras tienen entrada HDMI estándar (Tipo A), mientras que cámaras como la Sony ZV-E10 II o Canon R50 usan Micro-HDMI (Tipo D). Necesitarás un cable HDMI a Micro-HDMI certificado de alta velocidad."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-camaras-videopodcast-4k",
+    "mejores-webcams-4k-podcast-streaming",
+    "como-configurar-obs-studio-videopodcast",
+    "configurar-camara-videopodcast-obturacion-iso-fps",
+    "mejores-microfonos-podcast",
+    "mejores-microfonos-inalambricos-solapa-podcast"
+  ]
+}

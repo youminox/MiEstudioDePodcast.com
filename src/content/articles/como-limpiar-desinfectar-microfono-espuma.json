@@ -1,0 +1,195 @@
+{
+  "id": 166,
+  "slug": "como-limpiar-desinfectar-microfono-espuma",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "microfonos-podcast",
+  "title": "Cómo Limpiar y Desinfectar Micrófonos y Espumas sin Dañarlos",
+  "metaDescription": "Protocolo higiénico seguro tras cada invitado para lavar filtros antipop, espumas de micrófono y rejillas metálicas sin humedad en la cápsula.",
+  "primaryKeyword": "como limpiar microfono espuma antiviento",
+  "secondaryKeywords": [
+    "como limpiar microfono espuma antiviento guia",
+    "como limpiar microfono espuma antiviento estudio podcast",
+    "microfonos podcast"
+  ],
+  "searchIntentSummary": "Intención educativa y técnica paso a paso para resolver: como limpiar microfono espuma antiviento.",
+  "amazonBrandsModels": [],
+  "gearSpecBadge": {
+    "category": "Mantenimiento e Higiene de Estudio",
+    "connectivity": "Aplicable a micrófonos dinámicos, condensadores y solapas",
+    "gainOrResolution": "Alcohol isopropílico 70 % (rejillas) · Jabón neutro (espuma)",
+    "idealRoom": "Estudios compartidos con invitados presenciales",
+    "keyAlert": "Nunca rocíes líquido directamente sobre la rejilla puesta: la humedad oxida o pega la cápsula"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-17",
+  "publishedAt": "2027-02-17",
+  "updatedAt": "2027-02-17",
+  "readTime": "6 min de lectura",
+  "wordCount": 1251,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para desinfectar un micrófono tras una entrevista, retira primero la espuma antiviento y lávala aparte con agua tibia y jabón neutro, dejándola secar 24 horas antes de volver a colocarla. Si el micrófono tiene rejilla metálica desenroscable, límpiala desmontada; si es fija (como en un SM7B o condensador), pasa un paño de microfibra apenas humedecido en alcohol isopropílico al 70 % sin rociar jamás la cápsula.",
+  "comparisonTable": {
+    "caption": "Protocolo de limpieza según el componente del micrófono",
+    "headers": [
+      "Componente",
+      "Producto seguro",
+      "Qué evitar",
+      "Tiempo de secado"
+    ],
+    "rows": [
+      [
+        "Espuma antiviento (windscreen)",
+        "Agua tibia + jabón neutro suave",
+        "Alcohol puro, lejía o secador caliente",
+        "12–24 horas al aire libre"
+      ],
+      [
+        "Rejilla metálica desmontable",
+        "Agua con jabón + alcohol isopropílico 70 %",
+        "Dejar humedad en la espuma interna antes de montar",
+        "2–4 horas (o 24 h si lleva espuma interior)"
+      ],
+      [
+        "Rejilla fija (SM7B, MV7, USB)",
+        "Microfibra ligeramente humedecida en alcohol 70 %",
+        "Pulverizadores en spray directo sobre la malla",
+        "5–10 minutos boca abajo"
+      ],
+      [
+        "Filtro antipop de doble malla",
+        "Malla metálica: alcohol 70 % · Nailon: agua y jabón",
+        "Frotar fuerte el nailon (se deshilacha)",
+        "10 min (metal) · 4–6 h (nailon)"
+      ],
+      [
+        "Cuerpo metálico y cable XLR",
+        "Paño seco o toallita sin pelusa con alcohol 70 %",
+        "Disolventes agresivos sobre serigrafías",
+        "Inmediato"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Shure A7WS",
+      "badge": "Espuma de Repuesto Oficial",
+      "bestFor": "Estudios con Shure SM7B o SM7dB que alternan varios invitados y necesitan rotar espumas limpias sin esperar 24 h de secado.",
+      "category": "Espuma Antiviento de Repuesto",
+      "connectivity": "Encaje a presión para Shure SM7B / SM7dB",
+      "keySpecHighlight": "Espuma densa desmontable · Lavable a mano",
+      "priceRange": "18 € – 25 €",
+      "keySpecs": [
+        "Espuma antiviento grande original de Shure diseñada para reducir oclusivas y sibilancias",
+        "Fácil de retirar para lavar con agua tibia y jabón neutro tras sesiones intensivas",
+        "Mantiene la respuesta acústica de fábrica sin apagar los agudos de la cápsula"
+      ],
+      "pros": [
+        "Tener una unidad de repuesto permite cambiar la espuma entre invitados en segundos",
+        "Ajuste exacto que no se suelta ni gira durante la grabación"
+      ],
+      "cons": [
+        "Solo compatible con la serie Shure SM7; otros micros requieren espumas de su diámetro"
+      ],
+      "analysis": "Lavar una espuma antiviento correctamente exige entre 12 y 24 horas de secado al aire antes de volver a montarla sobre la cápsula. Disponer de una Shure A7WS de recambio evita grabar con la espuma húmeda —lo que daña el micrófono— y garantiza higiene real en entrevistas consecutivas.",
+      "queryES": "Shure A7WS espuma repuesto SM7B",
+      "queryUS": "Shure A7WS windscreen SM7B"
+    },
+    {
+      "name": "PEMOTech Filtro Antipop Metálico Doble Malla",
+      "badge": "Higiénico y Lavable",
+      "bestFor": "Estudios compartidos que prefieren desinfectar el filtro antipop en diez segundos con alcohol 70 % entre invitado e invitado.",
+      "category": "Filtro Antipop de Malla Metálica",
+      "connectivity": "Pinza universal para brazo articulado o pie de micro",
+      "keySpecHighlight": "Doble malla lavable · Cuello de cisne 360°",
+      "priceRange": "15 € – 22 €",
+      "keySpecs": [
+        "Doble capa combinada de malla metálica y filtro interno para frenar golpes de aire (p y b)",
+        "Superficie no absorbente que se limpia rápidamente con paño y alcohol isopropílico al 70 %",
+        "Cuello de cisne flexible con pinza acolchada adaptable a cualquier brazo broadcast"
+      ],
+      "pros": [
+        "No acumula humedad ni olores como las pantallas antiguas de tela de nailon",
+        "Protege la rejilla fija de condensadores y dinámicos frente a salpicaduras directas"
+      ],
+      "cons": [
+        "El cuello flexible puede ceder ligeramente si se coloca en ángulos muy extremos sin apretar bien la pinza"
+      ],
+      "analysis": "Si grabas con invitados distintos cada semana, colocar un filtro antipop metálico a 7 cm del micrófono actúa como primera barrera higiénica. A diferencia de la tela, permite higienizarlo en segundos sin riesgo de mojar la cápsula ni esperar horas de secado.",
+      "queryES": "filtro antipop metalico doble malla microfono",
+      "queryUS": "metal mesh pop filter dual layer"
+    }
+  ],
+  "sections": [
+    {
+      "id": "lavar-espumas-antiviento",
+      "heading": "Cómo lavar espumas antiviento sin deformar los poros acústicos",
+      "level": 2,
+      "paragraphs": [
+        "Las espumas antiviento que recubren micrófonos como el Shure SM7B o el Røde PodMic actúan como una esponja frente a saliva, maquillaje y polvo ambiental. Con pocas semanas de uso acumulado, retienen olores y bacterias que degradan la espuma hasta deshacerse en migas.",
+        "Para lavarlas sin romper su estructura celular, retira la espuma del micrófono y sumérgela en un bol con agua tibia (nunca hirviendo) y dos gotas de lavavajillas neutro. Presiona suavemente con los dedos para que el agua jabonosa circule por los poros, sin retorcer ni estrujar como si fuera un trapo. Enjuaga bajo el grifo con agua limpia hasta eliminar todo resto de jabón, envuélvela en una toalla de papel presionando para sacar el exceso de agua y déjala secar en vertical durante 24 horas en un lugar ventilado, lejos de radiadores o sol directo."
+      ],
+      "callout": {
+        "label": "Truco de estudio con invitados",
+        "text": "Ten siempre dos o tres espumas de repuesto por cada micrófono de invitados. Así intercambias una espuma limpia delante del invitado en cinco segundos y lavas la usada sin prisas."
+      }
+    },
+    {
+      "id": "desinfectar-rejillas-metalicas",
+      "heading": "Limpieza de rejillas metálicas: modelos desmontables frente a cápsulas fijas",
+      "level": 2,
+      "paragraphs": [
+        "Si trabajas con micrófonos dinámicos de mano como el Shure SM58 o el Samson Q2U, puedes desenroscar la bola metálica superior con cuidado. Una vez separada del cuerpo, cepilla suavemente la malla por dentro y por fuera con un cepillo de cerdas blandas (por ejemplo, un cepillo de dientes limpio) y alcohol isopropílico al 70 % para eliminar restos secos y desinfectar el metal.",
+        "En micrófonos de estudio con rejilla fija —como micrófonos USB o condensadores de diafragma grande— nunca desenrosques el chasis si no está diseñado para ello ni pulverices sprays desinfectantes hacia la malla. En micrófonos de condensador, una sola gota que alcance la membrana recubierta de oro puede alterar su respuesta en frecuencia o provocar chasquidos eléctricos permanentes. Apunta siempre el micrófono boca abajo y limpia solo la superficie exterior con una gamuza de microfibra apenas húmeda en alcohol isopropílico al 70 %."
+      ]
+    },
+    {
+      "id": "alcohol-isopropilico-vs-otros-productos",
+      "heading": "Por qué usar alcohol isopropílico al 70 % y qué productos arruinan el equipo",
+      "level": 2,
+      "paragraphs": [
+        "El alcohol isopropílico al 70 % es el estándar en estudios de radio y alquiler audiovisual porque desinfecta eficazmente, se evapora rápido sin dejar residuos minerales y no ataca los contactos metálicos. La concentración del 70 % resulta incluso más efectiva para higienizar que la del 99 %, ya que el pequeño porcentaje de agua ralentiza la evaporación lo justo para actuar sobre la superficie.",
+        "Por el contrario, evita lejía, amoniaco, limpiacristales y geles hidroalcohólicos con glicerina: la glicerina deja una película pegajosa que atrapa polvo sobre la malla, y la lejía corroe el aluminio, borra los logotipos pintados y endurece las gomas de las monturas antivibratorias."
+      ],
+      "bullets": [
+        "No uses alcohol sobre cápsulas de condensador descubiertas ni sobre espumas acústicas de poliuretano de forma habitual, porque reseca el polímero.",
+        "Limpia también los botones de ganancia y las almohadillas de los auriculares del estudio con un paño ligeramente humedecido en agua jabonosa suave."
+      ]
+    },
+    {
+      "id": "filtros-antipop-y-fundas-desechables",
+      "heading": "Filtros antipop metálicos y fundas higiénicas para entrevistas rotatorias",
+      "level": 2,
+      "paragraphs": [
+        "Si grabas entrevistas presenciales con varios invitados a la semana, el accesorio más rentable es un filtro antipop de malla metálica (como los de acero perforado) colocado a 6–8 cm del micrófono. A diferencia de los antipop de doble tela de nailon, los metálicos no absorben humedad y se limpian en diez segundos con una toallita de alcohol entre invitado e invitado.",
+        "Otra solución práctica heredada de emisoras de radio y platós de televisión son las fundas desechables de tela no tejida o las espumas económicas de colores distintos: cada invitado estrena protección higiénica y mantienes las cápsulas principales intactas durante años."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo meter las espumas de micrófono en la lavadora o el lavavajillas?",
+      "answer": "No es recomendable. El centrifugado y los detergentes agresivos rompen las celdas de poliuretano, deforman la espuma y acaban soltando polvo negro que entra en la cápsula del micrófono."
+    },
+    {
+      "question": "¿Es seguro usar toallitas desinfectantes de supermercado en un micrófono?",
+      "answer": "Solo en el cuerpo exterior metálico o el soporte si están bien escurridas y no contienen lejía ni fragancias aceitosas. Nunca las frotes directamente contra la rejilla húmeda de un condensador ni sobre espumas acústicas."
+    },
+    {
+      "question": "¿Cada cuánto tiempo hay que cambiar una espuma antiviento?",
+      "answer": "Con lavados suaves cada 2 o 4 semanas en estudios compartidos, una espuma de buena densidad dura entre 6 y 12 meses. Cuando notes que pierde elasticidad, se aplasta o desprende partículas al frotarla, sustitúyela de inmediato."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-microfonos-podcast",
+    "shure-sm7b",
+    "shure-mv7-plus",
+    "rode-podmic-usb",
+    "mejores-microfonos-inalambricos-solapa-podcast",
+    "mejores-grabadoras-portatiles-podcast"
+  ]
+}

@@ -1,0 +1,198 @@
+{
+  "id": 94,
+  "slug": "mejores-plugins-gratuitos-obs-studio-videopodcast",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "camaras-capturadoras-videopodcast",
+  "title": "Mejores Plugins Gratis de OBS Studio para Videopodcast",
+  "metaDescription": "Saca partido a Aitum Vertical, Move Transition, Advanced Scene Switcher y Source Record para automatizar cambios de plano y clips.",
+  "primaryKeyword": "mejores plugins obs studio videopodcast streaming",
+  "secondaryKeywords": [
+    "mejores plugins obs studio videopodcast streaming guia",
+    "mejores plugins obs studio videopodcast streaming estudio podcast",
+    "camaras capturadoras videopodcast"
+  ],
+  "searchIntentSummary": "Intención educativa y técnica paso a paso para resolver: mejores plugins obs studio videopodcast streaming.",
+  "amazonBrandsModels": [],
+  "gearSpecBadge": {
+    "category": "Suite de Plugins Gratuitos OBS",
+    "connectivity": "OBS Studio 30+ (Windows, macOS y Linux)",
+    "gainOrResolution": "16:9 + 9:16 simultáneo · Grabación de fuentes limpias",
+    "idealRoom": "Videopodcasts con 1–3 cámaras sin operador de realización",
+    "keyAlert": "Source Record exige codificador GPU (NVENC / VideoToolbox) para no saturar"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-12",
+  "publishedAt": "2027-01-12",
+  "updatedAt": "2027-01-12",
+  "readTime": "6 min de lectura",
+  "wordCount": 1203,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Los cuatro mejores plugins gratuitos de OBS Studio para automatizar un videopodcast son Aitum Vertical (genera clips 9:16 listos para Reels y TikTok), Move Transition (anima cambios de plano suaves), Advanced Scene Switcher (cambia de cámara automáticamente según quién habla) y Source Record (graba cada cámara limpia por separado para editar después).",
+  "comparisonTable": {
+    "caption": "Los 4 plugins gratuitos esenciales de OBS Studio para videopodcast",
+    "headers": [
+      "Plugin gratuito",
+      "Función principal",
+      "Impacto en CPU/GPU",
+      "Problema que resuelve"
+    ],
+    "rows": [
+      [
+        "Aitum Vertical",
+        "Lienzo paralelo 9:16 + buffer de clips",
+        "Medio (usa 1 sesión de codificación extra)",
+        "Sacar Shorts/Reels sin recortar vídeo 16:9 después"
+      ],
+      [
+        "Move Transition",
+        "Animación fluida de fuentes entre escenas",
+        "Muy bajo (aceleración GPU)",
+        "Evitar cortes bruscos al pasar de plano general a primer plano"
+      ],
+      [
+        "Advanced Scene Switcher",
+        "Macros por nivel de audio, tiempo o teclas",
+        "Mínimo",
+        "Realización multicámara automática sin operador"
+      ],
+      [
+        "Source Record",
+        "Graba fuentes limpias sin overlays ni rótulos",
+        "Medio-Alto (1 flujo extra por cámara)",
+        "Editar errores o cambiar de plano en DaVinci/Premiere"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Elgato Stream Deck MK.2",
+      "badge": "Controlador Físico OBS",
+      "bestFor": "Disparar cambios de escena de Move Transition, guardar clips de Aitum Vertical y silenciar micros con un toque.",
+      "category": "Controlador de Estudio 15 Teclas",
+      "connectivity": "USB-C a USB-A",
+      "keySpecHighlight": "15 teclas LCD · Integración nativa OBS",
+      "priceRange": "135 € – 155 €",
+      "keySpecs": [
+        "15 teclas LCD personalizables con iconos dinámicos de estado",
+        "Integración oficial con OBS Studio, Aitum Vertical y Move Transition",
+        "Soporte inclinado desmontable y carátula intercambiable"
+      ],
+      "pros": [
+        "Permite guardar un clip vertical de los últimos 60 segundos pulsando un botón",
+        "Evita tener que minimizar ventanas o usar atajos de teclado complejos en directo"
+      ],
+      "cons": [
+        "No sustituye a una interfaz de audio XLR ni incluye entradas de vídeo"
+      ],
+      "analysis": "Aunque Advanced Scene Switcher automatiza muchos cambios de plano, tener un Elgato Stream Deck MK.2 sobre la mesa te da control táctil inmediato para activar la pausa, lanzar una cortinilla o disparar el botón de clip de Aitum Vertical justo cuando un invitado suelta una frase brillante.",
+      "queryES": "Elgato Stream Deck MK2 OBS",
+      "queryUS": "Elgato Stream Deck MK.2"
+    },
+    {
+      "name": "Elgato Cam Link 4K",
+      "badge": "Capturadora HDMI Limpia",
+      "bestFor": "Conectar cámaras mirrorless o DSLR al ordenador para grabar planos limpios en OBS y Source Record.",
+      "category": "Capturadora USB-C/USB 3.0",
+      "connectivity": "Entrada HDMI, Salida USB 3.0",
+      "keySpecHighlight": "4K 30 fps / 1080p 60 fps · Latencia ultrabaja",
+      "priceRange": "99 € – 120 €",
+      "keySpecs": [
+        "Captura señal HDMI sin comprimir hasta 3840 × 2160 a 30 fps o 1080p60",
+        "Compatible con UVC nativo en Windows y macOS sin drivers propietarios pesados",
+        "Formato compacto tipo pendrive con cable extensor USB 3.0 incluido"
+      ],
+      "pros": [
+        "Convierte cualquier cámara Sony, Canon o Fujifilm en webcam de calidad cinematográfica",
+        "Estabilidad probada durante sesiones largas de 2 o 3 horas en OBS"
+      ],
+      "cons": [
+        "Solo admite una cámara por unidad; para 2 cámaras necesitas 2 unidades o capturadora dual"
+      ],
+      "analysis": "Los plugins de OBS brillan cuando reciben una señal nítida de cámara. Conectar una mirrorless mediante Elgato Cam Link 4K te permite aprovechar Source Record para guardar el vídeo 1080p o 4K sin compresión excesiva mientras emites o grabas el programa principal.",
+      "queryES": "Elgato Cam Link 4K capturadora",
+      "queryUS": "Elgato Cam Link 4K capture card"
+    }
+  ],
+  "sections": [
+    {
+      "id": "aitum-vertical-clips-9-16",
+      "heading": "Aitum Vertical: grabación y clips en 9:16 sin repetir edición",
+      "level": 2,
+      "paragraphs": [
+        "Publicar fragmentos verticales en TikTok, Instagram Reels y YouTube Shorts es hoy la principal vía de descubrimiento de un videopodcast, pero reencuadrar manualmente un episodio horizontal de una hora resulta agotador. Aitum Vertical añade un segundo lienzo independiente de 1080 × 1920 píxeles dentro de la misma ventana de OBS Studio.",
+        "Lo más potente es su función Backtrack (búfer de repetición vertical): la dejas corriendo en segundo plano y, cuando ocurre un momento divertido o una respuesta redonda, pulsas una tecla para guardar al instante los últimos 60 o 90 segundos ya maquetados en vertical con tu cámara arriba, la del invitado abajo y tu logo en su sitio."
+      ]
+    },
+    {
+      "id": "move-transition-realizacion-suave",
+      "heading": "Move Transition: animaciones de cámara con acabado televisivo",
+      "level": 2,
+      "paragraphs": [
+        "Cambiar por corte seco entre un plano general de dos personas y un primer plano con pantalla compartida puede resultar brusco si se repite cada pocos segundos. Move Transition sustituye ese salto repentino por una interpolación fluida: los recuadros de cámara se deslizan, escalan y reubican suavemente entre una escena y otra.",
+        "Su configuración apenas consume GPU y permite ajustar curvas de aceleración (Ease In/Out) en milisegundos. Además, incluye filtros Move Value y Move Audio Move para reaccionar visualmente a la voz o animar rótulos inferiores cuando entra un nuevo tema."
+      ]
+    },
+    {
+      "id": "advanced-scene-switcher-piloto-automatico",
+      "heading": "Advanced Scene Switcher: realización multicámara automática por voz",
+      "level": 2,
+      "paragraphs": [
+        "Si grabas entrevistas presenciales o tertulias sin un técnico detrás de las pantallas, Advanced Scene Switcher actúa como realizador automático. Mediante reglas sencillas tipo «si el micrófono 1 supera -30 dB durante al menos 0,8 segundos, cambia a la escena Cámara 1», OBS alterna entre planos según quién tenga la palabra.",
+        "El secreto para que no maree al espectador está en añadir un retardo mínimo de permanencia (por ejemplo, 3 o 4 segundos antes de permitir otro cambio) y crear una tercera regla de respaldo: si ambos micrófonos superan el umbral a la vez porque os estáis riendo o debatiendo, salta automáticamente al plano general de los dos."
+      ],
+      "callout": {
+        "label": "Ajuste anti-rebotes",
+        "text": "Configura siempre un umbral de audio unos 10 dB por encima del ruido de sala y un tiempo de espera de 800 ms para evitar que una tos o un golpe en la mesa dispare un cambio de cámara."
+      }
+    },
+    {
+      "id": "source-record-pistas-limpias",
+      "heading": "Source Record: guarda cada cámara limpia para editar en postproducción",
+      "level": 2,
+      "paragraphs": [
+        "El gran punto débil clásico de OBS frente a plataformas como Riverside es que graba un único archivo MP4/MKV con todo mezclado: si te equivocas de escena o entra un rótulo fuera de tiempo, la toma queda marcada. Source Record resuelve ese problema aplicando un filtro de grabación directamente sobre cada fuente de cámara o captura de pantalla.",
+        "De este modo puedes grabar el programa compuesto en directo y, al mismo tiempo, almacenar en tu disco duro un archivo limpio de la Cámara A y otro de la Cámara B sin marcos ni gráficos. Para evitar sobrecargar el procesador, asigna en el filtro el codificador por hardware de tu tarjeta gráfica (NVENC en NVIDIA o Apple VideoToolbox en Mac)."
+      ]
+    },
+    {
+      "id": "instalacion-segura-y-audio-vst",
+      "heading": "Instalación segura en Windows y macOS y refuerzo de audio con ReaPlugs",
+      "level": 2,
+      "paragraphs": [
+        "Descarga siempre estos cuatro complementos desde la sección oficial de Resources de obsproject.com o sus repositorios verificados en GitHub. En Windows basta ejecutar el instalador o descomprimir las carpetas obs-plugins y data dentro del directorio raíz de OBS; en macOS la mayoría ya incluye instalador .pkg universal compatible con Apple Silicon.",
+        "Para redondear el sonido antes de grabar, complementa los filtros nativos de OBS con el paquete gratuito ReaPlugs (en Windows) o los filtros AU de macOS, aplicando por orden un filtro paso alto, una puerta de ruido suave, ecualizador y un limitador a -1,5 dB."
+      ],
+      "bullets": [
+        "Graba siempre en formato MKV o MP4 fragmentado para no perder el episodio si hay un corte de luz.",
+        "Prueba los cuatro plugins juntos durante 10 minutos antes de una entrevista real para vigilar la temperatura y uso de GPU."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Los plugins gratuitos de OBS Studio funcionan igual en Mac con chip M1/M2/M3/M4 que en Windows?",
+      "answer": "Sí. Aitum Vertical, Move Transition, Advanced Scene Switcher y Source Record disponen de compilaciones nativas para Apple Silicon (arm64) y Windows de 64 bits."
+    },
+    {
+      "question": "¿Cuántas cámaras simultáneas aguanta Source Record sin perder fotogramas?",
+      "answer": "Con una gráfica NVIDIA RTX moderna (NVENC admite hasta 5–8 sesiones concurrentes) o un Mac Apple Silicon, grabar 2 o 3 cámaras a 1080p60 suele funcionar sin saltos usando un SSD rápido."
+    },
+    {
+      "question": "¿Puedo usar Advanced Scene Switcher si ambos locutores están en la misma habitación?",
+      "answer": "Sí, pero necesitas micrófonos dinámicos bien separados y puertas de ruido previas para que la voz de la persona A no dispare por sangrado el cambio de cámara del micrófono B."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-camaras-videopodcast-4k",
+    "mejores-webcams-4k-podcast-streaming",
+    "mejores-capturadoras-video-hdmi-videopodcast",
+    "sony-zv-e10-ii",
+    "mejores-microfonos-podcast",
+    "mejores-microfonos-inalambricos-solapa-podcast"
+  ]
+}

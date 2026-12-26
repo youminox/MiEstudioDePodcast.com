@@ -1,0 +1,208 @@
+{
+  "id": 216,
+  "slug": "como-grabar-podcast-cafeterias-ferias-eventos",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "microfonos-inalambricos-grabadoras",
+  "title": "Cómo Grabar un Podcast en Ferias, Cafeterías o Eventos",
+  "metaDescription": "Elección de cápsulas dinámicas de corto alcance, ubicación estratégica lejos de altavoces y procesado posterior limpio.",
+  "primaryKeyword": "como grabar podcast eventos ferias ruidosas",
+  "secondaryKeywords": [
+    "como grabar podcast eventos ferias ruidosas guia",
+    "como grabar podcast eventos ferias ruidosas estudio podcast",
+    "microfonos inalambricos grabadoras"
+  ],
+  "searchIntentSummary": "Intención educativa y técnica paso a paso para resolver: como grabar podcast eventos ferias ruidosas.",
+  "amazonBrandsModels": [],
+  "gearSpecBadge": {
+    "category": "Grabación en Exteriores y Eventos",
+    "connectivity": "XLR dinámico + Grabadora portátil 32-bit / 24-bit",
+    "gainOrResolution": "Cápsula cardioide o hipercardioide · 60 dB ganancia",
+    "idealRoom": "Ferias comerciales, cafeterías concurridas y pasillos de congresos",
+    "keyAlert": "Evita los micrófonos de solapa omnidireccionales y de condensador en salas ruidosas"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-14",
+  "publishedAt": "2027-03-14",
+  "updatedAt": "2027-03-14",
+  "readTime": "7 min de lectura",
+  "wordCount": 1290,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para grabar un podcast inteligible en una feria, cafetería o evento ruidoso necesitas micrófonos dinámicos de mano con patrón cardioide o supercardioide colocados a menos de 5 cm de la boca, una grabadora portátil autónoma (idealmente con 32 bits flotantes) y elegir un rincón apartado de altavoces de megafonía, máquinas de café y superficies de cristal.",
+  "comparisonTable": {
+    "caption": "Qué configuración funciona y cuál arruina el audio en un evento ruidoso",
+    "headers": [
+      "Elemento del equipo",
+      "Opción recomendada",
+      "Por qué evitar la alternativa habitual"
+    ],
+    "rows": [
+      [
+        "Cápsula de micrófono",
+        "Dinámico cardioide o supercardioide de mano",
+        "El condensador o lavalier omnidireccional capta todo el murmullo ambiental"
+      ],
+      [
+        "Distancia a la boca",
+        "3 a 5 centímetros (con espuma antiviento)",
+        "A 20–30 cm la relación señal-ruido cae y el ruido compite con la voz"
+      ],
+      [
+        "Grabación",
+        "Grabadora multipista portátil (SD) en 24 o 32 bits",
+        "Depender de un portátil con cables USB largos añade riesgo de desconexión"
+      ],
+      [
+        "Monitorización",
+        "Auriculares cerrados de alto aislamiento (IEM o diadema)",
+        "Sin aislamiento real no percibes si entra viento, roce o saturación"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Zoom PodTrak P4",
+      "badge": "Grabadora Multipista Portátil",
+      "bestFor": "Mesas redondas y entrevistas de 2 a 4 personas en ferias o cafeterías sin enchufes cerca.",
+      "category": "Grabadora Portátil de Podcast",
+      "connectivity": "4x XLR, 4x Auriculares 3,5 mm, USB-C, SDHC",
+      "keySpecHighlight": "4 previos XLR · Funciona con 2 pilas AA o powerbank",
+      "priceRange": "155 € – 190 €",
+      "keySpecs": [
+        "Cuatro entradas XLR con alimentación phantom +48V independiente",
+        "Cuatro salidas de auriculares con volumen separado para cada participante",
+        "Grabación en tarjeta SD en pistas independientes y autonomía por USB-C o pilas"
+      ],
+      "pros": [
+        "Cabe en cualquier mochila y permite grabar hasta cuatro micrófonos dinámicos a la vez",
+        "Los botones físicos de ganancia y mute facilitan el control en directo"
+      ],
+      "cons": [
+        "Grabación limitada a 16-bit / 44,1 kHz (exige vigilar los picos de ganancia)"
+      ],
+      "analysis": "En un estand de feria o una mesa improvisada de cafetería, el Zoom PodTrak P4 resuelve el problema logístico de raíz: no dependes de regletas ni de un ordenador abierto. Conectas dos o tres micrófonos dinámicos de mano, repartes auriculares cerrados y cada voz queda guardada en su propia pista para limpiarla después por separado.",
+      "queryES": "Zoom PodTrak P4 grabadora podcast",
+      "queryUS": "Zoom PodTrak P4 podcast recorder"
+    },
+    {
+      "name": "Sennheiser MD 46",
+      "badge": "Estándar de Prensa en Eventos",
+      "bestFor": "Entrevistas de pie en pasillos ruidosos, congresos y recintos con megafonía.",
+      "category": "Micrófono Dinámico de Mano",
+      "connectivity": "XLR",
+      "keySpecHighlight": "Patrón cardioide · Mango largo + doble rechazo de manejo",
+      "priceRange": "195 € – 230 €",
+      "keySpecs": [
+        "Cápsula dinámica cardioide optimizada para inteligibilidad vocal en entornos hostiles",
+        "Doble capa de malla y suspensión interna que minimiza el ruido de mano y el viento",
+        "Cuerpo alargado que facilita acercar el micro al invitado sin invadir su espacio"
+      ],
+      "pros": [
+        "Rechaza eficazmente el ruido lateral y trasero respecto a un micrófono omnidireccional",
+        "Apenas recoge golpes en el mango cuando cambias de mano durante la charla"
+      ],
+      "cons": [
+        "Exige que el entrevistado hable cerca de la rejilla para mantener el cuerpo vocal"
+      ],
+      "analysis": "Diseñado originalmente para reporteros de televisión en estadios y ferias, el Sennheiser MD 46 es la referencia cuando hay demasiada gente alrededor. Su patrón cardioide recorta el bullicio trasero y su mango largo permite dirigir la cápsula con precisión sin incomodar al entrevistado.",
+      "queryES": "Sennheiser MD 46 microfono entrevista",
+      "queryUS": "Sennheiser MD 46 interview microphone"
+    },
+    {
+      "name": "Zoom H4essential",
+      "badge": "Seguridad 32-Bit Float",
+      "bestFor": "Entrevistas de 1 o 2 micros XLR donde el invitado pasa de susurrar a reír fuerte sin aviso.",
+      "category": "Grabadora Portátil 32-bit Float",
+      "connectivity": "2x XLR/TRS combo, Cápsulas X/Y integradas, USB-C",
+      "keySpecHighlight": "32 bits flotantes sin clipping · Pantalla clara",
+      "priceRange": "190 € – 225 €",
+      "keySpecs": [
+        "Grabación en coma flotante de 32 bits que elimina la saturación digital por ganancia",
+        "Dos entradas XLR/TRS con bloqueo y previos silenciosos",
+        "Compatible con tarjetas microSDXC de gran capacidad y alimentación USB-C"
+      ],
+      "pros": [
+        "Te olvidas de ajustar la ganancia en mitad de un pasillo ruidoso",
+        "Muy compacta y rápida de encender para capturar declaraciones espontáneas"
+      ],
+      "cons": [
+        "Solo dispone de dos entradas XLR y una salida de auriculares"
+      ],
+      "analysis": "En eventos en directo es habitual que un invitado hable tímido al principio y suelte una carcajada diez segundos después. Con los 32 bits flotantes del Zoom H4essential recuperas ambos extremos en edición sin distorsión digital, manteniendo un tamaño de bolsillo.",
+      "queryES": "Zoom H4essential grabadora 32 bit",
+      "queryUS": "Zoom H4essential 32-bit float recorder"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-fallan-solapas",
+      "heading": "Por qué los micrófonos de solapa inalámbricos suelen fallar en ferias",
+      "level": 2,
+      "paragraphs": [
+        "El error más repetido al salir del estudio es confiar en la pareja de transmisores inalámbricos de solapa que tan bien funciona en una oficina tranquila. La inmensa mayoría de los micrófonos lavalier y cápsulas integradas en petacas pequeñas tienen patrón omnidireccional: captan con la misma intensidad la voz que viene desde la barbilla y el ruido de la cafetera o la megafonía que llega por la espalda.",
+        "Además, al ir sujetos en la solapa a 20 o 25 centímetros de la boca, la voz llega atenuada frente al murmullo general del pabellón. Cuando intentas subir la ganancia o normalizar el volumen en edición, el ruido de fondo sube exactamente en la misma proporción y el resultado resulta fatigoso para el oyente."
+      ],
+      "callout": {
+        "label": "Regla de oro en exteriores",
+        "text": "Si puedes escuchar la música ambiente o la conversación de la mesa contigua sin esfuerzo, deja el lavalier en la mochila y pasa a un dinámico cardioide de mano."
+      }
+    },
+    {
+      "id": "ubicacion-estrategica",
+      "heading": "Ubicación estratégica: cómo leer la acústica del lugar en 60 segundos",
+      "level": 2,
+      "paragraphs": [
+        "Antes de sacar la grabadora, camina medio minuto por la sala buscando tres enemigos acústicos concretos: altavoces de techo o pantallas con vídeo en bucle, barras de cafetería con molinillos y vaporizadores, y paredes acristaladas que rebotan las frecuencias medias directamente hacia la cápsula.",
+        "Coloca al invitado de espaldas a una zona absorbente o abierta y procura que la parte trasera de su micrófono cardioide apunte hacia la fuente principal de ruido, nunca hacia un pasillo muy transitado. Si grabáis sentados en una cafetería, una esquina con cortinas, sofás tapizados o estanterías con libros reduce de forma notable los rebotes metálicos frente a una mesa en el centro del local."
+      ]
+    },
+    {
+      "id": "tecnica-de-micro-y-proteccion",
+      "heading": "Técnica de micrófono de corto alcance y control de picos",
+      "level": 2,
+      "paragraphs": [
+        "En un entorno con 70 o 75 dB de ruido ambiente, la única herramienta física que separa tu voz del entorno es la ley del cuadrado inverso: acercar la cápsula de 15 centímetros a 4 centímetros multiplica drásticamente la presión sonora de la voz respecto al ruido lejano. Coloca siempre una espuma antiviento densa sobre la rejilla para frenar las explosiones de las letras p y b y evitar que el invitado sienta el metal frío demasiado cerca.",
+        "Si sostienes tú el micrófono durante la entrevista, no lo dejes apuntando al pecho del invitado mientras responde: mantenlo inclinado a 45 grados hacia su barbilla y mueve tu muñeca con suavidad cuando vuelvas a intervenir. En conversaciones largas con dos personas sentadas, unos pies de sobremesa pequeños o soportes articulados eliminan por completo los ruidos de manipulación."
+      ],
+      "bullets": [
+        "Activa un filtro paso alto a 80–100 Hz en la grabadora para cortar vibraciones de mesas y pasos.",
+        "Graba siempre 15 segundos de silencio ambiente antes de empezar para facilitar el perfilado posterior."
+      ]
+    },
+    {
+      "id": "flujo-de-postproduccion",
+      "heading": "Limpieza y procesado posterior sin sonar robótico",
+      "level": 2,
+      "paragraphs": [
+        "Un error frecuente al editar un episodio grabado en un evento es aplicar una reducción de ruido agresiva al 100 %. Eliminar por completo el bullicio suele dejar artefactos metálicos en las consonantes y hace que la voz suene artificial o enlatada.",
+        "El enfoque más natural consiste en aplicar primero un filtro paso alto a 90 Hz, pasar una reducción de ruido moderada (entre 6 y 10 dB de atenuación máxima con herramientas como iZotope RX Voice De-noise o Waves Clarity Vx) y dejar un leve colchón de ambiente constante para que los cortes entre frases no parezcan vacíos antinaturales. Por último, un compresor suave (ratio 3:1) iguala la dinámica antes de exportar a -16 LUFS."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Sirve un micrófono USB conectado al móvil para grabar en una feria?",
+      "answer": "Funciona para una sola persona con un adaptador OTG, pero resulta frágil en movilidad. Si tiras del cable USB-C puedes perder la toma completa; una grabadora con tarjetas SD y pilas ofrece mucha mayor fiabilidad."
+    },
+    {
+      "question": "¿Es mejor un patrón cardioide o supercardioide en un evento?",
+      "answer": "Ambos aíslan bien, aunque el cardioide perdona mejor si el invitado gira un poco la cabeza. El supercardioide rechaza más el ruido lateral pero tiene un lóbulo trasero sensible que hay que vigilar."
+    },
+    {
+      "question": "¿Debo eliminar el 100 % del ruido de cafetería al editar?",
+      "answer": "No. Conviene atenuar el ruido para que la voz domine con claridad, pero dejar un leve ambiente natural evita que la voz suene metálica y aporta contexto auténtico de grabación en directo."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-microfonos-inalambricos-solapa-podcast",
+    "mejores-grabadoras-portatiles-podcast",
+    "dji-mic-2",
+    "rode-wireless-pro",
+    "mejores-microfonos-podcast",
+    "mejores-interfaces-audio-podcast"
+  ]
+}

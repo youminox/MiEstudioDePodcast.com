@@ -1,0 +1,187 @@
+{
+  "id": 160,
+  "slug": "luz-dura-vs-luz-difusa-softbox-grid",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "iluminacion-estudio-podcast",
+  "title": "Luz Dura vs Luz Difusa: Para Qué Sirve el Softbox y el Grid",
+  "metaDescription": "Cómo el tamaño de la fuente de luz suaviza arrugas y sombras, y cómo una rejilla (egg crate) evita que la luz lave tu fondo.",
+  "primaryKeyword": "luz dura vs luz difusa softbox rejilla grid",
+  "secondaryKeywords": [
+    "luz dura vs luz difusa softbox rejilla grid guia",
+    "luz dura vs luz difusa softbox rejilla grid estudio podcast",
+    "iluminacion estudio podcast"
+  ],
+  "searchIntentSummary": "Intención educativa y técnica paso a paso para resolver: luz dura vs luz difusa softbox rejilla grid.",
+  "amazonBrandsModels": [],
+  "gearSpecBadge": {
+    "category": "Óptica de Iluminación para Estudio",
+    "connectivity": "Montura Bowens estándar (Softbox parabólico + Grid)",
+    "gainOrResolution": "Difusión 1–2 pasos · Rejilla 40°–45°",
+    "idealRoom": "Habitaciones pequeñas con paredes claras cerca de la mesa",
+    "keyAlert": "Un foco grande sin grid rebota en paredes blancas y deja el fondo plano y lavado"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-14",
+  "publishedAt": "2027-02-14",
+  "updatedAt": "2027-02-14",
+  "readTime": "6 min de lectura",
+  "wordCount": 1179,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La diferencia entre luz dura y luz difusa no depende de la potencia del foco ni de su precio, sino del tamaño aparente de la fuente respecto al rostro del locutor. Un LED COB desnudo proyecta sombras duras y marca cada poro o brillo en la piel; al acoplarle un softbox de 60 a 90 cm la fuente se vuelve amplia y envuelve la cara con transiciones suaves. Añadir una rejilla tipo panal (grid o egg crate) concentra ese haz suave hacia ti para que no ilumine las paredes traseras.",
+  "comparisonTable": {
+    "caption": "Comparativa óptica: foco desnudo, softbox abierto y softbox con rejilla grid",
+    "headers": [
+      "Configuración",
+      "Transición luz-sombra",
+      "Control sobre el fondo",
+      "Pérdida de potencia",
+      "Uso recomendado en videopodcast"
+    ],
+    "rows": [
+      [
+        "Foco LED COB desnudo / reflector",
+        "Dura y cortante",
+        "Nulo (ilumina toda la sala)",
+        "0 pasos",
+        "Luz de recorte trasera o rebote contra techo/pared"
+      ],
+      [
+        "Softbox abierto (sin grid)",
+        "Muy suave y envolvente",
+        "Bajo (derrama mucha luz lateral)",
+        "1 a 1,5 pasos",
+        "Estudios amplios donde quieres rellenar todo el set"
+      ],
+      [
+        "Softbox + Rejilla (Grid 40°–45°)",
+        "Suave en el rostro",
+        "Alto (haz direccional focalizado)",
+        "1,5 a 2 pasos",
+        "Dormitorios y despachos pequeños con fondo oscuro o RGB"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Amaran Light Dome Mini SE (58 cm con Grid)",
+      "badge": "Softbox Compacto con Rejilla",
+      "bestFor": "Escritorios pegados a la pared donde necesitas luz suave montura Bowens sin ocupar media habitación.",
+      "category": "Modificador Softbox Octagonal",
+      "connectivity": "Montura Bowens universal",
+      "keySpecHighlight": "58 cm diámetro · Apertura rápida · Incluye Grid",
+      "priceRange": "75 € – 95 €",
+      "keySpecs": [
+        "Diseño parabólico de 8 varillas con apertura rápida tipo paraguas",
+        "Incluye tela difusora frontal de 1,5 pasos y bafle interior",
+        "Incluye rejilla de tela (grid) de 40 grados para controlar el derrame"
+      ],
+      "pros": [
+        "Cabe sin chocar con el techo ni con el brazo del micrófono en cuartos pequeños",
+        "Montaje en menos de 15 segundos para estudios desmontables"
+      ],
+      "cons": [
+        "Su tamaño de 58 cm exige colocarlo cerca (80–110 cm) para mantener suavidad máxima"
+      ],
+      "analysis": "Para un estudio doméstico de videopodcast, un softbox de alrededor de 60 cm con grid incluido ofrece el mejor equilibrio entre suavidad facial y espacio físico disponible alrededor de la mesa.",
+      "queryES": "Amaran Light Dome Mini SE softbox Bowens",
+      "queryUS": "Amaran Light Dome Mini SE softbox Bowens"
+    },
+    {
+      "name": "Neewer Octagonal Softbox 65 cm Apertura Rápida con Grid",
+      "badge": "Alternativa Económica",
+      "bestFor": "Primeros kits de iluminación con focos Godox, SmallRig o Neewer montura Bowens.",
+      "category": "Softbox Parabólico Económico",
+      "connectivity": "Montura Bowens universal",
+      "keySpecHighlight": "65 cm · Doble difusor + Grid incluidos",
+      "priceRange": "55 € – 75 €",
+      "keySpecs": [
+        "Diámetro de 65 cm con interior plateado de alta reflectancia",
+        "Doble capa de difusión blanca y rejilla tipo huevo (egg crate) en la caja",
+        "Mecanismo de plegado rápido con anillo metálico Bowens"
+      ],
+      "pros": [
+        "Trae la rejilla incluida de serie por un precio muy ajustado",
+        "Funciona con prácticamente cualquier foco LED COB estándar del mercado"
+      ],
+      "cons": [
+        "Las varillas son algo más rígidas de cerrar que las de gamas superiores"
+      ],
+      "analysis": "Demuestra que no hace falta gastar cientos de euros en modificadores para transformar un foco LED barato: pasar de la cazoleta metálica de serie a un octabox de 65 cm con rejilla cambia por completo la estética de la piel en cámara.",
+      "queryES": "Neewer softbox octagonal 65cm grid bowens",
+      "queryUS": "Neewer 65cm parabolic softbox bowens grid"
+    }
+  ],
+  "sections": [
+    {
+      "id": "tamano-aparente-ley-optica",
+      "heading": "La regla física que explica todo: el tamaño relativo de la fuente",
+      "level": 2,
+      "paragraphs": [
+        "Mucha gente cree que la luz dura o suave depende del material de la tela difusora o de la marca del foco LED. En realidad, el factor determinante es el tamaño aparente de la superficie emisora visto desde el sujeto. El sol es gigantesco, pero al estar tan lejos parece un punto diminuto en el cielo y por eso proyecta sombras duras a mediodía; en un día nublado, toda la capa de nubes actúa como una pantalla gigante y las sombras casi desaparecen.",
+        "En tu estudio ocurre exactamente lo mismo. Un foco LED COB sin modificador mide apenas 3 o 4 centímetros: los rayos salen desde un punto muy estrecho y dibujan bordes cortantes bajo tu nariz, tu barbilla y el brazo del micrófono. Al acoplar un softbox de 60 o 85 cm y acercarlo a un metro de tu cara, la luz envuelve tus rasgos desde múltiples ángulos simultáneos, suavizando arrugas y transiciones."
+      ]
+    },
+    {
+      "id": "por-que-necesitas-doble-difusion",
+      "heading": "Para qué sirven el bafle interior y la tela frontal del softbox",
+      "level": 2,
+      "paragraphs": [
+        "Un buen softbox parabólico no solo agranda la fuente; también reparte la intensidad de forma uniforme. Si solo pusieras una tela blanca delante de un LED potente, el centro brillaría muchísimo más que los bordes (efecto hotspot) y seguirías teniendo un núcleo de luz algo duro.",
+        "Por eso los softboxes de calidad incluyen un deflector interior pequeño que rebota la luz hacia las paredes plateadas del octabox antes de cruzar la tela exterior. Esa doble difusión convierte toda la superficie frontal de 60 u 80 cm en un panel homogéneo, lo que además genera un reflejo circular muy natural en los ojos (catchlight)."
+      ]
+    },
+    {
+      "id": "que-hace-la-rejilla-grid",
+      "heading": "Qué hace exactamente la rejilla (grid o egg crate) y cuándo ponerla",
+      "level": 2,
+      "paragraphs": [
+        "El problema de un softbox abierto en una habitación pequeña es que emite luz en un cono muy ancho de casi 140 grados. Aunque tú estés bien iluminado, esa luz lateral rebota en las paredes blancas, lava el color de las luces LED RGB del fondo y aplana el contraste de la escena.",
+        "La rejilla de tela negra (llamada grid o egg crate por su forma de huevera) se pega con velcro al borde frontal del softbox. Sus celdas bloquean los rayos oblicuos que escapan hacia los lados y dejan pasar únicamente los que viajan hacia delante en un ángulo de 40 o 45 grados. Así conservas exactamente la misma suavidad en tu rostro mientras mantienes el fondo oscuro, contrastado y cinematográfico."
+      ],
+      "callout": {
+        "label": "Regla de distancia y potencia",
+        "text": "Poner el grid reduce la salida de luz en aproximadamente medio paso y exige apuntar el softbox con precisión hacia tu cara. A cambio, te permite colocar la mesa a menos de un metro de la pared trasera sin quemar el decorado."
+      }
+    },
+    {
+      "id": "cuando-usar-luz-dura-a-proposito",
+      "heading": "Cuándo sí conviene usar luz dura de forma intencionada",
+      "level": 2,
+      "paragraphs": [
+        "La luz dura no es mala por defecto; simplemente es más difícil de controlar y menos favorecedora para pieles cansadas o gafas. Sin embargo, funciona de maravilla como luz de recorte trasera (hair light o rim light) apuntando desde atrás hacia los hombros para separarte del fondo con un perfil nítido.",
+        "También puedes usar una fuente pequeña y dura con foco Fresnel o snoot para proyectar una textura geométrica o un haz de luz cálida sobre la estantería del fondo, creando profundidad visual en un set pequeño."
+      ],
+      "bullets": [
+        "Usa luz difusa + grid como luz principal (Key Light) a 45 grados de la cámara.",
+        "Usa luz dura o semidura controlada para recortar hombros o dibujar acentos en la pared trasera."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Es mejor un panel LED plano con difusor o un foco COB con softbox?",
+      "answer": "Un foco COB con softbox de 60–85 cm ofrece una luz notablemente más envolvente y natural porque su superficie emisora es mucho mayor y permite acoplar una rejilla grid profunda para controlar el derrame hacia el fondo."
+    },
+    {
+      "question": "¿Qué tamaño de softbox necesito para un escritorio pequeño?",
+      "answer": "Entre 55 y 65 cm de diámetro (como el Amaran Light Dome Mini SE o un octabox de 65 cm). Tamaños de 90 o 120 cm resultan demasiado voluminosos en habitaciones normales y chocan con el brazo del micrófono."
+    },
+    {
+      "question": "¿El grid endurece la luz del softbox?",
+      "answer": "No de forma apreciable en el rostro, porque el tamaño de la superficie emisora sigue siendo el mismo. Solo estrecha el haz direccional para que la luz no se desperdicie iluminando las paredes laterales o el fondo."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-kits-iluminacion-led-videopodcast",
+    "elgato-key-light",
+    "amaran-100x-s",
+    "amaran-60d-s-vs-godox-sl60iid",
+    "mejores-microfonos-podcast",
+    "mejores-microfonos-inalambricos-solapa-podcast"
+  ]
+}

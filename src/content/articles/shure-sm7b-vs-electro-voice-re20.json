@@ -1,0 +1,211 @@
+{
+  "id": 295,
+  "slug": "shure-sm7b-vs-electro-voice-re20",
+  "type": "transactional",
+  "transactionalSubtype": "vs-comparison",
+  "cluster": "microfonos-podcast",
+  "title": "Shure SM7B vs Electro-Voice RE20: Titanes del Broadcast",
+  "metaDescription": "Enfrentamos los dos estándares absolutos de radio profesional: efecto proximidad del SM7B frente a tecnología Variable-D del RE20.",
+  "primaryKeyword": "shure sm7b vs electro voice re20",
+  "secondaryKeywords": [
+    "shure sm7b vs electro voice re20 amazon",
+    "shure sm7b vs electro voice re20 espana",
+    "shure sm7b vs electro voice re20 precio",
+    "microfonos podcast"
+  ],
+  "searchIntentSummary": "Intención comercial (vs-comparison) orientada a comparar y elegir Shure SM7B, Electro-Voice RE20 en Amazon.",
+  "amazonBrandsModels": [
+    "Shure SM7B",
+    "Electro-Voice RE20"
+  ],
+  "gearSpecBadge": {
+    "category": "Comparativa Dinámicos Broadcast XLR",
+    "connectivity": "XLR balanceado (no requieren +48V Phantom)",
+    "gainOrResolution": "SM7B: -59 dBV/Pa · RE20: -57 dBV/Pa (1,5 mV/Pa)",
+    "idealRoom": "Habitaciones sin tratar, cabinas de radio y mesas con 2+ locutores",
+    "keyAlert": "Ambos piden 55–60 dB de ganancia limpia o un activador tipo Cloudlifter"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-23",
+  "publishedAt": "2027-04-23",
+  "updatedAt": "2027-04-23",
+  "readTime": "7 min de lectura",
+  "wordCount": 1321,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Shure SM7B es la mejor elección si buscas una voz cálida, íntima y con agudos suaves que perdone sibilancias y salas con algo de eco. El Electro-Voice RE20 gana si te mueves mucho frente al micrófono o trabajas con invitados inexpertos, ya que su tecnología Variable-D elimina casi por completo el efecto proximidad y mantiene un timbre consistente aunque te alejes unos centímetros.",
+  "comparisonTable": {
+    "caption": "Especificaciones técnicas frente a frente: Shure SM7B vs Electro-Voice RE20",
+    "headers": [
+      "Característica",
+      "Shure SM7B",
+      "Electro-Voice RE20"
+    ],
+    "rows": [
+      [
+        "Tipo y patrón polar",
+        "Dinámico cardioide",
+        "Dinámico cardioide (Variable-D)"
+      ],
+      [
+        "Respuesta en frecuencia",
+        "50 Hz – 20 kHz",
+        "45 Hz – 18 kHz"
+      ],
+      [
+        "Sensibilidad",
+        "-59,0 dBV/Pa (1,12 mV)",
+        "-57,0 dBV/Pa (1,5 mV)"
+      ],
+      [
+        "Efecto proximidad",
+        "Marcado al acercarse (más cuerpo)",
+        "Casi nulo gracias a Variable-D"
+      ],
+      [
+        "Interruptores físicos",
+        "Corte de graves + realce de presencia",
+        "Filtro paso alto (bass roll-off)"
+      ],
+      [
+        "Peso aproximado",
+        "765 g",
+        "737 g (exige suspensión 309A aparte)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Shure SM7B",
+      "badge": "Rey del Podcast Moderno",
+      "bestFor": "Locutores con voz brillante o sibilante y estudios domésticos que buscan el clásico tono íntimo de podcast.",
+      "category": "Micrófono Dinámico Broadcast",
+      "connectivity": "XLR 3 pines balanceado",
+      "keySpecHighlight": "-59 dBV/Pa · Interruptor Presence Boost",
+      "priceRange": "365 € – 415 €",
+      "keySpecs": [
+        "Cápsula dinámica cardioide con aislamiento interno por suspensión neumática",
+        "Blindaje electromagnético frente a zumbidos de monitores y fuentes cercanas",
+        "Dos filtros traseros: atenuación de graves y realce de presencia en medios-agudos",
+        "Incluye dos espumas antipop intercambiables (estándar y gruesa RK345)"
+      ],
+      "pros": [
+        "Controla de forma natural las eses agresivas y picos estridentes",
+        "Su efecto proximidad aporta peso y autoridad a voces finas o agudas",
+        "Soporte en horquilla integrado con rosca directa y gran estabilidad"
+      ],
+      "cons": [
+        "Exige al menos 60 dB de ganancia limpia para no introducir ruido de previo",
+        "Si el locutor se separa 15 cm, la voz pierde cuerpo con rapidez"
+      ],
+      "analysis": "El Shure SM7B se ha convertido en la silueta reconocible de miles de videopodcasts por méritos propios, aunque su fama nace de décadas en estudios de grabación y radio. Su perfil sonoro redondea ligeramente los agudos ásperos y añade una densidad agradable en los graves medios cuando hablas cerca de la espuma gruesa. Esa misma característica lo hace muy agradecido con voces femeninas brillantes o locutores con tendencia a sibilancias fuertes, además de rechazar con eficacia el eco de habitaciones sin paneles.",
+      "queryES": "Shure SM7B microfono dinamico",
+      "queryUS": "Shure SM7B dynamic vocal microphone"
+    },
+    {
+      "name": "Electro-Voice RE20",
+      "badge": "Estándar de Radio Profesional",
+      "bestFor": "Mesas de debate, locutores expresivos que gesticulan mucho y voces muy graves que suenan embarradas en el SM7B.",
+      "category": "Micrófono Dinámico Variable-D",
+      "connectivity": "XLR 3 pines balanceado",
+      "keySpecHighlight": "Tecnología Variable-D · Cero efecto proximidad",
+      "priceRange": "440 € – 510 €",
+      "keySpecs": [
+        "Diseño acústico Variable-D con ranuras posteriores que anulan el efecto proximidad",
+        "Bobina interna humbucking para rechazar interferencias eléctricas a 50/60 Hz",
+        "Respuesta más abierta en medios-altos que aporta claridad inmediata sin EQ",
+        "Conmutador de atenuación de graves para compensar salas resonantes"
+      ],
+      "pros": [
+        "Puedes mover la cabeza o inclinarte hacia notas sin que cambie el timbre",
+        "Voces naturalmente profundas suenan definidas y sin bola de graves",
+        "Rechazo fuera de eje sumamente uniforme y natural"
+      ],
+      "cons": [
+        "Es largo y aparatoso en cámara; suele requerir su suspensión elástica 309A aparte",
+        "No incluye espuma antipop externa voluminosa de serie, aunque lleva filtro interno"
+      ],
+      "analysis": "El Electro-Voice RE20 es el micrófono que ves en casi todas las emisoras de radio hablada estadounidenses por una razón técnica muy concreta: su patente Variable-D. En un cardioide convencional, acercar los labios a dos centímetros dispara los graves de golpe. El RE20 ventila la parte trasera de la cápsula mediante ranuras calculadas para que el timbre a 3 cm y a 20 cm sea prácticamente idéntico. Si grabas con invitados que olvidan mantener la distancia fija o tienes una voz de barítono que se vuelve opaca en el SM7B, el RE20 entrega claridad lista para emitir.",
+      "queryES": "Electro-Voice RE20 microfono broadcast",
+      "queryUS": "Electro-Voice RE20 broadcast microphone"
+    }
+  ],
+  "sections": [
+    {
+      "id": "variable-d-vs-proximidad",
+      "heading": "Efecto proximidad frente a Variable-D: la diferencia que más se nota",
+      "level": 2,
+      "paragraphs": [
+        "La distinción técnica más importante entre ambos micrófonos no está en el precio ni en el diseño, sino en cómo responden a tu distancia respecto a la rejilla. El Shure SM7B exhibe un efecto proximidad acusado: si hablas pegado a la espuma gruesa obtienes ese sonido denso y cinematográfico; si te echas hacia atrás para reírte, el peso grave desaparece.",
+        "El Electro-Voice RE20 fue concebido precisamente para eliminar ese problema en locutores de radio que consultan guiones o giran la cabeza. Su tubo acústico Variable-D iguala la presión sonora de bajas frecuencias a distintas distancias, logrando una pista mucho más estable sin tener que automatizar la ecualización en posproducción."
+      ],
+      "callout": {
+        "label": "Consejo para entrevistas",
+        "text": "Si invitas cada semana a personas sin experiencia ante el micro, el RE20 perdona mucho mejor que cambien de postura mientras hablan."
+      }
+    },
+    {
+      "id": "perfil-sonoro-y-timbre",
+      "heading": "Firma sonora: calidez oscura frente a claridad y articulación",
+      "level": 2,
+      "paragraphs": [
+        "En pruebas ciegas con la misma interfaz, el Shure SM7B suena más oscuro y aterciopelado en plano neutro, suavizando consonantes duras y sibilancias. Si tu voz es aguda o metálica, ese carácter es oro puro; si tu voz ya es grave y poco articulada, conviene activar el interruptor trasero de Presence Boost para recuperar aire en los 3–5 kHz.",
+        "El Electro-Voice RE20 tiene una transición más lineal en medios y un ligero énfasis natural alrededor de los 4 a 8 kHz que hace destacar la dicción sobre música o en conversaciones rápidas con varias voces superpuestas."
+      ]
+    },
+    {
+      "id": "ganancia-previos-y-activadores",
+      "heading": "Requisitos de ganancia: ¿necesitan Cloudlifter o FetHead?",
+      "level": 2,
+      "paragraphs": [
+        "Ambos modelos son dinámicos de baja sensibilidad y necesitan una interfaz con buena reserva de ganancia limpia. El SM7B marca -59 dBV/Pa y suele pedir entre 58 y 62 dB reales; el RE20 es apenas un par de decibelios más sensible (-57 dBV/Pa), por lo que también exige previos potentes.",
+        "Con interfaces modernas de 69 a 76 dB de rango limpio —como la Focusrite Vocaster Two, Scarlett 2i2 4th Gen, Audient iD4 MkII o RødeCaster Duo/Pro II— puedes conectar cualquiera de los dos directamente por XLR sin activador externo. Solo si usas una interfaz antigua con 50–55 dB de ganancia máxima necesitarás un Cloudlifter CL-1 o Triton FetHead."
+      ]
+    },
+    {
+      "id": "ergonomia-brazos-y-camara",
+      "heading": "Peso, montaje en brazo y presencia en cámara para videopodcast",
+      "level": 2,
+      "paragraphs": [
+        "Los dos micrófonos superan los 730 gramos, así que descarta los brazos articulados baratos de muelles vistos porque cederán con el tiempo. Necesitarás un soporte robusto como el Røde PSA1+ o el Elgato Wave Mic Arm LP bien apretado.",
+        "En el apartado práctico, el SM7B lleva su horquilla y suspensión neumática integradas y admite cables XLR desde atrás sin ocupar espacio extra. El RE20, en cambio, es un cilindro largo que muchas veces se monta en su araña elástica oficial Electro-Voice 309A, un conjunto voluminoso que ocupa bastante más encuadre si grabas vídeo en plano medio."
+      ],
+      "bullets": [
+        "El Shure SM7B integra suspensión interna y viene con dos filtros antipop de espuma.",
+        "El Electro-Voice RE20 suele pedir la pinza básica 81715 incluida o la suspensión 309A opcional si golpeas la mesa."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Veredicto final: cuál comprar según tu voz y formato",
+    "paragraphs": [
+      "Compra el Shure SM7B si grabas en solitario o con coanfitriones habituales que saben mantener una distancia constante del micrófono, si buscas esa textura vocal cálida y ligeramente comprimida que perdona habitaciones sin tratar, o si quieres una estética limpia y compacta en plano de cámara.",
+      "Elige el Electro-Voice RE20 si tienes una voz naturalmente profunda que tiende a sonar turbia, si grabas con invitados que se mueven mucho en la silla, o si priorizas una articulación cristalina en tertulias rápidas sin depender del efecto proximidad."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El Shure SM7dB es mejor opción que el SM7B normal frente al RE20?",
+      "answer": "El SM7dB ofrece exactamente la misma cápsula y sonido que el SM7B clásico, pero integra un previo activo de +18 o +28 dB alimentado por +48V. Si tu interfaz tiene poca ganancia y no quieres comprar un activador aparte, el SM7dB simplifica el cableado; si tu interfaz ya da 70 dB limpios, el SM7B estándar ahorra dinero."
+    },
+    {
+      "question": "¿Cuál rechaza mejor el ruido de fondo en una habitación sin tratar?",
+      "answer": "El Shure SM7B tiene un rechazo ligeramente más cerrado cuando hablas pegado a la espuma gruesa, aunque ambos ofrecen un aislamiento excelente frente a micrófonos de condensador siempre que respetes una distancia de 5 a 12 cm."
+    },
+    {
+      "question": "¿El Electro-Voice RE20 necesita filtro antipop externo?",
+      "answer": "Incluye un filtro antipop interno muy eficaz bajo la rejilla metálica, por lo que en ángulo de 45 grados rara vez produce golpes de aire en las letras P o B sin necesidad de añadir una pantalla externa."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-microfonos-podcast",
+    "microfono-dinamico-vs-condensador-podcast",
+    "como-ajustar-ganancia-microfono-podcast",
+    "usb-vs-xlr-microfono-podcast",
+    "mejores-microfonos-inalambricos-solapa-podcast",
+    "mejores-grabadoras-portatiles-podcast"
+  ]
+}

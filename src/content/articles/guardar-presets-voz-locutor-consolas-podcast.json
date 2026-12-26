@@ -1,0 +1,196 @@
+{
+  "id": 250,
+  "slug": "guardar-presets-voz-locutor-consolas-podcast",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "interfaces-mezcladoras-audio",
+  "title": "Cómo Guardar Presets de Voz por Locutor en Consolas Digitales",
+  "metaDescription": "Crea perfiles a medida para voces graves, agudas o invitadas con ecualización y compresión guardadas para empezar a grabar en 10 segundos.",
+  "primaryKeyword": "como configurar presets voz por invitado consola",
+  "secondaryKeywords": [
+    "como configurar presets voz por invitado consola guia",
+    "como configurar presets voz por invitado consola estudio podcast",
+    "interfaces mezcladoras audio"
+  ],
+  "searchIntentSummary": "Intención educativa y técnica paso a paso para resolver: como configurar presets voz por invitado consola.",
+  "amazonBrandsModels": [],
+  "gearSpecBadge": {
+    "category": "Procesamiento DSP y Flujo de Consola",
+    "connectivity": "Consolas Digitales (RødeCaster, DLZ Creator, Vocaster Hub)",
+    "gainOrResolution": "Cadena: HPF + Puerta + EQ + Compresor + De-Esser",
+    "idealRoom": "Estudios con varios copresentadores o invitados recurrentes",
+    "keyAlert": "Guarda siempre el preset asociado al micrófono concreto que usa esa persona"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-31",
+  "publishedAt": "2027-03-31",
+  "updatedAt": "2027-03-31",
+  "readTime": "6 min de lectura",
+  "wordCount": 1176,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para guardar presets de voz útiles en una consola digital de podcast, configura la cadena de procesamiento en orden lógico —ganancia base, filtro paso alto (80–100 Hz), puerta de ruido suave, ecualización correctiva, compresor 3:1 y de-esser— y guárdala como plantilla por tipo de voz o locutor habitual. De este modo, en consolas como la RødeCaster Pro II, la RødeCaster Duo o la Mackie DLZ Creator cargas el perfil de cada participante en segundos.",
+  "comparisonTable": {
+    "caption": "Parámetros base recomendados según el perfil vocal del locutor",
+    "headers": [
+      "Módulo DSP",
+      "Voz Grave / Masculina",
+      "Voz Aguda / Femenina",
+      "Invitado Esporádico (Seguro)"
+    ],
+    "rows": [
+      [
+        "Filtro Paso Alto (HPF)",
+        "85 – 100 Hz",
+        "100 – 120 Hz",
+        "90 Hz"
+      ],
+      [
+        "Ecualización (EQ)",
+        "Recorte -3 dB en 200 Hz · +2 dB en 4 kHz",
+        "Recorte -2 dB en 3 kHz · +2 dB en 160 Hz",
+        "Plana con recorte suave -2 dB en 250 Hz"
+      ],
+      [
+        "Compresor",
+        "Ratio 3:1 · Ataque 15 ms · Relajación 80 ms",
+        "Ratio 3.5:1 · Ataque 10 ms · Relajación 70 ms",
+        "Ratio 4:1 · Ataque 8 ms · Limitador activo"
+      ],
+      [
+        "De-Esser",
+        "Suave en 6–7 kHz (-2 dB)",
+        "Moderado en 6,5–8 kHz (-4 dB)",
+        "Suave en 7 kHz (-3 dB)"
+      ],
+      [
+        "Puerta de ruido (Gate)",
+        "Umbral -48 dB · Rango -18 dB",
+        "Umbral -50 dB · Rango -18 dB",
+        "Desactivada o muy suave (-55 dB)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "RødeCaster Pro II",
+      "badge": "Referencia en Presets DSP",
+      "bestFor": "Estudios de hasta 4 locutores que quieren guardar perfiles completos por micrófono, voz y show.",
+      "category": "Consola Digital de Producción",
+      "connectivity": "4x XLR/TRS · Dual USB-C · Bluetooth · microSD",
+      "keySpecHighlight": "Presets de canal + Show completos · Previos 76 dB",
+      "priceRange": "640 € – 720 €",
+      "keySpecs": [
+        "Cuatro previos Revolution de 76 dB con perfiles preajustados por modelo de micrófono",
+        "Cadena APHEX completa por canal (HPF, De-Esser, Gate, Compresor, EQ, Exciter)",
+        "Memoria interna para guardar Shows completos y presets individuales de usuario",
+        "Grabación multipista en microSD con opción de guardar pistas limpias pre-fader o procesadas"
+      ],
+      "pros": [
+        "Cargas la configuración exacta de un copresentador en dos toques de pantalla",
+        "Permite grabar audio limpio (dry) en paralelo por si un ajuste resulta excesivo"
+      ],
+      "cons": [
+        "Inversión elevada si solo grabas en solitario"
+      ],
+      "analysis": "La RødeCaster Pro II es la consola que popularizó los presets granulares en podcasting. Te permite partir de un perfil calibrado para tu micrófono concreto (como el SM7B o el PodMic) y encima guardar tus propios ajustes de ecualización y compresión con el nombre de cada locutor habitual.",
+      "queryES": "RodeCaster Pro II consola podcast",
+      "queryUS": "RodeCaster Pro II podcast console"
+    },
+    {
+      "name": "RødeCaster Duo",
+      "badge": "Presets en Formato Compacto",
+      "bestFor": "Estudios de 1 o 2 locutores que buscan la misma potencia DSP y memoria de presets en mitad de espacio.",
+      "category": "Consola Digital Compacta",
+      "connectivity": "2x XLR/TRS · Dual USB-C · Bluetooth · microSD",
+      "keySpecHighlight": "Mismo motor APHEX y presets que Pro II",
+      "priceRange": "480 € – 540 €",
+      "keySpecs": [
+        "Dos entradas combo XLR/TRS con 76 dB de ganancia y memoria de perfiles por canal",
+        "Procesamiento APHEX completo con vistas simple y avanzada en pantalla táctil",
+        "Receptor inalámbrico Series IV integrado para guardar también presets de lavaliers Røde"
+      ],
+      "pros": [
+        "Misma flexibilidad de guardado de shows y presets que la hermana mayor",
+        "Perfecta para escritorios pequeños con un anfitrión y un invitado presencial"
+      ],
+      "cons": [
+        "Limitada a dos entradas físicas XLR"
+      ],
+      "analysis": "Si grabas entrevistas de dos personas o un programa fijo con un copresentador, la RødeCaster Duo ofrece exactamente el mismo motor de presets y memoria de escenas que la Pro II, permitiéndote alternar entre un perfil de invitado tímido y otro de voz potente en segundos.",
+      "queryES": "RodeCaster Duo consola",
+      "queryUS": "RodeCaster Duo audio studio"
+    }
+  ],
+  "sections": [
+    {
+      "id": "orden-logico-cadena-vocal",
+      "heading": "El orden exacto de la cadena vocal antes de guardar un preset",
+      "level": 2,
+      "paragraphs": [
+        "Muchos podcasters cometen el error de empezar aplicando ecualización o excitadores de graves antes de controlar la ganancia de entrada y limpiar las frecuencias inservibles. Un preset fiable siempre se construye de izquierda a derecha siguiendo el flujo de la señal.",
+        "Primero ajusta la ganancia analógica del previo para que la voz normal pique entre -18 dBFS y -12 dBFS. A continuación activa el filtro paso alto (HPF) entre 80 y 100 Hz para eliminar golpes en la mesa y vibraciones del aire acondicionado. Solo después añade una compresión moderada (ratio 3:1), corrige resonancias nasales o graves embarrados con la EQ y remata con un de-esser suave."
+      ]
+    },
+    {
+      "id": "tres-perfiles-base-estudio",
+      "heading": "Los tres perfiles maestros que todo estudio debería tener guardados",
+      "level": 2,
+      "paragraphs": [
+        "Además de guardar un preset con el nombre de cada presentador fijo (por ejemplo, 'Carlos - SM7B' o 'Laura - PodMic'), conviene crear tres plantillas genéricas para invitados que llegan por primera vez al estudio y no conoces su timbre.",
+        "El perfil 'Voz Grave Resonante' limpia la zona de 180–250 Hz para evitar sonido encajonado y da un toque de aire en 4–5 kHz. El perfil 'Voz Aguda o Sibilante' doma los 6–8 kHz con un de-esser algo más firme y redondea el cuerpo en 160 Hz. Por último, el perfil 'Invitado Dinámico' prioriza un compresor rápido (ratio 4:1) con limitador de seguridad para evitar saturaciones si el invitado ríe fuerte o se acerca de golpe al micrófono."
+      ],
+      "callout": {
+        "label": "Regla de oro",
+        "text": "Evita usar puertas de ruido agresivas en el preset de un invitado nuevo: si habla bajito al final de las frases, la puerta cortará las últimas sílabas."
+      }
+    },
+    {
+      "id": "guardar-en-rodecaster-dlz-vocaster",
+      "heading": "Cómo guardar y exportar perfiles en RødeCaster, Mackie DLZ y Vocaster Hub",
+      "level": 2,
+      "paragraphs": [
+        "En consolas RødeCaster Pro II y Duo, entra en los ajustes del canal, activa el modo avanzado de procesamiento para afinar cada módulo y guarda el conjunto pulsando en la biblioteca de presets del propio canal; además puedes guardar un 'Show' completo si cada episodio cambia de reparto.",
+        "En la Mackie DLZ Creator puedes almacenar configuraciones por canal y recuperar modos de trabajo completos (Easy, Enhanced o Pro). En interfaces asistidas por software como Focusrite Vocaster Hub o Elgato Wave Link, la lógica es idéntica: crea perfiles personalizados de EQ y dinámica y expórtalos o duplícalos antes de iniciar la grabación."
+      ],
+      "bullets": [
+        "Nombra los presets incluyendo siempre el modelo de micrófono utilizado (un preset para condensador no sirve para un dinámico).",
+        "Activa la grabación multipista sin procesar (pre-fader / dry) como respaldo por si un día cargas el preset equivocado."
+      ]
+    },
+    {
+      "id": "errores-frecuentes-presets",
+      "heading": "Errores comunes al reutilizar presets entre sesiones",
+      "level": 2,
+      "paragraphs": [
+        "El fallo más habitual es confiar ciegamente en un preset antiguo cuando el locutor cambia su distancia respecto al micrófono. Si alguien grabó su perfil a 8 cm de la cápsula y hoy se sienta a 25 cm, el umbral de la puerta de ruido y el compresor dejarán de actuar como esperabas.",
+        "También conviene evitar el abuso de procesadores tipo 'Aural Exciter' o 'Big Bottom' al máximo: en el monitoreo con auriculares suena espectacular los primeros cinco minutos, pero fatiga el oído del oyente en episodios de una hora."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Sirve el mismo preset de voz si cambio de micrófono en ese canal?",
+      "answer": "No es recomendable. Cada micrófono tiene una curva de respuesta y una sensibilidad distinta; un realce de agudos pensado para un Shure SM7B puede sonar estridente en un micrófono de condensador brillante."
+    },
+    {
+      "question": "¿Es mejor grabar el preset ya impreso en el audio o aplicarlo luego en edición?",
+      "answer": "Si tu consola permite grabación multipista limpia (dry) y procesada a la vez, haz ambas cosas: usas el audio procesado para publicar rápido o emitir en directo, y conservas la pista limpia por si necesitas corregir algún exceso."
+    },
+    {
+      "question": "¿Qué nivel de reducción de ganancia debe mostrar el compresor de un preset seguro?",
+      "answer": "En conversación normal, busca entre 2 y 4 dB de reducción de ganancia en los picos de voz; si la aguja baja 8 o 10 dB constantemente, el sonido perderá naturalidad y subirá el ruido de fondo al respirar."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-interfaces-audio-podcast",
+    "mejores-consolas-mezcladoras-podcast",
+    "rodecaster-pro-ii",
+    "focusrite-scarlett-2i2-4th-gen",
+    "mejores-microfonos-podcast",
+    "mejores-microfonos-inalambricos-solapa-podcast"
+  ]
+}

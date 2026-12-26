@@ -1,0 +1,271 @@
+{
+  "id": 12,
+  "slug": "shure-sm7b",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "microfonos-podcast",
+  "title": "Shure SM7B: Análisis, Ganancia Necesaria y Opiniones",
+  "metaDescription": "Análisis a fondo del micrófono dinámico rey del podcasting: respuesta en frecuencia, rechazo de eco, cuándo necesita Cloudlifter y alternativas.",
+  "primaryKeyword": "shure sm7b analisis opiniones",
+  "secondaryKeywords": [
+    "shure sm7b analisis opiniones amazon",
+    "shure sm7b analisis opiniones espana",
+    "shure sm7b analisis opiniones precio",
+    "microfonos podcast"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product) orientada a comparar y elegir Shure SM7B, Shure SM7dB, Electro-Voice RE20 en Amazon.",
+  "amazonBrandsModels": [
+    "Shure SM7B",
+    "Shure SM7dB",
+    "Electro-Voice RE20",
+    "Røde Procaster"
+  ],
+  "gearSpecBadge": {
+    "category": "Micrófono Dinámico Cardioide de Estudio / Broadcast",
+    "connectivity": "XLR balanceado de 3 pines (analógico puro)",
+    "gainOrResolution": "Sensibilidad -59 dBV/Pa (1,12 mV) · Requiere ≥60 dB de ganancia limpia",
+    "idealRoom": "Habitaciones sin tratamiento acústico o estudios con eco moderado",
+    "keyAlert": "Sin previo de al menos 60 dB de ganancia limpia o Cloudlifter, sonará bajo o con siseo"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-26",
+  "publishedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "readTime": "9 min de lectura",
+  "wordCount": 1750,
+  "requiresImage": true,
+  "image": "/images/articles/shure-sm7b.webp",
+  "imageAlt": "Micrófono dinámico Shure SM7B en acabado negro mate montado sobre brazo articulado en estudio de podcast con difusores de madera",
+  "imageWidth": 840,
+  "imageHeight": 560,
+  "directAnswer": "El Shure SM7B sigue siendo el estándar de la industria del podcasting por su combinación de tono cálido, rechazo fuera de eje frente a reverberación doméstica y aislamiento electromagnético frente a monitores y ordenadores. Su único peaje real es su baja sensibilidad (-59 dBV/Pa): exige al menos 60 dB de ganancia limpia en tu interfaz o un activador en línea tipo Cloudlifter CL-1 para rendir sin ruido de fondo.",
+  "comparisonTable": {
+    "caption": "Shure SM7B frente a sus tres rivales directos en Amazon",
+    "headers": [
+      "Modelo",
+      "Tipo / Cápsula",
+      "Sensibilidad / Ganancia",
+      "Preamplificador integrado",
+      "Perfil sonoro principal"
+    ],
+    "rows": [
+      [
+        "Shure SM7B",
+        "Dinámico cardioide",
+        "-59 dBV/Pa (exigente)",
+        "No (requiere previo ≥60 dB)",
+        "Cálido, suave en agudos, cero estridencias"
+      ],
+      [
+        "Shure SM7dB",
+        "Dinámico cardioide",
+        "-59 dBV/Pa (bypass) / +18 o +28 dB activo",
+        "Sí (+18 / +28 dB con +48V)",
+        "Idéntico al SM7B con previo integrado"
+      ],
+      [
+        "Electro-Voice RE20",
+        "Dinámico cardioide Variable-D",
+        "-57 dBV/Pa (exigente)",
+        "No (requiere previo ~60 dB)",
+        "Muy neutro, casi sin efecto de proximidad"
+      ],
+      [
+        "Røde Procaster",
+        "Dinámico cardioide",
+        "-56 dBV/Pa (medio-exigente)",
+        "No (requiere ~55 dB)",
+        "Medios marcados, perfil radiofónico directo"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Shure SM7B",
+      "badge": "Producto Analizado",
+      "bestFor": "Podcasters, locutores y streamers con interfaz potente (≥60 dB) que buscan sonido broadcast cálido y tolerante al eco.",
+      "category": "Micrófono Dinámico XLR",
+      "connectivity": "XLR 3 pines (impedancia 150 Ω)",
+      "keySpecHighlight": "50 Hz – 20 kHz · Aislamiento interno por suspensión neumática",
+      "priceRange": "360 € – 420 €",
+      "keySpecs": [
+        "Patrón polar cardioide uniforme con rechazo notable de ruido lateral y trasero",
+        "Respuesta en frecuencia de 50 Hz a 20.000 Hz con dos interruptores traseros (corte de graves y realce de presencia)",
+        "Suspensión neumática interna anti-vibraciones y blindaje contra zumbidos electromagnéticos de pantallas y fuentes de alimentación",
+        "Incluye dos antivientos intercambiables: estándar (A7WS grande para locución cercana y perfil fino)"
+      ],
+      "pros": [
+        "Suaviza sibilancias y voces ásperas mejor que casi cualquier condensador o dinámico económico",
+        "Rechaza con eficacia el eco de habitaciones sin paneles acústicos cuando se usa a 5–10 cm",
+        "Construcción blindada en acero y aluminio prácticamente indestructible"
+      ],
+      "cons": [
+        "Su baja sensibilidad (-59 dBV/Pa) obliga a tener interfaz de 60–70 dB o comprar Cloudlifter/FetHead aparte",
+        "Pesa 765 gramos: dobla o vence brazos articulados baratos de menos de 40 €"
+      ],
+      "analysis": "El Shure SM7B no se hizo omnipresente por estética en vídeo. Su cápsula sobre suspensión neumática interna y su rejilla profunda colocan la boca a una distancia ideal para controlar oclusivas sin antipop externo, sobre todo con la espuma A7WS incluida. En habitaciones domésticas sin paneles, su caída en agudos altos y su patrón cardioide estrecho evitan que los rebotes metálicos contaminen la voz. Además, no suena mal sin Cloudlifter: rinde igual siempre que tu interfaz entregue 60–70 dB limpios (EIN -125 dBu o mejor), como en las Scarlett 4th Gen, Vocaster o RødeCaster.",
+      "queryES": "Shure SM7B microfono estudio",
+      "queryUS": "Shure SM7B vocal dynamic microphone"
+    },
+    {
+      "name": "Shure SM7dB",
+      "badge": "Versión con Previo",
+      "bestFor": "Quienes quieren el sonido exacto del SM7B pero usan una interfaz modesta de 50–55 dB sin querer cables extra.",
+      "category": "Micrófono Dinámico Activo XLR",
+      "connectivity": "XLR 3 pines (requiere +48V si activas el previo)",
+      "keySpecHighlight": "Previo integrado +18 dB / +28 dB diseñado con Cloud",
+      "priceRange": "470 € – 530 €",
+      "keySpecs": [
+        "Misma cápsula dinámica y respuesta acústica que el Shure SM7B original",
+        "Preamplificador activo integrado con selector de +18 dB o +28 dB (alimentado por phantom +48V)",
+        "Interruptor de bypass real para usarlo como un SM7B pasivo tradicional si cambias de interfaz"
+      ],
+      "pros": [
+        "Elimina la necesidad de comprar Cloudlifter CL-1 y un segundo cable XLR",
+        "Funciona sin ruido con interfaces económicas como Scarlett Solo 3rd Gen o Behringer UMC202HD"
+      ],
+      "cons": [
+        "Cuesta alrededor de 100 € más que el SM7B estándar",
+        "Si tu interfaz ya ofrece 65–70 dB de ganancia limpia, pagas por un previo que no necesitas"
+      ],
+      "analysis": "El Shure SM7dB es un SM7B con preamplificador clase A integrado bajo licencia de Cloud Microphones. Si partes de una interfaz básica que apenas llega a 54 dB, el SM7dB te sale igual o más rentable que comprar el SM7B más un activador externo y otro cable XLR, dejando el brazo más limpio. Si ya tienes Vocaster, Scarlett 4th Gen o RødeCaster Duo, el SM7B clásico te ahorra unos 100 € con el mismo timbre.",
+      "queryES": "Shure SM7dB microfono",
+      "queryUS": "Shure SM7dB active dynamic microphone"
+    },
+    {
+      "name": "Electro-Voice RE20",
+      "badge": "Rival Broadcast Neutro",
+      "bestFor": "Locutores que se mueven mucho al hablar y prefieren un sonido neutro sin exceso de graves.",
+      "category": "Micrófono Dinámico Variable-D",
+      "connectivity": "XLR 3 pines",
+      "keySpecHighlight": "Tecnología Variable-D · Cero efecto de proximidad",
+      "priceRange": "450 € – 510 €",
+      "keySpecs": [
+        "Sistema Variable-D que mantiene constante la respuesta en graves aunque te acerques o alejes",
+        "Filtro paso alto seleccionable y suspensión interna antirruido",
+        "Sensibilidad de -57 dBV/Pa, ligeramente superior al SM7B pero igualmente exigente"
+      ],
+      "pros": [
+        "No engorda artificialmente la voz al pegarte a la rejilla",
+        "Claridad superior en voces muy graves o masculinas profundas"
+      ],
+      "cons": [
+        "Su soporte antichoque opcional 309A es grande, caro y casi obligatorio en brazos de mesa",
+        "Estética clásica voluminosa que tapa más parte de la cara en vídeo"
+      ],
+      "analysis": "El Electro-Voice RE20 es el gran rival histórico del SM7B en radio estadounidense. Su gran ventaja técnica frente al Shure es la tecnología Variable-D: si eres de los que gesticulan, giran la cabeza o se alejan diez centímetros en mitad de una frase, el RE20 conserva casi intacto el cuerpo de la voz sin cambios bruscos de graves. El SM7B, por el contrario, premia mantener una distancia fija y aporta esa calidez sedosa que perdona mejor los agudos ásperos.",
+      "queryES": "Electro Voice RE20 microfono",
+      "queryUS": "Electro Voice RE20 broadcast microphone"
+    },
+    {
+      "name": "Røde Procaster",
+      "badge": "Alternativa Económica XLR",
+      "bestFor": "Estudios con presupuesto ajustado que buscan estética y rechazo broadcast por menos de 200 €.",
+      "category": "Micrófono Dinámico XLR",
+      "connectivity": "XLR 3 pines",
+      "keySpecHighlight": "Respuesta enfocada en voz · Filtro antipop interno",
+      "priceRange": "165 € – 195 €",
+      "keySpecs": [
+        "Cápsula dinámica de alta salida (-56 dBV/Pa) optimizada para rango vocal",
+        "Cuerpo totalmente metálico de 745 g con filtro antipop interno",
+        "Compatible con montura de araña Røde PSM1"
+      ],
+      "pros": [
+        "Cuesta menos de la mitad que el Shure SM7B",
+        "Presencia vocal muy nítida sin necesidad de ecualización agresiva"
+      ],
+      "cons": [
+        "Agudos algo más secos y menos sedosos que el SM7B en voces sibilantes",
+        "También requiere un brazo robusto por su peso y una interfaz de al menos 55 dB"
+      ],
+      "analysis": "Si el presupuesto del estudio no da para rozar los 400 euros del Shure SM7B más una interfaz potente, el Røde Procaster ofrece un comportamiento sólido en habitaciones sin tratar por menos de la mitad. Tiene un carácter más brillante y directo en medios altos que ayuda a cortar en la mezcla, aunque carece del refinamiento en la zona alta y de los interruptores traseros de contorno del SM7B.",
+      "queryES": "Rode Procaster microfono dinamico",
+      "queryUS": "Rode Procaster broadcast dynamic microphone"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-suena-como-suena",
+      "heading": "Por qué el Shure SM7B sigue dominando el podcasting",
+      "level": 2,
+      "paragraphs": [
+        "El Shure SM7B nació en los años setenta para radio y estudios de grabación, y su vigencia en vídeo-podcast actuales responde a tres rasgos físicos concretos. El primero es la distancia real a la cápsula: gracias a la rejilla profunda y al antiviento, aunque pegues los labios a la espuma, el diafragma queda protegido a varios centímetros, suavizando golpes de aire en las letras p y b.",
+        "El segundo rasgo es su curva de respuesta. Frente a condensadores baratos que inflan los 8–12 kHz, el SM7B mantiene agudos contenidos y medios-graves musculosos, haciendo que voces nasales o estridentes suenen redondas tras una hora de charla."
+      ]
+    },
+    {
+      "id": "ganancia-cloudlifter-y-previos",
+      "heading": "La verdad sobre la ganancia: ¿necesitas un Cloudlifter?",
+      "level": 2,
+      "paragraphs": [
+        "Con -59 dBV/Pa de sensibilidad, el SM7B entrega mucha menos tensión que un condensador o un SM58. Si lo conectas a una interfaz antigua que solo alcanza 50–52 dB y silba al 90 %, notarás siseo o una pista grabada muy por debajo de -18 dBFS.",
+        "Sin embargo, hoy no siempre hace falta gastar 150 € en un Cloudlifter CL-1 o Triton FetHead. Si tu interfaz entrega 65–76 dB limpios con EIN en torno a -125 dBu o mejor, conectarlo directo por XLR funciona sin ruido."
+      ],
+      "bullets": [
+        "Interfaces que NO necesitan Cloudlifter: Focusrite Vocaster One/Two (70 dB), Focusrite Scarlett 4th Gen (69 dB), RødeCaster Duo/Pro II (76 dB), Audient iD4/iD14 MKII (58 dB justo al límite, aceptable a 5 cm).",
+        "Interfaces que SÍ agradecen Cloudlifter o FetHead: Focusrite Scarlett 2i2 3rd Gen (56 dB), Behringer UM2/UMC22, Steinberg UR22C o mezcladoras analógicas económicas con ruido de piso alto.",
+        "Alternativa directa si no tienes interfaz aún: comprar el Shure SM7dB, que integra el previo de +18/+28 dB dentro del propio cuerpo."
+      ],
+      "callout": {
+        "label": "Regla práctica de ganancia",
+        "text": "Ajusta el previo para que tus picos naturales hablando a 5–8 cm oscilen entre -12 dBFS y -6 dBFS en tu DAW; si para lograrlo pasas del 90 % de la rueda y oyes siseo en los silencios, necesitas más ganancia limpia o un activador."
+      }
+    },
+    {
+      "id": "interruptores-traseros-y-proximidad",
+      "heading": "Interruptores traseros: bass roll-off y realce de presencia",
+      "level": 2,
+      "paragraphs": [
+        "En la trasera, bajo una placa atornillada, el SM7B esconde dos filtros pasivos: un corte de graves (bass roll-off) para domar el efecto de proximidad al hablar muy cerca o en voces graves, y un realce de presencia (2–6 kHz).",
+        "Activar ese realce de presencia con el antiviento grueso A7WS devuelve inteligibilidad a las consonantes sin depender tanto del ecualizador en postproducción."
+      ]
+    },
+    {
+      "id": "comportamiento-en-salas-sin-tratar",
+      "heading": "Rendimiento en habitaciones sin tratamiento acústico y brazos recomendados",
+      "level": 2,
+      "paragraphs": [
+        "En una habitación estándar sin espuma acústica, el SM7B supera a cualquier condensador: hablar cerca de la cápsula y atenuar lo que llega por detrás mejora de inmediato la relación voz-eco.",
+        "Ten en cuenta sus 765 gramos y la horquilla (yoke): vencen brazos de tijera baratos. Acompáñalo de un brazo firme como Røde PSA1+, Elgato Wave Mic Arm LP o Gator Frameworks pesado."
+      ]
+    },
+    {
+      "id": "para-quien-si-y-no",
+      "heading": "Quién debería comprar el Shure SM7B (y quién no)",
+      "level": 2,
+      "paragraphs": [
+        "Cómpralo si grabas podcasts, locuciones, audiolibros o directos de forma recurrente en un espacio fijo, dispones de una interfaz con 60–70 dB de ganancia limpia (o presupuesto para un previo en línea) y buscas un micrófono definitivo que no vas a tener que actualizar en diez años.",
+        "Evítalo si quieres conectarlo directamente por USB-C al portátil sin comprar interfaz (para eso existen el Shure MV7+ o el Røde PodMic USB), si grabas entrevistas itinerantes en mochila donde sus 765 gramos estorban, o si todo tu presupuesto total para micro, brazo e interfaz ronda los 250 €."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Veredicto de compra: SM7B clásico frente a SM7dB y rivales",
+    "paragraphs": [
+      "Si ya tienes una interfaz moderna con buena ganancia (Vocaster, Scarlett 4ª Gen, RødeCaster, Motu M2 o SSL 2+), el Shure SM7B original es la compra más racional: suena igual que el SM7dB y cuesta unos 100 euros menos.",
+      "Elige el SM7dB solo si tu interfaz es antigua y ruidosa para evitar un Cloudlifter intermedio, o opta por el Røde Procaster o Shure MV7+ si prefieres invertir la diferencia en brazo y auriculares."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El Shure SM7B necesita alimentación phantom +48V?",
+      "answer": "No. El Shure SM7B es un micrófono dinámico pasivo y no utiliza alimentación phantom +48V. Solo debes activar los +48V si conectas entre el micrófono y la interfaz un preamplificador activo en línea como el Cloudlifter CL-1 o el Triton FetHead."
+    },
+    {
+      "question": "¿Qué diferencia real hay entre el Shure SM7B y el Shure SM7dB?",
+      "answer": "La cápsula, la respuesta en frecuencia y el sonido son exactamente iguales. La única diferencia es que el SM7dB incorpora un preamplificador interno con selector de +18 dB o +28 dB (que funciona con +48V) y modo bypass."
+    },
+    {
+      "question": "¿Sirve el Shure SM7B para cantar además de hacer podcast?",
+      "answer": "Sí. Aunque hoy sea famoso por el podcasting, lleva décadas usándose en estudios musicales para voces rock, pop, rap, amplificadores de guitarra y bombo gracias a su altísima resistencia a la presión sonora y sus agudos suaves."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-microfonos-podcast",
+    "microfono-dinamico-vs-condensador-podcast",
+    "como-ajustar-ganancia-microfono-podcast",
+    "usb-vs-xlr-microfono-podcast",
+    "mejores-microfonos-inalambricos-solapa-podcast",
+    "mejores-grabadoras-portatiles-podcast"
+  ]
+}

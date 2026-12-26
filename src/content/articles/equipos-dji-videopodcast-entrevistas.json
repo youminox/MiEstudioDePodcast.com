@@ -1,0 +1,266 @@
+{
+  "id": 171,
+  "slug": "equipos-dji-videopodcast-entrevistas",
+  "type": "transactional",
+  "transactionalSubtype": "brand",
+  "cluster": "microfonos-inalambricos-grabadoras",
+  "title": "Mejores Equipos DJI para Entrevistas y Videopodcast",
+  "metaDescription": "Analizamos DJI Mic 2, DJI Mic Mini y DJI Osmo Pocket 3: cómo funciona su ecosistema inalámbrico directo sin receptor para creadores móviles.",
+  "primaryKeyword": "mejores productos dji podcast video",
+  "secondaryKeywords": [
+    "mejores productos dji podcast video amazon",
+    "mejores productos dji podcast video espana",
+    "mejores productos dji podcast video precio",
+    "microfonos inalambricos grabadoras"
+  ],
+  "searchIntentSummary": "Intención comercial (brand) orientada a comparar y elegir DJI Mic 2, DJI Mic Mini, DJI Osmo Pocket 3 en Amazon.",
+  "amazonBrandsModels": [
+    "DJI Mic 2",
+    "DJI Mic Mini",
+    "DJI Osmo Pocket 3",
+    "DJI Mic (1st Gen)"
+  ],
+  "gearSpecBadge": {
+    "category": "Ecosistema DJI OsmoAudio (Audio Inalámbrico y Cámara Gimbal)",
+    "connectivity": "2,4 GHz Directo (sin receptor en Pocket 3) · USB-C · TRS 3,5 mm · Bluetooth",
+    "gainOrResolution": "32-bit float interno (Mic 2) · 4K 120fps sensor 1 pulgada (Pocket 3)",
+    "idealRoom": "Entrevistas callejeras, ferias, viajes y videopodcast móvil de 1–2 personas",
+    "keyAlert": "DJI Mic Mini no tiene grabación interna en el transmisor ni entrada de solapa 3,5 mm"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-20",
+  "publishedAt": "2027-02-20",
+  "updatedAt": "2027-02-20",
+  "readTime": "9 min de lectura",
+  "wordCount": 1749,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "DJI ha construido el ecosistema más ágil para entrevistas móviles y videopodcast fuera del estudio gracias a la tecnología OsmoAudio: tanto el DJI Mic 2 como el DJI Mic Mini se emparejan de forma directa con la cámara DJI Osmo Pocket 3 sin necesidad de acoplar un receptor externo. Si necesitas respaldo interno en 32 bits flotantes para no perder nunca una toma, elige el DJI Mic 2; si buscas ligereza extrema y presupuesto ajustado, el DJI Mic Mini cumple con creces.",
+  "comparisonTable": {
+    "caption": "Comparativa del catálogo DJI para entrevistas y videopodcast móvil",
+    "headers": [
+      "Modelo",
+      "Grabación interna",
+      "Peso transmisor",
+      "Entrada lavalier 3,5 mm",
+      "Conexión directa OsmoAudio"
+    ],
+    "rows": [
+      [
+        "DJI Mic 2 (2 TX + 1 RX)",
+        "Sí (8 GB · 24-bit o 32-bit float)",
+        "28 g",
+        "Sí (TRS 3,5 mm)",
+        "Sí (con Osmo Pocket 3 / Action 4 / 5 Pro)"
+      ],
+      [
+        "DJI Mic Mini (2 TX + 1 RX)",
+        "No",
+        "10 g",
+        "No",
+        "Sí (con Osmo Pocket 3 / Action 5 Pro)"
+      ],
+      [
+        "DJI Mic (1st Gen)",
+        "Sí (8 GB · 24-bit)",
+        "30 g",
+        "Sí (TRS 3,5 mm)",
+        "No (requiere receptor por USB-C o TRS)"
+      ],
+      [
+        "DJI Osmo Pocket 3",
+        "Audio integrado + 2 canales inalámbricos",
+        "179 g (cámara completa)",
+        "Vía adaptador USB-C o transmisor Mic 2",
+        "Receptor nativo para 2 transmisores DJI"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "DJI Mic 2",
+      "badge": "Referencia Profesional",
+      "bestFor": "Entrevistadores y podcasters móviles que exigen grabación interna de seguridad en 32-bit float y entrada de solapa.",
+      "category": "Sistema de Micrófonos Inalámbricos Dual",
+      "connectivity": "USB-C, Lightning, TRS 3,5 mm y Bluetooth directo",
+      "keySpecHighlight": "32-bit float interno · Cancelación inteligente de ruido",
+      "priceRange": "315 € – 349 € (Kit 2 TX + 1 RX + Estuche)",
+      "keySpecs": [
+        "Dos transmisores con 8 GB de memoria interna para grabar hasta 14 horas en 24-bit o 32-bit float",
+        "Cancelación inteligente de ruido ambiental con un clic en el transmisor",
+        "Receptor con pantalla táctil OLED, dial físico de ganancia y salida de auriculares",
+        "Alcance de hasta 250 metros en línea de vista y estuche metálico de carga (18 horas totales)"
+      ],
+      "pros": [
+        "Los 32 bits flotantes evitan cualquier distorsión si el entrevistado ríe o grita de golpe",
+        "Se conecta directamente a la Osmo Pocket 3 o por Bluetooth al móvil sin receptor",
+        "Admite micrófonos lavalier externos con conector de 3,5 mm para ocultar la petaca"
+      ],
+      "cons": [
+        "El transmisor de 28 g puede tirar un poco de camisetas muy finas",
+        "No incluye micrófonos de solapa externos en la caja estándar"
+      ],
+      "analysis": "El DJI Mic 2 es la herramienta más segura para grabar entrevistas en ferias o exteriores. Su grabación interna en 32 bits flotantes actúa como seguro de vida: incluso si el enlace inalámbrico sufre interferencias o el nivel se satura, el WAV guardado dentro del transmisor se recupera intacto en edición.",
+      "queryES": "DJI Mic 2 microfono inalambrico",
+      "queryUS": "DJI Mic 2 wireless microphone"
+    },
+    {
+      "name": "DJI Mic Mini",
+      "badge": "Mejor Relación Peso-Precio",
+      "bestFor": "Creadores de videopodcast en movimiento que priorizan un transmisor diminuto de 10 gramos.",
+      "category": "Sistema Inalámbrico Ultraligero",
+      "connectivity": "USB-C, TRS 3,5 mm y Bluetooth directo",
+      "keySpecHighlight": "Solo 10 g · Hasta 48 horas con estuche",
+      "priceRange": "149 € – 169 € (Kit 2 TX + 1 RX + Estuche)",
+      "keySpecs": [
+        "Transmisor ultracompacto de apenas 10 gramos con imán y pinza integrada",
+        "Dos niveles de cancelación de ruido (Básico para interiores, Fuerte para calle con viento)",
+        "Limitador automático de señal para prevenir recortes digitales hasta 120 dB SPL",
+        "Autonomía líder de hasta 11,5 horas por transmisor y 48 horas con el estuche de carga"
+      ],
+      "pros": [
+        "Casi invisible en la solapa; no deforma camisas ni camisetas ligeras",
+        "Cuesta menos de la mitad que el DJI Mic 2 manteniendo conexión directa OsmoAudio",
+        "Dial físico de ganancia de 5 pasos en el receptor para ajustar cámara al vuelo"
+      ],
+      "cons": [
+        "No tiene grabación interna de respaldo en los transmisores",
+        "No dispone de puerto 3,5 mm para conectar un lavalier externo"
+      ],
+      "analysis": "Para entrevistas en interiores tranquilos o junto a una Osmo Pocket 3, el DJI Mic Mini ofrece una calidad vocal muy cercana al Mic 2 por menos de la mitad de precio. Con solo 10 gramos desaparece en cámara, aunque al no tener memoria interna dependes del enlace inalámbrico.",
+      "queryES": "DJI Mic Mini microfono inalambrico",
+      "queryUS": "DJI Mic Mini wireless microphone"
+    },
+    {
+      "name": "DJI Osmo Pocket 3",
+      "badge": "Cámara Gimbal Videopodcast",
+      "bestFor": "Entrevistas itinerantes, grabaciones en mesas de hotel o cafés y videopodcast de un solo operador.",
+      "category": "Cámara 4K Estabilizada de 1 Pulgada",
+      "connectivity": "USB-C (Webcam) · Wi-Fi · Receptor OsmoAudio integrado",
+      "keySpecHighlight": "Sensor CMOS 1 pulgada · Pantalla giratoria 2 pulgadas",
+      "priceRange": "519 € – 669 € (Estándar o Creator Combo)",
+      "keySpecs": [
+        "Sensor CMOS de 1 pulgada capaz de grabar en 4K hasta 120 fps con gran rendimiento nocturno",
+        "Gimbal mecánico de 3 ejes con seguimiento facial ActiveTrack 6.0",
+        "Receptor inalámbrico integrado para conectar hasta dos transmisores DJI Mic 2 o Mic Mini sin receptor externo",
+        "Modo Webcam USB-C directo para usarla como cámara principal en OBS o Riverside"
+      ],
+      "pros": [
+        "Cero cables y cero receptores colgando: enciendes el micro y graba en dos pistas",
+        "El seguimiento facial mantiene al locutor centrado si te mueves en el plano",
+        "Cabe en el bolsillo de una chaqueta junto a dos micrófonos"
+      ],
+      "cons": [
+        "El paquete Creator Combo incluye 1 solo transmisor Mic 2 (para dos personas necesitas el segundo aparte)",
+        "Focal fija equivalente a 20 mm; para planos cerrados de estudio exige acercarla"
+      ],
+      "analysis": "La Osmo Pocket 3 cambia las reglas para entrevistas fuera de casa gracias a su sensor de 1 pulgada con gran limpieza nocturna. Su ventaja decisiva es integrar el receptor de audio en la propia cámara: emparejas dos DJI Mic 2 o Mic Mini directamente y obtienes pistas sincronizadas desde el primer fotograma.",
+      "queryES": "DJI Osmo Pocket 3 Creator Combo",
+      "queryUS": "DJI Osmo Pocket 3 Creator Combo"
+    },
+    {
+      "name": "DJI Mic (1st Gen)",
+      "badge": "Alternativa Económica con Memoria",
+      "bestFor": "Quienes buscan grabación interna de respaldo a precio rebajado sin necesitar 32-bit float.",
+      "category": "Sistema Inalámbrico 24-bit",
+      "connectivity": "USB-C, Lightning, TRS 3,5 mm",
+      "keySpecHighlight": "Grabación interna 24-bit · Estuche compacto",
+      "priceRange": "190 € – 230 €",
+      "keySpecs": [
+        "Dos transmisores con 8 GB de memoria interna en WAV a 24 bits / 48 kHz",
+        "Receptor OLED con adaptadores intercambiables USB-C y Lightning",
+        "Entrada TRS de 3,5 mm para micrófono lavalier externo",
+        "Autonomía total de 15 horas con estuche de carga"
+      ],
+      "pros": [
+        "Incluye grabación interna de seguridad más barata que el Mic 2",
+        "Estuche metálico muy resistente con todo integrado"
+      ],
+      "cons": [
+        "No se conecta de forma directa (sin receptor) a la Osmo Pocket 3",
+        "Sin cancelación inteligente de ruido ni 32-bit float"
+      ],
+      "analysis": "Aunque ha sido superado por el Mic 2 en conectividad y rango dinámico, el DJI Mic original sigue apareciendo en ofertas interesantes en Amazon. Es una alternativa válida si grabas con una cámara DSLR tradicional (donde de todos modos vas a montar el receptor en la zapata) y quieres grabación interna de respaldo por menos dinero que el modelo nuevo.",
+      "queryES": "DJI Mic microfono inalambrico",
+      "queryUS": "DJI Mic wireless microphone"
+    }
+  ],
+  "sections": [
+    {
+      "id": "osmoaudio-conexion-directa",
+      "heading": "Cómo funciona DJI OsmoAudio: grabar dos voces sin receptor externo",
+      "level": 2,
+      "paragraphs": [
+        "En un rodaje tradicional con cámara sin espejo, montar un sistema inalámbrico implica colocar el receptor en la zapata superior, enchufar un cable TRS de 3,5 mm que estorba al girar la pantalla y vigilar la batería de tres aparatos distintos. El protocolo OsmoAudio de DJI elimina el receptor de la ecuación.",
+        "Tanto la DJI Osmo Pocket 3 como las cámaras de acción Osmo Action 4 y Action 5 Pro actúan como receptor nativo para hasta dos transmisores DJI Mic 2 o DJI Mic Mini simultáneamente. En cuanto abres el estuche de carga, los micrófonos se enlazan en menos de cinco segundos y aparecen dos barras de nivel independientes en la pantalla de la cámara."
+      ],
+      "callout": {
+        "label": "Dato importante en grabación dual",
+        "text": "Cuando conectas dos transmisores directamente a la Osmo Pocket 3 en modo Estéreo, cada voz se graba en un canal separado (izquierdo y derecho), lo que te permite equilibrar volúmenes o aplicar puertas de ruido por separado al editar."
+      }
+    },
+    {
+      "id": "32-bit-float-vs-limitador",
+      "heading": "DJI Mic 2 vs Mic Mini: ¿necesitas realmente 32 bits flotantes?",
+      "level": 2,
+      "paragraphs": [
+        "La diferencia de precio entre el kit dual del DJI Mic 2 y el del DJI Mic Mini ronda los 170 euros. Para decidir cuál compensa, conviene entender qué resuelve la grabación interna en 32-bit float del Mic 2.",
+        "En un entorno controlado —como una entrevista sentados en una oficina o un videopodcast en casa—, el limitador automático del Mic Mini protege bien frente a risas puntuales. Sin embargo, si grabas en ferias con megafonía, conciertos o entrevistas espontáneas por la calle donde no controlas el volumen del entorno ni tienes tiempo de probar niveles, la grabación interna en 32 bits flotantes del Mic 2 te permite recuperar picos que en 24 bits quedarían irreversiblemente distorsionados."
+      ],
+      "bullets": [
+        "Elige DJI Mic 2 si cobras por producciones con clientes, grabas eventos irrepetibles o usas lavaliers ocultos.",
+        "Elige DJI Mic Mini si grabas contenido propio para YouTube, TikTok o entrevistas en interiores tranquilos."
+      ]
+    },
+    {
+      "id": "osmo-pocket-3-como-estudio-portatil",
+      "heading": "La Osmo Pocket 3 como estudio de videopodcast portátil y webcam",
+      "level": 2,
+      "paragraphs": [
+        "Quienes viajan con frecuencia suelen renunciar al vídeo en su podcast por el peso de las cámaras mirrorless y los objetivos luminosos. La DJI Osmo Pocket 3 cabe en un estuche rígido mínimo y resuelve plano principal y audio dual en menos de 250 gramos totales.",
+        "Además, en el estudio fijo puedes conectarla por USB-C al ordenador en modo Webcam (hasta 4K 30fps o 1080p 60fps) y aprovechar el seguimiento facial para moverte con naturalidad mientras grabas en OBS Studio o Riverside, sin necesidad de comprar una capturadora HDMI aparte."
+      ]
+    },
+    {
+      "id": "errores-habituales-con-microfonos-dji",
+      "heading": "Tres errores frecuentes al grabar con micrófonos DJI (y cómo evitarlos)",
+      "level": 2,
+      "paragraphs": [
+        "El primer error es confiar en el Bluetooth directo al móvil para entrevistas serias: el códec recorta el ancho de banda vocal y no permite dos transmisores en muchas apps. Usa el receptor USB-C/Lightning para mantener calidad completa y dos canales.",
+        "El segundo error es colocar el transmisor tocando la barbilla o demasiado bajo en el pecho. Sitúalo a 15 cm bajo la boca y pon el paravientos peludo si hay brisa o aire acondicionado."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué kit DJI comprar según tu tipo de proyecto",
+    "paragraphs": [
+      "Si estás montando tu primer equipo móvil desde cero y vas a grabar vídeo y entrevistas de una o dos personas, la compra más inteligente es la DJI Osmo Pocket 3 Creator Combo (que ya trae un DJI Mic 2 y batería empuñadura) acompañada de un transmisor DJI Mic 2 suelto adicional si haces entrevistas a dúo.",
+      "Si ya grabas con tu iPhone, Android o cámara mirrorless Sony/Canon y solo necesitas resolver el audio inalámbrico para dos personas, el kit DJI Mic 2 (2 TX + 1 RX) es la opción profesional todo terreno, mientras que el DJI Mic Mini (2 TX + 1 RX) ofrece la mejor relación ligereza-precio del mercado actual."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo mezclar un DJI Mic 2 y un DJI Mic Mini a la vez en la Osmo Pocket 3?",
+      "answer": "Sí, tras actualizar el firmware de la Osmo Pocket 3 y de los transmisores, la cámara permite emparejar dos transmisores OsmoAudio de forma simultánea, aunque lo más recomendable para mantener el mismo timbre vocal es usar dos unidades del mismo modelo."
+    },
+    {
+      "question": "¿El DJI Mic 2 funciona como micrófono USB directamente en el ordenador para grabar un podcast?",
+      "answer": "Sí. Si conectas el receptor del DJI Mic 2 por USB-C al PC o Mac, el ordenador lo reconoce al instante como una interfaz de audio USB estéreo sin necesidad de instalar drivers."
+    },
+    {
+      "question": "¿Qué diferencia hay entre el Creator Combo de la Osmo Pocket 3 y comprar el kit aparte?",
+      "answer": "El Creator Combo incluye un único transmisor DJI Mic 2 (sin el receptor de cámara ni el estuche de carga), además de la empuñadura con batería extra, lente gran angular y mini trípode. Si ya tienes el kit completo del DJI Mic 2, puedes ahorrar dinero comprando la Osmo Pocket 3 estándar."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-microfonos-inalambricos-solapa-podcast",
+    "mejores-grabadoras-portatiles-podcast",
+    "como-grabar-podcast-a-distancia-invitados-remotos",
+    "que-es-mix-minus-grabar-llamadas-podcast",
+    "mejores-microfonos-podcast",
+    "mejores-interfaces-audio-podcast"
+  ]
+}

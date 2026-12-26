@@ -1,0 +1,267 @@
+{
+  "id": 251,
+  "slug": "controladores-macros-stream-deck-obs",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "brazos-tripodes-accesorios",
+  "title": "Mejores Botoneras y Controladores para OBS y Podcast en Vivo",
+  "metaDescription": "Automatiza escenas, silenciados y marcadores de edición en un clic: Elgato Stream Deck MK.2, Stream Deck +, Stream Deck Neo y Loupedeck Live S.",
+  "primaryKeyword": "mejores controladores macros obs streaming",
+  "secondaryKeywords": [
+    "mejores controladores macros obs streaming amazon",
+    "mejores controladores macros obs streaming espana",
+    "mejores controladores macros obs streaming precio",
+    "brazos tripodes accesorios"
+  ],
+  "searchIntentSummary": "Intención comercial (product-type) orientada a comparar y elegir Elgato Stream Deck +, Elgato Stream Deck MK.2, Elgato Stream Deck Neo en Amazon.",
+  "amazonBrandsModels": [
+    "Elgato Stream Deck +",
+    "Elgato Stream Deck MK.2",
+    "Elgato Stream Deck Neo",
+    "Loupedeck Live S"
+  ],
+  "gearSpecBadge": {
+    "category": "Controladores LCD y Macros para OBS",
+    "connectivity": "USB-C / USB-A (Windows y macOS)",
+    "gainOrResolution": "Teclas LCD programables · Diales giratorios en modelos Pro",
+    "idealRoom": "Directos en OBS, grabación de videopodcast y edición rápida",
+    "keyAlert": "Si necesitas controlar volúmenes de pistas al vuelo, elige un modelo con diales físicos"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-01",
+  "publishedAt": "2027-04-01",
+  "updatedAt": "2027-04-01",
+  "readTime": "9 min de lectura",
+  "wordCount": 1710,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Si buscas controlar escenas de OBS, silenciar tu micrófono, disparar sintonías y añadir marcadores de edición sin tocar el teclado, el Elgato Stream Deck MK.2 es el estándar más equilibrado por sus 15 teclas LCD y su inmenso catálogo de plugins. Si además quieres regular volúmenes de audio en directo con perillas físicas, el Elgato Stream Deck + es superior. Para presupuestos ajustados basta el Elgato Stream Deck Neo, mientras que el Loupedeck Live S combina botones táctiles y dos diales a precio intermedio.",
+  "comparisonTable": {
+    "caption": "Comparativa de botoneras y controladores de macros para OBS y podcast",
+    "headers": [
+      "Modelo",
+      "Teclas LCD",
+      "Diales giratorios",
+      "Tira / Pantalla táctil",
+      "Enfoque recomendado"
+    ],
+    "rows": [
+      [
+        "Elgato Stream Deck +",
+        "8 teclas LCD",
+        "4 diales con pulsación",
+        "Sí (tira táctil de 4 zonas)",
+        "Control híbrido de OBS + mezcla de audio Wave Link"
+      ],
+      [
+        "Elgato Stream Deck MK.2",
+        "15 teclas LCD",
+        "No",
+        "No",
+        "Cambio de escenas, macros complejas y sonido en vivo"
+      ],
+      [
+        "Elgato Stream Deck Neo",
+        "8 teclas LCD + 2 táctiles",
+        "No",
+        "Infobar con reloj y páginas",
+        "Iniciación económica en OBS y videollamadas"
+      ],
+      [
+        "Loupedeck Live S",
+        "15 botones hápticos + 4 físicos",
+        "2 diales analógicos",
+        "Sí (matriz táctil háptica)",
+        "Alternativa compacta con diales para OBS y Premiere"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Elgato Stream Deck +",
+      "badge": "Mejor Control Total + Audio",
+      "bestFor": "Creadores que combinan cambio de escenas en OBS con ajuste fino de volumen de música, micro y Discord.",
+      "category": "Controlador Híbrido Teclas + Diales",
+      "connectivity": "USB-C a USB-A",
+      "keySpecHighlight": "8 teclas LCD · 4 diales · Tira táctil",
+      "priceRange": "195 € – 225 €",
+      "keySpecs": [
+        "Ocho teclas LCD programables con carpetas y acciones múltiples encadenadas",
+        "Cuatro diales giratorios con clic para silenciar o alternar funciones",
+        "Tira táctil horizontal que muestra niveles de ganancia, brillo o páginas",
+        "Compatible con Elgato Wave Link, OBS Studio, Premiere Pro y DaVinci Resolve"
+      ],
+      "pros": [
+        "Los diales permiten bajar la música de fondo suavemente mientras empiezas a hablar",
+        "Desbloquea el mezclador virtual Wave Link aunque no tengas un micrófono Elgato",
+        "Ideal también para hacer scrubbing en la línea de tiempo al editar el podcast"
+      ],
+      "cons": [
+        "Solo 8 teclas físicas frente a las 15 del MK.2",
+        "Precio cercano a los 200 euros"
+      ],
+      "analysis": "El Elgato Stream Deck + transforma la forma de producir un podcast en directo porque resuelve la gran carencia de las botoneras puras: la falta de control progresivo. Con sus ocho teclas cambias de cámara, lanzas una cortinilla o pones un marcador de error en OBS, mientras que los cuatro diales regulan en tiempo real el volumen de tu invitado, la música ambiente o la intensidad de tus paneles LED Key Light.",
+      "queryES": "Elgato Stream Deck Plus controlador",
+      "queryUS": "Elgato Stream Deck Plus audio mixer"
+    },
+    {
+      "name": "Elgato Stream Deck MK.2",
+      "badge": "Estándar más Popular",
+      "bestFor": "Directos con muchas escenas en OBS, soundboard de efectos y automatización de flujo.",
+      "category": "Botonera LCD de 15 Teclas",
+      "connectivity": "USB-C desmontable",
+      "keySpecHighlight": "15 teclas LCD · Carátulas intercambiables",
+      "priceRange": "140 € – 165 €",
+      "keySpecs": [
+        "Matriz de 15 teclas LCD personalizables con iconos estáticos o animados",
+        "Cable USB-C desmontable y soporte inclinado a 45 grados antideslizante",
+        "Soporte de Multi-Acciones: un botón inicia grabación, cambia luz y publica aviso",
+        "Ecosistema Marketplace con miles de plugins oficiales para OBS, Twitch y YouTube"
+      ],
+      "pros": [
+        "15 accesos directos visibles de un vistazo sin tener que cambiar de página constantemente",
+        "Fiabilidad absoluta del software y compatibilidad universal",
+        "Base estable y muy fácil de pulsar sin mirar"
+      ],
+      "cons": [
+        "Sin diales para regular volúmenes o brillo de forma gradual",
+        "Las teclas son de membrana firme (algo menos silenciosas que un botón de goma blanda)"
+      ],
+      "analysis": "El Elgato Stream Deck MK.2 sigue siendo la recomendación por defecto para la mayoría de estudios de streaming y videopodcast. Sus 15 teclas permiten tener en la primera pantalla lo esencial: iniciar/parar grabación, silenciar micro, cuatro cambios de plano en OBS, cuatro efectos de sonido y botones de marcador para marcar cortes en edición. Su software permite crear perfiles que cambian automáticamente según la ventana activa.",
+      "queryES": "Elgato Stream Deck MK2 15 teclas",
+      "queryUS": "Elgato Stream Deck MK.2 15 keys"
+    },
+    {
+      "name": "Elgato Stream Deck Neo",
+      "badge": "Mejor Económico",
+      "bestFor": "Podcasters que empiezan con OBS o Zoom y buscan 8 botones esenciales por debajo de 100 euros.",
+      "category": "Botonera Compacta LCD",
+      "connectivity": "USB-C integrado",
+      "keySpecHighlight": "8 teclas LCD · Barra Infobar · Precio contenido",
+      "priceRange": "85 € – 100 €",
+      "keySpecs": [
+        "Ocho teclas LCD personalizables más dos puntos táctiles para pasar de página",
+        "Pantalla central Infobar con fecha, hora o estado de página activa",
+        "Soporte trasero plegable con tres ángulos de inclinación",
+        "Usa exactamente el mismo software y plugins de Elgato que los modelos superiores"
+      ],
+      "pros": [
+        "Acceso al ecosistema Stream Deck por menos de 100 euros",
+        "Estética muy limpia en blanco que encaja en escritorios minimalistas",
+        "Suficiente para controlar grabación, mute, 3 escenas y un marcador"
+      ],
+      "cons": [
+        "Cable USB-C fijo no desmontable",
+        "Sin diales físicos y con menos teclas simultáneas que el MK.2"
+      ],
+      "analysis": "El Elgato Stream Deck Neo recorta el número de teclas a ocho y sustituye la carcasa desmontable por un acabado blanco sencillo, pero mantiene intacto el cerebro del sistema. Para un podcaster en solitario que solo necesita cambiar entre cámara principal, pantalla compartida, escena de pausa, botón de mute y grabador de OBS, cubre el 100 % de las necesidades sin gastar de más.",
+      "queryES": "Elgato Stream Deck Neo",
+      "queryUS": "Elgato Stream Deck Neo"
+    },
+    {
+      "name": "Loupedeck Live S",
+      "badge": "Alternativa con Diales",
+      "bestFor": "Usuarios de OBS y Adobe Premiere que quieren dos diales físicos a menor precio que el Stream Deck +.",
+      "category": "Consola Táctil y Diales",
+      "connectivity": "USB-C desmontable",
+      "keySpecHighlight": "15 zonas táctiles hápticas · 2 diales",
+      "priceRange": "155 € – 185 €",
+      "keySpecs": [
+        "Pantalla táctil dividida en 15 botones con respuesta háptica por vibración",
+        "Dos diales analógicos laterales y cuatro botones físicos dedicados de cambio de página",
+        "Perfiles nativos profundos para OBS Studio, Premiere Pro, Lightroom y DaVinci",
+        "Deslizamiento lateral con el dedo para navegar entre páginas de acciones"
+      ],
+      "pros": [
+        "Combina 15 botones y 2 diales en un cuerpo muy compacto",
+        "Más económico que el Stream Deck + manteniendo control giratorio",
+        "Muy potente para edición de vídeo tras grabar el episodio"
+      ],
+      "cons": [
+        "La pantalla táctil plana no ofrece el mismo tacto mecánico para pulsar sin mirar",
+        "La comunidad de plugins de terceros es más pequeña que la de Elgato"
+      ],
+      "analysis": "El Loupedeck Live S ocupa el punto intermedio exacto entre el MK.2 y el Stream Deck +. Sus dos diales laterales son oro puro para ajustar el volumen de auriculares o la ganancia en OBS, mientras que los cuatro botones físicos inferiores permiten saltar de un perfil de grabación a otro de edición en Premiere. Eso sí, al ser una superficie táctil única en la parte central, requiere echar un vistazo rápido antes de pulsar en mitad de una entrevista.",
+      "queryES": "Loupedeck Live S controlador streaming",
+      "queryUS": "Loupedeck Live S streaming controller"
+    }
+  ],
+  "sections": [
+    {
+      "id": "que-resuelve-una-botonera-en-podcast",
+      "heading": "Qué automatiza realmente un controlador de macros en un videopodcast",
+      "level": 2,
+      "paragraphs": [
+        "Grabar o emitir un podcast usando atajos de teclado tradicionales (como Ctrl+Shift+F9) es la receta perfecta para equivocarse de escena en mitad de una frase o dejar el micrófono silenciado sin darte cuenta. Una botonera LCD elimina esa carga cognitiva: ves un icono luminoso en rojo si el micro está cerrado y en verde si estás grabando.",
+        "Más allá de cambiar de escena en OBS Studio, el uso más rentable en podcasting es la función de Multi-Acción y los marcadores de tiempo. Con una sola pulsación al sentarte en la silla puedes encender tus paneles LED, abrir OBS, activar la grabación en la pista correcta y poner en pantalla la carátula de espera."
+      ]
+    },
+    {
+      "id": "teclas-lcd-frente-a-diales",
+      "heading": "Solo botones LCD frente a controladores híbridos con diales",
+      "level": 2,
+      "paragraphs": [
+        "La decisión principal al comprar está entre tener más botones visibles (15 teclas en el MK.2 o Loupedeck Live S) o sacrificar botones para ganar perillas giratorias (Stream Deck +).",
+        "Si ya tienes una mesa de mezclas física con faders —como una RødeCaster Duo o una Vocaster Two— no necesitas diales en tu controlador de macros: el Stream Deck MK.2 te dará más accesos directos simultáneos. En cambio, si usas un micrófono USB directo al PC y gestionas música, navegador y Discord por software, los cuatro diales del Stream Deck + son casi obligatorios para mezclar sin abrir ventanas."
+      ],
+      "callout": {
+        "label": "Plugin imprescindible",
+        "text": "Instala 'Source Record' y 'InfoWriter' en OBS y vincúlalos a un botón rojo de tu controlador: cada vez que alguien se equivoque o diga una frase brillante, pulsa el botón para guardar el minuto exacto en un archivo .txt y ahorrar horas de edición."
+      }
+    },
+    {
+      "id": "ubicacion-y-ruido-de-pulsacion",
+      "heading": "Ergonomía en mesa y ruido mecánico frente al micrófono",
+      "level": 2,
+      "paragraphs": [
+        "Coloca el controlador justo entre tu teclado y la mano dominante, ligeramente angulado hacia ti para poder alcanzarlo sin estirar el brazo por delante del micrófono. Si golpeas una tecla con fuerza mientras tu micrófono dinámico está a quince centímetros, el golpe sordo de la mesa puede colarse por el brazo articulado.",
+        "Los botones táctiles del Loupedeck Live S son totalmente silenciosos al pulsar, aunque pierden relieve físico. En los Stream Deck de Elgato, apoyar la yema del dedo y presionar de forma suave evita el chasquido seco que recoge un micrófono de condensador."
+      ],
+      "bullets": [
+        "Crea una página exclusiva de 'Edición' que se active automáticamente al abrir Premiere Pro, DaVinci Resolve o Reaper.",
+        "Configura un botón de 'Pánico / Silencio Total' que corte micrófono, cambie a escena 'Volvemos enseguida' y pause la música."
+      ]
+    },
+    {
+      "id": "compatibilidad-obs-y-ecosistema",
+      "heading": "Ecosistema de plugins: por qué el software manda sobre el hardware",
+      "level": 2,
+      "paragraphs": [
+        "Un controlador de macros vale tanto como su software. Elgato lidera con claridad gracias a un Marketplace donde desarrolladores oficiales y de la comunidad mantienen integraciones listas para OBS WebSocket, vMix, Riverside, Zoom, Spotify y luces Wi-Fi de distintas marcas.",
+        "Loupedeck ofrece una integración muy madura con la suite de Adobe y OBS, por lo que resulta especialmente atractivo si editas mucho vídeo y fotografía además de grabar tu podcast semanal."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir tu controlador ideal en 30 segundos",
+    "paragraphs": [
+      "Compra el Elgato Stream Deck MK.2 si ya cuentas con interfaz o consola de audio física y quieres 15 botones inmediatos para escenas de OBS, efectos y marcadores. Da el salto al Elgato Stream Deck + si grabas con micrófono USB o quieres controlar los volúmenes de Wave Link, Spotify y la intensidad de tus luces desde diales físicos.",
+      "Elige el Elgato Stream Deck Neo si tu presupuesto está por debajo de 100 euros y con 8 accesos directos cubres tu flujo básico, o decántate por el Loupedeck Live S si buscas dos diales analógicos y un flujo avanzado para editar vídeo en Premiere o DaVinci por menos dinero que el Stream Deck +."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Necesito un micrófono Elgato para usar el software Wave Link con el Stream Deck +?",
+      "answer": "No. El Elgato Stream Deck + desbloquea de forma gratuita el mezclador virtual Wave Link en tu ordenador con cualquier micrófono USB o interfaz XLR de otra marca."
+    },
+    {
+      "question": "¿Cuántos botones necesito realmente para controlar un podcast en OBS?",
+      "answer": "Para un formato estándar bastan 6 a 8 botones (Grabar, Mute, 3 planos de cámara, Pantalla compartida, Marcador de edición y Cortinilla). Con 8 teclas (Neo o +) vas cubierto usando páginas si añades efectos."
+    },
+    {
+      "question": "¿Funcionan estos controladores en macOS y Apple Silicon sin adaptadores?",
+      "answer": "Sí, todos funcionan de forma nativa en macOS (Intel y Apple Silicon) y Windows; solo necesitarás un pequeño adaptador USB-A a USB-C si tu Mac únicamente tiene puertos Thunderbolt/USB-C y el cable del modelo elegido termina en USB-A."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-brazos-articulados-microfono-podcast",
+    "mejores-tripodes-soportes-camara-podcast",
+    "mejores-teleprompters-camaras-podcast",
+    "como-colocar-brazo-microfono-sin-tapar-cara",
+    "mejores-microfonos-podcast",
+    "mejores-microfonos-inalambricos-solapa-podcast"
+  ]
+}

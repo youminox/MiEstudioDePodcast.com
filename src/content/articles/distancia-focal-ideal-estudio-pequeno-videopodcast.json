@@ -1,0 +1,200 @@
+{
+  "id": 132,
+  "slug": "distancia-focal-ideal-estudio-pequeno-videopodcast",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "camaras-capturadoras-videopodcast",
+  "title": "Distancia Focal Ideal para Estudio Pequeño vs Amplio (16–50 mm)",
+  "metaDescription": "Tabla de equivalencias entre APS-C y Full Frame para elegir entre 16mm, 24mm, 35mm o 50mm según la distancia real de tu pared.",
+  "primaryKeyword": "distancia focal lente ideal videopodcast apsc",
+  "secondaryKeywords": [
+    "distancia focal lente ideal videopodcast apsc guia",
+    "distancia focal lente ideal videopodcast apsc estudio podcast",
+    "camaras capturadoras videopodcast"
+  ],
+  "searchIntentSummary": "Intención educativa y técnica paso a paso para resolver: distancia focal lente ideal videopodcast apsc.",
+  "amazonBrandsModels": [],
+  "gearSpecBadge": {
+    "category": "Guía Óptica de Encuadre para Videopodcast",
+    "connectivity": "Objetivos APS-C (factor 1.5x / 1.6x) y Full Frame",
+    "gainOrResolution": "Rango útil: 16 mm (estudio pequeño) a 50 mm (estudio amplio)",
+    "idealRoom": "Desde escritorios de 1,2 m de fondo hasta salas de 4+ metros",
+    "keyAlert": "Una lente de 50 mm en APS-C equivale a 75 mm y exige más de 2,5 m hasta la cámara"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-31",
+  "publishedAt": "2027-01-31",
+  "updatedAt": "2027-01-31",
+  "readTime": "6 min de lectura",
+  "wordCount": 1243,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "En un estudio pequeño con cámara APS-C (Sony ZV-E10, Canon R50 o Fujifilm), la distancia focal ideal para videopodcast está entre 16 mm y 24 mm (equivalente a 24–35 mm en Full Frame), ya que permite encuadrar plano medio-corto colocando la cámara a solo 1 o 1,3 metros del escritorio. Si cuentas con una habitación amplia de más de 3 metros libres detrás de la mesa, un 30 mm o 35 mm en APS-C (45–50 mm equivalentes) reduce la distorsión facial y comprime el fondo con un desenfoque mucho más cinematográfico.",
+  "comparisonTable": {
+    "caption": "Equivalencias APS-C vs Full Frame y distancia mínima cámara-locutor para plano medio",
+    "headers": [
+      "Lente en APS-C (1.5x)",
+      "Equivalente Full Frame",
+      "Distancia cámara-locutor",
+      "Encuadre y efecto visual"
+    ],
+    "rows": [
+      [
+        "16 mm",
+        "24 mm",
+        "0,85 – 1,20 m",
+        "Angular amplio: ideal para mesa pegada a la pared o 2 personas"
+      ],
+      [
+        "20 – 24 mm",
+        "30 – 36 mm",
+        "1,20 – 1,65 m",
+        "Equilibrio natural para estudio doméstico y plano medio-corto"
+      ],
+      [
+        "30 – 35 mm",
+        "45 – 52 mm",
+        "1,75 – 2,20 m",
+        "Perspectiva fiel sin deformación nasal y mayor separación del fondo"
+      ],
+      [
+        "50 mm",
+        "75 mm",
+        "2,50 – 3,20 m",
+        "Teleobjetivo corto: solo viable en estudios amplios o cámara B de detalle"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Sigma 16mm f/1.4 DC DN Contemporary",
+      "badge": "Referencia Estudio Pequeño",
+      "bestFor": "Habitaciones y despachos pequeños donde el trípode va pegado al borde de la mesa o pared.",
+      "category": "Objetivo Angular Luminoso APS-C",
+      "connectivity": "Montura Sony E / Canon RF-S / Fujifilm X",
+      "keySpecHighlight": "16 mm (24 mm eq.) · Apertura f/1.4",
+      "priceRange": "360 € – 430 €",
+      "keySpecs": [
+        "Distancia focal de 16 mm equivalente a 24 mm en cámaras Sony/Fuji APS-C",
+        "Apertura máxima f/1.4 para lograr bokeh cremoso incluso en angular",
+        "Motor paso a paso silencioso compatible con enfoque al ojo continuo"
+      ],
+      "pros": [
+        "Resuelve el encuadre en cuartos de menos de 2 metros de profundidad",
+        "A f/1.4 o f/2.0 separa al locutor del fondo aunque la pared esté cerca"
+      ],
+      "cons": [
+        "Si acercas la cara a menos de 70 cm puede ensanchar ligeramente la nariz"
+      ],
+      "analysis": "El Sigma 16mm f/1.4 es el objetivo más repetido en estudios domésticos de YouTube y videopodcast por una razón geométrica: ofrece ángulo suficiente para meter a uno o dos locutores con mesa sin alejar la cámara, manteniendo una apertura f/1.4 que limpia el ruido visual de una habitación pequeña.",
+      "queryES": "Sigma 16mm f1.4 DC DN Sony E",
+      "queryUS": "Sigma 16mm f1.4 DC DN Contemporary lens"
+    },
+    {
+      "name": "Sigma 30mm f/1.4 DC DN Contemporary",
+      "badge": "Referencia Estudio Amplio",
+      "bestFor": "Estudios medianos o grandes con 2 metros libres frente al escritorio que buscan estética de retrato.",
+      "category": "Objetivo Estándar Luminoso APS-C",
+      "connectivity": "Montura Sony E / Canon RF-S / Fujifilm X",
+      "keySpecHighlight": "30 mm (45 mm eq.) · Apertura f/1.4",
+      "priceRange": "310 € – 360 €",
+      "keySpecs": [
+        "Distancia focal de 30 mm equivalente a 45 mm en Full Frame",
+        "Compresión óptica natural sin distorsión de perspectiva en el rostro",
+        "Cuerpo compacto y ligero ideal para brazos articulados de escritorio"
+      ],
+      "pros": [
+        "Favorece mucho las facciones y el desenfoque del fondo a f/1.8",
+        "Permite ocultar mejor los bordes de la habitación que quedan fuera de cuadro"
+      ],
+      "cons": [
+        "Exige al menos 1,7 metros entre sensor y pecho para encuadrar plano medio cómodo"
+      ],
+      "analysis": "Cuando tu sala permite retrasar el trípode detrás de la mesa, pasar de 16 mm a 30 mm transforma por completo el aspecto del videopodcast. El fondo se ve más grande y desenfocado, y las proporciones del rostro resultan mucho más favorecedoras.",
+      "queryES": "Sigma 30mm f1.4 DC DN Sony E",
+      "queryUS": "Sigma 30mm f1.4 DC DN Contemporary lens"
+    }
+  ],
+  "sections": [
+    {
+      "id": "factor-recorte-apsc-full-frame",
+      "heading": "Por qué 24 mm no se ven igual en APS-C que en Full Frame",
+      "level": 2,
+      "paragraphs": [
+        "El error más frecuente al comprar objetivo para videopodcast es aplicar recomendaciones Full Frame (36×24 mm) a una cámara APS-C como la Sony ZV-E10, Canon R50 o Fujifilm X-S20. Como el sensor APS-C es más pequeño, aplica un factor de recorte de 1,5x (1,6x en Canon).",
+        "En la práctica, un 24 mm en Sony APS-C equivale a un 36 mm en Full Frame. Si compras un 50 mm pensando en un plano estándar, en APS-C obtendrás un 75 mm muy cerrado que solo mostrará tu frente salvo que alejes mucho el trípode."
+      ]
+    },
+    {
+      "id": "estudio-pequeno-16-24mm",
+      "heading": "Estudio pequeño (menos de 2,2 metros): por qué mandar con 16 mm o 20 mm",
+      "level": 2,
+      "paragraphs": [
+        "En un dormitorio o despacho estrecho, la distancia total entre la pared que tienes detrás y la pared que tienes delante suele rondar los 2 o 2,5 metros. Si restas el fondo de la silla y los 70 cm de mesa, apenas quedan entre 90 cm y 1,2 metros hasta el objetivo.",
+        "Con ese margen físico, una lente de 16 mm en APS-C (24 mm equivalentes) permite conseguir un plano medio-abierto donde se ven el micrófono, tus manos al gesticular y aire sobre la cabeza. Si buscas encuadrar a dos personas juntas en la misma mesa, bajar a 15 mm o 16 mm resulta obligatorio para no cortar los hombros."
+      ],
+      "callout": {
+        "label": "Truco contra la distorsión",
+        "text": "Con un 16 mm en APS-C, mantén la cámara exactamente a la altura de tus ojos y evita inclinarla hacia abajo; así evitas que la cabeza parezca más grande que el torso."
+      }
+    },
+    {
+      "id": "estudio-mediano-amplio-30-50mm",
+      "heading": "Estudio mediano o amplio: la ventaja estética de 30 mm, 35 mm y 50 mm",
+      "level": 2,
+      "paragraphs": [
+        "Cuando dispones de una sala de más de 3,5 metros o colocas la mesa en diagonal apuntando hacia la esquina más larga de la habitación, puedes alejar el trípode hasta 1,8 o 2,5 metros. Ese espacio extra desbloquea el uso de focales de 30 mm o 35 mm en APS-C (45–52 mm equivalentes).",
+        "A mayor distancia focal, el ángulo se estrecha y aporta dos ventajas: el fondo visible se reduce a una franja de 1,5 metros fácil de decorar, y la compresión óptica hace que el desenfoque (bokeh) parezca más suave a la misma apertura f/1.8."
+      ]
+    },
+    {
+      "id": "distancia-pared-trasera-y-bokeh",
+      "heading": "La regla de la pared trasera: cómo influye en el desenfoque real",
+      "level": 2,
+      "paragraphs": [
+        "Muchos creadores compran un objetivo f/1.4 esperando que la estantería detrás desaparezca, pero la ven casi nítida. El desenfoque depende tanto de la apertura como de la proporción entre dos distancias: cámara-sujeto y sujeto-pared.",
+        "Si estás a 30 cm de la pared trasera, ningún 16 mm f/1.4 la desenfocará de verdad. Separa tu mesa al menos 1,2 o 1,5 metros del fondo siempre que el cuarto lo permita, o orienta la mesa en diagonal hacia el rincón más largo."
+      ]
+    },
+    {
+      "id": "guia-rapida-eleccion-lente",
+      "heading": "Cómo medir tu habitación antes de comprar tu primer objetivo",
+      "level": 2,
+      "paragraphs": [
+        "Antes de gastar en ópticas, mide la distancia exacta desde tu pecho hasta el punto donde irá el trípode. Comprueba también si tu cámara aplica recorte adicional en 4K30p o por estabilización electrónica.",
+        "Con esa medida real en mano, aplica esta regla práctica:"
+      ],
+      "bullets": [
+        "Menos de 1,1 m hasta la cámara (o 2 personas en mesa pequeña): 15–16 mm APS-C (24 mm Full Frame).",
+        "Entre 1,2 m y 1,6 m (1 persona, plano medio): 20–24 mm APS-C (30–35 mm Full Frame).",
+        "Más de 1,8 m o plano cerrado de entrevista: 30–35 mm APS-C (45–50 mm Full Frame).",
+        "Cámara B para planos detalle a 2,5+ m: 50 mm APS-C (75–85 mm Full Frame)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Sirve el objetivo kit 16-50 mm f/3.5-5.6 para saber qué focal necesito?",
+      "answer": "Sí, es la mejor herramienta de diagnóstico. Coloca tu cámara con el objetivo kit en el trípode, prueba a grabar diez segundos en 16 mm, 24 mm, 35 mm y 50 mm, y comprueba en qué milímetro encajas mejor antes de comprar una lente fija luminosa f/1.4."
+    },
+    {
+      "question": "¿El recorte de estabilización Active SteadyShot cambia la distancia focal?",
+      "answer": "Sí. Si activas la estabilización electrónica en cámara (como Active Mode en Sony), la imagen sufre un recorte extra de entre un 10 % y un 20 %, convirtiendo un 16 mm en un 18–19 mm efectivo. En trípode fijo conviene desactivarla para aprovechar todo el angular."
+    },
+    {
+      "question": "¿Es mejor un zoom 18-50 mm f/2.8 o una lente fija f/1.4 para videopodcast?",
+      "answer": "Si cambias de plano con frecuencia o grabas en distintas salas, un zoom constante f/2.8 como el Sigma 18-50 mm es muy versátil. Si tu estudio es fijo y tiene poca luz, una lente fija f/1.4 deja pasar cuatro veces más luz y ofrece mejor separación del fondo."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-camaras-videopodcast-4k",
+    "mejores-webcams-4k-podcast-streaming",
+    "mejores-capturadoras-video-hdmi-videopodcast",
+    "sony-zv-e10-ii",
+    "mejores-microfonos-podcast",
+    "mejores-microfonos-inalambricos-solapa-podcast"
+  ]
+}

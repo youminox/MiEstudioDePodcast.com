@@ -1,0 +1,205 @@
+{
+  "id": 49,
+  "slug": "como-configurar-obs-studio-videopodcast",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "camaras-capturadoras-videopodcast",
+  "title": "Cómo Configurar OBS Studio desde Cero para Videopodcast",
+  "metaDescription": "Ajustes óptimos de grabación local (MKV remux, CQP, NVENC/Apple VideoToolbox), escenas multicámara y pistas de audio separadas en OBS.",
+  "primaryKeyword": "como configurar obs studio para videopodcast",
+  "secondaryKeywords": [
+    "como configurar obs studio para videopodcast guia",
+    "como configurar obs studio para videopodcast estudio podcast",
+    "camaras capturadoras videopodcast"
+  ],
+  "searchIntentSummary": "Intención educativa y técnica paso a paso para resolver: como configurar obs studio para videopodcast.",
+  "amazonBrandsModels": [],
+  "gearSpecBadge": {
+    "category": "Software de Producción y Grabación",
+    "connectivity": "Capturadoras HDMI UVC, USB-C e Interfaces ASIO/CoreAudio",
+    "gainOrResolution": "1080p/4K a 24 o 30 fps · CQP 16–20 · Audio 48 kHz",
+    "idealRoom": "Cualquier estudio de grabación local o transmisión simultánea",
+    "keyAlert": "Graba siempre en MKV con remux automático a MP4 para no perder episodios ante un corte de luz"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-26",
+  "publishedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "readTime": "6 min de lectura",
+  "wordCount": 1218,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para configurar OBS Studio en un videopodcast, ajusta el lienzo a 1920x1080 o 3840x2160 a 24 o 30 fps y graba en formato MKV con remux automático a MP4. Usa el codificador por hardware NVENC o Apple VideoToolbox en modo CQP (16–20) y separa cada micrófono en pistas de audio independientes a 48 kHz para editar con total libertad.",
+  "comparisonTable": {
+    "caption": "Parámetros recomendados en OBS Studio para grabación local de videopodcast",
+    "headers": [
+      "Ajuste en OBS",
+      "Valor recomendado",
+      "Alternativa válida",
+      "Motivo técnico"
+    ],
+    "rows": [
+      [
+        "Formato de grabación",
+        "Video Matroska (.mkv)",
+        "MP4 fragmentado",
+        "Evita archivos corruptos si el PC se reinicia o se va la luz"
+      ],
+      [
+        "Codificador de vídeo",
+        "NVIDIA NVENC HEVC / H.264",
+        "Apple VideoToolbox",
+        "Descarga la CPU para evitar caídas de fotogramas"
+      ],
+      [
+        "Control de frecuencia",
+        "CQP (valor 16 a 20)",
+        "VBR 25.000–45.000 kbps",
+        "Asigna bitrate dinámico según el movimiento en pantalla"
+      ],
+      [
+        "Frecuencia de muestreo",
+        "48 kHz (24 bits / flotante)",
+        "48 kHz estándar",
+        "Estándar de vídeo broadcast; evita desincronización progresiva"
+      ],
+      [
+        "Pistas de audio",
+        "Pista 1 mezcla + Pistas 2–4 aisladas",
+        "Solo pistas aisladas",
+        "Permite limpiar cada voz en DaVinci Resolve o Premiere"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Elgato Cam Link 4K",
+      "badge": "Capturadora HDMI Esencial",
+      "bestFor": "Conectar cámaras mirrorless o DSLR directamente a OBS Studio sin compresión de webcam.",
+      "category": "Capturadora de Vídeo USB",
+      "connectivity": "Entrada HDMI 2.0 · Salida USB 3.0",
+      "keySpecHighlight": "4K30 / 1080p60 · Latencia ultrabaja · Plug & Play UVC",
+      "priceRange": "110 € – 130 €",
+      "keySpecs": [
+        "Captura sin comprimir en 3840x2160 a 30 fps o 1920x1080 a 60 fps",
+        "Compatible de forma nativa con OBS en Windows y macOS sin drivers",
+        "Incluye cable extensor USB 3.0 para puertos traseros ajustados"
+      ],
+      "pros": [
+        "OBS la reconoce al instante como Dispositivo de captura de vídeo",
+        "Mantiene la profundidad de color y nitidez real de tu objetivo"
+      ],
+      "cons": [
+        "No incluye puerto HDMI passthrough para monitor externo"
+      ],
+      "analysis": "Para alimentar OBS Studio con señal limpia de cámara, esta capturadora evita los cuellos de botella de la transmisión por USB de cámara, entregando señal UVC estable durante grabaciones de más de dos horas.",
+      "queryES": "Elgato Cam Link 4K capturadora",
+      "queryUS": "Elgato Cam Link 4K capture card"
+    },
+    {
+      "name": "Elgato Stream Deck MK.2",
+      "badge": "Controlador Multicámara",
+      "bestFor": "Cambiar entre escenas de OBS, silenciar micrófonos y lanzar sintonías sin usar el ratón.",
+      "category": "Superficie de Control USB",
+      "connectivity": "USB-C a USB-A",
+      "keySpecHighlight": "15 teclas LCD · Integración directa con OBS Studio",
+      "priceRange": "140 € – 165 €",
+      "keySpecs": [
+        "15 teclas LCD personalizables con iconos y estado visual en vivo",
+        "Plugin oficial de OBS para cambio de escenas, grabación y marcadores",
+        "Soporte de escritorio inclinable a 45 grados y placa intercambiable"
+      ],
+      "pros": [
+        "Elimina clics audibles de ratón y teclados mecánicos durante el episodio",
+        "Permite grabar marcadores de capítulo en OBS con una sola pulsación"
+      ],
+      "cons": [
+        "Requiere tener la aplicación de Elgato abierta en segundo plano"
+      ],
+      "analysis": "Cuando grabas un videopodcast con dos o tres ángulos de cámara en OBS, alternar escenas con atajos físicos silenciosos evita cortes en posproducción y te permite mirar al invitado en lugar de buscar ventanas en el monitor.",
+      "queryES": "Elgato Stream Deck MK.2",
+      "queryUS": "Elgato Stream Deck MK.2"
+    }
+  ],
+  "sections": [
+    {
+      "id": "lienzo-fps-y-video",
+      "heading": "Ajustes de lienzo, resolución de salida y tasa de fotogramas",
+      "level": 2,
+      "paragraphs": [
+        "Abre Ajustes > Vídeo en OBS Studio antes de añadir ninguna fuente. Configura tanto la Resolución de la base (lienzo) como la Resolución de salida (escalada) en 1920x1080 si publicas en YouTube y redes verticales, o en 3840x2160 si tu equipo tiene GPU dedicada y tus cámaras entregan 4K real.",
+        "En Valores comunes de FPS elige 24 fps (o 25 fps en países con red eléctrica de 50 Hz como España y Argentina) para un aspecto cinematográfico, o 30 fps si combinas capturas de pantalla de software con tu cámara. Nunca dejes activado el escalado distinto al nativo sin filtro Lanczos."
+      ],
+      "callout": {
+        "label": "Coherencia de fotogramas",
+        "text": "Tu proyecto de OBS, la salida HDMI de cada cámara y tu línea de tiempo en el editor deben compartir exactamente los mismos FPS (por ejemplo, todos a 25 o todos a 30) para evitar tirones."
+      }
+    },
+    {
+      "id": "grabacion-local-mkv-cqp",
+      "heading": "Formato MKV con remux automático y control de calidad CQP",
+      "level": 2,
+      "paragraphs": [
+        "Ve a Ajustes > Salida y cambia el Modo de salida de Sencillo a Avanzado. En la pestaña Grabación, selecciona Matroska Video (.mkv) como formato. Si el ordenador se bloquea tras 55 minutos de charla, un archivo MP4 tradicional queda ilegible, mientras que el contenedor MKV conserva todo lo grabado hasta el segundo previo al fallo.",
+        "Para convertir ese MKV en un MP4 compatible con cualquier editor de vídeo al instante, entra en Ajustes > Avanzado > Grabación y marca la casilla Remultiplexar automáticamente a mp4. Al pulsar Detener grabación, OBS generará una copia MP4 en cuestión de segundos sin recodificar ni perder calidad."
+      ],
+      "bullets": [
+        "Codificador en Windows con GPU NVIDIA: NVIDIA NVENC H.264 o HEVC.",
+        "Codificador en Mac con Apple Silicon: Apple VT H264/HEVC Hardware Encoder.",
+        "Control de la frecuencia: selecciona CQP y fija el nivel entre 16 (calidad archivo maestro) y 20 (peso contenido)."
+      ]
+    },
+    {
+      "id": "pistas-audio-separadas",
+      "heading": "Configuración de audio a 48 kHz y pistas separadas por micrófono",
+      "level": 2,
+      "paragraphs": [
+        "En Ajustes > Audio, fija la Frecuencia de muestreo en 48 kHz y desactiva todos los dispositivos de audio globales salvo que necesites capturar el escritorio. Es mucho más limpio añadir cada micrófono o canal de interfaz como fuente de Captura de entrada de audio dentro de tus escenas.",
+        "En Salida > Grabación, marca las casillas de las pistas de audio 1, 2, 3 y 4. Después, haz clic derecho en el mezclador de audio de OBS y abre Propiedades de audio avanzadas. Asigna la Pista 1 a todos los canales (para tener una referencia rápida al abrir el archivo), la Pista 2 solo al micrófono del anfitrión, la Pista 3 al invitado y la Pista 4 a llamadas o música."
+      ]
+    },
+    {
+      "id": "escenas-multicamara-y-sincronizacion",
+      "heading": "Escenas multicámara y compensación de retardo entre audio y vídeo",
+      "level": 2,
+      "paragraphs": [
+        "Crea escenas dedicadas para Plano General, Plano Anfitrión, Plano Invitado y Pantalla Compartida. Si usas la misma cámara o micrófono en varias escenas, utiliza siempre la opción Añadir existente al insertar la fuente; duplicar capturadoras USB provoca conflictos de acceso y pantallas en negro.",
+        "Las capturadoras HDMI introducen entre 40 y 90 milisegundos de latencia respecto a una interfaz de audio USB directa. Graba una palmada frente a cámara, revisa la onda en tu editor y aplica ese desfase exacto en milisegundos dentro de Propiedades de audio avanzadas > Desfase de sincronización (ms) sobre la pista de los micrófonos."
+      ]
+    },
+    {
+      "id": "filtros-audio-preventivos",
+      "heading": "Filtros recomendados en OBS sin destruir la edición posterior",
+      "level": 2,
+      "paragraphs": [
+        "Cuando grabas pistas separadas para editar después, la regla de oro es grabar la señal lo más limpia posible y evitar filtros agresivos destructivos en OBS. Una puerta de ruido mal calibrada puede cortar el inicio de las palabras suaves y eso ya no tiene arreglo en posproducción.",
+        "Añade únicamente un filtro Limitador fijado en -1,5 dB como red de seguridad ante risas repentinas o golpes en la mesa. Si haces directo al mismo tiempo, aplica la compresión y ecualización sobre un duplicado o deja las pistas aisladas limpias usando herramientas externas de enrutamiento si tu flujo lo exige."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué no usar CBR a 6000 kbps para grabar un videopodcast en OBS?",
+      "answer": "CBR a 6000 kbps está pensado para transmitir en directo por Twitch o YouTube con ancho de banda limitado. En grabación local produce macrobloques y pérdida de detalle en la piel; CQP 18 ofrece calidad visual casi transparente sin desperdiciar espacio en planos estáticos."
+    },
+    {
+      "question": "¿Cuántos gigabytes ocupa una hora de videopodcast en OBS con CQP 18?",
+      "answer": "En 1080p a 25 o 30 fps con fondo estático de estudio, una hora suele ocupar entre 4 GB y 8 GB. En 4K con movimiento moderado puede alcanzar entre 15 GB y 25 GB por hora."
+    },
+    {
+      "question": "¿Puedo grabar cada cámara en un archivo distinto a la vez en OBS?",
+      "answer": "De forma nativa OBS graba únicamente la escena activa en pantalla. Sin embargo, instalando el plugin gratuito Source Record puedes grabar cada cámara en su propio archivo MP4/MKV independiente de forma simultánea mientras conmutas escenas."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-camaras-videopodcast-4k",
+    "mejores-webcams-4k-podcast-streaming",
+    "mejores-capturadoras-video-hdmi-videopodcast",
+    "sony-zv-e10-ii",
+    "mejores-microfonos-podcast",
+    "mejores-microfonos-inalambricos-solapa-podcast"
+  ]
+}

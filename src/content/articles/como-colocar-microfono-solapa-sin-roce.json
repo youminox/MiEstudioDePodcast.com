@@ -1,0 +1,199 @@
+{
+  "id": 42,
+  "slug": "como-colocar-microfono-solapa-sin-roce",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "microfonos-inalambricos-grabadoras",
+  "title": "Cómo Colocar un Micrófono de Solapa sin Roce de Ropa",
+  "metaDescription": "Ubicación exacta en el esternón, trucos con pinza magnética y cinta médica para esconder lavaliers en camisas, chaquetas y camisetas.",
+  "primaryKeyword": "como colocar microfono solapa lavalier sin ruido",
+  "secondaryKeywords": [
+    "como colocar microfono solapa lavalier sin ruido guia",
+    "como colocar microfono solapa lavalier sin ruido estudio podcast",
+    "microfonos inalambricos grabadoras"
+  ],
+  "searchIntentSummary": "Intención educativa y técnica paso a paso para resolver: como colocar microfono solapa lavalier sin ruido.",
+  "amazonBrandsModels": [],
+  "gearSpecBadge": {
+    "category": "Microfonía Lavalier y Fijación Textil",
+    "connectivity": "TRS 3,5 mm con rosca / Transmisor Inalámbrico",
+    "gainOrResolution": "Cápsula omnidireccional · Filtro pasa-altos 80–100 Hz",
+    "idealRoom": "Videopodcasts, entrevistas en movimiento y exteriores",
+    "keyAlert": "Sin un bucle de alivio en el cable, cada paso o movimiento de pecho transmite golpes graves directos a la cápsula"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-26",
+  "publishedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "readTime": "6 min de lectura",
+  "wordCount": 1184,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para colocar un micrófono de solapa sin roce de ropa, sitúalo en el centro del esternón a 15–20 cm de la boca, nunca sobre telas sueltas que vibren al respirar. Crea siempre un bucle de alivio en el cable bajo la pinza y, si lo ocultas bajo la camisa, aíslalo entre dos capas de cinta Moleskin o esparadrapo hipoalergénico.",
+  "comparisonTable": {
+    "caption": "Métodos de colocación de micrófono lavalier según visibilidad y tipo de prenda",
+    "headers": [
+      "Técnica de montaje",
+      "Visibilidad en cámara",
+      "Resistencia al roce",
+      "Prenda recomendada"
+    ],
+    "rows": [
+      [
+        "Pinza estándar centrada",
+        "Visible (discreta)",
+        "Alta (si hay bucle de cable)",
+        "Camisas con tapeta, americanas y polos"
+      ],
+      [
+        "Imán de neodimio",
+        "Visible (sin doblar tela)",
+        "Muy alta en pecho firme",
+        "Camisetas cerradas y jerséis finos"
+      ],
+      [
+        "Sándwich Moleskin oculto",
+        "100 % invisible",
+        "Alta (aísla tela y piel)",
+        "Camisas abotonadas y vestuario de cine"
+      ],
+      [
+        "Montaje invertido (boca abajo)",
+        "Visible u oculta",
+        "Muy alta contra plosivas",
+        "Exteriores y personas con respiración fuerte"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "DJI Mic 2",
+      "badge": "Inalámbrico con Imán Integrado",
+      "bestFor": "Creadores que buscan colocar el transmisor en segundos sobre camisetas sin usar cables ni pinzas rígidas.",
+      "category": "Micrófono Inalámbrico Compacto",
+      "connectivity": "USB-C / Lightning / TRS 3,5 mm",
+      "keySpecHighlight": "32-bit float interno + fijación magnética",
+      "priceRange": "329 € – 359 € (kit 2 TX + 1 RX)",
+      "keySpecs": [
+        "Clip trasero con imán de neodimio potente para sujetarlo en mitad del pecho",
+        "Grabación interna de seguridad en 32 bits flotantes en cada transmisor",
+        "Entrada de 3,5 mm para conectar un micrófono lavalier externo oculto"
+      ],
+      "pros": [
+        "El montaje magnético evita arrugar el cuello de camisetas finas",
+        "Si el invitado grita o ríe fuerte, los 32 bits evitan cualquier saturación"
+      ],
+      "cons": [
+        "El transmisor completo es más visible en cámara que una cápsula lavalier diminuta"
+      ],
+      "analysis": "Su sistema magnético permite ubicar el micrófono exactamente en el centro del esternón aunque la prenda no tenga solapa ni botones, manteniendo una distancia constante a la boca sin tirones.",
+      "queryES": "DJI Mic 2 microfono inalambrico",
+      "queryUS": "DJI Mic 2 wireless microphone"
+    },
+    {
+      "name": "Røde Lavalier GO",
+      "badge": "Cápsula Miniatura Fácil de Ocultar",
+      "bestFor": "Entrevistas donde necesitas esconder el micrófono bajo la ropa sin bultos ni roces.",
+      "category": "Micrófono de Solapa Profesional",
+      "connectivity": "TRS 3,5 mm",
+      "keySpecHighlight": "Cápsula 4,5 mm · Cable reforzado Kevlar",
+      "priceRange": "69 € – 79 €",
+      "keySpecs": [
+        "Cápsula omnidireccional miniaturizada de 4,5 mm fácil de ocultar en botones",
+        "Cable reforzado con Kevlar de 1,2 metros resistente a tirones",
+        "Incluye filtro antiviento de espuma y pinza con guía integrada para cable"
+      ],
+      "pros": [
+        "Cabe sin deformar la tela entre dos botones de camisa o bajo cinta médica",
+        "Compatible directo con Røde Wireless GO II, Wireless PRO y DJI Mic"
+      ],
+      "cons": [
+        "No incluye conector con rosca de seguridad para sistemas Sennheiser"
+      ],
+      "analysis": "A diferencia de los lavaliers económicos de cápsula gruesa, su perfil diminuto reduce la superficie de contacto con el tejido, minimizando los chasquidos cuando el invitado mueve los hombros.",
+      "queryES": "Rode Lavalier GO microfono solapa",
+      "queryUS": "Rode Lavalier GO lavalier microphone"
+    }
+  ],
+  "sections": [
+    {
+      "id": "punto-dulce-esternon",
+      "heading": "El punto dulce acústico: dónde colocar el micrófono respecto a la boca",
+      "level": 2,
+      "paragraphs": [
+        "El error más frecuente es sujetar la pinza en el borde lateral de una solapa o cerca del hombro porque resulta cómodo. Al ser cápsulas omnidireccionales colocadas muy cerca del cuerpo, si el hablante gira la cabeza hacia el lado contrario al micrófono, el volumen cae de golpe y la voz suena apagada por el efecto sombra de la barbilla.",
+        "La posición óptima está justo en el centro del pecho, sobre el hueso del esternón, a unos 15–20 centímetros (un palmo abierto) por debajo de la barbilla. En ese eje central la voz mantiene un nivel constante aunque el invitado mire a izquierda o derecha, y el hueso del esternón evita que el tejido rebote tanto como sobre ropa holgada."
+      ]
+    },
+    {
+      "id": "bucle-alivio-tension-cable",
+      "heading": "El bucle de alivio de tensión: el truco de 5 segundos que elimina golpes",
+      "level": 2,
+      "paragraphs": [
+        "Más de la mitad de los ruidos atribuibles al roce de ropa no provienen de la cápsula tocando la camisa, sino de la vibración mecánica que viaja subiendo por el cable cada vez que el invitado respira, camina o mueve los brazos.",
+        "Antes de cerrar la pinza, forma una pequeña «U» o lazo flojo con los 4 centímetros de cable inmediatamente inferiores a la cápsula y sujeta también el cable dentro de la pinza o con un trozo pequeño de cinta médica pegado por dentro de la tela. Ese bucle absorbe cualquier tirón del cable hacia la petaca del cinturón antes de que alcance la membrana del micrófono."
+      ],
+      "callout": {
+        "label": "Prueba del movimiento",
+        "text": "Con los auriculares puestos, pide al invitado que gire el cuello a ambos lados y respire hondo durante 5 segundos antes de grabar: si oyes crujidos, corrige el lazo en ese momento."
+      }
+    },
+    {
+      "id": "como-ocultar-lavalier-bajo-ropa",
+      "heading": "Cómo esconder un lavalier bajo camisas sin sonido apagado ni crujidos",
+      "level": 2,
+      "paragraphs": [
+        "Cuando grabas en vídeo y no quieres que se vea la pinza, ocultar la cápsula bajo la tela exige evitar que las fibras textiles froten directamente contra la rejilla metálica.",
+        "La técnica estándar de los microfonistas de cine es el sándwich de Moleskin (fieltro adhesivo suave) o el uso de almohadillas Rycote Undercovers. Pega un trozo de esparadrapo hipoalergénico Transpore sobre la piel o la camiseta interior, apoya la cápsula encima asegurándote de que la parte superior quede libre hacia arriba y cúbrela con otro pequeño puente de cinta o tela suave que separe la camisa exterior."
+      ],
+      "bullets": [
+        "En camisas abotonadas, esconde la cápsula justo detrás de la tapeta entre el segundo y tercer botón.",
+        "Evita telas sintéticas rígidas (poliéster grueso o chubasqueros): generan electricidad estática y chasquidos agudos.",
+        "Si hay barba larga, baja el micrófono 3 cm adicionales o muévelo ligeramente para que el vello no barra la rejilla."
+      ]
+    },
+    {
+      "id": "soluciones-camisetas-cuello-redondo",
+      "heading": "Montaje en camisetas de cuello redondo y colocación invertida",
+      "level": 2,
+      "paragraphs": [
+        "Las camisetas finas de cuello redondo se deforman hacia abajo si cuelgas una pinza pesada del borde del cuello, dejando la cápsula mirando al suelo. En estas prendas, utiliza un montaje magnético por el interior o coloca la pinza en horizontal con un trozo de cinta de doble cara médica para que no ceda el tejido.",
+        "Otro recurso profesional muy eficaz es colocar el micrófono boca abajo (invertido hacia el suelo). Al ser omnidireccional, capta la voz con idéntica claridad desde cualquier ángulo, pero queda protegido de las explosiones de aire de las letras «P» y «B», además de esquivar el aliento directo y pequeñas gotas de saliva."
+      ]
+    },
+    {
+      "id": "ajuste-ganancia-y-filtro-pasa-altos",
+      "heading": "Ajustes clave en el transmisor y limpieza en postproducción",
+      "level": 2,
+      "paragraphs": [
+        "El roce textil y los golpes en el pecho concentran casi toda su energía por debajo de los 100 Hz. Activa siempre el filtro pasa-altos (Low Cut) a 80 Hz o 100 Hz en tu transmisor inalámbrico o grabadora: limpiarás los retumbes graves de la tela sin afectar al cuerpo natural de la voz humana.",
+        "Si pese a todo se cuela algún roce puntual en una frase clave, no abuses de reductores de ruido automáticos que dejan la voz acuosa; usa un editor espectral como iZotope RX o Audition para atenuar únicamente la mancha vertical breve del chasquido."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Es mejor apuntar la cápsula del micrófono de solapa hacia arriba o hacia abajo?",
+      "answer": "Al ser micrófonos omnidireccionales captan en 360°, pero apuntarlos hacia abajo reduce las plosivas y el sonido de la respiración nasal manteniendo exactamente el mismo timbre vocal."
+    },
+    {
+      "question": "¿Qué hago si el invitado lleva barba larga que roza con el micrófono?",
+      "answer": "Baja la colocación unos centímetros por el esternón fuera del alcance de la barba o usa una pinza visible ligeramente desplazada hacia el centro de la solapa superior."
+    },
+    {
+      "question": "¿Por qué suena tan grave y retumbante la voz cuando pongo el lavalier muy pegado al cuello?",
+      "answer": "Por la resonancia directa de la caja torácica y la tráquea. Bajarlo a 15–20 cm de la boca y aplicar un filtro pasa-altos a 80–100 Hz devuelve la claridad natural."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-microfonos-inalambricos-solapa-podcast",
+    "mejores-grabadoras-portatiles-podcast",
+    "dji-mic-2",
+    "rode-wireless-pro",
+    "mejores-microfonos-podcast",
+    "mejores-interfaces-audio-podcast"
+  ]
+}

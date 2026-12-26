@@ -1,0 +1,280 @@
+{
+  "id": 221,
+  "slug": "luces-amaran-aputure-videopodcast",
+  "type": "transactional",
+  "transactionalSubtype": "brand",
+  "cluster": "iluminacion-estudio-podcast",
+  "title": "Mejores Focos LED Amaran y Aputure para Videopodcast",
+  "metaDescription": "Guía comparativa de iluminación Amaran/Aputure: 60d S, 60x S, 100x S, 200x S y softboxes Light Dome SE/Mini para platós silenciosos.",
+  "primaryKeyword": "mejores luces amaran aputure estudio",
+  "secondaryKeywords": [
+    "mejores luces amaran aputure estudio amazon",
+    "mejores luces amaran aputure estudio espana",
+    "mejores luces amaran aputure estudio precio",
+    "iluminacion estudio podcast"
+  ],
+  "searchIntentSummary": "Intención comercial (brand) orientada a comparar y elegir Amaran 60d S, Amaran 100x S, Amaran 200x S en Amazon.",
+  "amazonBrandsModels": [
+    "Amaran 60d S",
+    "Amaran 100x S",
+    "Amaran 200x S",
+    "Aputure Light Dome SE",
+    "Amaran Ace 25x"
+  ],
+  "gearSpecBadge": {
+    "category": "Iluminación LED COB para Videopodcast",
+    "connectivity": "Montura Bowens estándar · App Sidus Link Bluetooth",
+    "gainOrResolution": "SSI > 85 / CRI ≥ 96 · Ventilador ultrasilencioso",
+    "idealRoom": "Habitaciones pequeñas, mesas de 2–4 locutores y estudios domésticos",
+    "keyAlert": "La serie S mejora la reproducción de tonos de piel respecto a los antiguos modelos sin S"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-17",
+  "publishedAt": "2027-03-17",
+  "updatedAt": "2027-03-17",
+  "readTime": "9 min de lectura",
+  "wordCount": 1757,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para un estudio de videopodcast doméstico de 1 o 2 personas, el Amaran 60x S (bicolor) o el Amaran 100x S combinado con un softbox Aputure Light Dome SE ofrece la mejor relación entre potencia, tonos de piel naturales y silencio de ventilador. Si iluminas una mesa amplia de 3–4 personas con luz rebotada, sube al Amaran 200x S.",
+  "comparisonTable": {
+    "caption": "Gama Amaran y Aputure recomendada para platós de videopodcast",
+    "headers": [
+      "Modelo",
+      "Potencia / Temperatura",
+      "Ruido y alimentación",
+      "Uso ideal en estudio"
+    ],
+    "rows": [
+      [
+        "Amaran 60d S",
+        "65 W · Luz día 5600K fija",
+        "Muy silencioso · AC o NP-F/V-Mount",
+        "Luz principal en escritorio pequeño o luz de recorte"
+      ],
+      [
+        "Amaran 100x S",
+        "100 W · Bicolor 2700K–6500K",
+        "Silencioso (25–27 dB) · Corriente AC",
+        "Luz principal versátil para 1–2 locutores con softbox"
+      ],
+      [
+        "Amaran 200x S",
+        "200 W · Bicolor 2700K–6500K",
+        "Ventilador perceptible al 100 % · AC",
+        "Mesas amplias, planos generales o luz rebotada al techo"
+      ],
+      [
+        "Amaran Ace 25x",
+        "25 W (32 W Boost) · Bicolor",
+        "Batería interna USB-C · Imán trasero",
+        "Luz de relleno móvil, viajes o acento rápido"
+      ],
+      [
+        "Aputure Light Dome SE",
+        "Softbox octogonal 85 cm",
+        "Montura Bowens ligera (~1 kg)",
+        "Suavizar la luz COB y eliminar sombras duras"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Amaran 100x S",
+      "badge": "Equilibrio Ideal de Estudio",
+      "bestFor": "Estudios fijos de 1 o 2 locutores que buscan potencia sobrada con softbox grande y ajuste bicolor.",
+      "category": "Foco LED COB Bicolor",
+      "connectivity": "Montura Bowens · App Sidus Link · AC",
+      "keySpecHighlight": "100 W Bicolor · SSI Tungsten 89 / D56 87",
+      "priceRange": "225 € – 255 €",
+      "keySpecs": [
+        "Chip LED dual mejorado serie S con CRI 95+ y TLCI 97+ para piel natural",
+        "Rango bicolor de 2700K a 6500K para igualar lámparas cálidas o ventanas",
+        "Montura Bowens completa compatible con softboxes pesados y fresnels",
+        "Control inalámbrico desde el móvil con Sidus Link"
+      ],
+      "pros": [
+        "Trabajando al 30–50 % de potencia con softbox es prácticamente inaudible para el micrófono",
+        "Permite igualar el tono cálido de tus lámparas de fondo sin filtros gelatinados"
+      ],
+      "cons": [
+        "Solo funciona enchufado a la red eléctrica (no admite baterías NP-F sin accesorio V-Mount)",
+        "El cuerpo de policarbonato requiere algo de cuidado al montar modificadores muy pesados"
+      ],
+      "analysis": "El Amaran 100x S es el foco todo terreno más recomendable para un plató de videopodcast en casa. Sus 100 vatios te permiten colocar un softbox de 85 cm con doble difusor y rejilla (grid) manteniendo el foco entre el 25 % y el 45 % de intensidad. Al no forzarlo al máximo, el ventilador gira muy despacio y no se cuela en micrófonos dinámicos ni de condensador cercanos.",
+      "queryES": "Amaran 100x S foco LED bicolor",
+      "queryUS": "Amaran 100x S bi-color LED light"
+    },
+    {
+      "name": "Amaran 60d S",
+      "badge": "Compacto y Portátil",
+      "bestFor": "Habitaciones muy pequeñas, luz de pelo/contorno o grabaciones fuera del estudio con baterías.",
+      "category": "Foco LED COB Daylight",
+      "connectivity": "Montura Bowens · Sidus Link · AC / NP-F / V-Mount",
+      "keySpecHighlight": "65 W Luz Día 5600K · Cabe en una mano",
+      "priceRange": "155 € – 185 €",
+      "keySpecs": [
+        "Foco ultracompacto de 65 W con temperatura fija de 5600K (mayor salida que el 60x)",
+        "Incluye placa para dos baterías Sony NP-F en la caja para grabar sin enchufes",
+        "Estuche rígido de transporte incluido y rosca 1/4-20 en base y asa"
+      ],
+      "pros": [
+        "Muy ligero: puedes sujetarlo en trípodes económicos o brazos de mesa",
+        "Entrega más potencia bruta que el modelo bicolor 60x S por el mismo precio"
+      ],
+      "cons": [
+        "Temperatura fija a 5600K: si tienes luz cálida de sala, necesitarás geles o equilibrar el resto"
+      ],
+      "analysis": "Si tu habitación tiene poco espacio entre la silla y la pared, el Amaran 60d S (o su hermano bicolor 60x S) ocupa una fracción del tamaño del 100x S y se monta incluso en soportes ligeros de escritorio. Funciona de maravilla como luz principal a corta distancia con un mini dome o como segunda luz de recorte para separar los hombros del fondo.",
+      "queryES": "Amaran 60d S foco LED estudio",
+      "queryUS": "Amaran COB 60d S LED video light"
+    },
+    {
+      "name": "Amaran 200x S",
+      "badge": "Alta Potencia Multicámara",
+      "bestFor": "Mesas de 3 o 4 invitados, planos abiertos o techos altos donde se rebota la luz.",
+      "category": "Foco LED COB Bicolor 200W",
+      "connectivity": "Montura Bowens · Sidus Link · AC",
+      "keySpecHighlight": "200 W Bicolor · Gran alcance con difusores densos",
+      "priceRange": "320 € – 365 €",
+      "keySpecs": [
+        "200 W de potencia real capaces de llenar una sala completa con un solo punto de luz",
+        "Temperatura regulable de 2700K a 6500K con alta fidelidad cromática serie S",
+        "Fuente de alimentación de 48V con cable largo para dejar el transformador en el suelo"
+      ],
+      "pros": [
+        "Permite cerrar el diafragma de la cámara (f/4 o f/5.6) para mantener nítidos a varios invitados",
+        "Al usarlo al 40 % ofrece tanta luz como un 100x S al 80 % con menos ruido térmico"
+      ],
+      "cons": [
+        "A partir del 70 % de potencia el ventilador empieza a ser audible en salas muy silenciosas",
+        "Exige un pie de foco robusto (tipo C-stand o trípode ancho)"
+      ],
+      "analysis": "Cuando pasas de grabarte solo en un escritorio a iluminar a tres personas alrededor de una mesa de podcast, un foco de 60 W se queda corto en cuanto pones un softbox con rejilla. El Amaran 200x S aporta el músculo necesario para alejar la luz del plano y mantener a todos correctamente expuestos con ISO bajo.",
+      "queryES": "Amaran 200x S foco LED",
+      "queryUS": "Amaran 200x S bi-color LED light"
+    },
+    {
+      "name": "Aputure Light Dome SE",
+      "badge": "Modificador Imprescindible",
+      "bestFor": "Transformar la luz dura de cualquier foco Amaran COB en una iluminación suave de cine.",
+      "category": "Softbox Octogonal Bowens",
+      "connectivity": "Montura Bowens universal",
+      "keySpecHighlight": "85 cm de diámetro · Incluye 2 difusores y grid 45°",
+      "priceRange": "95 € – 115 €",
+      "keySpecs": [
+        "Diseño de 16 varillas flexibles que crean un reflejo circular natural en los ojos",
+        "Incluye tela difusora de 1,5 pasos, 2,5 pasos y rejilla (egg crate) de 45 grados",
+        "Peso ligero (~1 kg) apto para los chasis Amaran 60, 100 y 200"
+      ],
+      "pros": [
+        "El grid incluido evita que la luz principal contamine el fondo decorado",
+        "Suaviza ojeras, brillos en la frente y arrugas mucho mejor que paneles LED planos"
+      ],
+      "cons": [
+        "El montaje de las 16 varillas lleva un par de minutos si lo desmontas cada día"
+      ],
+      "analysis": "Comprar un foco Amaran sin un softbox grande es desperdiciar su mayor virtud. El Aputure Light Dome SE cuesta menos que los modelos de montaje rápido (Light Dome III), pesa poco para no forzar la montura del foco y trae de serie la rejilla de tela indispensable para controlar hacia dónde va la luz en habitaciones pequeñas.",
+      "queryES": "Aputure Light Dome SE softbox",
+      "queryUS": "Aputure Light Dome SE softbox"
+    },
+    {
+      "name": "Amaran Ace 25x",
+      "badge": "Luz Compacta de Relleno",
+      "bestFor": "Luz de relleno en cámara, viajes o acento discreto escondido tras un monitor.",
+      "category": "Panel LED Mini Bicolor",
+      "connectivity": "USB-C PD · Imán trasero · Zapata fría",
+      "keySpecHighlight": "25 W (32 W Boost) · Batería integrada",
+      "priceRange": "75 € – 95 €",
+      "keySpecs": [
+        "Batería interna con carga rápida USB-C y hasta 4 horas en modo silencioso",
+        "Imán trasero y sistema de bloqueo rápido Ace Lock para colocarlo en segundos",
+        "Incluye mini difusor magnético y rejilla en su kit habitual"
+      ],
+      "pros": [
+        "Cero cables en el escritorio y tamaño de bolsillo",
+        "Muy útil como luz de apoyo para suavizar el lado en sombra del rostro"
+      ],
+      "cons": [
+        "Demasiado pequeño como luz principal única si buscas estética cinematográfica suave"
+      ],
+      "analysis": "El Amaran Ace 25x resuelve con elegancia el relleno secundario o la iluminación portátil cuando grabas fuera de casa. Su modo Boost de 32 W entrega bastante más flujo que los paneles mini genéricos de 10 W y su parte trasera magnética permite pegarlo a patas metálicas de escritorio sin ocupar sitio.",
+      "queryES": "Amaran Ace 25x LED bicolor",
+      "queryUS": "Amaran Ace 25x bi-color LED"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-elegir-serie-s",
+      "heading": "Qué cambia en la nueva serie S de Amaran respecto a los modelos antiguos",
+      "level": 2,
+      "paragraphs": [
+        "Si buscas en Amazon verás todavía unidades de la primera generación (Amaran 100d, 100x o 200x sin la letra S) junto a los nuevos modelos S. La diferencia no está en la potencia bruta sino en el chipset LED: la serie S rediseña el espectro azul y rojo para elevar el índice SSI (Spectral Similarity Index) por encima de 85.",
+        "En cámara, esto se traduce en tonos de piel más fieles y saludables sin ese tinte verdoso o magenta que obligaba a corregir el color en DaVinci Resolve o Premiere cuando usabas focos LED baratos."
+      ]
+    },
+    {
+      "id": "silencio-ventilador-y-microfonos",
+      "heading": "Ruido del ventilador: cómo iluminar sin contaminar el audio",
+      "level": 2,
+      "paragraphs": [
+        "En un videopodcast el micrófono suele estar a pocos centímetros de la boca y el foco principal a un metro o metro y medio. Todos los focos COB potentes llevan ventilación activa para disipar calor, pero Amaran regula la velocidad de giro según la carga térmica.",
+        "El truco de estudio más efectivo es comprar un punto más de potencia del que crees necesitar (por ejemplo, el 100x S en lugar del 60x S) y usarlo al 30–40 % de intensidad: a esa carga el ventilador emite unos 25 dBA, por debajo del ruido de fondo de una habitación normal."
+      ],
+      "callout": {
+        "label": "Regla de distancia",
+        "text": "Coloca el foco principal a 45 grados lateral y ligeramente por encima de los ojos; así apuntas la trasera del ventilador lejos de la cápsula del micrófono."
+      }
+    },
+    {
+      "id": "luz-fija-d-vs-bicolor-x",
+      "heading": "Modelos D (5600K) frente a X (Bicolor 2700K–6500K)",
+      "level": 2,
+      "paragraphs": [
+        "Los modelos terminados en D (como el 60d S) emiten únicamente luz blanca fría tipo mediodía (5600K) y entregan entre un 15 % y un 25 % más de lúmenes que su equivalente bicolor. Son ideales si grabas con luz de ventana controlada o si todas tus luces son 5600K.",
+        "Los modelos terminados en X (100x S, 200x S) permiten girar un dial desde 2700K cálido hasta 6500K frío. En estudios domésticos donde conviven lámparas de pie cálidas o tiras LED decorativas, esa flexibilidad te permite ajustar la temperatura del rostro al instante sin perder tiempo colocando filtros."
+      ]
+    },
+    {
+      "id": "sidus-link-y-softboxes",
+      "heading": "Control por Bluetooth con Sidus Link y elección del softbox",
+      "level": 2,
+      "paragraphs": [
+        "Toda la familia Amaran y Aputure comparte el ecosistema inalámbrico Sidus Link. Desde el móvil o la tablet puedes encender todos los focos del plató a la vez, guardar escenas por invitado y ajustar la potencia sin levantarte de la silla ni perder el encuadre de la cámara.",
+        "Respecto al modificador, evita los paraguas traslúcidos que rebotan luz blanca por toda la habitación y lavan el contraste del fondo. Un octabox con rejilla como el Aputure Light Dome SE (85 cm) o el Light Dome Mini SE (58 cm para escritorios muy estrechos) concentra una luz envolvente únicamente sobre el locutor."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Veredicto de compra: qué combinación Amaran montar según tu plató",
+    "paragraphs": [
+      "Para un estudio individual o de dos personas en habitación estándar, el conjunto ganador es un Amaran 100x S con un Aputure Light Dome SE (o Mini SE si tienes menos de 1,5 metros hasta el escritorio). Te da potencia de sobra, silencio casi total al trabajar por debajo del 50 % y control bicolor.",
+      "Si grabas en ubicaciones cambiantes con baterías, opta por el Amaran 60d S o añade un Amaran Ace 25x como luz secundaria rápida. Y si montas un plató amplio para tres o cuatro tertulianos, da el salto directo al Amaran 200x S para mantener la profundidad de campo nítida sin disparar el ISO de tus cámaras."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Hace demasiado ruido el ventilador del Amaran 100x S para grabar podcast?",
+      "answer": "No si lo utilizas en su rango habitual de estudio (20 % a 60 % de potencia). En ese tramo es prácticamente inaudible a un metro de distancia; solo al 100 % continuo en salas muy cálidas se nota un leve zumbido."
+    },
+    {
+      "question": "¿Qué diferencia hay entre Aputure y Amaran?",
+      "answer": "Amaran es la línea de Aputure enfocada a creadores y estudios domésticos: comparte la misma colorimetría, montura Bowens y app Sidus Link, pero sustituye el chasis metálico pesado por policarbonato reforzado para bajar el precio a la mitad."
+    },
+    {
+      "question": "¿Cabe un Aputure Light Dome SE en una habitación pequeña?",
+      "answer": "Mide 85 cm de diámetro y unos 45 cm de fondo. Si tu escritorio está pegado a la pared o tienes menos de un metro hasta la silla, resulta más manejable el Aputure Light Dome Mini SE (58 cm)."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-kits-iluminacion-led-videopodcast",
+    "esquema-iluminacion-3-puntos-videopodcast",
+    "como-iluminar-videopodcast-sin-reflejos-gafas",
+    "como-disenar-decorar-fondo-estudio-podcast",
+    "mejores-microfonos-podcast",
+    "mejores-microfonos-inalambricos-solapa-podcast"
+  ]
+}

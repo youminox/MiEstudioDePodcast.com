@@ -1,0 +1,189 @@
+{
+  "id": 168,
+  "slug": "evitar-interferencias-microfonos-inalambricos-2-4-ghz",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "microfonos-inalambricos-grabadoras",
+  "title": "Cómo Evitar Cortes e Interferencias en Micros 2.4 GHz",
+  "metaDescription": "Por qué el cuerpo humano bloquea la señal 2.4 GHz, distancia a routers Wi-Fi y cómo asegurar línea de vista en grabaciones con público.",
+  "primaryKeyword": "interferencias microfonos inalambricos 2.4 ghz solucion",
+  "secondaryKeywords": [
+    "interferencias microfonos inalambricos 2.4 ghz solucion guia",
+    "interferencias microfonos inalambricos 2.4 ghz solucion estudio podcast",
+    "microfonos inalambricos grabadoras"
+  ],
+  "searchIntentSummary": "Intención educativa y técnica paso a paso para resolver: interferencias microfonos inalambricos 2.4 ghz solucion.",
+  "amazonBrandsModels": [],
+  "gearSpecBadge": {
+    "category": "Radiofrecuencia 2,4 GHz en Grabación Móvil",
+    "connectivity": "Banda ISM 2,4 GHz (compartida con Wi-Fi y Bluetooth)",
+    "gainOrResolution": "Alcance real fiable: 15–30 m con línea de vista directa",
+    "idealRoom": "Entrevistas en exteriores, ferias, eventos y videopodcast móvil",
+    "keyAlert": "El agua del cuerpo humano atenúa la señal 2,4 GHz: nunca tapes el transmisor con tu espalda"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-18",
+  "publishedAt": "2027-02-18",
+  "updatedAt": "2027-02-18",
+  "readTime": "6 min de lectura",
+  "wordCount": 1115,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Los micrófonos inalámbricos de 2,4 GHz sufren cortes casi siempre por dos motivos físicos: pérdida de línea de vista (el cuerpo humano, compuesto mayoritariamente por agua, absorbe esta frecuencia) y saturación por redes Wi-Fi cercanas. Para evitarlo, coloca transmisor y receptor en altura mirando de frente, aléjalos al menos 2 metros de routers y activa siempre la grabación interna de respaldo en el transmisor.",
+  "comparisonTable": {
+    "caption": "Causas frecuentes de cortes en 2,4 GHz y solución técnica inmediata",
+    "headers": [
+      "Problema observado",
+      "Causa física real",
+      "Solución en rodaje",
+      "Nivel de impacto"
+    ],
+    "rows": [
+      [
+        "Microcortes al darse la vuelta el invitado",
+        "El torso humano absorbe ondas de 2,4 GHz (~12,5 cm)",
+        "Mantener línea de vista frontal o usar solapa con cable y TX delante",
+        "Crítico"
+      ],
+      [
+        "Chasquidos en ferias o auditorios llenos",
+        "Cientos de móviles buscando Wi-Fi y Bluetooth en 2,4 GHz",
+        "Acercar el receptor a <8 m y usar grabación interna 32-bit float",
+        "Alto"
+      ],
+      [
+        "Interferencia constante en estudio fijo",
+        "Router Wi-Fi o repetidor mesh pegado a la cámara/mesa",
+        "Separar el router >2 m y priorizar banda de 5 GHz para el estudio",
+        "Alto"
+      ],
+      [
+        "Pérdida de señal en exteriores a 40 m",
+        "Obstáculos metálicos, coches o alcance inflado de catálogo",
+        "Elevar el receptor en pie de luz/trípode por encima de cabezas",
+        "Medio"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Røde Wireless PRO",
+      "badge": "Referencia con Respaldo 32-bit",
+      "bestFor": "Entrevistas en eventos y exteriores donde un corte de radiofrecuencia no puede arruinar la toma.",
+      "category": "Sistema Inalámbrico 2,4 GHz",
+      "connectivity": "2,4 GHz Series IV · 32 GB internos · USB-C · TRS",
+      "keySpecHighlight": "Grabación interna 32-bit float + Código de tiempo",
+      "priceRange": "360 € – 420 €",
+      "keySpecs": [
+        "Transmisión 2,4 GHz Series IV con cifrado 128 bits",
+        "32 GB internos por transmisor (>40 h en 32-bit float)",
+        "Timecode integrado y dos lavaliers incluidos"
+      ],
+      "pros": [
+        "Aunque falle el enlace 2,4 GHz, el audio queda intacto en el transmisor",
+        "32 bits flotantes que evitan saturación digital"
+      ],
+      "cons": [
+        "Precio elevado frente a kits sin código de tiempo"
+      ],
+      "analysis": "En entornos saturados, el Røde Wireless PRO graba simultáneamente dentro del transmisor en 32 bits flotantes, convirtiendo cualquier corte de radiofrecuencia en un simple reemplazo de pista en edición.",
+      "queryES": "Rode Wireless PRO microfono inalambrico",
+      "queryUS": "Rode Wireless PRO wireless microphone"
+    },
+    {
+      "name": "DJI Mic 2",
+      "badge": "Alternativa Dual Robusta",
+      "bestFor": "Creadores de vídeo y podcast móvil que buscan grabación interna de seguridad y cancelación inteligente.",
+      "category": "Sistema Inalámbrico 2,4 GHz",
+      "connectivity": "2,4 GHz · Bluetooth · 8 GB internos · USB-C/Lightning",
+      "keySpecHighlight": "Grabación interna 32-bit float (14 h) · Estuche carga",
+      "priceRange": "315 € – 355 €",
+      "keySpecs": [
+        "14 h de grabación interna en 32-bit float (8 GB)",
+        "Estuche metálico con emparejamiento automático",
+        "Pista de seguridad a -6 dB y cancelación de ruido"
+      ],
+      "pros": [
+        "Memoria interna autónoma de 32 bits en cada petaca",
+        "Conexión directa Bluetooth al móvil sin receptor"
+      ],
+      "cons": [
+        "Sin micrófonos lavalier incluidos en el kit base"
+      ],
+      "analysis": "El DJI Mic 2 combina salto de frecuencia adaptativo en 2,4 GHz con grabación interna de 32 bits. Si el receptor sufre un microcorte en una feria, recuperas el archivo limpio desde el transmisor por USB-C.",
+      "queryES": "DJI Mic 2 microfono inalambrico",
+      "queryUS": "DJI Mic 2 wireless microphone"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-cuerpo-humano-bloquea-2-4-ghz",
+      "heading": "El efecto del cuerpo humano: por qué girar la espalda corta el audio",
+      "level": 2,
+      "paragraphs": [
+        "Las especificaciones de catálogo suelen prometer 200 o 250 metros de alcance en sistemas de 2,4 GHz, pero esa cifra se mide en campo abierto con línea de vista perfecta. En la práctica, la longitud de onda de 2,4 GHz (alrededor de 12,5 centímetros) interactúa directamente con las moléculas de agua, el mismo principio físico por el que funcionan los hornos microondas.",
+        "Como el cuerpo humano está formado en más de un 60 % por agua, interponer el torso entre el transmisor y el receptor atenúa la señal de golpe entre 15 y 25 dB. Si colocas la petaca en el bolsillo trasero del pantalón o el entrevistado se gira dando la espalda a la cámara a 15 metros de distancia, el enlace cae al instante. Coloca siempre el transmisor en la solapa frontal mirando hacia la cámara o usa un cable lavalier para situar la cápsula en el pecho y la petaca en el lateral delantero del cinturón."
+      ],
+      "callout": {
+        "label": "Regla de oro en rodaje",
+        "text": "Si puedes trazar una línea recta imaginaria sin obstáculos entre la antena del transmisor y el receptor de la cámara, la señal de 2,4 GHz rara vez fallará."
+      }
+    },
+    {
+      "id": "saturacion-wifi-bluetooth-y-multitudes",
+      "heading": "Saturación por routers Wi-Fi, Bluetooth y grabaciones con público",
+      "level": 2,
+      "paragraphs": [
+        "La banda de 2,4 GHz es de uso libre (ISM), así que tu micrófono compite con redes Wi-Fi, auriculares Bluetooth y cientos de móviles en cualquier feria o evento.",
+        "En un estudio doméstico, aleja el router Wi-Fi al menos dos metros de la cámara, pasa tu portátil y móvil a Wi-Fi de 5 GHz o 6 GHz y pon el teléfono del invitado en modo avión durante la charla."
+      ]
+    },
+    {
+      "id": "altura-del-receptor-y-posicion-en-camara",
+      "heading": "Cómo ubicar el receptor para esquivar obstáculos en eventos",
+      "level": 2,
+      "paragraphs": [
+        "Cuando grabas entrevistas de pie en un evento o pasillo con público, las cabezas y los cuerpos de los asistentes forman una barrera móvil continua a la altura del pecho. Si dejas la cámara en un trípode bajo a un metro del suelo, los asistentes cortarán la señal cada vez que pasen por delante.",
+        "Siempre que el formato lo permita, eleva el receptor por encima de los dos metros usando un pie de foco o un brazo mágico sobre la jaula de la cámara, o acerca el receptor físicamente al entrevistado conectándolo a una grabadora portátil oculta cerca de la escena. Reducir la distancia física de 15 metros a 4 metros multiplica la estabilidad de la señal."
+      ],
+      "bullets": [
+        "Evita apoyar el transmisor directamente sobre estructuras metálicas o dentro de fundas de aluminio.",
+        "En sesiones largas con público denso (congresos, conciertos), los sistemas UHF profesionales o las grabadoras con cable siguen siendo más fiables que el 2,4 GHz."
+      ]
+    },
+    {
+      "id": "grabacion-interna-como-red-de-seguridad",
+      "heading": "La red de seguridad definitiva: grabación interna en el transmisor",
+      "level": 2,
+      "paragraphs": [
+        "Incluso tomando todas las precauciones de línea de vista, la banda de 2,4 GHz es impredecible en espacios públicos. Por eso los sistemas modernos orientados a producción seria —como el Røde Wireless PRO o el DJI Mic 2— incorporan memoria interna dentro de cada transmisor.",
+        "Activa siempre la grabación a bordo (On-board recording) antes de empezar la entrevista. De este modo, el transmisor envía audio a la cámara para agilizar la sincronización, pero guarda una copia maestra sin comprimir y sin cortes dentro de su propia memoria. Si aparece un chasquido en el minuto 14 por culpa de un router cercano, sustituyes ese fragmento con el archivo interno del transmisor y salvas el episodio."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Los micrófonos inalámbricos de 2,4 GHz interfieren con el Wi-Fi de casa?",
+      "answer": "Pueden competir por los mismos canales (especialmente los canales 1, 6 y 11), aunque los sistemas modernos saltan de frecuencia automáticamente. El problema suele ser al revés: un router Wi-Fi potente pegado al receptor provoca microcortes en el micrófono."
+    },
+    {
+      "question": "¿Cuántos sistemas de 2,4 GHz puedo usar a la vez en la misma habitación?",
+      "answer": "Como norma práctica, no superes dos o tres receptores duales (4 a 6 transmisores en total) en la misma sala. A partir de ahí, el ruido de fondo en la banda se dispara y conviene pasar a sistemas UHF multibanda."
+    },
+    {
+      "question": "¿Por qué mis grabaciones con 2,4 GHz tienen un ligero retraso respecto al vídeo?",
+      "answer": "La transmisión digital con salto de frecuencia añade entre 4 y 12 milisegundos de latencia. Es prácticamente imperceptible en conversación, pero si mezclas en directo un micrófono de cable con otro de 2,4 GHz puede notarse un leve eco hasta alinear las pistas en edición."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-microfonos-inalambricos-solapa-podcast",
+    "mejores-grabadoras-portatiles-podcast",
+    "dji-mic-2",
+    "rode-wireless-pro",
+    "mejores-microfonos-podcast",
+    "mejores-interfaces-audio-podcast"
+  ]
+}

@@ -1,0 +1,299 @@
+{
+  "id": 161,
+  "slug": "microfonos-podcast-iphone-android-usbc",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "microfonos-podcast",
+  "title": "Mejores Micrófonos para Grabar Podcast con iPhone y Android",
+  "metaDescription": "Comparamos micros USB-C y Lightning plug-and-play para móvil: DJI Mic Mini, Hollyland Lark M2, Røde VideoMic GO II y Shure MV88+.",
+  "primaryKeyword": "mejores microfonos podcast movil iphone android",
+  "secondaryKeywords": [
+    "mejores microfonos podcast movil iphone android amazon",
+    "mejores microfonos podcast movil iphone android espana",
+    "mejores microfonos podcast movil iphone android precio",
+    "microfonos podcast"
+  ],
+  "searchIntentSummary": "Intención comercial (product-type) orientada a comparar y elegir Hollyland Lark M2, DJI Mic Mini, Røde Wireless ME en Amazon.",
+  "amazonBrandsModels": [
+    "Hollyland Lark M2",
+    "DJI Mic Mini",
+    "Røde Wireless ME",
+    "Shure MV88+",
+    "Røde PodMic USB"
+  ],
+  "gearSpecBadge": {
+    "category": "Micrófonos USB-C y Lightning para Smartphone",
+    "connectivity": "USB-C directo · Lightning (iPhone 14 o anterior) · Receptor inalámbrico",
+    "gainOrResolution": "24-bit / 48 kHz · Cancelación de ruido integrada",
+    "idealRoom": "Entrevistas callejeras, videopodcast con móvil y estudio portátil en viaje",
+    "keyAlert": "En Android antiguos verifica que el ajuste OTG esté activo para reconocer receptores USB-C"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-15",
+  "publishedAt": "2027-02-15",
+  "updatedAt": "2027-02-15",
+  "readTime": "9 min de lectura",
+  "wordCount": 1745,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para grabar un podcast con iPhone o Android sin complicaciones de cables ni interfaces externas, los sistemas inalámbricos de solapa con receptor USB-C/Lightning directo como el DJI Mic Mini y el Hollyland Lark M2 son la opción más versátil para dos personas. Si prefieres un sonido vocal de estudio más cálido sentado frente a una mesa usando tu teléfono como grabadora, el Røde PodMic USB (dinámico) o el Shure MV88+ (estéreo portátil) ofrecen una calidad acústica superior.",
+  "comparisonTable": {
+    "caption": "Comparativa de los mejores micrófonos para grabar podcast en iPhone y Android",
+    "headers": [
+      "Modelo",
+      "Formato y uso",
+      "Conexión al móvil",
+      "Canales simultáneos",
+      "Ventaja diferencial"
+    ],
+    "rows": [
+      [
+        "DJI Mic Mini",
+        "Solapa inalámbrica ultracompacta",
+        "Receptor USB-C / Bluetooth directo",
+        "2 transmisores (estéreo/mono)",
+        "10 g de peso, 48 h con estuche y pista de seguridad -6 dB"
+      ],
+      [
+        "Hollyland Lark M2",
+        "Solapa tipo botón magnética",
+        "Versiones USB-C, Lightning o Combo",
+        "2 transmisores simultáneos",
+        "Discreción total (9 g) y gran autonomía"
+      ],
+      [
+        "Røde Wireless ME",
+        "Solapa inalámbrica con micro en RX",
+        "Cables USB-C y Lightning incluidos",
+        "2 emisores (TX + RX con micro)",
+        "Control automático GainAssist y app Røde Capture"
+      ],
+      [
+        "Shure MV88+",
+        "Condensador estéreo de mesa/mano",
+        "Cables USB-C y Lightning incluidos",
+        "1 micro (patrones configurables)",
+        "Patrón bidireccional ideal para entrevista cara a cara"
+      ],
+      [
+        "Røde PodMic USB",
+        "Dinámico broadcast de escritorio",
+        "USB-C directo (certificado MFi)",
+        "1 voz por micro",
+        "Sonido de radio profesional y rechazo total de eco"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "DJI Mic Mini",
+      "badge": "Mejor Inalámbrico Portátil",
+      "bestFor": "Creadores de videopodcast con móvil que graban entrevistas de dos personas en movimiento o exteriores.",
+      "category": "Sistema Inalámbrico 2.4 GHz",
+      "connectivity": "Receptor USB-C, Bluetooth OsmoAudio, salida TRS 3,5 mm",
+      "keySpecHighlight": "10 g por micro · Pista seguridad -6 dB · 48 h estuche",
+      "priceRange": "155 € – 175 €",
+      "keySpecs": [
+        "Dos transmisores diminutos de apenas 10 gramos con pinza e imán",
+        "Receptor con adaptador USB-C modular (Lightning opcional) para enchufar directo al teléfono",
+        "Grabación con pista de seguridad a -6 dB para evitar saturaciones en risas fuertes",
+        "Dos niveles de cancelación de ruido ambiental y estuche con hasta 48 horas de carga"
+      ],
+      "pros": [
+        "La pista de seguridad -6 dB salva entrevistas en la calle ante picos imprevistos",
+        "No pesa ni tira del cuello de camisetas finas",
+        "Permite cargar el móvil a través del puerto USB-C lateral del receptor mientras grabas"
+      ],
+      "cons": [
+        "No incluye grabación interna en la memoria del transmisor (a diferencia del DJI Mic 2)",
+        "En iPhone 14 o anteriores requiere comprar el adaptador Lightning aparte si el pack no lo trae"
+      ],
+      "analysis": "El DJI Mic Mini combina transmisión a 2,4 GHz y pista de seguridad a -6 dB en un tamaño diminuto, bajando el precio a la mitad frente al DJI Mic 2 al prescindir de pantallas y memoria interna. Enchufas el receptor USB-C al iPhone 15/16 o Android y grabas dos voces en segundos.",
+      "queryES": "DJI Mic Mini microfono inalambrico",
+      "queryUS": "DJI Mic Mini wireless microphone"
+    },
+    {
+      "name": "Hollyland Lark M2",
+      "badge": "Más Discreto y Económico",
+      "bestFor": "Quienes buscan máxima discreción estética en cámara y un pack muy completo para iPhone y Android.",
+      "category": "Sistema Inalámbrico Botón 2.4 GHz",
+      "connectivity": "Receptor USB-C, Lightning o versión Combo Universal",
+      "keySpecHighlight": "9 g tipo botón · 48 kHz / 24-bit · 40 h batería",
+      "priceRange": "125 € – 155 €",
+      "keySpecs": [
+        "Transmisores circulares de 9 gramos del tamaño de una moneda con fijación magnética",
+        "Audio sin pérdidas a 48 kHz / 24-bit y relación señal-ruido de 70 dB",
+        "Control directo de cancelación de ruido (ENC) con un toque amarillo en el transmisor",
+        "Receptor enchufable directo sin cables colgando que funciona también como mando de foto/vídeo"
+      ],
+      "pros": [
+        "Prácticamente invisible en cámara al poder llevarse con colgante o imán bajo la ropa",
+        "La versión Combo incluye receptores para USB-C, Lightning y cámara TRS en un solo estuche"
+      ],
+      "cons": [
+        "El botón único en el transmisor requiere memorizar pulsaciones cortas y largas",
+        "Carece de pista de seguridad -6 dB y de entrada para solapa externa con cable"
+      ],
+      "analysis": "El Hollyland Lark M2 compite con el DJI Mic Mini por algo menos de presupuesto. Su diseño en botón discreto queda muy limpio en cámara, y la versión Combo resuelve a la vez USB-C, Lightning y cámara TRS sin adaptadores sueltos.",
+      "queryES": "Hollyland Lark M2 microfono inalambrico",
+      "queryUS": "Hollyland Lark M2 wireless lavalier microphone"
+    },
+    {
+      "name": "Røde Wireless ME",
+      "badge": "Mejor Control Automático",
+      "bestFor": "Creadores que graban solos o entrevistan detrás de la cámara usando la app Røde Capture.",
+      "category": "Sistema Inalámbrico con GainAssist",
+      "connectivity": "USB-C, Lightning (cable SC21 incluido) y TRS 3,5 mm",
+      "keySpecHighlight": "Micro en emisor y receptor · GainAssist inteligente",
+      "priceRange": "135 € – 160 €",
+      "keySpecs": [
+        "Micrófono integrado tanto en el transmisor (invitado) como en el receptor (entrevistador)",
+        "Tecnología GainAssist que nivela automáticamente la ganancia en tiempo real",
+        "Compatible con Røde Central, Røde Reporter y Røde Capture en iOS",
+        "Incluye todos los cables necesarios: USB-C, Lightning y TRS"
+      ],
+      "pros": [
+        "GainAssist evita ajustes manuales complejos y suaviza diferencias de volumen entre voces",
+        "Trae cables certificados tanto para Lightning como para USB-C desde el primer día"
+      ],
+      "cons": [
+        "El transmisor cuadrado es más grande y visible que el botón del Lark M2 o DJI Mic Mini",
+        "No incluye estuche cargador; se carga por USB-C"
+      ],
+      "analysis": "El Røde Wireless ME brilla en entrevistas donde sujetas el teléfono: el receptor lleva su propio micro para tu voz mientras el invitado lleva el transmisor en la solapa, todo nivelado automáticamente por GainAssist.",
+      "queryES": "Rode Wireless ME microfono",
+      "queryUS": "Rode Wireless ME compact wireless microphone"
+    },
+    {
+      "name": "Shure MV88+",
+      "badge": "Mejor Kit de Entrevista Estéreo",
+      "bestFor": "Periodistas y podcasters viajeros que quieren un solo micrófono compacto capaz de grabar a dos personas en mesa.",
+      "category": "Condensador Estéreo Digital",
+      "connectivity": "USB-C y Lightning (cables incluidos)",
+      "keySpecHighlight": "Patrón bidireccional y cardioide · Salida auriculares",
+      "priceRange": "220 € – 250 €",
+      "keySpecs": [
+        "Cápsula estéreo con patrón polar ajustable por app (Cardioide, Bidireccional, Raw Mid-Side)",
+        "Salida física de auriculares de 3,5 mm en el propio micro para monitorización sin latencia",
+        "Incluye pinza Manfrotto PIXI, soporte de móvil y paravientos de espuma",
+        "DSP integrado con ecualizador, compresor y limitador desde Shure MOTIV"
+      ],
+      "pros": [
+        "El modo bidireccional (Figura en 8) capta a dos personas frente a frente sobre una mesa de café",
+        "Monitorización directa en tiempo real con auriculares de cable"
+      ],
+      "cons": [
+        "Al ser condensador, en habitaciones muy vacías recoge algo más de eco que un dinámico",
+        "Precio superior al de los kits inalámbricos económicos"
+      ],
+      "analysis": "El Shure MV88+ Video Kit es muy versátil para viajar: colocado sobre una mesa de hotel en modo bidireccional, captura a dos personas frente a frente sin colocar solapas y con monitorización directa por auriculares.",
+      "queryES": "Shure MV88+ Video Kit microfono",
+      "queryUS": "Shure MV88+ Video Kit stereo microphone"
+    },
+    {
+      "name": "Røde PodMic USB",
+      "badge": "Calidad de Estudio en Móvil",
+      "bestFor": "Podcasters que graban sentados en escritorio usando su iPhone o iPad como grabadora silenciosa sin PC.",
+      "category": "Micrófono Dinámico Dual USB-C / XLR",
+      "connectivity": "USB-C directo (certificado MFi) y XLR analógico",
+      "keySpecHighlight": "Dinámico broadcast · DSP APHEX · Salida auriculares",
+      "priceRange": "195 € – 225 €",
+      "keySpecs": [
+        "Cápsula dinámica cardioide con filtro antipop interno y sonido cálido broadcast",
+        "Salida USB-C con previo Revolution integrado y procesamiento APHEX en chip",
+        "Compatible de forma nativa con iPhone/iPad (cable SC27 incluido) y Android",
+        "Toma de auriculares con control de volumen y mezcla sin latencia"
+      ],
+      "pros": [
+        "Sonido indistinguible de un estudio profesional de radio aunque grabes en un móvil",
+        "Rechaza el eco de dormitorios y oficinas sin tratamiento acústico"
+      ],
+      "cons": [
+        "Pesa 900 gramos: exige un brazo articulado o pie de mesa sólido",
+        "Solo graba una voz; no sirve para llevar en el bolsillo por la calle"
+      ],
+      "analysis": "Un iPhone o Android moderno graba con calidad de emisora si conectas el Røde PodMic USB por USB-C: toma alimentación del teléfono, aplica procesamiento APHEX interno y evita el ruido de ventiladores del ordenador.",
+      "queryES": "Rode PodMic USB microfono",
+      "queryUS": "Rode PodMic USB dynamic broadcast microphone"
+    }
+  ],
+  "sections": [
+    {
+      "id": "usbc-vs-lightning-y-adaptadores",
+      "heading": "USB-C vs Lightning en 2026: qué debes comprobar según tu móvil",
+      "level": 2,
+      "paragraphs": [
+        "Desde el iPhone 15 en adelante, Apple y Android comparten USB-C, lo que facilita la conexión directa de micrófonos y receptores digitales.",
+        "En iPhone 14 o anteriores con Lightning, evita adaptadores baratos que solo cargan batería y no pasan datos OTG. Elige packs con receptor Lightning dedicado (como Hollyland Lark M2 Combo) o cables certificados MFi."
+      ],
+      "callout": {
+        "label": "Aviso importante en Android",
+        "text": "En teléfonos Xiaomi, Oppo, Realme o Vivo, la app nativa de cámara a veces ignora el micrófono USB-C externo. Activa 'Conexión OTG' en Ajustes y utiliza apps como Blackmagic Camera, Open Camera o Dolby On seleccionando explícitamente la fuente de audio USB."
+      }
+    },
+    {
+      "id": "solapa-inalambrica-vs-micro-mesa",
+      "heading": "Solapa inalámbrica vs micrófono de mesa USB-C: cuál suena mejor para tu formato",
+      "level": 2,
+      "paragraphs": [
+        "La elección depende de si tu podcast es en movimiento o sentado frente a una mesa. Los micrófonos inalámbricos de solapa (DJI Mic Mini, Lark M2) usan pequeñas cápsulas omnidireccionales: son comodísimos para caminar, viajar o grabar en sofás sin que un brazo tape la cara, pero al estar en el pecho captan algo más de reverberación si la habitación está vacía.",
+        "Por el contrario, si grabas sentado en tu escritorio usando el smartphone únicamente como cámara y grabadora para evitar el ruido de los ventiladores del portátil, un micrófono dinámico de mesa como el Røde PodMic USB conectado por USB-C te dará esa presencia grave, íntima y libre de eco propia de las emisoras profesionales."
+      ]
+    },
+    {
+      "id": "apps-recomendadas-para-grabar-en-movil",
+      "heading": "Mejores aplicaciones gratuitas para grabar podcast en iPhone y Android",
+      "level": 2,
+      "paragraphs": [
+        "El hardware es solo la mitad de la ecuación; la aplicación que elijas determina si puedes monitorizar picos de volumen y evitar que una llamada entrante corte tu episodio.",
+        "Antes de empezar a grabar, activa siempre el Modo Avión (dejando el Wi-Fi encendido solo si grabas en plataforma remota) y utiliza una aplicación que muestre medidores de decibelios en pantalla."
+      ],
+      "bullets": [
+        "Blackmagic Camera (iOS y Android, gratis): la mejor para videopodcast; muestra vúmetros de audio USB en tiempo real y permite bloquear exposición y FPS.",
+        "Røde Reporter / Shure MOTIV Audio (iOS y Android, gratis): ideales para grabar solo audio WAV sin comprimir a 48 kHz / 24-bit.",
+        "Riverside.fm / Zencastr (App móvil): permiten grabar entrevistas con invitados remotos en pista local de alta calidad desde el teléfono."
+      ]
+    },
+    {
+      "id": "cargar-movil-mientras-grabas",
+      "heading": "Cómo cargar el teléfono mientras tienes el micrófono conectado",
+      "level": 2,
+      "paragraphs": [
+        "En episodios largos en 4K con el USB-C ocupado, la batería del móvil cae rápido. Tanto DJI Mic Mini como Hollyland Lark M2 incorporan un puerto USB-C lateral en el receptor para cargar el teléfono mientras grabas.",
+        "Si usas un micro sin carga pasante (PodMic USB o Shure MV88+), intercala un hub USB-C con Power Delivery o utiliza una batería magnética MagSafe/Qi2 en la trasera del móvil."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Veredicto rápido: qué micrófono móvil comprar según tu estilo de podcast",
+    "paragraphs": [
+      "Si grabas videopodcast con iPhone o Android en exteriores o sofás con un invitado, el DJI Mic Mini ofrece la mayor seguridad gracias a su pista a -6 dB y su ligereza. Si alternas entre Lightning y USB-C con presupuesto ajustado, el Hollyland Lark M2 Combo es el pack más completo.",
+      "Si grabas sentado en una mesa silenciosa buscando estética de estudio, olvida las solapas y conecta un Røde PodMic USB directo al puerto USB-C del teléfono para ganar calidez vocal y rechazo de eco."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo conectar dos micrófonos USB-C a la vez a un iPhone o Android?",
+      "answer": "No de forma directa y sencilla: los sistemas móviles están pensados para recibir una sola interfaz USB-C. Para grabar a dos personas en un mismo teléfono, usa un sistema inalámbrico dual (como DJI Mic Mini o Hollyland Lark M2), que entrega ambas voces por un único receptor."
+    },
+    {
+      "question": "¿Necesito el adaptador oficial de Apple para conectar un micrófono USB-C a un iPhone antiguo?",
+      "answer": "Si el micrófono no trae su propio cable Lightning certificado MFi (como sí traen el Røde Wireless ME o el Shure MV88+), necesitarás un adaptador USB-C a Lightning compatible con datos OTG o el adaptador de cámara oficial de Apple."
+    },
+    {
+      "question": "¿Los micrófonos inalámbricos por Bluetooth directo suenan igual que con receptor USB-C?",
+      "answer": "No. Aunque algunos modelos como el DJI Mic Mini permiten emparejarse por Bluetooth sin receptor en ciertas apps, la conexión por receptor USB-C ofrece mayor ancho de banda, menor latencia y funciona en cualquier aplicación de cámara o grabación."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-microfonos-podcast",
+    "microfono-dinamico-vs-condensador-podcast",
+    "como-ajustar-ganancia-microfono-podcast",
+    "usb-vs-xlr-microfono-podcast",
+    "mejores-microfonos-inalambricos-solapa-podcast",
+    "mejores-grabadoras-portatiles-podcast"
+  ]
+}

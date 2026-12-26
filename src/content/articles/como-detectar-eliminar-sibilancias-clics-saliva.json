@@ -1,0 +1,190 @@
+{
+  "id": 268,
+  "slug": "como-detectar-eliminar-sibilancias-clics-saliva",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "auriculares-monitorizacion",
+  "title": "Cómo Detectar y Eliminar Sibilancias y Clics de Saliva en Voz",
+  "metaDescription": "Combinación de técnica de micrófono fuera de eje, hidratación y herramientas De-Click / De-Esser sin apagar el brillo natural de tu voz.",
+  "primaryKeyword": "como quitar clics saliva sibilancias voz podcast",
+  "secondaryKeywords": [
+    "como quitar clics saliva sibilancias voz podcast guia",
+    "como quitar clics saliva sibilancias voz podcast estudio podcast",
+    "auriculares monitorizacion"
+  ],
+  "searchIntentSummary": "Intención educativa y técnica paso a paso para resolver: como quitar clics saliva sibilancias voz podcast.",
+  "amazonBrandsModels": [],
+  "gearSpecBadge": {
+    "category": "Edición y Técnica Vocal de Estudio",
+    "connectivity": "Aplicable a cualquier micrófono USB/XLR y DAW",
+    "gainOrResolution": "Sibilancias: 5–9 kHz · Clics de boca: transitorios < 5 ms",
+    "idealRoom": "Monitorización con auriculares cerrados analíticos de estudio",
+    "keyAlert": "No abuses del De-Esser: bajar demasiado los 6–8 kHz provoca efecto ceceo artificial"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-09",
+  "publishedAt": "2027-04-09",
+  "updatedAt": "2027-04-09",
+  "readTime": "7 min de lectura",
+  "wordCount": 1371,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para eliminar sibilancias agresivas y clics de saliva sin destruir el timbre natural de tu voz, actúa primero antes de grabar: bebe agua a temperatura ambiente, evita café o lácteos justo antes y gira el micrófono 30–45 grados fuera del eje de tu boca. Después, en edición, usa un De-Click específico (como iZotope RX Mouth De-Click) para los chasquidos y un De-Esser de banda estrecha centrado entre 5,5 y 8 kHz reduciendo solo 3–5 dB.",
+  "comparisonTable": {
+    "caption": "Diferencias entre sibilancias, clics de saliva y oclusivas para tratar cada problema",
+    "headers": [
+      "Artefacto vocal",
+      "Rango / Duración",
+      "Causa física principal",
+      "Prevención en grabación",
+      "Herramienta de edición"
+    ],
+    "rows": [
+      [
+        "Sibilancias ('S', 'Z', 'Ch')",
+        "5 kHz – 9 kHz (continuo 50–150 ms)",
+        "Chorro de aire a alta velocidad directo al diafragma",
+        "Ángulo fuera de eje (30–45°) y micro dinámico",
+        "De-Esser (FabFilter Pro-DS, TDR Nova, ReaXcomp)"
+      ],
+      [
+        "Clics de saliva (mouth clicks)",
+        "2 kHz – 8 kHz (impulso < 5 ms)",
+        "Boca seca, saliva espesa o micrófono demasiado pegado",
+        "Agua, manzana verde y distancia mínima de 10 cm",
+        "iZotope RX Mouth De-Click o Acon Digital DeClick"
+      ],
+      [
+        "Oclusivas / Puffs ('P', 'B', 'T')",
+        "20 Hz – 150 Hz (golpe de aire)",
+        "Impacto de presión de aire en la membrana",
+        "Filtro antipop doble malla + inclinación lateral",
+        "Filtro paso alto (80–100 Hz) o atenuación manual"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Audio-Technica ATH-M50x",
+      "badge": "Estándar de Edición",
+      "bestFor": "Editores y podcasters que necesitan detectar rápido sibilancias, ruidos de boca y cortes limpios en DAW.",
+      "category": "Auriculares Cerrados de Estudio",
+      "connectivity": "Cable desmontable 3,5 mm + adaptador 6,35 mm",
+      "keySpecHighlight": "Drivers de 45 mm · Agudos definidos y gran aislamiento",
+      "priceRange": "135 € – 155 €",
+      "keySpecs": [
+        "Transductores de 45 mm con imanes de neodimio y bobinas de aluminio",
+        "Respuesta de frecuencia de 15 Hz a 28 kHz con detalle claro en medios-altos",
+        "Copas giratorias de 90 grados y diseño plegable muy resistente",
+        "Incluye tres cables intercambiables (espiral, largo recto y corto)"
+      ],
+      "pros": [
+        "Revelan al instante los chasquidos de saliva y la estridencia en 6–8 kHz",
+        "Buen aislamiento pasivo para editar sin distracciones"
+      ],
+      "cons": [
+        "Las almohadillas de polipiel pueden dar algo de calor en sesiones largas de más de 2 horas"
+      ],
+      "analysis": "Muchos creadores no detectan los clics de saliva hasta que un oyente los escucha con auriculares intrauditivos en el metro. Los Audio-Technica ATH-M50x tienen el detalle suficiente en medios-altos para exponer cualquier imperfección vocal durante la edición sin llegar a resultar fatigosos si mantienes un volumen moderado.",
+      "queryES": "Audio-Technica ATH-M50x auriculares estudio",
+      "queryUS": "Audio-Technica ATH-M50x studio monitor headphones"
+    },
+    {
+      "name": "Beyerdynamic DT 770 Pro 80 Ohm",
+      "badge": "Máxima Comodidad y Precisión",
+      "bestFor": "Jornadas largas de edición vocal donde necesitas comodidad extrema y lupa quirúrgica en frecuencias altas.",
+      "category": "Auriculares Cerrados de Estudio",
+      "connectivity": "Cable recto de 3 m · 3,5 mm + adaptador 6,35 mm",
+      "keySpecHighlight": "Almohadillas de terciopelo · 80 Ohmios (aptos para interfaz y PC)",
+      "priceRange": "135 € – 159 €",
+      "keySpecs": [
+        "Almohadillas circumaurales de terciopelo gris reemplazables y transpirables",
+        "Impedancia de 80 Ohmios compatible con cualquier interfaz de audio USB",
+        "Realce analítico en agudos que saca a la luz sibilancias ocultas",
+        "Fabricación alemana con todas las piezas de repuesto disponibles"
+      ],
+      "pros": [
+        "Los más cómodos para editar episodios de dos horas seguidas",
+        "Si tu voz suena suave en los DT 770 Pro, sonará suave en cualquier altavoz o móvil"
+      ],
+      "cons": [
+        "El cable de 3 metros no es desmontable de serie"
+      ],
+      "analysis": "Los Beyerdynamic DT 770 Pro de 80 Ohmios son la lupa favorita de muchos ingenieros de diálogo. Su perfil ligeramente brillante en agudos actúa como sistema de alerta temprana: cualquier 'S' afilada o chasquido húmedo salta al oído de inmediato para que puedas limpiarlo antes de exportar el episodio.",
+      "queryES": "Beyerdynamic DT 770 Pro 80 Ohm",
+      "queryUS": "Beyerdynamic DT 770 Pro 80 Ohm studio headphones"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-ocurren-clics-y-sibilancias",
+      "heading": "Por qué aparecen los clics de saliva y las sibilancias al grabar de cerca",
+      "level": 2,
+      "paragraphs": [
+        "Los clics de boca (mouth clicks) se producen cuando la lengua se separa del paladar o los labios se despegan con poca hidratación o saliva espesa. En una conversación normal a un metro de distancia son inaudibles, pero un micrófono situado a 10 cm amplifica esos micro-impulsos de 2 a 8 kHz como pequeños chasquidos pegajosos.",
+        "Las sibilancias, por su parte, nacen al pronunciar letras como la 'S', 'Z' o 'C' suave: el aire sale a gran presión entre los dientes y genera un silbido concentrado entre 5 kHz y 9 kHz. Si además usas un micrófono de condensador barato con pico de presencia en agudos y apuntas la cápsula en línea recta hacia tu boca, ese silbido se dispara."
+      ]
+    },
+    {
+      "id": "tecnica-preventiva-en-microfono",
+      "heading": "Prevención física antes de grabar: ángulo fuera de eje e hidratación real",
+      "level": 2,
+      "paragraphs": [
+        "La herramienta más transparente para domar sibilancias no es un plugin, sino la colocación del micrófono. En lugar de poner la cápsula frente a tus labios apuntando recto, colócala ligeramente a un lado (a la altura de la comisura de la boca o unos centímetros por debajo) girada unos 30 o 45 grados hacia ti.",
+        "Al hablar 'por delante' de la cápsula y no directamente hacia el centro del diafragma, la voz conserva toda su calidez y claridad, mientras que los chorros de aire de las 'S' y las 'P' pasan de largo sin golpear la membrana. Para los clics de saliva, bebe agua diez minutos antes de empezar y evita café solo, refrescos azucarados o lácteos justo antes de grabar; un par de gajos de manzana verde estimulan una saliva más ligera que reduce los chasquidos."
+      ],
+      "callout": {
+        "label": "Prueba del lápiz",
+        "text": "Si no tienes filtro antipop o sigues sufriendo sibilancias con un condensador, sujeta un lápiz vertical con una goma elástica justo delante del centro de la rejilla: divide el flujo de aire en dos y suaviza el impacto de las 'S' y 'P' de forma física."
+      }
+    },
+    {
+      "id": "como-detectar-en-espectrograma",
+      "heading": "Cómo localizar clics y sibilancias visualmente en tu editor",
+      "level": 2,
+      "paragraphs": [
+        "Entrenar el oído con unos buenos auriculares cerrados es el primer paso, pero ver el audio en modo espectrograma (disponible en Reaper, Audition, Izotope RX o Audacity) acelera el trabajo diez veces. En el espectrograma, un clic de saliva aparece como una línea vertical finísima y brillante que atraviesa de golpe desde 2 kHz hasta 12 kHz en apenas unos milisegundos.",
+        "En cambio, una sibilancia se ve como una nube densa y más ancha horizontalmente concentrada en la franja de 5 a 8 kHz. Saber distinguir ambos dibujos evita que intentes quitar clics con un De-Esser (que no reaccionará lo bastante rápido) o sibilancias con un De-Click (que no actuará sobre sonidos continuos)."
+      ]
+    },
+    {
+      "id": "cadena-edicion-declick-y-deesser",
+      "heading": "Cadena de edición paso a paso: Mouth De-Click y De-Esser sin sonar apagado",
+      "level": 2,
+      "paragraphs": [
+        "El orden de los procesos importa. Aplica siempre la limpieza de clics al principio de la cadena, antes de comprimir o ecualizar, porque un compresor posterior subiría el volumen de los chasquidos silenciosos entre palabras:",
+        "Para el De-Esser, no bajes todas las frecuencias agudas con un ecualizador fijo porque dejarás la voz opaca y sin aire. Usa un De-Esser dinámico (como FabFilter Pro-DS, el gratuito TDR Nova en modo dinámico o el propio De-Esser de DaVinci Fairlight / Premiere) apuntando exactamente a tu frecuencia problemática y limita la reducción de ganancia a 3–5 dB."
+      ],
+      "bullets": [
+        "Paso 1 (De-Click): Pasa un algoritmo específico de boca (RX Mouth De-Click o Acon DeClick) con sensibilidad media (3,0–4,5) y escucha el botón 'Output clicks only' para comprobar que no estás borrando consonantes 'T' o 'K' reales.",
+        "Paso 2 (Barrido de frecuencia): Escucha una frase llena de eses en bucle y barre con una banda estrecha entre 5 kHz y 9 kHz hasta encontrar el punto exacto donde silba tu voz (suele ser 5,8–6,5 kHz en voces graves y 7–8,5 kHz en voces agudas).",
+        "Paso 3 (Ajuste de umbral): Ajusta el umbral del De-Esser para que solo actúe cuando pronuncias una 'S' fuerte, bajando entre 3 y 5 dB como máximo; si pasas de 8 dB, empezarás a sonar con ceceo ('Z')."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Existe alguna herramienta gratuita para quitar clics de saliva si no tengo iZotope RX?",
+      "answer": "Sí. En Audacity puedes seleccionar manualmente el clic de 2–3 milisegundos haciendo zoom máximo y aplicar el efecto 'Reparar' (Repair). Para procesos automáticos en DAWs como Reaper, plugins gratuitos como TDR Nova sirven como De-Esser multibanda excelente, aunque para clics automáticos iZotope RX Elements (en oferta) o Acon Digital DeClick son mucho más rápidos."
+    },
+    {
+      "question": "¿Por qué después de comprimir mi voz se escuchan muchos más clics de boca?",
+      "answer": "Porque el compresor reduce la diferencia entre los picos altos de tu voz y los sonidos suaves de las pausas, levantando el suelo de ruido y los pequeños chasquidos de saliva que antes quedaban ocultos. Por eso siempre hay que limpiar los clics antes del compresor."
+    },
+    {
+      "question": "¿Un micrófono dinámico tiene menos sibilancias que uno de condensador?",
+      "answer": "Generalmente sí. La bobina y el diafragma más pesado de un micrófono dinámico responden con algo más de suavidad a los transitorios muy rápidos de las frecuencias altas, por lo que modelos como el Shure SM7B o Samson Q2U perdonan mucho más que un condensador económico."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-auriculares-estudio-podcast",
+    "audio-technica-ath-m50x",
+    "beyerdynamic-dt-770-pro",
+    "audio-technica-ath-m50x-vs-beyerdynamic-dt-770-pro",
+    "mejores-microfonos-podcast",
+    "mejores-microfonos-inalambricos-solapa-podcast"
+  ]
+}

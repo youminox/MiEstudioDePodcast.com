@@ -1,0 +1,218 @@
+{
+  "id": 291,
+  "slug": "elgato-facecam-mk2-vs-logitech-mx-brio",
+  "type": "transactional",
+  "transactionalSubtype": "vs-comparison",
+  "cluster": "camaras-capturadoras-videopodcast",
+  "title": "Elgato Facecam MK.2 vs Logitech MX Brio: Duelo de Webcams",
+  "metaDescription": "1080p60 sin compresión y control manual de Elgato Camera Hub frente a resolución 4K y gran sensor de la Logitech MX Brio.",
+  "primaryKeyword": "elgato facecam mk2 vs logitech mx brio",
+  "secondaryKeywords": [
+    "elgato facecam mk2 vs logitech mx brio amazon",
+    "elgato facecam mk2 vs logitech mx brio espana",
+    "elgato facecam mk2 vs logitech mx brio precio",
+    "camaras capturadoras videopodcast"
+  ],
+  "searchIntentSummary": "Intención comercial (vs-comparison) orientada a comparar y elegir Elgato Facecam MK.2, Logitech MX Brio en Amazon.",
+  "amazonBrandsModels": [
+    "Elgato Facecam MK.2",
+    "Logitech MX Brio"
+  ],
+  "gearSpecBadge": {
+    "category": "Webcams Avanzadas para Videopodcast",
+    "connectivity": "USB-C / USB 3.0 · Sensor Sony STARVIS",
+    "gainOrResolution": "Elgato: 1080p60 sin compresión · Logitech: 4K30 / 1080p60",
+    "idealRoom": "Escritorios con iluminación controlada o luz de ventana variable",
+    "keyAlert": "La Facecam MK.2 no incluye micrófono ni enfoque automático; MX Brio ofrece 4K para recortar planos"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-21",
+  "publishedAt": "2027-04-21",
+  "updatedAt": "2027-04-21",
+  "readTime": "8 min de lectura",
+  "wordCount": 1523,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La Elgato Facecam MK.2 es la mejor opción si grabas videopodcast en 1080p60 con iluminación de estudio fija y buscas vídeo sin compresión, control manual milimétrico tipo cámara DSLR y memoria interna para guardar tus ajustes. La Logitech MX Brio gana si necesitas resolución 4K a 30 fps para reencuadrar en edición, enfoque automático fiable al mostrar productos a cámara o micrófonos integrados para videollamadas rápidas.",
+  "comparisonTable": {
+    "caption": "Elgato Facecam MK.2 frente a Logitech MX Brio: especificaciones para videopodcast",
+    "headers": [
+      "Especificación",
+      "Elgato Facecam MK.2",
+      "Logitech MX Brio"
+    ],
+    "rows": [
+      [
+        "Resolución y tasa máxima",
+        "1080p a 60 fps (sin compresión USB 3.0)",
+        "4K a 30 fps / 1080p a 60 fps"
+      ],
+      [
+        "Sensor y óptica",
+        "Sony STARVIS CMOS · f/2.4 (21 mm eq.)",
+        "Sony STARVIS 8,5 MP · f/2.0"
+      ],
+      [
+        "Sistema de enfoque",
+        "Enfoque fijo (30 cm a 120 cm óptimos)",
+        "Enfoque automático + modo Show Mode"
+      ],
+      [
+        "Memoria interna de ajustes",
+        "Sí (guarda ISO, obturación y LUTs en cámara)",
+        "No (depende de Logi Options+ / Tune)"
+      ],
+      [
+        "HDR en vídeo",
+        "Sí, hasta 1080p60",
+        "RightLight 4 con HDR en 4K30 / 1080p30"
+      ],
+      [
+        "Micrófonos integrados",
+        "Ninguno (pensada para micro externo)",
+        "Doble micrófono con reducción de ruido"
+      ],
+      [
+        "Tapa de privacidad",
+        "Deslizante integrada en el chasis",
+        "Anillo giratorio integrado en la lente"
+      ],
+      [
+        "Rango de precio habitual",
+        "145 € – 160 €",
+        "195 € – 229 €"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Elgato Facecam MK.2",
+      "badge": "Control Manual y 1080p60",
+      "bestFor": "Creadores con micrófono externo e iluminación fija que editan o emiten en 1080p60 y odian los cambios automáticos de exposición.",
+      "category": "Webcam Profesional Full HD",
+      "connectivity": "USB-C a USB-A/C (USB 3.0) · Rosca 1/4\"",
+      "keySpecHighlight": "1080p60 sin compresión · Memoria flash integrada",
+      "priceRange": "145 € – 160 €",
+      "keySpecs": [
+        "Señal de vídeo 1080p60 sin compresión (YUY2/NV12) para menor latencia y menos artefactos en piel",
+        "Sensor Sony STARVIS optimizado para interiores con lente Elgato Prime f/2.4 de 84°",
+        "Software Camera Hub con control manual de ISO, velocidad de obturación, balance en Kelvin y LUTs",
+        "Memoria interna integrada: desconecta y lleva la cámara a otro PC manteniendo tus ajustes exactos",
+        "Soporte de perfil bajo que queda casi a ras del marco del monitor"
+      ],
+      "pros": [
+        "Imagen muy limpia y natural en 1080p60 sin el típico aspecto lavado o sobreprocesado de webcam",
+        "Nunca pierde el foco ni busca el enfoque en el fondo cuando mueves las manos",
+        "Cuesta alrededor de 50 a 70 euros menos que la Logitech MX Brio"
+      ],
+      "cons": [
+        "No graba en 4K (no permite hacer zoom digital 2x en edición sin perder nitidez)",
+        "Sin enfoque automático si acercas objetos pequeños a menos de 25 cm del objetivo"
+      ],
+      "analysis": "La Elgato Facecam MK.2 renuncia deliberadamente al 4K y al micrófono integrado para hacer una sola cosa de forma impecable: entregar una señal 1080p60 sin compresión con comportamiento de cámara profesional. Al tener enfoque fijo calibrado para la distancia de escritorio, jamás sufrirás el molesto bombeo de autofocus cuando te echas atrás en la silla o mueves un brazo. Además, el software Camera Hub permite fijar la velocidad de obturación a 1/120 s (para 60 fps) o 1/60 s (para 30 fps) y bloquear los Kelvin de tu foco LED directamente en la memoria de la cámara.",
+      "queryES": "Elgato Facecam MK.2 webcam",
+      "queryUS": "Elgato Facecam MK.2 webcam"
+    },
+    {
+      "name": "Logitech MX Brio",
+      "badge": "Detalle 4K y Versatilidad",
+      "bestFor": "Quienes graban en 4K para recortar planos verticales (Shorts/Reels), hacen unboxings o alternan estudio con teletrabajo.",
+      "category": "Webcam 4K Ultra HD",
+      "connectivity": "USB-C a USB-C (USB 3.0) · Montura magnética con rosca 1/4\"",
+      "keySpecHighlight": "4K 30 fps · Sensor 8,5 MP · Enfoque automático",
+      "priceRange": "195 € – 229 €",
+      "keySpecs": [
+        "Resolución 4K UHD a 30 fps (y 1080p a 60 fps) con sensor Sony STARVIS de 8,5 megapíxeles",
+        "Enfoque automático rápido y preciso con apertura luminosa f/2.0",
+        "Modo Show Mode: inclina la cámara hacia el escritorio y voltea la imagen automáticamente",
+        "Chasis de aluminio reciclado con obturador físico giratorio y doble micrófono beamforming"
+      ],
+      "pros": [
+        "La resolución 4K permite sacar un plano medio y un plano cerrado (o clips verticales 9:16) de una sola toma",
+        "Sensor más luminoso (f/2.0) que responde muy bien en habitaciones con luz natural cambiante",
+        "Construcción metálica premium con soporte magnético muy cómodo"
+      ],
+      "cons": [
+        "Precio notablemente superior (en torno a 200–229 euros)",
+        "Los ajustes avanzados no se guardan dentro de la cámara al cambiar de ordenador"
+      ],
+      "analysis": "La Logitech MX Brio da un salto claro frente a las antiguas Brio 4K gracias a un sensor con píxeles un 70 % más grandes y una lente f/2.0 que reduce el ruido en sombras. Para un creador de videopodcast que publica en YouTube en 4K o que necesita recortar la toma horizontal en formato vertical 9:16 para TikTok y Reels sin que se pixele la cara, ese extra de resolución marca la diferencia. También brilla si en tu podcast muestras libros, gadgets o documentos cerca de la lente gracias a su autofocus ágil.",
+      "queryES": "Logitech MX Brio 4K webcam",
+      "queryUS": "Logitech MX Brio 4K webcam"
+    }
+  ],
+  "sections": [
+    {
+      "id": "1080p60-sin-compresion-vs-4k30",
+      "heading": "1080p60 sin compresión vs 4K30: qué importa más en un videopodcast",
+      "level": 2,
+      "paragraphs": [
+        "A primera vista parece que 4K siempre gana a 1080p, pero en flujo de vídeo USB hay matices importantes. La Elgato Facecam MK.2 aprovecha el ancho de banda de USB 3.0 para enviar vídeo 1080p60 prácticamente sin compresión MJPEG, lo que se traduce en tonos de piel más suaves, ausencia de bloques de compresión en fondos oscuros y una fluidez de movimiento natural en directos.",
+        "La Logitech MX Brio ofrece 4K a 30 fps (con compresión MJPEG) y también 1080p a 60 fps. En un videopodcast sentado hablando frente al micrófono, 30 fps es el estándar cinematográfico habitual y los 3840 × 2160 píxeles te regalan una ventaja enorme en montaje: puedes grabar un plano general y hacer zoom digital al 150 % en Premiere o DaVinci Resolve para simular una segunda cámara sin perder nitidez en una exportación 1080p."
+      ]
+    },
+    {
+      "id": "enfoque-fijo-vs-autofocus",
+      "heading": "Enfoque fijo frente a enfoque automático y manejo de luz",
+      "level": 2,
+      "paragraphs": [
+        "El enfoque fijo de la Facecam MK.2 mantiene nítido todo lo que esté entre unos 30 cm y 1,2 metros de la lente. Esto elimina por completo las micro-pulsaciones del enfoque automático cuando mueves las manos al hablar o cuando el fondo tiene luces LED llamativas. Sin embargo, si quieres enseñar la etiqueta de un producto a 15 cm de la cámara, saldrá desenfocado.",
+        "La Logitech MX Brio monta enfoque automático rápido y una lente f/2.0 algo más luminosa que la f/2.4 de Elgato. Si grabas junto a una ventana donde entra el sol y se nubla cada diez minutos, el sistema RightLight 4 de Logitech adapta exposición y foco sobre la marcha con mucha naturalidad, mientras que la Elgato brilla cuando tienes un foco LED fijo y bloqueas los parámetros manualmente."
+      ],
+      "callout": {
+        "label": "Dato para editores de clips verticales",
+        "text": "Si tu estrategia de crecimiento pasa por extraer 3 o 4 Shorts/Reels en 9:16 de cada episodio en solitario, grabar en 4K con la Logitech MX Brio evita que el recorte vertical se vea blando o pixelado."
+      }
+    },
+    {
+      "id": "software-y-memoria-interna",
+      "heading": "Elgato Camera Hub frente a Logi Options+ / Tune y memoria interna",
+      "level": 2,
+      "paragraphs": [
+        "El software es uno de los puntos donde Elgato marca territorio frente a casi cualquier fabricante de webcams. Camera Hub ofrece una interfaz inspirada en cámaras mirrorless donde controlas velocidad de obturación, ISO, reducción de ruido, nitidez artificial (que conviene bajar para evitar aspecto digital) e incluso cargas perfiles LUT de color.",
+        "Lo mejor es que puedes pulsar 'Guardar en cámara' y esos valores quedan grabados en la memoria flash de la Facecam MK.2. Si cambias de Mac a Windows, o si grabas en OBS sin abrir la app de Elgato, la imagen se mantiene idéntica. En la Logitech MX Brio puedes ajustar parámetros detallados desde Logi Tune, G Hub u Options+, pero dependen de que el software esté ejecutándose en ese equipo."
+      ]
+    },
+    {
+      "id": "montaje-privacidad-y-microfono",
+      "heading": "Montura de perfil bajo, tapa de privacidad y audio de respaldo",
+      "level": 2,
+      "paragraphs": [
+        "La Facecam MK.2 estrena un soporte integrado de perfil muy bajo que sitúa la lente prácticamente pegada al borde superior del monitor, mejorando el contacto visual con la audiencia. No incluye micrófono porque Elgato asume —con acierto— que usarás un micrófono de podcast dedicado.",
+        "La Logitech MX Brio incluye una pinza magnética muy sólida con rosca de 1/4\" y doble micrófono integrado con cancelación de ruido ambiental. Para podcast nunca debes usar el micrófono de una webcam, pero si también utilizas el mismo escritorio para llamadas rápidas de trabajo sin montar el brazo XLR, los micrófonos de la MX Brio te sacan del apuro."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Veredicto de compra: cuál poner sobre tu monitor",
+    "paragraphs": [
+      "Compra la Elgato Facecam MK.2 (~150 €) si ya tienes iluminación LED controlada en tu escritorio, usas siempre micrófono externo, publicas o emites en 1080p60 y valoras tener control manual total guardado en la memoria de la cámara por menos dinero.",
+      "Compra la Logitech MX Brio (~200–229 €) si necesitas grabar en 4K para hacer reencuadres y clips verticales de alta nitidez, si muestras objetos cerca de cámara aprovechando el autofocus, o si quieres una webcam híbrida de gama alta que también resuelva videollamadas diarias con sus micrófonos integrados."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Funciona la Elgato Facecam MK.2 si la conecto a un puerto USB 2.0?",
+      "answer": "No. La Elgato Facecam MK.2 requiere conexión USB 3.0 (5 Gbps) directa al ordenador o a un hub alimentado compatible con USB 3.0 para poder transmitir la señal de vídeo sin compresión."
+    },
+    {
+      "question": "¿La Logitech MX Brio graba en 4K a 60 fps?",
+      "answer": "No. Su resolución máxima 4K UHD funciona hasta 30 fps. Si necesitas grabar a 60 fps con la MX Brio, la resolución baja a 1080p60."
+    },
+    {
+      "question": "¿Cuál de las dos se ve mejor con poca luz?",
+      "answer": "La Logitech MX Brio parte con ligera ventaja en penumbra gracias a su lente f/2.0 frente a f/2.4, aunque ninguna webcam sustituye a un foco LED suave. Con una luz frontal básica de estudio, ambas ofrecen una imagen muy limpia a ISO bajo."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-camaras-videopodcast-4k",
+    "mejores-webcams-4k-podcast-streaming",
+    "mejores-capturadoras-video-hdmi-videopodcast",
+    "como-configurar-obs-studio-videopodcast",
+    "mejores-microfonos-podcast",
+    "mejores-microfonos-inalambricos-solapa-podcast"
+  ]
+}

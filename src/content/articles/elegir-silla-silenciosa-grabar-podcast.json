@@ -1,0 +1,196 @@
+{
+  "id": 194,
+  "slug": "elegir-silla-silenciosa-grabar-podcast",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "brazos-tripodes-accesorios",
+  "title": "Cómo Elegir y Silenciar una Silla para Grabar sin Crujidos",
+  "metaDescription": "Puntos críticos que generan ruidos metálicos en pistones y reposabrazos, lubricación con silicona seca y alfombrillas bajo ruedas.",
+  "primaryKeyword": "como evitar crujidos silla grabando podcast",
+  "secondaryKeywords": [
+    "como evitar crujidos silla grabando podcast guia",
+    "como evitar crujidos silla grabando podcast estudio podcast",
+    "brazos tripodes accesorios"
+  ],
+  "searchIntentSummary": "Intención educativa y técnica paso a paso para resolver: como evitar crujidos silla grabando podcast.",
+  "amazonBrandsModels": [],
+  "gearSpecBadge": {
+    "category": "Ergonomía y Control de Ruido en Estudio",
+    "connectivity": "Sillas ergonómicas, ruedas de poliuretano y lubricante seco",
+    "gainOrResolution": "Reduce ruidos mecánicos entre 40 Hz y 2 kHz",
+    "idealRoom": "Suelos de tarima, parquet, baldosa o moqueta fina",
+    "keyAlert": "Nunca uses WD-40 tradicional en mecanismos plásticos; atrae polvo y reseca juntas"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-03",
+  "publishedAt": "2027-03-03",
+  "updatedAt": "2027-03-03",
+  "readTime": "6 min de lectura",
+  "wordCount": 1174,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para evitar crujidos de silla al grabar un podcast debes actuar sobre tres puntos: apretar la tornillería inferior con fijador de roscas o arandelas de goma, lubricar el pistón de gas y el mecanismo basculante con spray de silicona seca o PTFE (nunca aceite multiusos estándar), y sustituir las ruedas de plástico duro por ruedas silenciosas de poliuretano tipo patín sobre una alfombra gruesa.",
+  "comparisonTable": {
+    "caption": "Diagnóstico de ruidos de silla y solución técnica recomendada",
+    "headers": [
+      "Origen del ruido",
+      "Tipo de sonido en pista",
+      "Solución mecánica",
+      "Efectividad"
+    ],
+    "rows": [
+      [
+        "Mecanismo basculante y muelle",
+        "Crujido metálico agudo al reclinarse",
+        "Lubricante PTFE o silicona seca + ajuste de tensión",
+        "Muy alta (90 % de los casos)"
+      ],
+      [
+        "Tornillos de base y reposabrazos",
+        "Chasquido seco al cambiar de postura",
+        "Reapriete con llave Allen + arandelas de nylon",
+        "Inmediata"
+      ],
+      [
+        "Ruedas de nylon duro sobre tarima",
+        "Retumbo grave (40–120 Hz) que sube por el pie de micro",
+        "Ruedas de poliuretano (PU) + alfombra",
+        "Elimina vibración estructural"
+      ],
+      [
+        "Tapizado en polipiel (PU)",
+        "Roce plástico al mover hombros o piernas",
+        "Elegir respaldo de malla transpirable o tela",
+        "Total al cambiar material"
+      ],
+      [
+        "Pistón de gas desgastado",
+        "Golpe seco vertical o chasquido al girar",
+        "Grasa de litio blanca en el vástago o cambio de pistón",
+        "Alta si no hay holgura interna"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Ruedas de Poliuretano Silenciosas (tipo patín 11 mm)",
+      "badge": "Mejora Más Rápida",
+      "bestFor": "Cualquier silla de oficina con vástago estándar de 11x22 mm sobre suelo duro o tarima.",
+      "category": "Accesorio Antirruido",
+      "connectivity": "Encaje universal 11x22 mm (excepto modelos IKEA de 10 mm)",
+      "keySpecHighlight": "Rodamientos sellados · Goma blanda PU",
+      "priceRange": "18 € – 28 €",
+      "keySpecs": [
+        "Set de 5 ruedas dobles o simples recubiertas en poliuretano blando de grado patín",
+        "Rodamientos de bolas sellados que evitan el traqueteo metálico del eje",
+        "No rayan suelos de madera ni transmiten vibración seca al deslizarse"
+      ],
+      "pros": [
+        "Se instalan en dos minutos sin herramientas tirando de las ruedas viejas",
+        "Eliminan por completo el ruido de plástico hueco al desplazarse"
+      ],
+      "cons": [
+        "Elevan la altura de la silla unos 2 centímetros respecto a ruedas pequeñas"
+      ],
+      "analysis": "Las ruedas de plástico duro incluidas de serie en casi todas las sillas de oficina y gaming actúan como pequeños tambores sobre suelos de tarima o baldosa. Cambiarlas por un juego de poliuretano con rodamientos sellados reduce de golpe las vibraciones graves que el micrófono capta incluso con brazo articulado.",
+      "queryES": "ruedas silla oficina silenciosas poliuretano",
+      "queryUS": "office chair caster wheels silent polyurethane"
+    },
+    {
+      "name": "Spray Lubricante Seco PTFE / Silicona WD-40 Specialist",
+      "badge": "Mantenimiento Imprescindible",
+      "bestFor": "Silenciar muelles de inclinación, guías metálicas de reposabrazos y unión del pistón.",
+      "category": "Lubricante de Estudio",
+      "connectivity": "Aplicación con cánula de precisión",
+      "keySpecHighlight": "Secado rápido sin residuo graso · No atrae polvo",
+      "priceRange": "9 € – 14 €",
+      "keySpecs": [
+        "Fórmula seca con PTFE o silicona pura segura para plásticos y gomas",
+        "Cánula estrecha para llegar al interior de muelles y ejes ocultos",
+        "No mancha la ropa ni acumula pelusas tras el secado"
+      ],
+      "pros": [
+        "Elimina chirridos metálicos en minutos sin dejar olor persistente",
+        "No degrada casquillos de nylon ni juntas de goma de la silla"
+      ],
+      "cons": [
+        "Si el ruido proviene de una soldadura rota o metal fatigado, ningún spray lo repara"
+      ],
+      "analysis": "Es fundamental distinguir el WD-40 multiusos clásico (desengrasante y penetrante) del lubricante seco de silicona o PTFE. Este último deja una película seca antifricción perfecta para las piezas móviles de una silla sin pringar la alfombra.",
+      "queryES": "WD-40 Specialist lubricante seco PTFE",
+      "queryUS": "WD-40 Specialist dry lube PTFE spray"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-se-cuelan-crujidos",
+      "heading": "Por qué el micrófono capta tanto los crujidos de la silla",
+      "level": 2,
+      "paragraphs": [
+        "Cuando estás concentrado en una entrevista, apenas notas un pequeño chasquido bajo el asiento. Sin embargo, los micrófonos de estudio trabajan a 10 o 15 centímetros con mucha ganancia y, al aplicar compresión en la mezcla para igualar voces, cualquier ruido breve de baja intensidad sube de volumen al mismo nivel que una respiración.",
+        "Además, los chasquidos de una silla tienen transitorios muy rápidos (parecidos a un clic de ratón o un chasquido de lengua) que ocurren justo en mitad de tus frases, haciendo casi imposible cortarlos con una puerta de ruido sin mutilar las palabras."
+      ]
+    },
+    {
+      "id": "materiales-tapizado-silenciosos",
+      "heading": "Qué buscar al comprar una silla nueva para podcast: malla y tela vs polipiel",
+      "level": 2,
+      "paragraphs": [
+        "Si estás eligiendo silla para montar tu estudio, descarta las sillas gaming económicas tapizadas en polipiel (PU) brillante. El roce de unos vaqueros, una chaqueta o simplemente los brazos descubiertos contra la polipiel genera un sonido plástico agudo muy molesto cada vez que gesticulas.",
+        "La combinación más silenciosa para grabar es una silla ergonómica con respaldo de malla tensada y asiento de tela transpirable, o bien un taburete/silla fija sin basculante si grabas episodios cortos de menos de 45 minutos. Cuantas menos piezas móviles tenga el reposabrazos (evita los 4D con holguras si suenan al apoyarte), más limpia será tu pista."
+      ],
+      "callout": {
+        "label": "Detalle que pocos miran",
+        "text": "Si grabas videopodcast con brazo de micrófono anclado a la mesa, bloquea el mecanismo basculante de la silla mientras grabas para mantener constante la distancia entre tu boca y la cápsula."
+      }
+    },
+    {
+      "id": "protocolo-silenciado-paso-a-paso",
+      "heading": "Protocolo en 15 minutos para silenciar tu silla actual",
+      "level": 2,
+      "paragraphs": [
+        "Antes de invertir en una silla nueva, la mayoría de sillas de oficina se pueden dejar prácticamente mudas siguiendo un orden lógico de revisión mecánica:"
+      ],
+      "bullets": [
+        "Da la vuelta a la silla sobre una cama o alfombra y reaprieta todos los tornillos de la placa base y los reposabrazos con una llave Allen. Si alguno gira en falso o roza metal con metal, intercala una arandela de nylon o goma.",
+        "Localiza el foco exacto del chirrido moviendo el respaldo y el asiento por separado. Aplica spray lubricante seco de PTFE o silicona en el eje del mecanismo basculante, en el cilindro donde gira el muelle de tensión y en la unión entre el vástago del pistón y la placa inferior.",
+        "Evita usar el WD-40 multiusos azul y amarillo de toda la vida: actúa como disolvente ligero, limpia la grasa original de fábrica y a las dos semanas la silla cruje el doble.",
+        "Cambia las ruedas rígidas por ruedas de poliuretano y coloca una alfombra de pelo corto debajo del escritorio; así también reduces las primeras reflexiones acústicas entre suelo y techo."
+      ]
+    },
+    {
+      "id": "aislamiento-en-grabacion",
+      "heading": "Última línea de defensa: aislamiento del micrófono y filtro paso alto",
+      "level": 2,
+      "paragraphs": [
+        "Incluso con una silla bien mantenida, mover los pies o girar el torso transmite vibración sólida por el suelo hacia las patas de la mesa. Si tu micrófono descansa en un soporte pequeño de sobremesa, esa vibración sube directa a la cápsula en forma de golpe grave.",
+        "Montar el micrófono en un brazo articulado sujeto al borde del escritorio con una montura antivibración (shock mount) y activar un filtro paso alto (HPF) a 80 Hz en la interfaz o en el DAW elimina el retumbo grave residual de movimientos involuntarios sin afectar al cuerpo natural de la voz."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Sirve el aceite de cocina o el WD-40 normal para quitar el ruido de la silla?",
+      "answer": "No. El aceite vegetal se vuelve pegajoso y rancio con el tiempo, y el WD-40 multiusos estándar disuelve la grasa de fábrica y reseca los casquillos plásticos. Usa siempre lubricante seco de silicona o PTFE."
+    },
+    {
+      "question": "¿Por qué crujen tanto los reposabrazos al apoyarme mientras hablo?",
+      "answer": "Los reposabrazos ajustables (3D o 4D) llevan botones y guías de plástico con cierta holgura de fábrica. Apretar los tornillos inferiores bajo el asiento y bloquear la altura suele reducir el juego."
+    },
+    {
+      "question": "¿Es mejor grabar en una silla fija sin ruedas para un podcast?",
+      "answer": "Desde el punto de vista estrictamente acústico, una silla fija de cuatro patas con tapizado de tela no tiene pistón ni ruedas que crujan, aunque resulta menos cómoda y ergonómica si grabas sesiones largas de más de una hora."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-brazos-articulados-microfono-podcast",
+    "mejores-tripodes-soportes-camara-podcast",
+    "mejores-teleprompters-camaras-podcast",
+    "elgato-stream-deck-plus",
+    "mejores-microfonos-podcast",
+    "mejores-microfonos-inalambricos-solapa-podcast"
+  ]
+}

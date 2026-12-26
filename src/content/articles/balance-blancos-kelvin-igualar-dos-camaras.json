@@ -1,0 +1,194 @@
+{
+  "id": 120,
+  "slug": "balance-blancos-kelvin-igualar-dos-camaras",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "camaras-capturadoras-videopodcast",
+  "title": "Balance de Blancos en Kelvin: Cómo Igualar Dos Cámaras",
+  "metaDescription": "Por qué nunca debes dejar el balance de blancos en automático y cómo emparejar temperatura y tinte cuando grabas con cámaras distintas.",
+  "primaryKeyword": "balance blancos kelvin igualar dos camaras video",
+  "secondaryKeywords": [
+    "balance blancos kelvin igualar dos camaras video guia",
+    "balance blancos kelvin igualar dos camaras video estudio podcast",
+    "camaras capturadoras videopodcast"
+  ],
+  "searchIntentSummary": "Intención educativa y técnica paso a paso para resolver: balance blancos kelvin igualar dos camaras video.",
+  "amazonBrandsModels": [],
+  "gearSpecBadge": {
+    "category": "Guía de Color para Vídeo Podcast",
+    "connectivity": "Aplicable a DSLR, Mirrorless, Webcams 4K y Móviles",
+    "gainOrResolution": "Escala 2.500K – 10.000K + Eje Tinte (Verde/Magenta)",
+    "idealRoom": "Estudios multicámara con iluminación LED fija",
+    "keyAlert": "Desactiva el Balance de Blancos Automático (AWB) antes de pulsar grabar"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-25",
+  "publishedAt": "2027-01-25",
+  "updatedAt": "2027-01-25",
+  "readTime": "6 min de lectura",
+  "wordCount": 1203,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para igualar el color de dos cámaras distintas en un vídeo podcast, desactiva siempre el balance de blancos automático (AWB) y fija manualmente en ambas cámaras los mismos grados Kelvin que emiten tus focos principales (normalmente 5600K en LED de estudio). Después, ajusta el eje de tinte (verde/magenta) usando una tarjeta gris neutra para corregir desviaciones propias de cada sensor.",
+  "comparisonTable": {
+    "caption": "Valores de temperatura de color en Kelvin habituales en un estudio de vídeo podcast",
+    "headers": [
+      "Fuente de luz principal",
+      "Temperatura en Kelvin",
+      "Aspecto sin corregir",
+      "Valor manual recomendado"
+    ],
+    "rows": [
+      [
+        "Bombilla doméstica cálida / tungsteno",
+        "2700K – 3200K",
+        "Piel muy naranja o amarillenta",
+        "3200K en ambas cámaras"
+      ],
+      [
+        "Foco LED bicolor en punto medio",
+        "4000K – 4500K",
+        "Tono neutro ligeramente cálido",
+        "4300K – 4500K en ambas cámaras"
+      ],
+      [
+        "Foco LED de estudio (Daylight) / Elgato",
+        "5500K – 5600K",
+        "Blanco puro neutro de estudio",
+        "5600K en ambas cámaras"
+      ],
+      [
+        "Ventana en día nublado / sombra",
+        "6500K – 7500K",
+        "Imagen azulada y fría",
+        "6500K (mejor cerrar persianas)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Calibrite ColorChecker Passport Video",
+      "badge": "Referencia Profesional Color",
+      "bestFor": "Estudios que mezclan cámaras de marcas distintas (ej. Sony + Canon o iPhone) y editan en DaVinci o Premiere.",
+      "category": "Carta de Color y Balance de Blancos",
+      "connectivity": "Físico (formato bolsillo)",
+      "keySpecHighlight": "Tarjeta gris 18 % + parches de piel y vectorscopio",
+      "priceRange": "125 € – 145 €",
+      "keySpecs": [
+        "Tarjeta de balance de blancos neutra en un lateral para calibración personalizada",
+        "Parches cromáticos específicos para alinear tonos de piel en el vectorscopio",
+        "Carcasa rígida autoportante que se sostiene sola sobre la mesa del podcast"
+      ],
+      "pros": [
+        "Permite igualar cámaras de fabricantes distintos en dos minutos en edición",
+        "Evita colores verdosos o magentas en la piel cuando hay luces LED variadas"
+      ],
+      "cons": [
+        "Inversión alta si solo grabas con una cámara fija"
+      ],
+      "analysis": "Cuando mezclas una mirrorless Sony con una webcam Logitech o un iPhone, poner 5600K en ambas no siempre da el mismo tono de piel porque cada marca interpreta el eje verde-magenta distinto. Colocar el ColorChecker cinco segundos al inicio de la toma permite igualarlas matemáticamente en DaVinci Resolve o Premiere.",
+      "queryES": "Calibrite ColorChecker Passport Video",
+      "queryUS": "Calibrite ColorChecker Passport Video"
+    },
+    {
+      "name": "Elgato Key Light",
+      "badge": "Iluminación Fija en Kelvin",
+      "bestFor": "Tener una luz clave regulable en Kelvin exactos (2900K–7000K) controlada desde el ordenador.",
+      "category": "Panel LED de Estudio",
+      "connectivity": "Wi-Fi (app ordenador/móvil) · Pinza de escritorio",
+      "keySpecHighlight": "2800 lúmenes · 2900K a 7000K exactos",
+      "priceRange": "165 € – 195 €",
+      "keySpecs": [
+        "Panel LED de alta fidelidad cromática con difusor opal integrado",
+        "Rango de temperatura de color ajustable con precisión entre 2900K y 7000K",
+        "Incluye mástil telescópico con mordaza para escritorio"
+      ],
+      "pros": [
+        "Fijas 5600K en la app de tu PC y pones 5600K en tus cámaras sin adivinar",
+        "Luz suave directa que no deslumbra durante episodios largos"
+      ],
+      "cons": [
+        "Depende de conexión Wi-Fi para ajustar brillo y Kelvin desde el software"
+      ],
+      "analysis": "De nada sirve clavar los Kelvin en dos cámaras si la luz de tu habitación cambia de color según la hora del día. Un panel LED con temperatura regulable exacta como el Elgato Key Light garantiza que tu estudio tenga siempre los mismos 5600K, llueva o haga sol fuera.",
+      "queryES": "Elgato Key Light foco LED estudio",
+      "queryUS": "Elgato Key Light LED studio panel"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-nunca-usar-awb",
+      "heading": "Por qué debes prohibir el balance de blancos automático (AWB)",
+      "level": 2,
+      "paragraphs": [
+        "El balance de blancos automático (AWB) está diseñado para fotografía rápida en exteriores, no para vídeo continuo. En una grabación de podcast, la cámara recalcula constantemente qué parte de la escena cree que es blanca. Si llevas una camiseta verde, te inclinas hacia delante o pasa una nube tras la ventana, el procesador cambia la temperatura de color en mitad de tu frase.",
+        "Cuando grabas con dos cámaras a la vez, ese problema se multiplica: el plano general puede decidir que la escena es cálida mientras el plano corto del invitado se vuelve azulado. En edición resulta casi imposible corregir un color que va mutando cada veinte segundos."
+      ]
+    },
+    {
+      "id": "que-son-los-kelvin-y-el-tinte",
+      "heading": "Temperatura en Kelvin y eje de tinte (verde/magenta): los dos mandos del color",
+      "level": 2,
+      "paragraphs": [
+        "La temperatura de color medida en grados Kelvin (K) controla el eje que va del azul (frío) al ámbar/naranja (cálido). En vídeo, la referencia neutra estándar de estudio son 5600K (luz de día). Si tus focos son de 5600K y pones la cámara a 3200K, verás la piel muy azul; si pones la cámara a 7500K, la verás excesivamente naranja.",
+        "Pero los Kelvin solo cubren la mitad del problema. El segundo ajuste, igual de importante y olvidado con frecuencia, es el tinte (Tint), que mueve la imagen hacia el verde o hacia el magenta. Muchas bombillas domésticas y tiras LED económicas emiten un ligero tinte verdoso que deja caras enfermizas si no lo compensas añadiendo +2 o +4 puntos hacia magenta en la cámara."
+      ]
+    },
+    {
+      "id": "paso-a-paso-igualar-dos-camaras",
+      "heading": "Método paso a paso para igualar dos cámaras distintas antes de grabar",
+      "level": 2,
+      "paragraphs": [
+        "Empieza controlando la luz de la sala: baja la persiana si entra sol cambiante y enciende únicamente los focos de estudio con la misma temperatura, por ejemplo 5600K. Apaga cualquier lámpara de techo cálida que mezcle 2700K en la misma cara.",
+        "A continuación, entra en el menú de Balance de Blancos de tu cámara principal y selecciona el modo manual 'K' (Kelvin), introduciendo 5600K. Haz exactamente lo mismo en la segunda cámara o en la app de tu webcam/móvil. Si ves que una cámara tira ligeramente más hacia el verde que la otra al compararlas en el monitor, entra en la compensación de balance de blancos (WB Shift) de una de ellas y corrige solo el eje verde-magenta hasta que el blanco de fondo y la piel coincidan."
+      ],
+      "callout": {
+        "label": "Calibración con tarjeta gris en 10 segundos",
+        "text": "Si ambas cámaras permiten Balance de Blancos Personalizado (Custom WB), coloca una tarjeta gris neutra bajo tu luz principal, haz una foto de referencia con cada cámara y asígnala como blanco maestro. Así igualas Kelvin y tinte automáticamente."
+      }
+    },
+    {
+      "id": "truco-cuando-mezclas-marcas-distintas",
+      "heading": "Cómo emparejar marcas distintas (Sony, Canon, webcams o móviles)",
+      "level": 2,
+      "paragraphs": [
+        "Cada fabricante tiene su propia ciencia de color: Canon tiende a tonos de piel ligeramente más cálidos y rosados, mientras que algunas Sony o webcams baratas tiran hacia tonos neutros o verdosos. Incluso clavando 5600K en las dos, notarás pequeñas diferencias al cambiar de plano.",
+        "Para dejarlo perfecto en edición sin volverte loco a ojo, graba tres segundos sujetando una carta de color o un folio blanco mate frente a ambas cámaras al empezar. En DaVinci Resolve o Premiere Pro, abre el panel de Lumetri o Color Wheels, usa el cuentagotas de balance de blancos sobre el parche gris de ambos planos y haz el ajuste fino final mirando el vectorscopio para que las dos pieles caigan exactamente sobre la línea de tono de piel."
+      ]
+    },
+    {
+      "id": "errores-frecuentes-iluminacion-mixta",
+      "heading": "El enemigo número uno: mezclar temperaturas de luz en la misma escena",
+      "level": 2,
+      "paragraphs": [
+        "Ningún ajuste de Kelvin arregla una escena donde la mitad izquierda de tu cara recibe luz solar de 6500K y la derecha un flexo de 3000K: un lado saldrá azul y el otro naranja.",
+        "Procura que todas las luces sobre los locutores compartan los mismos Kelvin y deja las lámparas cálidas o de colores únicamente para el fondo."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuál es el mejor valor Kelvin para grabar un vídeo podcast en casa?",
+      "answer": "Si usas focos LED de estudio estándar, 5600K es el valor más versátil y natural. Si grabas de noche con lámparas cálidas de salón, fija las cámaras entre 3200K y 4000K para igualarlas."
+    },
+    {
+      "question": "¿Puedo fijar los Kelvin exactos en una webcam o en el iPhone?",
+      "answer": "Sí. En webcams (Logitech, Elgato, Insta360) debes desactivar el balance automático desde su software oficial y mover el deslizador manual de temperatura. En iPhone, apps como Blackmagic Camera permiten bloquear Kelvin y tinte."
+    },
+    {
+      "question": "¿Es mejor calibrar el blanco con un folio blanco o con una tarjeta gris?",
+      "answer": "Una tarjeta gris del 18 % es mucho más fiable. Muchos folios de impresora llevan blanqueadores ópticos que reflejan luz azulada y engañan al sensor de la cámara."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-camaras-videopodcast-4k",
+    "mejores-webcams-4k-podcast-streaming",
+    "mejores-capturadoras-video-hdmi-videopodcast",
+    "sony-zv-e10-ii",
+    "mejores-microfonos-podcast",
+    "mejores-microfonos-inalambricos-solapa-podcast"
+  ]
+}

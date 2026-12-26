@@ -1,0 +1,205 @@
+{
+  "id": 88,
+  "slug": "seo-para-podcasts-pso-posicionar-spotify-google",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "acustica-kits-produccion",
+  "title": "SEO para Podcasts (PSO): Posiciona en Google, Spotify y YouTube",
+  "metaDescription": "Optimización de nombre del show, títulos buscables, notas del episodio con palabras clave, transcripciones indexables y enlaces internos.",
+  "primaryKeyword": "seo para podcasts como posicionar spotify google",
+  "secondaryKeywords": [
+    "seo para podcasts como posicionar spotify google guia",
+    "seo para podcasts como posicionar spotify google estudio podcast",
+    "acustica kits produccion"
+  ],
+  "searchIntentSummary": "Intención educativa y técnica paso a paso para resolver: seo para podcasts como posicionar spotify google.",
+  "amazonBrandsModels": [],
+  "gearSpecBadge": {
+    "category": "Estrategia de Posicionamiento PSO",
+    "connectivity": "RSS Feed · Spotify for Creators · YouTube Studio · Web",
+    "gainOrResolution": "Indexación en audio, vídeo y búsqueda orgánica",
+    "idealRoom": "Creadores y marcas que buscan audiencia nueva sin depender solo de redes",
+    "keyAlert": "Rellenar el título del show con palabras clave (keyword stuffing) provoca rechazos en Apple"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-09",
+  "publishedAt": "2027-01-09",
+  "updatedAt": "2027-01-09",
+  "readTime": "6 min de lectura",
+  "wordCount": 1092,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El SEO para podcasts (PSO) consiste en optimizar el título del programa, los títulos de cada episodio, las notas con marcas de tiempo y las transcripciones para captar búsquedas en Spotify, Apple Podcasts, YouTube y Google. Combinar metadatos claros en el feed RSS con páginas web dedicadas por episodio multiplica el descubrimiento orgánico sin depender de algoritmos sociales.",
+  "comparisonTable": {
+    "caption": "Peso real de los factores de posicionamiento según plataforma",
+    "headers": [
+      "Factor de optimización",
+      "Spotify / Apple Podcasts",
+      "YouTube Podcasts",
+      "Google Search (Web)"
+    ],
+    "rows": [
+      [
+        "Título del programa y autor",
+        "Muy alto (factor #1 en buscador)",
+        "Medio (peso de canal)",
+        "Alto (marca + temática)"
+      ],
+      [
+        "Título del episodio (keyword)",
+        "Alto (intención por tema/invitado)",
+        "Muy alto (junto a miniatura/CTR)",
+        "Muy alto (etiqueta H1/Title)"
+      ],
+      [
+        "Notas del episodio (Show Notes)",
+        "Medio-Bajo (indexación parcial)",
+        "Alto (descripción + capítulos)",
+        "Muy alto (contexto semántico)"
+      ],
+      [
+        "Transcripción completa / Subtítulos",
+        "Medio (Spotify indexa texto hablado)",
+        "Muy alto (subtítulos SRT)",
+        "Muy alto (contenido largo indexable)"
+      ],
+      [
+        "Retención y tasa de finalización",
+        "Crítico para recomendaciones",
+        "Crítico (watch time + CTR)",
+        "Indirecto (interacción en página)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Røde NT-USB+",
+      "badge": "Audio Limpio para Transcripción",
+      "bestFor": "Podcasters que necesitan locuciones nítidas para que las herramientas de transcripción automática no cometan errores.",
+      "category": "Micrófono Condensador USB-C",
+      "connectivity": "USB-C, Auriculares 3,5 mm",
+      "keySpecHighlight": "DSP APHEX · Alta inteligibilidad vocal",
+      "priceRange": "165 € – 190 €",
+      "keySpecs": [
+        "Previo Revolution de bajo ruido con procesamiento APHEX integrado",
+        "Conexión USB-C directa para grabar en ordenador o móvil sin interfaz",
+        "Filtro antipop desmontable y soporte de escritorio incluidos"
+      ],
+      "pros": [
+        "Dicción muy definida que mejora la precisión de subtítulos y transcripciones IA",
+        "Listo para grabar en minutos sin configuraciones complejas"
+      ],
+      "cons": [
+        "No tiene salida XLR si luego quieres pasar a una mesa multipista"
+      ],
+      "analysis": "Un audio nítido y bien articulado reduce drásticamente los fallos en herramientas de transcripción automática (como Whisper o Descript), acelerando la creación de artículos y subtítulos SEO.",
+      "queryES": "Rode NT-USB+ microfono podcast",
+      "queryUS": "Rode NT-USB+ USB condenser microphone"
+    },
+    {
+      "name": "Elgato Stream Deck MK.2",
+      "badge": "Marcado Rápido de Capítulos",
+      "bestFor": "Creadores de videopodcast que graban en OBS o editan largo formato y quieren marcar timestamps al vuelo.",
+      "category": "Controlador de Estudio USB",
+      "connectivity": "USB-C",
+      "keySpecHighlight": "15 teclas LCD · Marcadores de capítulo",
+      "priceRange": "145 € – 165 €",
+      "keySpecs": [
+        "15 teclas LCD personalizables para lanzar escenas y marcadores de tiempo",
+        "Integración nativa con OBS Studio, Premiere, DaVinci y software de grabación",
+        "Soporte inclinado desmontable y carátulas intercambiables"
+      ],
+      "pros": [
+        "Permite anotar marcas de tiempo exactas durante la charla sin perder el hilo",
+        "Ahorra horas al preparar capítulos para YouTube y notas del episodio"
+      ],
+      "cons": [
+        "Requiere configurar los perfiles la primera vez en el ordenador"
+      ],
+      "analysis": "Marcar los cambios de tema con un toque mientras grabas facilita publicar capítulos optimizados en YouTube y notas estructuradas en el feed RSS desde el primer día.",
+      "queryES": "Elgato Stream Deck MK.2",
+      "queryUS": "Elgato Stream Deck MK.2 studio controller"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-buscan-spotify-y-apple",
+      "heading": "Cómo funcionan los buscadores internos de Spotify y Apple Podcasts",
+      "level": 2,
+      "paragraphs": [
+        "A diferencia de Google Web, los directorios de audio tienen buscadores mucho más literales. En Spotify y Apple Podcasts, el peso principal recae en el título del programa, el campo de autor (host) y el título individual de cada episodio. Si tu podcast se llama únicamente 'Charlas de Viernes', nadie que busque 'marketing digital' o 'finanzas personales' te encontrará.",
+        "La solución pasa por añadir un subtítulo descriptivo claro al nombre del programa (por ejemplo: 'Charlas de Viernes: Marketing y Emprendimiento') y mantener el campo de autor limpio con tu nombre real o marca, evitando listas interminables de palabras clave separadas por comas que Apple rechaza manualmente."
+      ]
+    },
+    {
+      "id": "titulos-episodios-buscables",
+      "heading": "Títulos de episodios que combinan búsqueda y clic (sin relleno)",
+      "level": 2,
+      "paragraphs": [
+        "Uno de los errores más habituales es titular los episodios como 'Ep. 42 con Carlos Méndez'. A menos que Carlos Méndez sea una celebridad buscada cada día, ese título desperdicia el espacio más valioso del feed RSS.",
+        "Una estructura eficaz coloca primero el problema o tema buscable y después el gancho o el nombre del invitado: 'Cómo escalar un ecommerce sin anuncios pagados (con Carlos Méndez) | Ep. 42'. Así capturas búsquedas temáticas y mantienes la numeración ordenada al final sin recortar lo importante en pantallas móviles."
+      ],
+      "bullets": [
+        "Mantén los títulos por debajo de 60–65 caracteres para evitar cortes en Spotify móvil y resultados de Google.",
+        "Incluye la palabra clave principal en los primeros 35 caracteres siempre que suene natural.",
+        "Usa el formato de pregunta o 'Cómo + acción' en episodios tutoriales o en solitario."
+      ]
+    },
+    {
+      "id": "notas-capitulos-y-transcripciones",
+      "heading": "Notas del episodio (Show Notes), capítulos y transcripciones indexables",
+      "level": 2,
+      "paragraphs": [
+        "Tanto Spotify como YouTube y Google leen las descripciones y el texto hablado. En tus notas del episodio, redacta un resumen inicial de dos párrafos naturales usando sinónimos y términos relacionados con el tema, seguido de un índice de capítulos con marcas de tiempo (00:00, 05:30, 14:20) y enlaces relevantes.",
+        "Además, publicar la transcripción revisada en tu propia web (y subir el archivo .SRT a YouTube) convierte una hora de conversación en un artículo de 6.000 a 8.000 palabras lleno de consultas de cola larga que Google puede posicionar durante años."
+      ],
+      "callout": {
+        "label": "Dato clave de indexación",
+        "text": "Spotify genera transcripciones automáticas para buscar dentro de los episodios, pero corregir los nombres propios y términos técnicos en tu web y en los subtítulos de YouTube garantiza que Google entienda el tema sin errores."
+      }
+    },
+    {
+      "id": "pagina-web-schema-y-youtube",
+      "heading": "Convertir cada episodio en tráfico orgánico en Google y YouTube",
+      "level": 2,
+      "paragraphs": [
+        "Depender solo de la página del hosting de podcast limita tu capacidad de enlazar y posicionar. Crea una URL propia para cada episodio dentro de tu dominio con el reproductor incrustado, el vídeo de YouTube embebido, el resumen estructurado con encabezados H2/H3 y enlaces internos hacia episodios anteriores de la misma temática.",
+        "Implementar datos estructurados Schema.org de tipo PodcastSeries y PodcastEpisode ayuda a Google a mostrar carruseles enriquecidos y conectar tu feed RSS oficial con tu sitio web."
+      ]
+    },
+    {
+      "id": "retencion-y-auditoria-pso",
+      "heading": "Señales de retención y qué auditar cada trimestre",
+      "level": 2,
+      "paragraphs": [
+        "Las palabras clave te llevan a aparecer en los resultados, pero la tasa de finalización y los seguidores nuevos deciden si subes al top de tu categoría. Evita intros musicales de 45 segundos: entra al tema en los primeros 15 segundos para que la retención inicial no se desplome.",
+        "Cada trimestre revisa en Spotify for Creators y Google Search Console qué episodios reciben más impresiones con pocos clics y mejora sus títulos o miniaturas para capturar ese tráfico latente."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo cambiar el título de episodios antiguos para mejorar su SEO?",
+      "answer": "Sí. Al actualizar el título en tu hosting RSS, el cambio se propaga automáticamente a Spotify, Apple Podcasts y Google en cuestión de horas sin perder las reproducciones ni los comentarios acumulados."
+    },
+    {
+      "question": "¿Subir la transcripción completa en las notas de Spotify ayuda o molesta?",
+      "answer": "En la descripción del feed RSS conviene dejar unas notas limpias y escaneables de 150 a 300 palabras con capítulos; la transcripción completa funciona mucho mejor en la página web de tu episodio o como archivo SRT en YouTube."
+    },
+    {
+      "question": "¿Sirve el mismo título para Spotify y para YouTube?",
+      "answer": "La temática central sí, pero en YouTube suele funcionar mejor un título algo más curioso acompañado de una miniatura visual que complemente el texto, mientras que en Spotify el título debe ser más descriptivo."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-kits-completos-estudio-podcast",
+    "mejores-paneles-acusticos-estudio-podcast",
+    "trampas-graves-paneles-madera-acusticos",
+    "kits-podcast-2-personas-amazon",
+    "mejores-microfonos-podcast",
+    "mejores-microfonos-inalambricos-solapa-podcast"
+  ]
+}

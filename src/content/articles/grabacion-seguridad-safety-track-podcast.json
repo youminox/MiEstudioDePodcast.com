@@ -1,0 +1,201 @@
+{
+  "id": 140,
+  "slug": "grabacion-seguridad-safety-track-podcast",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "microfonos-inalambricos-grabadoras",
+  "title": "Qué Es el Safety Track (-12 dB) y Cómo Salva tus Entrevistas",
+  "metaDescription": "Cómo activar la pista paralela de seguridad a menor volumen en sistemas inalámbricos y grabadoras cuando no dispones de 32-bit float.",
+  "primaryKeyword": "que es safety track grabacion seguridad audio",
+  "secondaryKeywords": [
+    "que es safety track grabacion seguridad audio guia",
+    "que es safety track grabacion seguridad audio estudio podcast",
+    "microfonos inalambricos grabadoras"
+  ],
+  "searchIntentSummary": "Intención educativa y técnica paso a paso para resolver: que es safety track grabacion seguridad audio.",
+  "amazonBrandsModels": [],
+  "gearSpecBadge": {
+    "category": "Función de Respaldo Dinámico",
+    "connectivity": "Receptores inalámbricos, cámaras y grabadoras",
+    "gainOrResolution": "Atenuación habitual de -6 dB a -12 dB en canal derecho",
+    "idealRoom": "Rodajes con cámara, entrevistas rápidas y equipos de 24 bits",
+    "keyAlert": "Obliga a grabar en modo Mono/Safety, perdiendo la separación estéreo de 2 invitados"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-04",
+  "publishedAt": "2027-02-04",
+  "updatedAt": "2027-02-04",
+  "readTime": "7 min de lectura",
+  "wordCount": 1361,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Safety Track o pista de seguridad es una función de grabadoras y micrófonos inalámbricos que duplica la señal mono en los dos canales de una pista estéreo, grabando el canal izquierdo al volumen normal y el derecho atenuado entre -6 dB y -12 dB. Si un pico inesperado satura el canal principal, sustituyes ese fragmento en edición con la copia limpia del canal derecho.",
+  "comparisonTable": {
+    "caption": "Safety Track (-6 a -12 dB) frente a grabación en 32 bits flotantes",
+    "headers": [
+      "Característica",
+      "Safety Track (24-bit / 16-bit)",
+      "Grabación 32-bit Float"
+    ],
+    "rows": [
+      [
+        "Cómo evita el recorte",
+        "Duplica la toma en un canal secundario más bajo",
+        "Amplía el techo numérico con doble convertidor"
+      ],
+      [
+        "Margen de protección",
+        "6 dB a 12 dB extra sobre el canal principal",
+        "Prácticamente ilimitado hasta el límite de la cápsula"
+      ],
+      [
+        "Compatibilidad con cámaras DSLR",
+        "Total (entra por el jack TRS estéreo estándar)",
+        "Nula por jack analógico; requiere archivo interno"
+      ],
+      [
+        "Uso con dos invitados a la vez",
+        "Imposible separar pistas (ocupa los 2 canales)",
+        "Permite pistas independientes por cada transmisor"
+      ],
+      [
+        "Peso y edición posterior",
+        "Archivo estándar; basta con copiar el fragmento limpio",
+        "Archivo un 33 % mayor; requiere bajar ganancia de clip"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "DJI Mic 2",
+      "badge": "Safety Track + 32-Bit",
+      "bestFor": "Creadores que combinan grabación directa en cámara con respaldo interno seguro.",
+      "category": "Sistema Inalámbrico Dual",
+      "connectivity": "USB-C, Lightning, TRS 3,5 mm, Bluetooth",
+      "keySpecHighlight": "Safety Track -6 dB hacia cámara · 32-bit float interno",
+      "priceRange": "320 € – 360 €",
+      "keySpecs": [
+        "Modo Safety Track configurable a -6 dB en la salida analógica hacia cámara",
+        "Grabación interna autónoma de 14 horas en 32 bits flotantes por transmisor",
+        "Pantalla táctil OLED en el receptor con medidores de nivel en tiempo real",
+        "Cancelación inteligente de ruido ambiental para grabaciones en exteriores"
+      ],
+      "pros": [
+        "Protege tanto el archivo de vídeo de la cámara como la copia interna",
+        "Muy rápido de activar desde la rueda física del receptor"
+      ],
+      "cons": [
+        "Si activas Safety Track con dos emisores, ambas voces se mezclan en el mismo canal"
+      ],
+      "analysis": "El DJI Mic 2 combina ambos mundos: cuando grabas en solitario conectado a una cámara Sony o Canon, puedes activar el Safety Track de -6 dB para que el archivo de vídeo ya lleve un respaldo limpio listo para editar, mientras los transmisores guardan copia en 32 bits.",
+      "queryES": "DJI Mic 2 microfono inalambrico",
+      "queryUS": "DJI Mic 2 wireless microphone"
+    },
+    {
+      "name": "Zoom H5",
+      "badge": "Grabadora con Backup -12 dB",
+      "bestFor": "Entrevistas con micrófonos XLR donde el presupuesto no alcanza para modelos de 32 bits.",
+      "category": "Grabadora Portátil Multipista",
+      "connectivity": "2x XLR/TRS, Cápsula XY intercambiable, SD",
+      "keySpecHighlight": "Backup Recording -12 dB · Cápsulas modulares",
+      "priceRange": "240 € – 280 €",
+      "keySpecs": [
+        "Función Backup-Rec que graba una pista paralela atenuada -12 dB en entradas 1 y 2",
+        "Previos con diales físicos protegidos por barra antivuelco",
+        "Alimentación phantom +12/+24/+48V y grabación simultánea en tarjeta SD",
+        "Compatible con cápsulas intercambiables de Zoom"
+      ],
+      "pros": [
+        "Permite usar dos micrófonos XLR manteniendo una copia de seguridad -12 dB",
+        "Diales analógicos muy rápidos de corregir sobre la marcha"
+      ],
+      "cons": [
+        "La función Backup-Rec solo opera en modo de grabación a 44,1 o 48 kHz"
+      ],
+      "analysis": "La veterana Zoom H5 popularizó la grabación paralela de seguridad antes de la llegada masiva de los 32 bits flotantes. Al activar Backup-Rec, duplica las entradas principales doce decibelios por debajo en la tarjeta SD, salvando risas y aplausos imprevistos sin cambiar de flujo.",
+      "queryES": "Zoom H5 grabadora portátil",
+      "queryUS": "Zoom H5 portable recorder"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-funciona-el-safety-track",
+      "heading": "Cómo funciona exactamente el Safety Track en el audio estéreo",
+      "level": 2,
+      "paragraphs": [
+        "Casi todas las cámaras mirrorless, grabadoras de mano y receptores inalámbricos graban audio en dos canales: izquierdo (L) y derecho (R). Cuando trabajas con un solo micrófono o un único locutor, el canal derecho suele duplicar exactamente la misma señal que el izquierdo, desperdiciando la mitad del ancho de banda.",
+        "El Safety Track aprovecha esa redundancia de forma inteligente. Envía tu voz al canal izquierdo (L) con la ganancia normal —apuntando a picos de entre -12 y -6 dBFS— y envía una copia idéntica al canal derecho (R) atenuada por hardware entre -6 dB y -12 dB. Si todo va bien, descartas el canal derecho en edición; si el invitado pega un grito repentino y satura el canal izquierdo, el derecho habrá capturado ese instante por debajo de 0 dBFS y completamente limpio."
+      ]
+    },
+    {
+      "id": "por-que-sigue-siendo-vital-con-camara",
+      "heading": "Por qué sigue siendo imprescindible aunque exista el 32-bit float",
+      "level": 2,
+      "paragraphs": [
+        "Aunque muchos transmisores inalámbricos modernos ya graban internamente en 32 bits flotantes, el cable minijack de 3,5 mm que sale del receptor hacia tu cámara sigue enviando una señal analógica convencional que la cámara digitaliza a 16 o 24 bits. Si quieres editar rápido directamente con el audio incrustado en el vídeo sin sincronizar pistas externas, el archivo de la cámara sigue expuesto al recorte.",
+        "Activar el Safety Track en el receptor te permite usar el audio directo de la cámara el 95 % del tiempo y acudir a la pista atenuada (o a la memoria interna del transmisor) únicamente en los dos segundos donde alguien se rió demasiado fuerte."
+      ],
+      "callout": {
+        "label": "Atención en edición",
+        "text": "Nunca dejes activados ambos canales (L y R) superpuestos al exportar: si sumas la pista normal con la pista de seguridad a -12 dB, solo añadirás volumen innecesario y posibles desfasajes."
+      }
+    },
+    {
+      "id": "trampa-con-dos-microfonos",
+      "heading": "La gran limitación: qué pasa cuando grabas a dos personas",
+      "level": 2,
+      "paragraphs": [
+        "En receptores inalámbricos de dos canales como el Røde Wireless ME, el Hollyland Lark M2 o el DJI Mic 2, el Safety Track presenta una incompatibilidad física importante: para dedicar el canal derecho a la copia de seguridad, el receptor tiene que sumar las voces de ambos locutores en una sola mezcla mono.",
+        "Si estás entrevistando a otra persona y activas el Safety Track, perderás la separación Split (Transmisor 1 en canal izquierdo, Transmisor 2 en canal derecho). Eso te impedirá silenciar por separado los ruidos o toses de un invitado mientras habla el otro. Por eso, en entrevistas de dos personas es preferible grabar en modo Split y confiar en la grabación interna del transmisor o ajustar una ganancia conservadora en la cámara."
+      ]
+    },
+    {
+      "id": "como-activarlo-y-calibrarlo",
+      "heading": "Cómo configurar la ganancia de cámara y del receptor paso a paso",
+      "level": 2,
+      "paragraphs": [
+        "El error más común al usar Safety Track es dejar los previos de la cámara demasiado altos, haciendo que sature el propio previo analógico de la DSLR antes de que el canal de seguridad sirva de algo. Para evitarlo, sigue una calibración ordenada de entrada.",
+        "Primero, baja la ganancia de entrada de micrófono en tu cámara casi al mínimo (entre el nivel 1 y el 3 en Sony o Canon, o alrededor de -12 dB en Panasonic) para minimizar el siseo electrónico de la cámara. Después, sube la salida del receptor inalámbrico hasta que la voz normal marque entre -12 y -6 dBFS en el canal izquierdo; automáticamente el canal derecho quedará bailando entre -24 y -18 dBFS, dejándote un colchón comodísimo."
+      ],
+      "bullets": [
+        "Paso 1: Selecciona el modo Safety (o Mono + Backup) en el receptor o grabadora.",
+        "Paso 2: Ajusta el previo de tu cámara por debajo del 20 % para evitar ruido térmico.",
+        "Paso 3: En edición (Premiere, DaVinci o Audition), divide la pista estéreo en dos pistas mono: quédate con la L y guarda la R silenciada como parche."
+      ]
+    },
+    {
+      "id": "como-rescatar-un-pico-en-edicion",
+      "heading": "Cómo sustituir un fragmento saturado sin que se note el salto",
+      "level": 2,
+      "paragraphs": [
+        "Cuando detectes un pico rojo en el canal izquierdo durante la edición del episodio, no sustituyas todo el episodio por el canal derecho, ya que este tiene una relación señal-ruido ligeramente inferior al haberse grabado más bajo. Basta con rescatar la frase afectada.",
+        "Haz un corte limpio justo antes y después de la palabra saturada en un pequeño silencio o respiración, habilita ese segmento del canal derecho, súbele la ganancia +6 dB o +12 dB (exactamente el valor de atenuación de tu equipo) y aplica un fundido cruzado (crossfade) de 10 milisegundos en ambos extremos. El resultado será completamente transparente para el oyente."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿El Safety Track añade ruido de fondo a mi grabación?",
+      "answer": "La pista atenuada -12 dB tiene un suelo de ruido ligeramente más cercano cuando la subes en edición, pero al usarla solo durante dos o tres segundos sobre una risa o grito fuerte, ese ruido queda totalmente enmascarado por la voz."
+    },
+    {
+      "question": "¿Todas las grabadoras Zoom y Tascam tienen Safety Track?",
+      "answer": "Muchos modelos clásicos como la Zoom H5, Zoom H6, Tascam DR-40X o Tascam DR-70D incluyen grabación dual de seguridad (Dual Rec o Backup Rec). Los modelos modernos de 32 bits flotantes como la Zoom F3 o H4essential prescinden de ella porque ya no la necesitan."
+    },
+    {
+      "question": "¿Qué diferencia hay entre -6 dB y -12 dB de atenuación?",
+      "answer": "Un Safety Track de -6 dB (habitual en Røde y DJI) mantiene mayor calidad de señal en el respaldo pero cubre picos moderados; uno de -12 dB (clásico en Tascam y Zoom) aguanta gritos o aplausos mucho más violentos."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-microfonos-inalambricos-solapa-podcast",
+    "mejores-grabadoras-portatiles-podcast",
+    "dji-mic-2",
+    "rode-wireless-pro",
+    "mejores-microfonos-podcast",
+    "mejores-interfaces-audio-podcast"
+  ]
+}

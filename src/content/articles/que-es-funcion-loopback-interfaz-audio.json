@@ -1,0 +1,200 @@
+{
+  "id": 43,
+  "slug": "que-es-funcion-loopback-interfaz-audio",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "interfaces-mezcladoras-audio",
+  "title": "Qué Es la Función Loopback y Cómo Usarla en Podcast y Directos",
+  "metaDescription": "Aprende a mezclar el audio de tu ordenador, llamadas de Zoom y música de fondo con tu micrófono en tiempo real sin cables extra.",
+  "primaryKeyword": "que es loopback interfaz audio podcast streaming",
+  "secondaryKeywords": [
+    "que es loopback interfaz audio podcast streaming guia",
+    "que es loopback interfaz audio podcast streaming estudio podcast",
+    "interfaces mezcladoras audio"
+  ],
+  "searchIntentSummary": "Intención educativa y técnica paso a paso para resolver: que es loopback interfaz audio podcast streaming.",
+  "amazonBrandsModels": [],
+  "gearSpecBadge": {
+    "category": "Enrutamiento Interno Virtual (DSP / Driver)",
+    "connectivity": "Canales Virtuales USB (Mac / Windows)",
+    "gainOrResolution": "24-bit / 48 kHz sin doble conversión analógica",
+    "idealRoom": "Podcasts en solitario, directos en YouTube/Twitch y videorreacciones",
+    "keyAlert": "Desactiva la monitorización en tu DAW al grabar Loopback o provocarás un acople infinito inmediato"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-26",
+  "publishedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "readTime": "6 min de lectura",
+  "wordCount": 1161,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La función Loopback es un canal virtual dentro del driver o DSP de tu interfaz de audio que devuelve el sonido que reproduce tu ordenador (YouTube, Spotify, Zoom o efectos) hacia una entrada de grabación junto a tu micrófono. Permite capturar y mezclar todo en tiempo real sin usar cables físicos puenteados ni perder calidad digital.",
+  "comparisonTable": {
+    "caption": "Interfaces de audio con Loopback integrado frente a soluciones por software",
+    "headers": [
+      "Solución / Equipo",
+      "Tipo de Loopback",
+      "Pistas separadas",
+      "Facilidad de uso"
+    ],
+    "rows": [
+      [
+        "Focusrite Scarlett 4th Gen",
+        "Hardware/Driver (Focusrite Control 2)",
+        "Sí (Loopback 1-2 dedicado)",
+        "Alta en Mac y Windows"
+      ],
+      [
+        "Audient iD4 / iD14 MKII",
+        "Mezclador iD (Cue / DAW Mix)",
+        "Sí (canales virtuales)",
+        "Muy alta (selector flexible)"
+      ],
+      [
+        "MOTU M2 / M4",
+        "Driver interno nativo",
+        "Sí (Loopback 1-2 y mezcla)",
+        "Alta (pantalla con vúmetros)"
+      ],
+      [
+        "BlackHole / VoiceMeeter",
+        "Software virtual gratuito",
+        "Sí (según configuración)",
+        "Media-Baja (más pasos)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Focusrite Scarlett 2i2 4th Gen",
+      "badge": "Interfaz Popular con Loopback",
+      "bestFor": "Podcasters y streamers que necesitan grabar voz + audio del navegador sin enredos de cables.",
+      "category": "Interfaz de Audio USB-C",
+      "connectivity": "2x XLR/Línea + USB-C",
+      "keySpecHighlight": "69 dB de ganancia + Loopback en driver",
+      "priceRange": "175 € – 199 €",
+      "keySpecs": [
+        "Dos previos de micrófono con 69 dB de ganancia suficiente para Shure SM7B sin booster",
+        "Canales virtuales Loopback 1-2 accesibles desde cualquier DAW u OBS",
+        "Conversores de 24 bits / 192 kHz heredados de la serie profesional RedNet"
+      ],
+      "pros": [
+        "Enruta el sonido de cualquier aplicación hacia tu grabador con calidad digital pura",
+        "Incluye modo Auto Gain y Clip Safe para evitar saturaciones en directo"
+      ],
+      "cons": [
+        "El mezclador del Loopback ofrece menos rutas personalizadas que modelos de 4 entradas"
+      ],
+      "analysis": "La cuarta generación llevó el Loopback a la interfaz más vendida del mercado. Su ventaja es que no degrada la señal con cables analógicos externos: el audio de tu navegador vuelve al DAW bit a bit.",
+      "queryES": "Focusrite Scarlett 2i2 4th Gen interfaz",
+      "queryUS": "Focusrite Scarlett 2i2 4th Gen interface"
+    },
+    {
+      "name": "Audient iD4 MKII",
+      "badge": "Loopback Configurable Flexible",
+      "bestFor": "Creadores que valoran decidir exactamente qué aplicaciones entran en el Loopback y cuáles no.",
+      "category": "Interfaz de Audio USB-C",
+      "connectivity": "1x XLR + 1x JFET Instrumento + USB-C",
+      "keySpecHighlight": "Mezclador iD con Loopback seleccionable",
+      "priceRange": "139 € – 159 €",
+      "keySpecs": [
+        "Previo de micrófono clase A de consola Audient con 58 dB de ganancia",
+        "Loopback dedicado con selector de fuente (DAW 1-2, CUE o mezcla completa)",
+        "Doble salida de auriculares frontal (jack 6,35 mm y minijack 3,5 mm)"
+      ],
+      "pros": [
+        "Permite grabar solo el audio del sistema sin mezclar tu voz en la misma pista",
+        "Calidad de conversión y amplificación de auriculares superior en su rango"
+      ],
+      "cons": [
+        "Solo cuenta con una entrada de micrófono XLR (pensada para 1 locutor)"
+      ],
+      "analysis": "Su software iD Mixer destaca porque te deja capturar la música o las llamadas en una pista estéreo limpia mientras tu micrófono entra por la pista 1, dándote control total al editar después.",
+      "queryES": "Audient iD4 MKII interfaz audio",
+      "queryUS": "Audient iD4 MKII audio interface"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-funciona-loopback-por-dentro",
+      "heading": "Cómo funciona el Loopback por dentro: el puente digital sin cables",
+      "level": 2,
+      "paragraphs": [
+        "En una interfaz de audio convencional, el flujo va en dos direcciones aisladas: las entradas XLR entran hacia el ordenador y las salidas de reproducción salen desde el ordenador hacia tus auriculares. Si quieres grabar en Audacity o Reaper un fragmento de un vídeo de YouTube mientras lo comentas, el DAW no «ve» el sonido del navegador porque está saliendo hacia los auriculares, no entrando.",
+        "La función Loopback crea un puente interno dentro del chip DSP o del driver de la interfaz: toma la señal digital que iba hacia tus auriculares (Playback 1-2) justo antes de salir al mundo analógico y la copia en un par de entradas virtuales adicionales (normalmente llamadas Loopback 1-2 o Input 3-4). Al ser una copia digital interna, no hay zumbidos ni pérdida de calidad."
+      ]
+    },
+    {
+      "id": "usos-practicos-podcast-y-streaming",
+      "heading": "Cuatro escenarios reales donde el Loopback ahorra horas de edición",
+      "level": 2,
+      "paragraphs": [
+        "Lejos de ser un botón exclusivo para gamers en Twitch, el Loopback resuelve tareas cotidianas en la producción de podcasts y formación online.",
+        "En lugar de descargar vídeos, extraer el MP3 y sincronizarlo después a mano en la línea de tiempo, puedes integrarlo todo en vivo manteniendo la espontaneidad de tu reacción."
+      ],
+      "bullets": [
+        "Lanzar sintonías de entrada, cortinillas o cuñas desde Spotify o una web de sonidos mientras grabas tu episodio.",
+        "Analizar tráilers, discursos o fragmentos de noticias de YouTube comentando encima en tiempo real.",
+        "Grabar entrevistas rápidas de Discord, Teams o WhatsApp Desktop en un DAW sin configurar grabadores de pantalla.",
+        "Mostrar demostraciones de audio o efectos de voz en tutoriales grabados con OBS Studio o QuickTime."
+      ]
+    },
+    {
+      "id": "configuracion-paso-a-paso-scarlett-audient",
+      "heading": "Cómo configurar el Loopback paso a paso en tu DAW u OBS",
+      "level": 2,
+      "paragraphs": [
+        "El procedimiento exacto varía según la marca, pero la lógica es idéntica en Focusrite, Audient, MOTU o SSL. Primero, asegúrate de que tu interfaz esté seleccionada como dispositivo predeterminado tanto de entrada como de salida en Windows o macOS.",
+        "Segundo, abre tu DAW (por ejemplo Reaper o Logic Pro) y crea dos pistas: en la pista 1 selecciona tu micrófono físico (Input 1); en la pista 2 (estéreo) selecciona los canales virtuales Loopback (Input 3-4 en una 2i2 de 4.ª generación). De este modo grabas tu voz y la música del ordenador en pistas separadas para ajustar volúmenes al terminar."
+      ],
+      "callout": {
+        "label": "Usa siempre auriculares",
+        "text": "Si escuchas el Loopback por altavoces de escritorio, el sonido del ordenador volverá a entrar por tu micrófono con retraso. Ponte siempre auriculares cerrados."
+      }
+    },
+    {
+      "id": "peligro-bucle-retroalimentacion-feedback",
+      "heading": "El peligro del bucle infinito: cómo evitar el acople digital",
+      "level": 2,
+      "paragraphs": [
+        "El error más aparatoso al estrenar Loopback es activar el botón de monitorización por software (Input Monitoring) dentro del DAW en la pista que está grabando el propio Loopback. Lo que ocurre entonces es un círculo vicioso instantáneo: el navegador envía audio al Loopback, el DAW lo graba y lo vuelve a enviar a la salida principal de la interfaz, el Loopback vuelve a capturarlo y en medio segundo suena un rugido metálico o pitido ensordecedor.",
+        "La solución es sencilla: mantén desactivada la monitorización por software de la pista Loopback en tu programa de grabación. Tú ya estás escuchando el vídeo o la música directamente desde el reproductor del sistema antes de que entre al DAW."
+      ]
+    },
+    {
+      "id": "loopback-hardware-vs-software",
+      "heading": "¿Necesitas una interfaz con Loopback o basta con software gratuito?",
+      "level": 2,
+      "paragraphs": [
+        "Si tu interfaz actual funciona perfectamente pero es antigua y carece de Loopback nativo, no necesitas cambiarla de inmediato. En macOS puedes instalar BlackHole (gratuito y de código abierto) y combinarlo con un Dispositivo de Salida Múltiple en Audio MIDI; en Windows existen VB-Cable y VoiceMeeter.",
+        "Sin embargo, el Loopback integrado en el driver de una interfaz moderna es mucho más estable ante actualizaciones del sistema operativo, consume menos CPU y evita tener que reconfigurar dispositivos virtuales cada vez que desconectas el cable USB."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿El Loopback permite grabar el audio de mi ordenador y mi voz en pistas separadas?",
+      "answer": "Sí, siempre que tu DAW permita grabación multipista (Reaper, Audition, Logic, GarageBand). Asignas la entrada 1 a tu voz y las entradas virtuales Loopback a la pista 2."
+    },
+    {
+      "question": "¿Por qué oigo un eco metálico infinito en cuanto activo el Loopback?",
+      "answer": "Porque tienes activada la monitorización de entrada (el icono del altavoz) en la pista de tu DAW que graba el Loopback. Desactívala y el eco desaparecerá al instante."
+    },
+    {
+      "question": "¿Puedo usar Loopback para entrevistar a alguien por Zoom sin que escuche su propia voz?",
+      "answer": "El Loopback básico captura toda la salida del ordenador, así que si devuelves esa mezcla a Zoom el invitado oirá su eco. Para llamadas bidireccionales limpias necesitas un enrutamiento Mix-Minus específico o una consola con canales separados."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-interfaces-audio-podcast",
+    "mejores-consolas-mezcladoras-podcast",
+    "rodecaster-pro-ii",
+    "focusrite-scarlett-2i2-4th-gen",
+    "mejores-microfonos-podcast",
+    "mejores-microfonos-inalambricos-solapa-podcast"
+  ]
+}

@@ -1,0 +1,190 @@
+{
+  "id": 156,
+  "slug": "niveles-linea-microfono-hi-z-explicados",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "interfaces-mezcladoras-audio",
+  "title": "Nivel de Micrófono vs Nivel de Línea (+4 dBu / -10 dBV) y Hi-Z",
+  "metaDescription": "Aprende qué botón o entrada usar al conectar micrófonos, teléfonos, reproductores o instrumentos para evitar distorsión o señal débil.",
+  "primaryKeyword": "diferencia nivel linea microfono hi-z",
+  "secondaryKeywords": [
+    "diferencia nivel linea microfono hi-z guia",
+    "diferencia nivel linea microfono hi-z estudio podcast",
+    "interfaces mezcladoras audio"
+  ],
+  "searchIntentSummary": "Intención educativa y técnica paso a paso para resolver: diferencia nivel linea microfono hi-z.",
+  "amazonBrandsModels": [],
+  "gearSpecBadge": {
+    "category": "Fundamentos Eléctricos de Señal",
+    "connectivity": "XLR (Mic/Línea) · TRS 6,35 mm (Línea/Hi-Z) · RCA/3,5 mm (-10 dBV)",
+    "gainOrResolution": "Mic: ~2 mV · Hi-Z: ~100 mV · Línea: 0,316 V (-10 dBV) / 1,23 V (+4 dBu)",
+    "idealRoom": "Cualquier configuración con interfaz, mezcladora, cámara o móvil",
+    "keyAlert": "Conectar una salida de línea en una entrada de micrófono provoca saturación inmediata"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-12",
+  "publishedAt": "2027-02-12",
+  "updatedAt": "2027-02-12",
+  "readTime": "6 min de lectura",
+  "wordCount": 1193,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El nivel de micrófono es una señal eléctrica diminuta (alrededor de 0,002 voltios) que necesita un preamplificador para volverse audible. El nivel de línea es hasta mil veces más fuerte (-10 dBV en equipos domésticos como móviles y 0,316 V, o +4 dBu y 1,23 V en equipos pro) y entra directo sin apenas ganancia. El nivel Hi-Z (Inst) está diseñado exclusivamente para pastillas pasivas de guitarra o bajo que exigen alta impedancia.",
+  "comparisonTable": {
+    "caption": "Tabla práctica de niveles eléctricos, impedancias y conexiones en podcast",
+    "headers": [
+      "Tipo de señal",
+      "Voltaje aproximado",
+      "Impedancia típica",
+      "Ejemplos habituales"
+    ],
+    "rows": [
+      [
+        "Nivel de Micrófono",
+        "0,001 V – 0,01 V (-60 a -40 dBV)",
+        "150 – 600 Ω (baja)",
+        "Shure SM7B, Røde PodMic, condensadores XLR"
+      ],
+      [
+        "Nivel de Instrumento (Hi-Z)",
+        "0,05 V – 1 V",
+        "500 kΩ – 1 MΩ (muy alta)",
+        "Guitarra eléctrica o bajo pasivo directo"
+      ],
+      [
+        "Línea de Consumo (-10 dBV)",
+        "0,316 V",
+        "10 kΩ",
+        "Salida auriculares móvil, portátil, reproductor, cámara"
+      ],
+      [
+        "Línea Profesional (+4 dBu)",
+        "1,228 V",
+        "10 kΩ (balanceada)",
+        "Salidas TRS/XLR de mesas, interfaces y previos externos"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Focusrite Scarlett 2i2 4th Gen",
+      "badge": "Referencia Entradas Versátiles",
+      "bestFor": "Creadores que alternan micrófonos XLR, sintetizadores en línea y guitarras con botón Inst (Hi-Z).",
+      "category": "Interfaz USB-C Mic / Línea / Hi-Z",
+      "connectivity": "2x XLR Mic (trasero), 2x TRS Línea/Hi-Z (frontal)",
+      "keySpecHighlight": "Entradas separadas XLR y Jack con botón Inst",
+      "priceRange": "185 € – 215 €",
+      "keySpecs": [
+        "Entradas XLR traseras dedicadas exclusivamente a nivel de micrófono (69 dB de ganancia)",
+        "Entradas frontales Jack 6,35 mm que conmutan entre nivel de Línea (+4 dBu) e Instrumento Hi-Z",
+        "Función Auto Gain y Clip Safe para calibrar cualquier fuente sin saturar"
+      ],
+      "pros": [
+        "Separa físicamente el XLR de micrófono del Jack de línea/instrumento evitando errores",
+        "El modo Inst sube la impedancia a 1,5 MΩ para no apagar el brillo de guitarras"
+      ],
+      "cons": [
+        "Una sola salida de auriculares si grabas podcast con dos personas presenciales"
+      ],
+      "analysis": "La Scarlett 2i2 de cuarta generación es un gran ejemplo didáctico de cómo debe gestionarse cada señal: mantiene los conectores XLR traseros reservados para micrófonos con previo completo y ofrece conectores frontales TRS con selector explícito entre Línea (para un teclado o receptor inalámbrico) e Inst/Hi-Z (para instrumentos pasivos).",
+      "queryES": "Focusrite Scarlett 2i2 4th Gen interfaz audio",
+      "queryUS": "Focusrite Scarlett 2i2 4th Gen audio interface"
+    },
+    {
+      "name": "RødeCaster Duo",
+      "badge": "Consola con Entradas Combo",
+      "bestFor": "Estudios de podcast que mezclan micros XLR, llamadas Bluetooth, receptores inalámbricos y señales de línea.",
+      "category": "Consola de Producción Integrada",
+      "connectivity": "2x Combo Neutrik XLR/TRS, Bluetooth, USB-C dual",
+      "keySpecHighlight": "Detección automática Mic / Línea / Instrumento",
+      "priceRange": "480 € – 540 €",
+      "keySpecs": [
+        "Dos conectores combo Neutrik que aceptan XLR (micrófono) o TRS (línea/instrumento)",
+        "Perfiles preconfigurados por canal en pantalla táctil para ajustar impedancia y ganancia",
+        "Salidas balanceadas TRS (+4 dBu) para monitores y entrada Bluetooth/USB para audio digital"
+      ],
+      "pros": [
+        "Permite asignar el tipo de dispositivo en pantalla para evitar errores de nivel",
+        "Previos Revolution de 76 dB muy silenciosos para cualquier micrófono"
+      ],
+      "cons": [
+        "Inversión elevada si solo necesitas conectar un micrófono"
+      ],
+      "analysis": "En consolas modernas con conectores combo Neutrik como la RødeCaster Duo, el mismo enchufe físico recibe tanto un XLR de micrófono como un Jack TRS de línea. Seleccionar el perfil correcto en el menú interno asegura que la consola aplique la impedancia y el recorrido de ganancia adecuados en cada caso.",
+      "queryES": "RodeCaster Duo consola podcast",
+      "queryUS": "RodeCaster Duo integrated audio production studio"
+    }
+  ],
+  "sections": [
+    {
+      "id": "nivel-microfono-por-que-es-tan-debil",
+      "heading": "Nivel de micrófono: una señal eléctrica minúscula que exige previo",
+      "level": 2,
+      "paragraphs": [
+        "Cuando tu voz hace vibrar la membrana de un micrófono dinámico o de condensador, la corriente generada es extraordinariamente pequeña: ronda entre 1 y 10 milivoltios (-60 a -40 dBV). Si conectaras un micrófono directamente a la entrada de línea de una cámara o de unos altavoces amplificados, apenas escucharías nada salvo un zumbido de fondo.",
+        "Por eso existen los preamplificadores de micrófono (previos) integrados en interfaces y mesas de podcast: multiplican ese voltaje débil entre 30 y 70 dB para elevarlo hasta el nivel de línea interno al que trabajan los conversores digitales."
+      ]
+    },
+    {
+      "id": "nivel-linea-consumo-vs-pro",
+      "heading": "Nivel de línea: la diferencia entre -10 dBV (consumo) y +4 dBu (profesional)",
+      "level": 2,
+      "paragraphs": [
+        "Una vez amplificada, o cuando sale de un aparato electrónico ya alimentado (como un teléfono móvil, un portátil, un reproductor MP3 o la salida principal de una mesa de mezclas), la señal se mueve en nivel de línea. Dentro de este estándar conviven dos mundos distintos:",
+        "Por un lado está el nivel de consumo (-10 dBV, equivalente a 0,316 voltios), habitual en salidas RCA, minijacks de 3,5 mm de ordenadores y teléfonos. Por otro lado está el nivel profesional (+4 dBu, unos 1,228 voltios), utilizado en conexiones balanceadas TRS y XLR entre equipos de estudio. La diferencia entre ambos es de casi 12 dB (cuatro veces más voltaje en el estándar pro)."
+      ],
+      "callout": {
+        "label": "Error clásico en videopodcast",
+        "text": "Si sacas audio de línea desde una mesa de podcast hacia la entrada de micrófono de una cámara mirrorless sin bajar el volumen o usar un cable atenuador, la cámara distorsionará de forma brutal aunque parezca que el nivel está bajo."
+      }
+    },
+    {
+      "id": "que-es-entrada-hi-z",
+      "heading": "Qué es una entrada Hi-Z (Inst) y cuándo debes pulsar ese botón",
+      "level": 2,
+      "paragraphs": [
+        "Las siglas Hi-Z significan High Impedance (alta impedancia), y en las interfaces de audio suelen aparecer etiquetadas como botón Inst (Instrumento). Las pastillas magnéticas de una guitarra eléctrica o un bajo pasivo entregan una señal más fuerte que un micrófono, pero con una impedancia de salida altísima.",
+        "Si enchufas una guitarra pasiva en una entrada de línea normal (10 kΩ), se produce una desadaptación de impedancias que roba frecuencias agudas y deja el sonido apagado y sin vida. Al activar Hi-Z o Inst, la interfaz eleva la impedancia de entrada a 1 Megaohmio (1 MΩ), preservando el brillo natural del instrumento. Para podcast hablado, nunca pulses Inst al conectar un micrófono o un móvil."
+      ]
+    },
+    {
+      "id": "regla-oro-conectores-combo",
+      "heading": "La regla de oro en conectores Combo Neutrik (XLR + Jack)",
+      "level": 2,
+      "paragraphs": [
+        "La mayoría de interfaces y grabadoras actuales emplean conectores combo que admiten un XLR de tres pines por fuera y un Jack de 6,35 mm en el centro. En casi todos los diseños, la circuitería interna separa ambos caminos automáticamente:",
+        "Enchufar un XLR envía la señal al previo de micrófono; enchufar un Jack TRS envía la señal al circuito de línea (o Hi-Z si pulsas el botón Inst). Si conectas un teclado o un receptor inalámbrico usando un cable adaptador terminado en XLR y lo metes en la entrada de micrófono, sobrecargarás el previo y el sonido saldrá distorsionado."
+      ],
+      "bullets": [
+        "Micrófonos dinámicos y de condensador: siempre por XLR (con +48V solo si es condensador).",
+        "Receptores inalámbricos (salida línea), teclados, mesas externas o móviles con adaptador: siempre por entrada Jack de Línea.",
+        "Guitarras eléctricas o bajos pasivos: por entrada Jack con el botón Hi-Z / Inst activado."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo dañar mi interfaz si meto nivel de línea en una entrada de micrófono?",
+      "answer": "En equipos modernos no suele quemar el circuito por voltaje doméstico, pero provocará saturación inmediata (clipping) incluso con la ganancia al mínimo. Usa siempre la entrada Jack en modo Línea o activa el botón Pad (-10 / -20 dB) si existe."
+    },
+    {
+      "question": "¿A qué nivel sale un receptor inalámbrico como el DJI Mic 2 o Røde Wireless PRO?",
+      "answer": "Suelen ofrecer salida configurable entre nivel de micrófono (para cámaras) y nivel de línea. Si lo conectas a una interfaz XLR/TRS, usa el cable TRS en entrada de Línea para obtener la señal más limpia posible."
+    },
+    {
+      "question": "¿Por qué una salida de línea +4 dBu suena más baja si la meto en un equipo de -10 dBV?",
+      "answer": "Al revés: un equipo de +4 dBu entrega más voltaje, por lo que al entrar en un dispositivo de -10 dBV sonará mucho más fuerte y puede saturar; en cambio, meter una fuente de -10 dBV (un móvil) en una entrada pro de +4 dBu hará que necesites subir un poco la ganancia."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-interfaces-audio-podcast",
+    "mejores-consolas-mezcladoras-podcast",
+    "rodecaster-pro-ii",
+    "focusrite-scarlett-2i2-4th-gen",
+    "mejores-microfonos-podcast",
+    "mejores-microfonos-inalambricos-solapa-podcast"
+  ]
+}

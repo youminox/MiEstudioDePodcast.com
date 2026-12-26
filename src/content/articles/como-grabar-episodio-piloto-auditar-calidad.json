@@ -1,0 +1,190 @@
+{
+  "id": 244,
+  "slug": "como-grabar-episodio-piloto-auditar-calidad",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "acustica-kits-produccion",
+  "title": "Cómo Grabar y Auditar tu Episodio Piloto Antes de Lanzar",
+  "metaDescription": "Pruebas técnicas de escucha en coche y auriculares baratos, test de ritmo con 5 oyentes y estrategia de lanzamiento con 3 episodios.",
+  "primaryKeyword": "como hacer episodio piloto podcast lanzamiento",
+  "secondaryKeywords": [
+    "como hacer episodio piloto podcast lanzamiento guia",
+    "como hacer episodio piloto podcast lanzamiento estudio podcast",
+    "acustica kits produccion"
+  ],
+  "searchIntentSummary": "Intención educativa y técnica paso a paso para resolver: como hacer episodio piloto podcast lanzamiento.",
+  "amazonBrandsModels": [],
+  "gearSpecBadge": {
+    "category": "Control de Calidad y Lanzamiento",
+    "connectivity": "Auditoría técnica en DAW, coche, móvil y auriculares de referencia",
+    "gainOrResolution": "-16 LUFS estéreo / -19 LUFS mono · Picos máx. -1,0 dBTP",
+    "idealRoom": "Cualquier estudio antes de publicar el episodio 1 en Apple/Spotify",
+    "keyAlert": "Publicar el primer archivo que grabas sin test de escucha suele revelar sibilancias o volumen bajo"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-28",
+  "publishedAt": "2027-03-28",
+  "updatedAt": "2027-03-28",
+  "readTime": "6 min de lectura",
+  "wordCount": 1203,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Un episodio piloto no se graba para publicarlo tal cual, sino para detectar fallos de acústica, nivelación y ritmo antes del estreno oficial. Tras editarlo a -16 LUFS (estéreo) o -19 LUFS (mono), somételo a la prueba de los tres entornos (auriculares de estudio, altavoz del móvil y coche en marcha), recaba feedback cronometrado de 5 oyentes imparciales y guarda los aprendizajes para lanzar el día uno con un tráiler más 3 episodios completos.",
+  "comparisonTable": {
+    "caption": "Checklist de auditoría técnica y editorial para un episodio piloto",
+    "headers": [
+      "Fase de auditoría",
+      "Qué comprobar exactamente",
+      "Criterio de aprobado",
+      "Herramienta recomendada"
+    ],
+    "rows": [
+      [
+        "Sonoridad y picos",
+        "Volumen integrado y picos reales",
+        "-16 LUFS (estéreo) / -1,0 dBTP máx.",
+        "Youlean Loudness Meter (gratis)"
+      ],
+      [
+        "Prueba del coche",
+        "Inteligibilidad con ruido de rodadura",
+        "Se entiende todo sin subir el volumen al máximo",
+        "Altavoces del vehículo en autovía"
+      ],
+      [
+        "Prueba del móvil",
+        "Sibilancias y graves en altavoz pequeño",
+        "Sin chasquidos en 'S' ni voz embarrada",
+        "Altavoz del teléfono a volumen medio"
+      ],
+      [
+        "Test de ritmo (5 personas)",
+        "Minuto exacto donde pierden interés",
+        "Gancho claro en los primeros 90 segundos",
+        "Enlace privado de audio + formulario"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Audio-Technica ATH-M50x",
+      "badge": "Referencia de Mezcla",
+      "bestFor": "Podcasters que editan y auditan sus propias voces buscando detectar ruidos eléctricos, ecos y sibilancias ocultas.",
+      "category": "Auriculares Cerrados de Estudio",
+      "connectivity": "Cable desmontable 3,5 mm + adaptador 6,35 mm",
+      "keySpecHighlight": "Drivers 45 mm · 38 ohmios · Aislamiento pasivo",
+      "priceRange": "135 € – 155 €",
+      "keySpecs": [
+        "Transductores de 45 mm con respuesta extendida de 15 Hz a 28 kHz",
+        "Impedancia baja de 38 ohmios compatible con interfaces y portátiles",
+        "Copas circumaurales giratorias de 90° con buen aislamiento pasivo"
+      ],
+      "pros": [
+        "Revelan de inmediato zumbidos graves de ventilador o golpes en la mesa",
+        "Muy duraderos y con almohadillas reemplazables fácilmente"
+      ],
+      "cons": [
+        "Pueden apretar ligeramente en sesiones de edición de más de dos horas"
+      ],
+      "analysis": "Antes de pasar a escuchar tu piloto en el coche o en el teléfono, necesitas unos auriculares cerrados que no coloreen ni escondan defectos. Los ATH-M50x exponen las frecuencias problemáticas entre 100 Hz y 250 Hz (efecto caja) y los picos de sibilancia en 6 kHz para que los corrijas en tu DAW.",
+      "queryES": "Audio-Technica ATH-M50x auriculares estudio",
+      "queryUS": "Audio-Technica ATH-M50x studio headphones"
+    },
+    {
+      "name": "Sony MDR-7506",
+      "badge": "Estándar Broadcast",
+      "bestFor": "Editores de voz hablada que priorizan la nitidez en medios y agudos para detectar cortes y respiraciones.",
+      "category": "Auriculares Cerrados Broadcast",
+      "connectivity": "Cable en espiral con conector 3,5 mm y rosca 6,35 mm",
+      "keySpecHighlight": "Drivers 40 mm · 63 ohmios · Realce analítico vocal",
+      "priceRange": "95 € – 115 €",
+      "keySpecs": [
+        "Diseño plegable ligero de 230 gramos utilizado en radio y televisión",
+        "Respuesta centrada en frecuencias medias para evaluar claridad vocal",
+        "Cable en espiral de 3 metros que evita tirones en la mesa de edición"
+      ],
+      "pros": [
+        "Impecables para localizar clics bucales, distorsión y diferencias de volumen entre invitados",
+        "Cómodos y ligeros para jornadas largas de posproducción"
+      ],
+      "cons": [
+        "El cable en espiral no es desmontable"
+      ],
+      "analysis": "Los Sony MDR-7506 llevan décadas siendo el estándar en cabinas de radio porque muestran los errores vocales sin piedad: si tu episodio piloto suena equilibrado y agradable en unos 7506, sonará bien prácticamente en cualquier auricular comercial.",
+      "queryES": "Sony MDR-7506 auriculares estudio",
+      "queryUS": "Sony MDR-7506 professional headphones"
+    }
+  ],
+  "sections": [
+    {
+      "id": "objetivo-real-del-episodio-piloto",
+      "heading": "Por qué grabar un episodio piloto que quizá nunca publiques",
+      "level": 2,
+      "paragraphs": [
+        "Grabar un episodio cero o piloto cumple la misma función que un ensayo general en teatro: descubrir todo lo que falla cuando pasas de la teoría al micrófono abierto. En tu primera grabación real comprobarás si el guion de 1.500 palabras dura 10 minutos o 25, si te quedas sin aire al leer la intro, si la silla cruje cada vez que te mueves o si tu interfaz recorta cuando te ríes.",
+        "Trata el piloto como un prototipo técnico. Graba al menos 20 minutos en las condiciones reales en las que producirás cada semana —misma hora del día, mismo vestuario, misma distancia al micrófono— y edítalo completo de principio a fin, incluyendo sintonía de entrada, transiciones y despedida."
+      ]
+    },
+    {
+      "id": "auditoria-tecnica-coche-y-auriculares",
+      "heading": "La prueba de los tres altavoces: estudio, móvil y coche en marcha",
+      "level": 2,
+      "paragraphs": [
+        "Un error clásico al editar con buenos auriculares de estudio es pensar que todo suena perfecto porque estás en silencio absoluto. Exporta el archivo MP3 final de tu piloto (a 128 kbps mono o 192 kbps estéreo) y somételo a tres escuchas reales en distintos entornos:",
+        "Primero, escucha en el altavoz del teléfono móvil a volumen medio: si las eses pinchan o la voz suena apagada frente a un podcast profesional de referencia, te falta control de sibilancias (de-esser) o presencia en 3–5 kHz. Segundo, sube al coche y reprodúcelo circulando a 80 km/h: el ruido del motor y los neumáticos enmascara los graves y descubre al instante si un locutor habla más bajo que otro o si falta compresión vocal. Tercero, compáralo cara a cara con tu podcast favorito alternando pistas en Spotify para verificar que no hay saltos bruscos de volumen."
+      ],
+      "callout": {
+        "label": "Medición objetiva en LUFS",
+        "text": "Antes de dar por bueno el archivo, pásalo por un medidor gratuito como Youlean Loudness Meter: apunta a -16 LUFS en programas estéreo o -19 LUFS en mono, con picos máximos nunca superiores a -1,0 dBTP."
+      }
+    },
+    {
+      "id": "test-de-ritmo-con-cinco-oyentes",
+      "heading": "El test de ritmo con 5 oyentes: las preguntas que sí importan",
+      "level": 2,
+      "paragraphs": [
+        "No envíes el piloto a tu pareja o a tu mejor amigo pidiéndoles un simple '¿qué te parece?', porque te dirán que está genial por cortesía. Busca a cinco personas que encajen con el perfil de tu audiencia ideal y envíales el audio con tres instrucciones concretas:",
+        "Pídeles que anoten el minuto exacto en el que miraron el reloj o perdieron el hilo, qué frase o idea recordarían al día siguiente, y si tuvieron que tocar el botón de volumen en algún momento. Si tres de los cinco coinciden en que la introducción de cuatro minutos se hizo eterna antes de entrar en materia, recórtala sin piedad en el episodio 1 definitivo."
+      ]
+    },
+    {
+      "id": "estrategia-de-lanzamiento-tres-episodios",
+      "heading": "Estrategia de lanzamiento: tráiler previo + 3 episodios el día 1",
+      "level": 2,
+      "paragraphs": [
+        "Una vez superada la auditoría del piloto, no estrenes tu feed RSS con un único episodio aislado. La estrategia más eficaz para retener a los primeros oyentes y enviar señales positivas a los algoritmos de Apple Podcasts y Spotify consiste en publicar primero un tráiler breve de 60 a 90 segundos (para activar y verificar los directorios con días de antelación) y lanzar tres episodios completos de forma simultánea el día oficial del estreno.",
+        "De ese modo, quien descubre el programa y disfruta del primer capítulo tiene material inmediato para escuchar dos entregas seguidas (efecto maratón), multiplicando las horas de escucha y la tasa de suscripción durante la semana de lanzamiento."
+      ],
+      "bullets": [
+        "Graba y edita al menos 4 o 5 episodios antes de anunciar la fecha de estreno para tener colchón ante imprevistos.",
+        "Usa el tráiler para explicar en 60 segundos para quién es el podcast, qué problema resuelve y cada cuánto se publica.",
+        "Conserva el piloto como episodio extra para suscriptores o descártalo si el sonido fue claramente inferior al episodio 1."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Debo publicar el episodio piloto como Episodio 0 o guardarlo en privado?",
+      "answer": "Si el audio y el ritmo son sólidos, puedes publicarlo como Episodio 0 introductorio. Si sirvió para detectar fallos graves de eco o guion, guárdalo en privado y graba un Episodio 1 limpio aplicando las correcciones."
+    },
+    {
+      "question": "¿Cuánto debe durar un episodio piloto para probar bien el formato?",
+      "answer": "Exactamente lo que planees que duren tus episodios habituales. Si tu formato objetivo es de 35 minutos, el piloto debe durar alrededor de 35 minutos para medir tu resistencia vocal y el ritmo real."
+    },
+    {
+      "question": "¿Con cuánta antelación debo subir el tráiler antes de lanzar los 3 episodios?",
+      "answer": "Sube el tráiler entre 7 y 10 días antes del estreno. Así das tiempo a que Apple Podcasts, Spotify y Pocket Casts aprueben el feed RSS y ya tengas un enlace oficial funcional para compartir."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-kits-completos-estudio-podcast",
+    "mejores-paneles-acusticos-estudio-podcast",
+    "trampas-graves-paneles-madera-acusticos",
+    "kits-podcast-2-personas-amazon",
+    "mejores-microfonos-podcast",
+    "mejores-microfonos-inalambricos-solapa-podcast"
+  ]
+}

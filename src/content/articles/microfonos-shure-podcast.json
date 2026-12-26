@@ -1,0 +1,289 @@
+{
+  "id": 111,
+  "slug": "microfonos-shure-podcast",
+  "type": "transactional",
+  "transactionalSubtype": "brand",
+  "cluster": "microfonos-podcast",
+  "title": "Mejores Micrófonos Shure para Podcast: SM7B, SM7dB y MV7+",
+  "metaDescription": "Guía de compra de la línea Shure en Amazon: diferencias reales entre SM7B, SM7dB, MV7+, MV7X, MV6 y SM58 según tu interfaz y presupuesto.",
+  "primaryKeyword": "mejores microfonos shure para podcast",
+  "secondaryKeywords": [
+    "mejores microfonos shure para podcast amazon",
+    "mejores microfonos shure para podcast espana",
+    "mejores microfonos shure para podcast precio",
+    "microfonos podcast"
+  ],
+  "searchIntentSummary": "Intención comercial (brand) orientada a comparar y elegir Shure SM7B, Shure SM7dB, Shure MV7+ en Amazon.",
+  "amazonBrandsModels": [
+    "Shure SM7B",
+    "Shure SM7dB",
+    "Shure MV7+",
+    "Shure MV7X",
+    "Shure MV6",
+    "Shure SM58"
+  ],
+  "gearSpecBadge": {
+    "category": "Catálogo Dinámico Shure para Voz",
+    "connectivity": "XLR Analógico y Híbridos USB-C / XLR",
+    "gainOrResolution": "Desde -59 dBV/Pa (SM7B) hasta DSP 24-bit/48 kHz (MV7+)",
+    "idealRoom": "Habitaciones sin tratar acústicamente y estudios profesionales",
+    "keyAlert": "El SM7B clásico pide 60 dB de ganancia limpia o previo integrado (SM7dB)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-21",
+  "publishedAt": "2027-01-21",
+  "updatedAt": "2027-01-21",
+  "readTime": "9 min de lectura",
+  "wordCount": 1753,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Shure MV7+ es la compra más equilibrada del catálogo Shure para la mayoría de podcasters gracias a su conexión dual USB-C/XLR y su procesamiento DSP automático. Si buscas el sonido broadcast clásico y ya tienes una interfaz con 60 dB o más de ganancia, elige el Shure SM7B; si usas una interfaz sencilla, el Shure SM7dB con previo integrado evita comprar activadores externos.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica de la gama de micrófonos Shure para podcast",
+    "headers": [
+      "Modelo Shure",
+      "Conexión",
+      "Ganancia necesaria / Previo",
+      "Procesamiento DSP",
+      "Perfil recomendado"
+    ],
+    "rows": [
+      [
+        "Shure SM7B",
+        "XLR pasivo",
+        "60 dB limpios (exige buen previo)",
+        "No (filtros analógicos traseros)",
+        "Estudios con interfaz potente o RødeCaster"
+      ],
+      [
+        "Shure SM7dB",
+        "XLR (+48V para previo)",
+        "Previo integrado (+18 / +28 dB)",
+        "No (misma cápsula del SM7B)",
+        "Quien quiere el SM7B con interfaz básica"
+      ],
+      [
+        "Shure MV7+",
+        "USB-C y XLR",
+        "Plug & Play por USB / ~55 dB XLR",
+        "Sí (Denoiser, Auto Level, Popper)",
+        "Creadores híbridos y estudios domésticos"
+      ],
+      [
+        "Shure MV7X",
+        "Solo XLR",
+        "55 dB limpios",
+        "No",
+        "Mesas multipista de 2 a 4 locutores"
+      ],
+      [
+        "Shure MV6",
+        "Solo USB-C",
+        "Plug & Play digital",
+        "Sí (Auto Level y Denoiser)",
+        "Presupuesto ajustado con sonido Shure"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Shure MV7+",
+      "badge": "Mejor Compra Global",
+      "bestFor": "Creadores que quieren grabar hoy por USB-C sin interfaz y escalar mañana a consola XLR.",
+      "category": "Micrófono Dinámico Híbrido",
+      "connectivity": "USB-C, XLR, Auriculares 3,5 mm",
+      "keySpecHighlight": "USB-C + XLR · Panel táctil LED · Denoiser en tiempo real",
+      "priceRange": "275 € – 310 €",
+      "keySpecs": [
+        "Cápsula dinámica cardioide con tecnología de aislamiento de voz",
+        "Salida simultánea USB-C (24-bit/48 kHz) y XLR balanceado",
+        "Panel táctil LED personalizable con toque de silencio instantáneo",
+        "DSP integrado en modo USB: nivelación automática, reductor de ruido y filtro antipop digital"
+      ],
+      "pros": [
+        "Suena limpio desde el minuto uno por USB-C gracias al reductor de ruido y nivelador",
+        "La doble salida permite usarlo como respaldo o crecer hacia una RødeCaster"
+      ],
+      "cons": [
+        "El procesamiento digital DSP solo actúa por USB-C, no por la salida XLR"
+      ],
+      "analysis": "El Shure MV7+ moderniza el modelo más vendido de la marca para creadores. Frente al MV7 original, mejora el soporte giratorio, sustituye la toma micro-USB por USB-C robusto e introduce un panel táctil LED mucho más cómodo para silenciar el micrófono sin ruidos mecánicos. Su mayor baza práctica es el modo USB-C junto a la app MOTIV Mix: el nivelador automático compensa si te acercas o te alejas hablando, y el Denoiser en tiempo real atenúa ventiladores de portátil sin dejar artefactos robóticos.",
+      "queryES": "Shure MV7+ microfono podcast",
+      "queryUS": "Shure MV7+ podcast microphone"
+    },
+    {
+      "name": "Shure SM7B",
+      "badge": "Estándar Broadcast",
+      "bestFor": "Estudios fijos con interfaces de al menos 60 dB de ganancia o activadores en línea.",
+      "category": "Micrófono Dinámico de Estudio",
+      "connectivity": "XLR",
+      "keySpecHighlight": "Cápsula legendaria · Blindaje electromagnético · Suspensión interna",
+      "priceRange": "370 € – 420 €",
+      "keySpecs": [
+        "Respuesta en frecuencia de 50 Hz a 20 kHz con realce de presencia y atenuación de graves",
+        "Suspensión neumática interna que elimina vibraciones del brazo o escritorio",
+        "Blindaje avanzado contra interferencias de monitores, fuentes y luces LED",
+        "Incluye dos espumas antiviento (estándar y gruesa A7WS para locución muy cercana)"
+      ],
+      "pros": [
+        "Suaviza sibilancias agresivas y entrega una textura vocal densa y reconocible",
+        "Construcción metálica prácticamente indestructible con décadas de reputación"
+      ],
+      "cons": [
+        "Su baja sensibilidad (-59 dBV/Pa) exige 60 dB de ganancia limpia o un Cloudlifter"
+      ],
+      "analysis": "El Shure SM7B sigue siendo el micrófono más reconocible del podcasting porque doma las frecuencias medias-altas ásperas sin perder inteligibilidad y rechaza bien el rebote de salas poco tratadas. Comprarlo sin revisar tu interfaz es el error más común: si tu previo se queda en 50 o 55 dB y genera silbido al máximo, necesitarás invertir en un preamplificador en línea como el FetHead o el Cloudlifter.",
+      "queryES": "Shure SM7B microfono dinamico",
+      "queryUS": "Shure SM7B dynamic microphone"
+    },
+    {
+      "name": "Shure SM7dB",
+      "badge": "SM7B Sin Complicaciones",
+      "bestFor": "Quienes desean el sonido exacto del SM7B usando una interfaz económica o intermedia.",
+      "category": "Micrófono Dinámico Activo",
+      "connectivity": "XLR (requiere +48V para el previo interno)",
+      "keySpecHighlight": "Previo Shure integrado (+18 dB o +28 dB) con modo bypass",
+      "priceRange": "480 € – 530 €",
+      "keySpecs": [
+        "Misma cápsula, suspensión y respuesta acústica del Shure SM7B original",
+        "Preamplificador activo diseñado por Shure con selector de +18 dB o +28 dB",
+        "Interruptor físico de bypass para usarlo como un SM7B pasivo tradicional",
+        "Funciona alimentado por los +48V phantom de cualquier interfaz XLR"
+      ],
+      "pros": [
+        "Ahorra cableado extra y activadores externos en el brazo articulado",
+        "Compatible con interfaces básicas de 45–55 dB sin ruido de fondo"
+      ],
+      "cons": [
+        "Precio elevado respecto al SM7B si ya dispones de una interfaz moderna de 70 dB"
+      ],
+      "analysis": "El Shure SM7dB resuelve el problema de ganancia del SM7B integrando en la base un preamplificador transparente desarrollado por la marca. Con el selector en +28 dB, una interfaz básica de 50 dB puede moverlo cómodamente. Si ya tienes una Focusrite Scarlett 4th Gen (69 dB) o una RødeCaster Pro II (76 dB), el SM7B normal ofrece el mismo sonido ahorrando dinero.",
+      "queryES": "Shure SM7dB microfono podcast",
+      "queryUS": "Shure SM7dB dynamic microphone"
+    },
+    {
+      "name": "Shure MV7X",
+      "badge": "Mejor Para Varios Locutores",
+      "bestFor": "Mesas de tertulia con 2, 3 o 4 micrófonos conectados a una consola XLR.",
+      "category": "Micrófono Dinámico XLR",
+      "connectivity": "XLR",
+      "keySpecHighlight": "Cápsula MV7 pura en XLR · Gran relación precio/estética",
+      "priceRange": "165 € – 195 €",
+      "keySpecs": [
+        "Misma cápsula dinámica de aislamiento vocal que la serie MV7",
+        "Salida XLR balanceada pura sin circuitos USB ni toma de auriculares",
+        "Diseño estilizado en negro que luce profesional en videopodcast",
+        "Sensibilidad de -55 dBV/Pa, más fácil de amplificar que un SM7B"
+      ],
+      "pros": [
+        "Permite equipar un estudio de 3 o 4 personas por el precio de un solo SM7B",
+        "Requiere menos ganancia que el SM7B y se limpia fácilmente en posproducción"
+      ],
+      "cons": [
+        "No incluye cable XLR ni pie de sobremesa en la caja"
+      ],
+      "analysis": "Cuando montas una tertulia con tres o cuatro personas en mesa, gastar 400 euros por cabeza en un SM7B dispara el presupuesto. El Shure MV7X recorta la electrónica USB del MV7+ para ofrecer únicamente la cápsula en XLR. Es ligero para brazos económicos, pide menos ganancia que el SM7B y mantiene una estética sobria frente a cámara.",
+      "queryES": "Shure MV7X microfono xlr",
+      "queryUS": "Shure MV7X xlr podcast microphone"
+    },
+    {
+      "name": "Shure MV6",
+      "badge": "Entrada USB-C Económica",
+      "bestFor": "Quienes empiezan en solitario con portátil y quieren estética Shure por menos de 170 €.",
+      "category": "Micrófono Dinámico USB-C",
+      "connectivity": "USB-C, Auriculares 3,5 mm",
+      "keySpecHighlight": "Auto Level + Denoiser · Incluye soporte de escritorio",
+      "priceRange": "145 € – 170 €",
+      "keySpecs": [
+        "Cápsula dinámica inspirada en la familia SM7 y MV7",
+        "Conexión USB-C directa con salida de auriculares de latencia cero",
+        "Modo Auto Level, reductor de ruido en tiempo real y Digital Popper Stopper",
+        "Incluye base circular metálica de sobremesa y cable USB-C"
+      ],
+      "pros": [
+        "Listo para grabar nada más sacarlo de la caja sin comprar interfaz ni pie",
+        "Botón táctil de mute físico muy accesible en la parte superior"
+      ],
+      "cons": [
+        "Sin conector XLR para conectarlo en el futuro a mesas multipista"
+      ],
+      "analysis": "El Shure MV6 lleva el DSP de nivelación y limpieza de ruido del MV7+ a un escalón de precio más accesible para creadores en solitario. Al venir con base metálica de escritorio y funcionar por USB-C directo, elimina barreras de entrada si grabas en un dormitorio o viajas con portátil. Su única renuncia es la ausencia de puerto XLR.",
+      "queryES": "Shure MV6 microfono usb",
+      "queryUS": "Shure MV6 usb gaming podcast microphone"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-shure-domina-podcast",
+      "heading": "Por qué las cápsulas dinámicas de Shure dominan el podcasting",
+      "level": 2,
+      "paragraphs": [
+        "Shure construyó su reputación en escenarios y emisoras de radio mucho antes de que existiera el podcasting. El motivo por el que ves sus micrófonos en la mayoría de estudios de vídeo actuales no es solo estético: sus cápsulas dinámicas combinan una curva de presencia suave en medios con una caída pronunciada fuera de eje.",
+        "Eso se traduce en dos ventajas inmediatas para quien graba en una habitación normal: la voz suena con cuerpo y sin estridencias metálicas en las 'eses', y el micrófono ignora gran parte del eco de las paredes, el teclado o el zumbido del aire acondicionado."
+      ]
+    },
+    {
+      "id": "sm7b-vs-sm7db-ganancia",
+      "heading": "SM7B vs SM7dB: cuándo compensa pagar el previo integrado",
+      "level": 2,
+      "paragraphs": [
+        "La pregunta del millón al mirar la gama alta de Shure es si merece la pena pagar unos 100 euros más por el SM7dB. La respuesta depende exclusivamente de la interfaz de audio que tengas sobre la mesa. El SM7B clásico entrega -59 dBV/Pa, lo que exige unos 60 dB de ganancia limpia para alcanzar niveles saludables de grabación (-12 dBFS).",
+        "Si ya usas una RødeCaster Pro II, una Focusrite Vocaster Two o una Scarlett 2i2 de cuarta generación, sus previos alcanzan entre 69 y 76 dB sin ruido molesto, así que puedes comprar el SM7B estándar sin miedo. Si tienes una interfaz veterana de 50–55 dB que silba al final del dial, el SM7dB integra un previo de +28 dB alimentado por +48V."
+      ],
+      "callout": {
+        "label": "Alternativa clásica indestructible",
+        "text": "Si tu presupuesto está por debajo de 120 € y ya tienes interfaz XLR, el mítico Shure SM58 con un filtro antipop de espuma ofrece la misma fiabilidad vocal de escenario por la mitad de precio que un MV7X."
+      }
+    },
+    {
+      "id": "linea-motiv-usb-vs-xlr",
+      "heading": "Familia MOTIV (MV7+, MV7X y MV6): elegir según tu crecimiento",
+      "level": 2,
+      "paragraphs": [
+        "Dentro de la serie orientada a creadores, la elección entre MV6, MV7X y MV7+ se decide mirando a dos años vista. El MV6 es un micrófono estrictamente USB-C pensado para grabar en solitario en casa, en videollamadas o en streaming con ayuda del procesador automático de MOTIV Mix.",
+        "El MV7X elimina el USB para centrarse en estudios con mesa de mezclas o interfaces de varias entradas, siendo la opción más sensata para entrevistas presenciales. Por encima, el MV7+ reúne lo mejor de ambos mundos: sirve hoy como micrófono USB inteligente y mañana como cápsula XLR profesional cuando amplíes tu estudio."
+      ]
+    },
+    {
+      "id": "accesorios-brazos-y-filtros",
+      "heading": "Brazos articulados y colocación correcta de los micrófonos Shure",
+      "level": 2,
+      "paragraphs": [
+        "Ten en cuenta el peso antes de colgar un SM7B o un SM7dB (alrededor de 765–835 gramos). Los brazos articulados baratos de tijera con muelles externos suelen ceder o vibrar bajo ese peso; conviene emparejarlos con un brazo robusto de perfil bajo o interno como el Elgato Wave Mic Arm LP o el Røde PSA1+.",
+        "En todos los modelos de la marca —desde el MV6 hasta el SM7B— la distancia óptima de trabajo oscila entre 5 y 12 centímetros, ligeramente angulado a unos 30 grados respecto a la comisura de los labios para evitar golpes de aire directos en las consonantes oclusivas."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Veredicto rápido: qué Shure comprar según tu presupuesto",
+    "paragraphs": [
+      "Si grabas solo desde tu ordenador y quieres olvidarte de interfaces y cables XLR, el Shure MV6 por menos de 170 euros o el Shure MV7+ por algo menos de 300 euros te darán un salto inmediato de claridad gracias a su reductor de ruido y nivelación automática. Entre ambos, el MV7+ gana si piensas invertir más adelante en una consola multipista.",
+      "Si montas un estudio de entrevistas con interfaz o mesa de mezclas, compra tantos Shure MV7X como locutores tengas si quieres optimizar el presupuesto, o da el salto al Shure SM7B (con interfaz de 69–76 dB) o al Shure SM7dB (con interfaz básica) para obtener el timbre grave y sedoso que define a los grandes programas de vídeo."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El Shure MV7+ suena igual que el Shure SM7B?",
+      "answer": "Tienen un carácter muy cercano en medios y rechazo ambiental, aunque el SM7B ofrece unos graves ligeramente más profundos y unas altas frecuencias algo más suaves gracias a su cápsula más grande y su suspensión interna."
+    },
+    {
+      "question": "¿Puedo usar el Shure SM7dB sin activar la alimentación phantom +48V?",
+      "answer": "Sí. Si activas el interruptor de bypass en la parte trasera, el SM7dB funciona exactamente igual que un SM7B pasivo tradicional sin necesidad de +48V."
+    },
+    {
+      "question": "¿El Shure SM58 sirve para grabar podcast en casa?",
+      "answer": "Sí. Aunque su diseño es de escenario de mano, colocado en un brazo con filtro antipop ofrece una voz muy presente, gran rechazo de ruido y una durabilidad de por vida por unos 100–115 €."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-microfonos-podcast",
+    "microfono-dinamico-vs-condensador-podcast",
+    "como-ajustar-ganancia-microfono-podcast",
+    "usb-vs-xlr-microfono-podcast",
+    "mejores-microfonos-inalambricos-solapa-podcast",
+    "mejores-grabadoras-portatiles-podcast"
+  ]
+}

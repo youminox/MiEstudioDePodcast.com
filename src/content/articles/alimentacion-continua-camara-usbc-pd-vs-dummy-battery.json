@@ -1,0 +1,194 @@
+{
+  "id": 238,
+  "slug": "alimentacion-continua-camara-usbc-pd-vs-dummy-battery",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "camaras-capturadoras-videopodcast",
+  "title": "Alimentación Continua en Estudio: USB-C PD vs Dummy Battery",
+  "metaDescription": "Ventajas, riesgos de calentamiento y especificaciones de amperaje para mantener tus cámaras encendidas toda la jornada sin dañarlas.",
+  "primaryKeyword": "usbc pd vs dummy battery alimentacion camara estudio",
+  "secondaryKeywords": [
+    "usbc pd vs dummy battery alimentacion camara estudio guia",
+    "usbc pd vs dummy battery alimentacion camara estudio estudio podcast",
+    "camaras capturadoras videopodcast"
+  ],
+  "searchIntentSummary": "Intención educativa y técnica paso a paso para resolver: usbc pd vs dummy battery alimentacion camara estudio.",
+  "amazonBrandsModels": [],
+  "gearSpecBadge": {
+    "category": "Energía Continua para Cámaras de Video",
+    "connectivity": "USB-C Power Delivery (9V/3A) · Acoplador DC Dummy Battery",
+    "gainOrResolution": "Mínimo 27W–30W PD por cámara · Regulador 7,4V–8,4V",
+    "idealRoom": "Estudios fijos de videopodcast y streaming prolongado",
+    "keyAlert": "Una Dummy Battery sin regular conectada a un puerto equivocado puede quemar la placa base"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-25",
+  "publishedAt": "2027-03-25",
+  "updatedAt": "2027-03-25",
+  "readTime": "7 min de lectura",
+  "wordCount": 1376,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para mantener encendida una cámara mirrorless durante horas en un videopodcast, la alimentación por USB-C Power Delivery (PD) con una batería interna puesta es la opción más segura si tu cámara lo admite, ya que ofrece energía regulada por el fabricante y sirve de respaldo si se va la luz. La Dummy Battery (batería falsa) sigue siendo la mejor solución en cámaras antiguas sin USB-C PD o cuando necesitas reducir el calentamiento interno sacando el calor de la batería fuera del cuerpo.",
+  "comparisonTable": {
+    "caption": "USB-C Power Delivery frente a Dummy Battery en un estudio de videopodcast",
+    "headers": [
+      "Criterio técnico",
+      "USB-C Power Delivery (PD)",
+      "Dummy Battery (Acoplador DC)"
+    ],
+    "rows": [
+      [
+        "Seguridad eléctrica",
+        "Muy alta (negociación digital PD de 9V/3A)",
+        "Depende de la calidad del regulador externo"
+      ],
+      [
+        "Calentamiento interno",
+        "Algo mayor si la batería interna se carga a la vez",
+        "Menor: el transformador queda fuera de la cámara"
+      ],
+      [
+        "Protección ante corte de luz",
+        "Sí: la batería interna evita perder el archivo",
+        "No: si se suelta el cable, se corta la grabación"
+      ],
+      [
+        "Compatibilidad",
+        "Cámaras recientes (Sony ZV-E10 II, A7 IV, Canon R50/R7)",
+        "Casi cualquier DSLR o mirrorless (incluso antiguas)"
+      ],
+      [
+        "Tapa de batería",
+        "Cerrada (usa solo la trampilla lateral USB-C)",
+        "Exige pasar el cable por la goma de la tapa inferior"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "UGREEN Nexode 65W Cargador GaN USB-C PD",
+      "badge": "Fuente PD Segura para 1–2 Cámaras",
+      "bestFor": "Alimentar cámaras modernas por USB-C Power Delivery con voltaje estable de 9V/3A o 15V.",
+      "category": "Cargador GaN Power Delivery",
+      "connectivity": "2x USB-C PD + 1x USB-A",
+      "keySpecHighlight": "65W GaN · Soporta protocolo PD 3.0 (9V/3A)",
+      "priceRange": "30 € – 42 €",
+      "keySpecs": [
+        "Tecnología GaN de baja temperatura para funcionar horas seguidas sin recalentarse",
+        "Entrega hasta 65 W en un puerto USB-C o reparte 45 W + 20 W si conectas dos dispositivos",
+        "Compatible con perfiles 5V/3A, 9V/3A, 12V/3A, 15V/3A y 20V/3,25A"
+      ],
+      "pros": [
+        "Garantiza los 9V/3A (27 W) que exigen las Sony y Canon modernas para grabar en 4K sin descargar la pila",
+        "Mucho más estable y fresco que reutilizar un cargador viejo de teléfono de 5V"
+      ],
+      "cons": [
+        "Con dos cámaras a la vez en los puertos C1+C2, verifica que el segundo puerto dé al menos 27W si grabas 4K60"
+      ],
+      "analysis": "El error más común al intentar alimentar una cámara por USB-C es usar un cargador antiguo de 10 W o 18 W: la cámara se enciende, pero la batería se vacía poco a poco hasta apagarse en mitad de la entrevista. Un cargador GaN USB-C PD de 65 W entrega el perfil de 9V/3A con holgura y apenas se templa.",
+      "queryES": "UGREEN Nexode 65W GaN cargador USB-C PD",
+      "queryUS": "UGREEN Nexode 65W GaN USB-C PD charger"
+    },
+    {
+      "name": "SmallRig Dummy Battery con Cable USB-C PD (NP-FZ100 / LP-E6NH)",
+      "badge": "Acoplador Regulado Seguro",
+      "bestFor": "Cámaras que se calientan grabando en 4K o modelos sin alimentación USB-C continua.",
+      "category": "Dummy Battery Regulada USB-C",
+      "connectivity": "Entrada USB-C PD a acoplador de batería",
+      "keySpecHighlight": "Chip regulador 8,4V integrado · Protección sobretensión",
+      "priceRange": "32 € – 45 €",
+      "keySpecs": [
+        "Chip decodificador completo para que la cámara reconozca el nivel de carga sin avisos de error",
+        "Conversor DC-DC integrado que adapta la entrada USB-C PD a los 7,4–8,4 V exactos de la cámara",
+        "Protección contra sobrecarga, cortocircuito y sobrecalentamiento"
+      ],
+      "pros": [
+        "Evita el calor generado por el circuito de carga interno de la batería",
+        "Permite usar un solo cargador PD de pared o una batería V-Mount para todo el estudio"
+      ],
+      "cons": [
+        "Debes comprar el modelo exacto compatible con tu batería (NP-FZ100, NP-FW50, LP-E6, etc.)"
+      ],
+      "analysis": "Frente a las dummy batteries baratas sin marca de 12 euros, las unidades reguladas de SmallRig incorporan protecciones térmicas y de voltaje fiables, evitando picos de tensión que pueden dañar la placa principal de una cámara de más de mil euros.",
+      "queryES": "SmallRig Dummy Battery USB-C PD",
+      "queryUS": "SmallRig Dummy Battery USB-C PD power cable"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-funciona-usbc-pd-en-camaras",
+      "heading": "Por qué un cargador normal no basta para USB-C Power Delivery",
+      "level": 2,
+      "paragraphs": [
+        "Muchas cámaras antiguas con puerto micro-USB o USB-C solo permitían cargar la batería estando apagadas. En cambio, las cámaras recientes compatibles con USB Power Delivery (PD) negocian digitalmente con el cargador para recibir 9 voltios y hasta 3 amperios (27 W) mientras graban en 4K.",
+        "Si conectas la cámara al puerto USB-A del ordenador o a un cargador antiguo de 5V/2A, la energía entrante no alcanza el consumo del sensor y el procesador, por lo que la batería interna seguirá descargándose lentamente hasta apagar la cámara."
+      ]
+    },
+    {
+      "id": "calentamiento-y-riesgos-electricos",
+      "heading": "Calentamiento en 4K y riesgos reales de las Dummy Batteries baratas",
+      "level": 2,
+      "paragraphs": [
+        "Cuando grabas videopodcast de más de 45 minutos en 4K con una cámara compacta (como una Sony ZV-E10 o A6400), el calor es el enemigo número uno. Si alimentas por USB-C mientras la batería interna está al 60 % cargándose a la vez, ese proceso químico añade temperatura extra dentro de la empuñadura. Para minimizarlo, empieza siempre la sesión con la batería interna al 100 % para que la cámara solo consuma energía externa en modo bypass.",
+        "La Dummy Battery elimina la celda de litio del interior, reduciendo varios grados la temperatura de la empuñadura. Sin embargo, conlleva un riesgo crítico: el compartimento de batería va directo a la placa base sin el regulador de carga USB. Una batería falsa genérica mal regulada o enchufada a una fuente de 12V sin reductor puede freír el fusible interno o la placa de la cámara en segundos."
+      ],
+      "callout": {
+        "label": "Regla de seguridad en estudio",
+        "text": "Si usas Dummy Battery, exige siempre un modelo con chip regulador de marca reconocida y nunca conectes un cable D-Tap directo sin comprobar que reduce el voltaje de 14,8V a 8,4V."
+      }
+    },
+    {
+      "id": "que-sistema-elegir-segun-tu-camara",
+      "heading": "Cuándo elegir USB-C PD y cuándo usar Dummy Battery",
+      "level": 2,
+      "paragraphs": [
+        "Elige USB-C PD con un cargador GaN de al menos 30 W por cámara si tu cuerpo soporta Power Delivery nativo y no sufre apagados por calor en tus sesiones habituales. Tendrás una instalación limpia, sin abrir la trampilla inferior ni colgar cables cerca del plato del trípode, y con la batería puesta como SAI natural ante un apagón.",
+        "Elige Dummy Battery regulada si tu cámara no admite carga continua por USB (como muchas Canon M50, Sony A6000/A6300 o Panasonic Lumix anteriores), si notas que el cuerpo se apaga por temperatura al llevar la pila dentro, o si alimentas varias cámaras desde una sola regleta D-Tap/V-Mount."
+      ],
+      "bullets": [
+        "Verifica en el manual si tu cámara exige 9V/3A (27 W) o 15V/2A por USB-C.",
+        "Deja la pantalla trasera abatida hacia fuera durante la grabación para disipar mejor el calor."
+      ]
+    },
+    {
+      "id": "gestion-de-cables-y-alimentacion-multicamara",
+      "heading": "Gestión de cables, tapas de batería y regletas en estudios multicámara",
+      "level": 2,
+      "paragraphs": [
+        "Al instalar una Dummy Battery, muchas cámaras no encienden si la tapa inferior del compartimento queda abierta, porque llevan un pequeño microinterruptor de seguridad en la bisagra. En lugar de forzar el cierre aplastando el cable, busca la pequeña pestaña de goma blanda en el lateral de la tapa: está diseñada precisamente para pasar el cable plano manteniendo la puerta cerrada.",
+        "Si alimentas por USB-C PD, el punto más frágil es el propio conector lateral de la cámara. Un tirón accidental del cable puede arrancar las soldaduras de la placa base, una reparación muy costosa. Usa siempre una jaula (cage) con abrazadera para cables o fija el cable USB-C con una brida de velcro a la columna del trípode dejando un bucle de holgura antes de entrar al puerto.",
+        "En estudios con dos o tres cámaras conectadas a un mismo cargador multipuerto GaN, ten en cuenta que la mayoría de cargadores económicos renegocian y cortan brevemente la corriente de todos los puertos cada vez que enchufas o desenchufas un cable nuevo. Si vas a alimentar varias cámaras, utiliza un puerto dedicado por cámara o una regleta donde cada toma mantenga sus 30W independientes sin cortes de renegociación."
+      ],
+      "bullets": [
+        "Usa cables USB-C certificados para al menos 60W (3A) con chip E-Marker o buena sección de cobre; los cables finos de carga lenta sufren caídas de tensión a partir de 2 metros.",
+        "Etiqueta los adaptadores de Dummy Battery con su voltaje de salida (7,4V–8,4V) para no confundirlos nunca con fuentes de monitores o focos de 12V."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Se estropea la batería interna si dejo el cable USB-C PD enchufado todo el día?",
+      "answer": "Si dejas la cámara encendida meses seguidos en modo webcam, conviene sacar la batería o usar una Dummy Battery para no mantener la celda de litio constantemente al 100 % y caliente. Para sesiones de 2–3 horas con la cámara apagada al terminar, el desgaste es mínimo."
+    },
+    {
+      "question": "¿Por qué mi cámara muestra el aviso de 'batería incompatible' con una Dummy Battery?",
+      "answer": "Ocurre en modelos que no tienen chip decodificador (dummy sin chip) o cuando la fuente conectada no entrega suficiente amperaje en los picos de arranque del obturador o el autoenfoque."
+    },
+    {
+      "question": "¿Puedo alimentar dos cámaras con un solo cargador USB-C PD de 65W?",
+      "answer": "Solo si el cargador mantiene al menos 27–30 W simultáneos en cada puerto cuando ambos están ocupados (por ejemplo 30W + 30W). Muchos cargadores al conectar el segundo cable caen a 45W + 15W, dejando una cámara sin suficiente potencia."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-camaras-videopodcast-4k",
+    "mejores-webcams-4k-podcast-streaming",
+    "mejores-capturadoras-video-hdmi-videopodcast",
+    "sony-zv-e10-ii",
+    "mejores-microfonos-podcast",
+    "mejores-microfonos-inalambricos-solapa-podcast"
+  ]
+}

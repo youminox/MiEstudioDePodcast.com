@@ -1,0 +1,262 @@
+{
+  "id": 167,
+  "slug": "sony-mdr-7506",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "auriculares-monitorizacion",
+  "title": "Sony MDR-7506: Análisis del Estándar de Radio y Estudio",
+  "metaDescription": "Por qué los Sony MDR-7506 siguen siendo los favoritos de locutores y editores de podcast: medios vocales quirúrgicos y precio imbatible.",
+  "primaryKeyword": "sony mdr 7506 analisis opiniones",
+  "secondaryKeywords": [
+    "sony mdr 7506 analisis opiniones amazon",
+    "sony mdr 7506 analisis opiniones espana",
+    "sony mdr 7506 analisis opiniones precio",
+    "auriculares monitorizacion"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product) orientada a comparar y elegir Sony MDR-7506, Audio-Technica ATH-M40x, Sennheiser HD 280 Pro en Amazon.",
+  "amazonBrandsModels": [
+    "Sony MDR-7506",
+    "Audio-Technica ATH-M40x",
+    "Sennheiser HD 280 Pro",
+    "Audio-Technica ATH-M50x"
+  ],
+  "gearSpecBadge": {
+    "category": "Auriculares Cerrados de Estudio",
+    "connectivity": "Cable rizado 3 m · Jack 3,5 mm + rosca 6,35 mm",
+    "gainOrResolution": "63 Ω · 106 dB/mW · Transductor 40 mm neodimio",
+    "idealRoom": "Cabinas de radio, locución y edición vocal en DAW",
+    "keyAlert": "No tienen cable desmontable; el aislamiento es bueno para locución pero menor que el del HD 280 Pro"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-18",
+  "publishedAt": "2027-02-18",
+  "updatedAt": "2027-02-18",
+  "readTime": "8 min de lectura",
+  "wordCount": 1566,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Los Sony MDR-7506 siguen siendo un estándar absoluto en radio y podcasting tras más de tres décadas porque su respuesta en frecuencias medias y medias-altas (2–6 kHz) expone al instante sibilancias, clics bucales, zumbidos de sala y cortes mal editados. Por unos 95–115 euros ofrecen ligereza, plegado compacto y una impedancia de 63 ohmios compatible con cualquier interfaz o grabadora.",
+  "comparisonTable": {
+    "caption": "Sony MDR-7506 frente a sus rivales cerrados de estudio en Amazon",
+    "headers": [
+      "Modelo",
+      "Impedancia / Drivers",
+      "Cable",
+      "Aislamiento / Comodidad",
+      "Punto fuerte en podcast"
+    ],
+    "rows": [
+      [
+        "Sony MDR-7506",
+        "63 Ω · 40 mm",
+        "Fijo rizado 3 m",
+        "Medio-alto · Muy ligeros (230 g)",
+        "Claridad vocal quirúrgica para editar y locutar"
+      ],
+      [
+        "Audio-Technica ATH-M40x",
+        "35 Ω · 40 mm",
+        "Desmontable (2 cables)",
+        "Medio-alto · Diadema algo firme",
+        "Balance más neutro si también mezclas música"
+      ],
+      [
+        "Sennheiser HD 280 Pro",
+        "64 Ω · Dinámico",
+        "Fijo rizado 3 m",
+        "Muy alto (hasta 32 dB) · Más presión",
+        "Máximo aislamiento para que no se cuele el clic al micro"
+      ],
+      [
+        "Audio-Technica ATH-M50x",
+        "38 Ω · 45 mm",
+        "Desmontable (3 cables)",
+        "Alto · Más pesados (285 g)",
+        "Graves más presentes y copas giratorias"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Sony MDR-7506",
+      "badge": "Producto Analizado",
+      "bestFor": "Locutores, editores de podcast y técnicos de sonido directo que priorizan precisión vocal y ligereza.",
+      "category": "Auricular Cerrado Dinámico",
+      "connectivity": "Cable fijo rizado 3 m, Jack 3,5 mm + adaptador roscado 6,35 mm",
+      "keySpecHighlight": "63 Ω · Respuesta 10 Hz–20 kHz · 230 g",
+      "priceRange": "95 € – 120 €",
+      "keySpecs": [
+        "Drivers de neodimio de 40 mm, 63 Ω y 106 dB/mW",
+        "Diseño cerrado circumaural plegable con bolsa incluida",
+        "Cable rizado de 3 m con jack dorado roscado a 6,35 mm",
+        "Almohadillas fáciles de sustituir por terciopelo"
+      ],
+      "pros": [
+        "Exponen sibilancias, respiraciones y ruido eléctrico al instante",
+        "Muy ligeros (230 g) y cómodos tras cambiar almohadillas"
+      ],
+      "cons": [
+        "Cable fijo no desmontable",
+        "La polipiel original se pela tras 1–2 años de uso intenso"
+      ],
+      "analysis": "Los Sony MDR-7506 no buscan halagar el oído con graves hinchados; son una lupa de trabajo. Su realce en presencia vocal acelera la edición de diálogos porque cualquier defecto salta al oído. Con 63 ohmios y 106 dB/mW rinden con volumen sobrado en cualquier interfaz o grabadora portátil.",
+      "queryES": "Sony MDR-7506 auriculares estudio",
+      "queryUS": "Sony MDR-7506 professional studio headphones"
+    },
+    {
+      "name": "Audio-Technica ATH-M40x",
+      "badge": "Alternativa Neutra",
+      "bestFor": "Creadores que editan podcast y además producen música o vídeo con necesidad de cable desmontable.",
+      "category": "Auricular Cerrado de Monitorización",
+      "connectivity": "Cable desmontable con bloqueo (incluye cable recto y rizado)",
+      "keySpecHighlight": "35 Ω · Respuesta plana · Cable desmontable",
+      "priceRange": "95 € – 115 €",
+      "keySpecs": [
+        "Drivers de 40 mm con bobinas CCAW y 35 Ω",
+        "Dos cables desmontables con bloqueo (recto y rizado)",
+        "Copas giratorias 90° para escucha con un oído"
+      ],
+      "pros": [
+        "Cable desmontable: si das un tirón accidental, cambias el cable en segundos",
+        "Graves algo más llenos y menos agudos incisivos que los Sony en sesiones muy largas"
+      ],
+      "cons": [
+        "La diadema aprieta un poco más en cabezas anchas durante las primeras semanas",
+        "Menos incisivos para cazar chasquidos sutiles de boca en edición rápida"
+      ],
+      "analysis": "Al mismo precio que los Sony MDR-7506, los Audio-Technica ATH-M40x son su competidor más directo. Ganan en versatilidad física gracias al cable desmontable y ofrecen un perfil tonal ligeramente más cálido y equilibrado para escuchar música o mezclar sintonías, aunque ceden un punto de comodidad ligera frente al diseño clásico de Sony.",
+      "queryES": "Audio-Technica ATH-M40x auriculares",
+      "queryUS": "Audio-Technica ATH-M40x studio headphones"
+    },
+    {
+      "name": "Sennheiser HD 280 Pro",
+      "badge": "Máximo Aislamiento",
+      "bestFor": "Locutores con micrófonos sensibles muy cerca de la cara o grabaciones en entornos ruidosos.",
+      "category": "Auricular Cerrado de Alto Aislamiento",
+      "connectivity": "Cable rizado fijo 1–3 m con adaptador 6,35 mm",
+      "keySpecHighlight": "Atenuación hasta 32 dB · 64 Ω",
+      "priceRange": "95 € – 115 €",
+      "keySpecs": [
+        "Aislamiento pasivo de hasta 32 dB frente al ruido exterior y retorno",
+        "Impedancia de 64 ohmios y respuesta de 8 Hz a 25 kHz",
+        "Copas amplias con almohadillas reemplazables y diadema acolchada",
+        "Diseño plegable y robusto pensado para estudio y directo"
+      ],
+      "pros": [
+        "Evitan casi por completo que la claqueta o la voz del invitado se cuele al micrófono",
+        "Graves muy controlados y cero fatiga por agudos brillantes"
+      ],
+      "cons": [
+        "Fuerza de sujeción notable: pueden cansar si llevas gafas de patilla gruesa",
+        "Estética más voluminosa en videopodcast"
+      ],
+      "analysis": "Si grabas con un micrófono de condensador muy sensible o necesitas monitorizarte a volumen alto sin que el sonido escape de las copas hacia la cápsula, los Sennheiser HD 280 Pro aíslan mejor que los MDR-7506. A cambio, aprietan bastante más la mandíbula y resultan más aparatosos delante de la cámara.",
+      "queryES": "Sennheiser HD 280 Pro auriculares",
+      "queryUS": "Sennheiser HD 280 Pro headphones"
+    },
+    {
+      "name": "Audio-Technica ATH-M50x",
+      "badge": "Alternativa Superior",
+      "bestFor": "Quienes buscan mayor extensión en subgraves y tres cables desmontables para estudio y calle.",
+      "category": "Auricular Cerrado Profesional",
+      "connectivity": "3 cables desmontables (corto 1,2 m, largo 3 m, rizado)",
+      "keySpecHighlight": "45 mm · 38 Ω · 3 cables incluidos",
+      "priceRange": "145 € – 165 €",
+      "keySpecs": [
+        "Transductores de gran apertura de 45 mm con excelente dinámica",
+        "Tres cables intercambiables incluidos en la caja",
+        "Copas giratorias 90° y construcción reforzada en metal y plástico",
+        "Fácil de mover desde cualquier interfaz o portátil (38 Ω)"
+      ],
+      "pros": [
+        "Muy completos si haces videopodcast, edición de vídeo, música y uso diario",
+        "Mayor cuerpo en graves que los MDR-7506"
+      ],
+      "cons": [
+        "Cuestan alrededor de un 45 % más que los Sony",
+        "El realce en graves y agudos (perfil en V suave) es menos neutro para voz pura"
+      ],
+      "analysis": "Los ATH-M50x juegan un escalón por encima en precio y destacan cuando combinas podcast con producción musical o escucha recreativa. Sin embargo, para editar estrictamente palabra hablada durante horas, muchos editores siguen prefiriendo la ligereza y el enfoque en medios de los Sony MDR-7506.",
+      "queryES": "Audio-Technica ATH-M50x auriculares",
+      "queryUS": "Audio-Technica ATH-M50x studio headphones"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-siguen-vigentes-desde-1991",
+      "heading": "Por qué un diseño de 1991 sigue en casi todas las emisoras de radio",
+      "level": 2,
+      "paragraphs": [
+        "Lanzados en 1991 como evolución de los MDR-V6, los Sony MDR-7506 han sobrevivido a décadas de cambios tecnológicos sin modificar su firma acústica. La razón no es nostalgia: en radio, televisión y podcasting necesitas una referencia universal que revele errores técnicos rápido, no unos auriculares pensados para disfrutar música en el sofá.",
+        "Su chasis combina una diadema metálica flexible con copas compactas que se pliegan hacia dentro hasta caber en cualquier mochila. Si trabajas como editor freelance o grabas entrevistas fuera de casa, sabes exactamente cómo va a sonar tu mezcla en unos 7506 en cualquier estudio del mundo."
+      ]
+    },
+    {
+      "id": "perfil-sonoro-para-voz-hablada",
+      "heading": "Perfil sonoro en podcast: medios quirúrgicos y detección de defectos",
+      "level": 2,
+      "paragraphs": [
+        "La firma sonora de los MDR-7506 presenta unos graves contenidos y limpios (sin bola en 100–200 Hz que tape la inteligibilidad) y un énfasis claro entre los 2 kHz y los 6 kHz. Precisamente en esa banda viven la presencia de la voz humana, las consonantes fricativas y las molestas sibilancias (\"s\" y \"ch\").",
+        "Al editar un episodio en Reaper, Audacity o Adobe Audition, ese ligero brillo extra te avisa de inmediato si te has pasado aplicando compresión, si el micrófono del invitado tiene demasiado ruido de sala o si queda un clic labial entre dos frases. Eso sí, si ya tienes una voz muy aguda o escuchas música electrónica a volumen alto durante horas, ese brillo puede resultar algo fatigante frente a modelos más cálidos."
+      ],
+      "callout": {
+        "label": "Consejo de edición",
+        "text": "Si tu mezcla vocal suena equilibrada y sin estridencias en unos Sony MDR-7506, sonará limpia y agradable en casi cualquier auricular de consumo o altavoz de coche."
+      }
+    },
+    {
+      "id": "comodidad-almohadillas-y-cable-rizado",
+      "heading": "Comodidad en episodios largos, almohadillas de repuesto y cable rizado",
+      "level": 2,
+      "paragraphs": [
+        "Con 230 gramos de peso y una presión lateral moderada, los MDR-7506 son más ligeros que casi toda su competencia directa. Su punto más criticado de fábrica son las almohadillas de polipiel fina: aunque resultan cómodas el primer año, el sudor acaba cuarteando el recubrimiento negro en escamas.",
+        "La ventaja de ser un modelo tan extendido es que existen decenas de recambios baratos en Amazon. Cambiarlas por unas almohadillas de terciopelo (velour) compatibles —como las de Brainwavz o recambios para Beyerdynamic DT250— multiplica la transpirabilidad para grabaciones de dos horas y mejora el confort si usas gafas, sacrificando solo un par de decibelios de aislamiento."
+      ],
+      "bullets": [
+        "El cable rizado de 3 metros evita que pises cables sueltos en el suelo, aunque añade algo de peso tirando del lado izquierdo.",
+        "El conector incluye una rosca metálica fija para pasar de mini-jack 3,5 mm a jack grande de 6,35 mm sin que el adaptador se quede atascado en la interfaz."
+      ]
+    },
+    {
+      "id": "impedancia-63-ohmios-y-compatibilidad",
+      "heading": "Impedancia de 63 ohmios: qué interfaz necesitas para moverlos",
+      "level": 2,
+      "paragraphs": [
+        "Aunque 63 ohmios es una cifra algo superior a los 32 ohmios habituales en auriculares de consumo, su alta sensibilidad de 106 dB/mW hace que no necesiten un amplificador dedicado. Funcionan con potencia de sobra en cualquier interfaz USB-C (Focusrite Vocaster, Scarlett, Audient), en mesas como la RødeCaster Duo y en grabadoras de campo como el Zoom PodTrak P4 o H6.",
+        "Incluso conectados directamente a la salida de auriculares de un MacBook o a un adaptador USB-C de móvil entregan volumen limpio más que suficiente para revisar cortes de audio en viaje."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Veredicto de compra: cuándo elegir los Sony MDR-7506 y cuándo mirar otra opción",
+    "paragraphs": [
+      "Compra los Sony MDR-7506 si buscas unos auriculares fiables por debajo de 120 euros centrados en locución, monitorización de entrevistas y edición rápida de voz hablada. Su ligereza, facilidad para detectar defectos vocales y disponibilidad de repuestos los mantienen imbatibles en su nicho.",
+      "Elige los Audio-Technica ATH-M40x si consideras imprescindible tener cable desmontable o si alternas podcast con mezcla musical. Y apuesta por los Sennheiser HD 280 Pro si grabas con micrófonos de condensador muy sensibles en salas con ruido y necesitas el máximo aislamiento pasivo posible para evitar retornos en la pista."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Se cuela el sonido de los Sony MDR-7506 al micrófono cuando grabo?",
+      "answer": "En volúmenes normales de monitorización con micrófonos dinámicos a 10 cm, no se cuela nada. Solo si escuchas la mezcla muy fuerte junto a un micrófono de condensador sensible podría filtrarse un ligero retorno; en ese caso, los Sennheiser HD 280 Pro aíslan más."
+    },
+    {
+      "question": "¿Cómo distinguir unos Sony MDR-7506 originales de imitaciones?",
+      "answer": "Cómpralos directamente vendidos o enviados por Amazon o distribuidores autorizados de audio pro. Verifica que la etiqueta azul \"Professional\" en ambas copas esté nítida, que el jack dorado tenga rosca metálica para el adaptador de 6,35 mm y que la costura interior de la diadema sea uniforme."
+    },
+    {
+      "question": "¿Sirven los Sony MDR-7506 para mezclar música además de podcast?",
+      "answer": "Sirven perfectamente como referencia de medios y limpieza vocal, aunque por su ligera caída en subgraves y realce en agudos conviene contrastar la pegada del bombo y el bajo con monitores o unos auriculares más planos como los ATH-M40x."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-auriculares-estudio-podcast",
+    "impedancia-auriculares-estudio-32-80-250-ohmios",
+    "auriculares-cerrados-vs-abiertos-podcast",
+    "que-son-lufs-volumen-estandar-podcast-spotify-youtube",
+    "mejores-microfonos-podcast",
+    "mejores-microfonos-inalambricos-solapa-podcast"
+  ]
+}

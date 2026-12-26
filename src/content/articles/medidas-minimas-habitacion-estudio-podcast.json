@@ -1,0 +1,200 @@
+{
+  "id": 66,
+  "slug": "medidas-minimas-habitacion-estudio-podcast",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "acustica-kits-produccion",
+  "title": "Medidas Mínimas de Habitación para un Estudio de 1, 2 o 4 Voces",
+  "metaDescription": "Superficie útil en metros cuadrados, distancia mínima a cámara y cómo evitar salas cuadradas que refuerzan ondas estacionarias graves.",
+  "primaryKeyword": "medidas minimas habitacion estudio podcast",
+  "secondaryKeywords": [
+    "medidas minimas habitacion estudio podcast guia",
+    "medidas minimas habitacion estudio podcast estudio podcast",
+    "acustica kits produccion"
+  ],
+  "searchIntentSummary": "Intención educativa y técnica paso a paso para resolver: medidas minimas habitacion estudio podcast.",
+  "amazonBrandsModels": [],
+  "gearSpecBadge": {
+    "category": "Planificación Espacial y Acústica",
+    "connectivity": "Aplicable a estudios de audio y vídeo podcast",
+    "gainOrResolution": "1 voz: 4–6 m² · 2 voces: 8–10 m² · 4 voces: 14–18 m²",
+    "idealRoom": "Habitación rectangular con techo mínimo de 2,40 m y proporciones asimétricas",
+    "keyAlert": "Las salas exactamente cuadradas (ej. 3 × 3 m) duplican modos resonantes y emborronan graves"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2026-12-29",
+  "publishedAt": "2026-12-29",
+  "updatedAt": "2026-12-29",
+  "readTime": "6 min de lectura",
+  "wordCount": 1248,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para montar un estudio de podcast cómodo necesitas al menos 4 a 6 m² (unos 2 × 2,5 m) para una sola persona, de 8 a 10 m² para dos voces con distancia de cámara, y entre 14 y 18 m² para una mesa de cuatro locutores. Evita habitaciones perfectamente cuadradas (como 3 × 3 m) porque acumulan ondas estacionarias en los graves vocales.",
+  "comparisonTable": {
+    "caption": "Dimensiones mínimas recomendadas según formato y presencia de vídeo",
+    "headers": [
+      "Formato de estudio",
+      "Superficie mínima útil",
+      "Dimensiones orientativas",
+      "Distancia mínima de trabajo"
+    ],
+    "rows": [
+      [
+        "1 locutor (solo audio / escritorio)",
+        "4 – 5 m²",
+        "2,0 × 2,2 m (altura >= 2,4 m)",
+        "60–80 cm desde tu espalda a la pared"
+      ],
+      [
+        "1 locutor con cámara (vídeo podcast)",
+        "6 – 8 m²",
+        "2,3 × 3,0 m",
+        "1,2–1,5 m entre cámara y fondo para desenfoque"
+      ],
+      [
+        "2 voces cara a cara (audio + vídeo)",
+        "9 – 12 m²",
+        "3,0 × 3,5 m",
+        "1,2 m entre micrófonos y 1,5 m hasta cámaras"
+      ],
+      [
+        "Mesa redonda de 4 voces (vídeo)",
+        "14 – 18 m²",
+        "3,5 × 4,5 m",
+        "1,0 m de pasillo libre alrededor de la mesa"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Elgato Wave Mic Arm LP",
+      "badge": "Imprescindible en Salas Pequeñas",
+      "bestFor": "Escritorios estrechos y planos de cámara donde un brazo alto choca o tapa la cara.",
+      "category": "Brazo Articulado de Perfil Bajo",
+      "connectivity": "Rosca 1/4\", 3/8\" y 5/8\"",
+      "keySpecHighlight": "Pasa por debajo del monitor · Giro 360°",
+      "priceRange": "90 € – 105 €",
+      "keySpecs": [
+        "Diseño de perfil bajo que discurre por debajo de la línea de visión y pantallas",
+        "Alcance horizontal de 740 mm con canales magnéticos ocultos para cable XLR o USB",
+        "Soporta micrófonos de hasta 2 kg (compatible con SM7B, MV7+ o PodMic)",
+        "Abrazadera acolchada para mesas de hasta 60 mm de grosor"
+      ],
+      "pros": [
+        "Aprovecha habitaciones pequeñas evitando golpes contra estanterías o focos",
+        "Deja la cara completamente despejada frente a la cámara en mesas compactas"
+      ],
+      "cons": [
+        "No sirve si grabas de pie porque su altura vertical máxima es reducida"
+      ],
+      "analysis": "En habitaciones de 5 a 8 metros cuadrados cada centímetro cuenta. Un brazo articulado tradicional alto suele invadir el encuadre de la cámara o chocar con las paredes laterales. El Elgato Wave Mic Arm LP resuelve el problema pasando pegado al tablero de la mesa y liberando espacio visual.",
+      "queryES": "Elgato Wave Mic Arm LP brazo microfono",
+      "queryUS": "Elgato Wave Mic Arm LP low profile"
+    },
+    {
+      "name": "Røde PodMic USB",
+      "badge": "Micro Compacto Todo en Uno",
+      "bestFor": "Estudios pequeños de 1 o 2 personas que quieren ahorrar espacio de interfaz sobre la mesa.",
+      "category": "Micrófono Dinámico Híbrido Compacto",
+      "connectivity": "USB-C y XLR",
+      "keySpecHighlight": "DSP integrado · Tamaño contenido",
+      "priceRange": "195 € – 225 €",
+      "keySpecs": [
+        "Cápsula dinámica cardioide de neodimio optimizada para cercanía vocal",
+        "Doble conectividad USB-C con previo Revolution integrado y salida XLR",
+        "Procesamiento APHEX integrado (compresor, Aural Exciter, Big Bottom)",
+        "Incluye filtro antipop externo WS14 de perfil ajustado"
+      ],
+      "pros": [
+        "Permite grabar con calidad broadcast en un escritorio pequeño sin interfaz externa",
+        "Su tamaño compacto facilita encajar dos unidades en mesas de 120 cm"
+      ],
+      "cons": [
+        "Su peso de 900 g exige un brazo articulado firme"
+      ],
+      "analysis": "Cuando el espacio del escritorio es limitado, reducir cacharros sobre la mesa marca la diferencia. El Røde PodMic USB reúne cápsula dinámica, previo silencioso y procesamiento APHEX en un solo cuerpo compacto, ideal para habitaciones de tamaño justo.",
+      "queryES": "Rode PodMic USB microfono",
+      "queryUS": "Rode PodMic USB dynamic microphone"
+    }
+  ],
+  "sections": [
+    {
+      "id": "superficie-minima-1-2-4-voces",
+      "heading": "Superficie útil real según el número de locutores y si grabas vídeo",
+      "level": 2,
+      "paragraphs": [
+        "Para un podcast individual de solo audio basta un cuarto de 4 a 5 m² (2 × 2,2 m) dejando 70 cm detrás de tu silla.",
+        "Con vídeo en 16:9 necesitas separar la mesa del fondo e instalar cámara a 1,2–1,5 m: 6–8 m² para una persona, 9–12 m² para dos voces cara a cara y 14–18 m² para una mesa de cuatro locutores."
+      ]
+    },
+    {
+      "id": "por-que-evitar-salas-cuadradas",
+      "heading": "El problema de las habitaciones cuadradas y las ondas estacionarias",
+      "level": 2,
+      "paragraphs": [
+        "Si tienes dos habitaciones disponibles en casa y una mide 3 × 3 metros (9 m²) mientras la otra mide 2,6 × 3,5 metros (9,1 m²), elige siempre la rectangular. En una sala perfectamente cuadrada o cúbica (por ejemplo 2,5 × 2,5 × 2,5 m), la distancia entre paredes paralelas es idéntica en ambos ejes.",
+        "Esa simetría hace que las ondas estacionarias (modos propios de la sala) se superpongan exactamente en las mismas frecuencias graves, habitualmente entre 110 Hz y 170 Hz. El resultado es un pico enorme de retumbe justo en la zona fundamental de la voz humana, seguido de valles donde la voz pierde cuerpo por completo, algo muy difícil de corregir solo con espuma fina."
+      ],
+      "callout": {
+        "label": "Regla de oro de proporciones",
+        "text": "Busca habitaciones donde el largo y el ancho no sean múltiplos exactos entre sí (por ejemplo, evita 2 × 4 m si el techo mide 2 m). Proporciones cercanas a 1 : 1,4 : 1,9 reparten las resonancias de forma mucho más uniforme."
+      }
+    },
+    {
+      "id": "altura-de-techo-y-armarios",
+      "heading": "Altura mínima del techo y errores en cabinas improvisadas tipo armario",
+      "level": 2,
+      "paragraphs": [
+        "La altura estándar de vivienda entre 2,40 y 2,60 metros funciona bien siempre que controles el rebote vertical con una alfombra gruesa y, si es posible, un panel absorbente sobre la mesa. El problema aparece en buhardillas con techos inclinados por debajo de 2,10 metros o en cabinas caseras demasiado estrechas (de 1 × 1 metro).",
+        "Encerrarse en un trastero o armario diminuto con paredes a 30 centímetros de los codos produce una coloración artificial muy característica llamada sonido de caja (boxiness) en torno a los 300–500 Hz. Salvo que lo forres con al menos 10 cm de lana de roca en todas las caras, una habitación normal de 6 m² con un par de mantas o paneles bien colocados suena mucho más natural."
+      ]
+    },
+    {
+      "id": "distancia-entre-micros-y-camaras",
+      "heading": "Distancias clave en mesa: separación entre micros, luces y cámaras",
+      "level": 2,
+      "paragraphs": [
+        "Cuando graban dos o más personas en una habitación justa, la separación física entre locutores manda sobre la calidad de la mezcla. Procura mantener al menos 100 a 120 centímetros entre un micrófono y otro, orientando la parte trasera de cada cápsula cardioide hacia el rostro del compañero para aprovechar su punto máximo de rechazo.",
+        "En vídeo podcast, recuerda reservar espacio fuera del tablero para los pies de foco o trípodes: una softbox estándar de 60 cm con su trípode ocupa casi 80 × 80 cm en el suelo. Si la sala es muy estrecha, sustituye los trípodes de suelo por soportes tipo pinza (C-clamp) sujetos al borde del escritorio para las luces LED y las cámaras."
+      ],
+      "bullets": [
+        "Ancho mínimo de mesa para 2 personas frente a frente: 80 cm de fondo (mejor 90–100 cm).",
+        "Largo mínimo de mesa para 2 personas lado a lado mirando a cámara: 150–160 cm."
+      ]
+    },
+    {
+      "id": "ventilacion-y-ruido-termico",
+      "heading": "Ventilación, calor y ruido del ordenador en cuartos pequeños",
+      "level": 2,
+      "paragraphs": [
+        "En un cuarto de 4 a 6 m² cerrado para aislar ruido, el calor de focos LED y ordenadores sube rápido en veinte minutos. Evita encender ventiladores durante la grabación.",
+        "Enfría la sala diez minutos antes con la puerta abierta, usa focos LED frescos y orienta la torre del PC bajo la mesa en dirección opuesta al micrófono."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo montar un estudio de podcast en un trastero o vestidor de 2 m²?",
+      "answer": "Solo para locución en solitario de audio si tratas muy bien paredes y techo con material denso (mínimo 5–10 cm). En espacios tan pequeños suele aparecer retumbe en medios-graves y falta de ventilación para sesiones de más de 30 minutos."
+    },
+    {
+      "question": "¿Qué tamaño de mesa necesito para un estudio de dos personas?",
+      "answer": "Si vais a grabar sentados uno frente al otro, una mesa de 120 × 80 cm funciona bien. Si vais a sentaros lado a lado mirando a una cámara frontal, necesitaréis al menos 150 a 160 cm de largo para no rozar los codos ni cruzar los brazos articulados."
+    },
+    {
+      "question": "¿Es mejor grabar mirando hacia la pared corta o hacia la pared larga?",
+      "answer": "Casi siempre es mejor colocar el escritorio mirando hacia una de las paredes cortas (disparando el sonido a lo largo del eje más largo de la habitación). Así alejas todo lo posible la pared trasera de tu espalda y reduces el eco directo."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-kits-completos-estudio-podcast",
+    "mejores-paneles-acusticos-estudio-podcast",
+    "trampas-graves-paneles-madera-acusticos",
+    "kits-podcast-2-personas-amazon",
+    "mejores-microfonos-podcast",
+    "mejores-microfonos-inalambricos-solapa-podcast"
+  ]
+}

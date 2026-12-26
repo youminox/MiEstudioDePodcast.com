@@ -1,0 +1,245 @@
+{
+  "id": 175,
+  "slug": "shure-sm7b-vs-shure-sm7db",
+  "type": "transactional",
+  "transactionalSubtype": "vs-comparison",
+  "cluster": "microfonos-podcast",
+  "title": "Shure SM7B vs Shure SM7dB: ¿Compensa el Previo Integrado?",
+  "metaDescription": "Comparativa directa de precio real, ruido EIN, compatibilidad con interfaces Focusrite y cuándo comprar el SM7B + FetHead frente al SM7dB.",
+  "primaryKeyword": "shure sm7b vs sm7db",
+  "secondaryKeywords": [
+    "shure sm7b vs sm7db amazon",
+    "shure sm7b vs sm7db espana",
+    "shure sm7b vs sm7db precio",
+    "microfonos podcast"
+  ],
+  "searchIntentSummary": "Intención comercial (vs-comparison) orientada a comparar y elegir Shure SM7B, Shure SM7dB, Cloudlifter CL-1 en Amazon.",
+  "amazonBrandsModels": [
+    "Shure SM7B",
+    "Shure SM7dB",
+    "Cloudlifter CL-1"
+  ],
+  "gearSpecBadge": {
+    "category": "Comparativa de Micrófonos Dinámicos Broadcast",
+    "connectivity": "XLR 3 pines (SM7dB requiere +48V Phantom si activas el previo)",
+    "gainOrResolution": "SM7B: -59 dBV/Pa · SM7dB: +18 dB o +28 dB seleccionables",
+    "idealRoom": "Estudios domésticos, oficinas y cabinas sin tratar acústicamente",
+    "keyAlert": "Si tu interfaz ya ofrece 69–76 dB limpios (Scarlett 4th Gen, Vocaster, RødeCaster), no necesitas ni SM7dB ni Cloudlifter"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-22",
+  "publishedAt": "2027-02-22",
+  "updatedAt": "2027-02-22",
+  "readTime": "9 min de lectura",
+  "wordCount": 1694,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Shure SM7B y el Shure SM7dB montan exactamente la misma cápsula dinámica cardioide y ofrecen idéntica firma sonora. La única diferencia es que el SM7dB integra un preamplificador activo diseñado por Cloud (+18 dB o +28 dB alimentado por +48V) dentro del propio cuerpo. En términos de dinero, el SM7dB suele costar unos 100–120 euros más que el SM7B suelto: compensa si tienes una interfaz antigua de poca ganancia (50–56 dB), pero no tiene sentido si ya usas una interfaz moderna de 69–76 dB como la Focusrite Scarlett 4th Gen, Vocaster o RødeCaster Pro II.",
+  "comparisonTable": {
+    "caption": "Diferencias técnicas y económicas: Shure SM7B vs Shure SM7dB vs SM7B + Activador",
+    "headers": [
+      "Especificación",
+      "Shure SM7B",
+      "Shure SM7dB",
+      "Shure SM7B + Cloudlifter CL-1"
+    ],
+    "rows": [
+      [
+        "Cápsula y respuesta",
+        "Dinámica cardioide (50 Hz – 20 kHz)",
+        "Idéntica al SM7B (50 Hz – 20 kHz)",
+        "Idéntica al SM7B"
+      ],
+      [
+        "Sensibilidad de salida",
+        "-59 dBV/Pa (1,12 mV)",
+        "-59 dBV/Pa (bypass) / -41 o -31 dBV/Pa (activo)",
+        "~ -34 dBV/Pa (+25 dB Cloudlifter)"
+      ],
+      [
+        "Alimentación Phantom +48V",
+        "No usa (pasivo)",
+        "Obligatoria +48V con previo activado",
+        "Obligatoria +48V para el Cloudlifter"
+      ],
+      [
+        "Ganancia extra integrada",
+        "0 dB",
+        "+18 dB o +28 dB (interruptor trasero)",
+        "+25 dB en caja externa"
+      ],
+      [
+        "Peso aproximado",
+        "765 g",
+        "837 g",
+        "765 g (micro) + caja en mesa"
+      ],
+      [
+        "Precio orientativo Amazon",
+        "375 € – 410 €",
+        "495 € – 535 €",
+        "525 € – 570 € (pack completo)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Shure SM7dB",
+      "badge": "Más Cómodo Todo en Uno",
+      "bestFor": "Creadores con interfaces antiguas o de gama básica (50–56 dB) que quieren cero cables y cajas extra en el escritorio.",
+      "category": "Micrófono Dinámico Activo XLR",
+      "connectivity": "XLR (+48V Phantom necesario para el previo interno)",
+      "keySpecHighlight": "Previo Cloud integrado (+18 / +28 dB) + Bypass",
+      "priceRange": "495 € – 535 €",
+      "keySpecs": [
+        "Misma cápsula y blindaje electromagnético que el Shure SM7B clásico",
+        "Preamplificador activo con tecnología bajo licencia de Cloud Microphones integrado en el chasis",
+        "Selector trasero de +18 dB (para voces potentes o instrumentos) y +28 dB (para locución hablada)",
+        "Interruptor Bypass físico que convierte el micro en un SM7B pasivo tradicional cuando quieras"
+      ],
+      "pros": [
+        "Elimina cables XLR cortos adicionales y cajas en línea colgando del brazo",
+        "Se lleva bien con cualquier interfaz USB económica del mercado (Scarlett 3rd Gen, Behringer, Steinberg)",
+        "El modo Bypass permite usarlo en previos externos de estudio sin sumar ganancia innecesaria"
+      ],
+      "cons": [
+        "Cuesta entre 100 y 125 euros más que el SM7B estándar",
+        "Es 72 gramos más pesado que el SM7B, exigiendo un brazo articulado firme"
+      ],
+      "analysis": "El Shure SM7dB resuelve de raíz el problema que acompañó al SM7B durante décadas: llegar a casa con tu nuevo micrófono de 400 euros, conectarlo a una interfaz de 120 euros y descubrir que tienes que poner la ganancia al 100 % con un silbido de fondo molesto. Al integrar un previo Cloud silencioso dentro del propio cuerpo, solo necesitas activar el botón +48V en tu interfaz y fijar el selector en +28 dB para trabajar cómodamente con el dial de tu interfaz a la mitad.",
+      "queryES": "Shure SM7dB microfono podcast",
+      "queryUS": "Shure SM7dB dynamic vocal microphone"
+    },
+    {
+      "name": "Shure SM7B",
+      "badge": "Mejor Compra si Ya Tienes Interfaz Moderna",
+      "bestFor": "Estudios con interfaces de 69–76 dB de ganancia (Scarlett 4th Gen, Vocaster, RødeCaster) o previos dedicados.",
+      "category": "Micrófono Dinámico Pasivo XLR",
+      "connectivity": "XLR pasivo (sin +48V)",
+      "keySpecHighlight": "Estándar histórico · -59 dBV/Pa · 100 € más barato",
+      "priceRange": "375 € – 410 €",
+      "keySpecs": [
+        "Cápsula dinámica cardioide con suspensión interna anti-vibraciones y filtro antipop doble",
+        "Controles traseros de recorte de graves (roll-off) y realce de presencia en medios-agudos",
+        "Blindaje interno contra interferencias electromagnéticas de monitores y fuentes de alimentación",
+        "No requiere alimentación phantom +48V"
+      ],
+      "pros": [
+        "Suena idéntico al SM7dB ahorrando más de 100 euros de entrada",
+        "Funciona directo y sin ruido con interfaces modernas de alta ganancia",
+        "Si más adelante necesitas un empujón puntual, un Triton FetHead cuesta unos 70 euros"
+      ],
+      "cons": [
+        "En interfaces antiguas con menos de 60 dB de ganancia requiere activador externo",
+        "Cableado algo más aparatoso si terminas añadiendo un Cloudlifter"
+      ],
+      "analysis": "El SM7B sigue siendo la compra más inteligente si sabes qué interfaz tienes en tu escritorio. En los últimos tres años, la mayoría de interfaces modernas —desde la Focusrite Vocaster y Scarlett 4th Gen hasta la RødeCaster Duo/Pro II o Elgato Wave XLR— superan los 69–75 dB de ganancia limpia con un ruido equivalente de entrada (EIN) excelente. Con cualquiera de ellas, el SM7B pasivo funciona sin silbidos y te ahorras los 115 euros de diferencia.",
+      "queryES": "Shure SM7B microfono estudio",
+      "queryUS": "Shure SM7B vocal dynamic microphone"
+    },
+    {
+      "name": "Cloudlifter CL-1",
+      "badge": "Activador Externo de Referencia",
+      "bestFor": "Quienes ya poseen un Shure SM7B pasivo y una interfaz antigua con poca ganancia.",
+      "category": "Preamplificador en Línea (Inline Preamp)",
+      "connectivity": "XLR hembra a XLR macho (requiere +48V)",
+      "keySpecHighlight": "+25 dB de ganancia limpia · Circuito JFET Clase A",
+      "priceRange": "145 € – 175 €",
+      "keySpecs": [
+        "Aporta hasta +25 dB de ganancia ultra limpia a micrófonos dinámicos y de cinta pasivos",
+        "Consume alimentación phantom +48V de la interfaz sin dejarla pasar hacia el micrófono",
+        "Chasis metálico blindado fabricado en EE. UU."
+      ],
+      "pros": [
+        "Rescata cualquier SM7B conectado a interfaces antiguas o grabadoras con previos ruidosos",
+        "Reutilizable con cualquier otro micrófono dinámico o de cinta que compres en el futuro"
+      ],
+      "cons": [
+        "Obliga a comprar un segundo cable XLR corto y añade una caja azul en tu escritorio",
+        "Sumando SM7B + Cloudlifter CL-1 acabas pagando más que por el Shure SM7dB"
+      ],
+      "analysis": "Si ya tienes un SM7B en casa y sufres ruido de fondo, el Cloudlifter CL-1 (o alternativas más compactas como el Triton Audio FetHead de unos 70 euros) soluciona el problema al instante. Sin embargo, si vas a comprar todo nuevo hoy desde cero, pagar un SM7B más un Cloudlifter CL-1 sale más caro y ocupa más espacio que ir directamente a por el Shure SM7dB.",
+      "queryES": "Cloudlifter CL-1 preamplificador",
+      "queryUS": "Cloudlifter CL-1 mic activator"
+    }
+  ],
+  "sections": [
+    {
+      "id": "sonido-real-sm7b-vs-sm7db",
+      "heading": "¿Suenan diferente el Shure SM7B y el Shure SM7dB?",
+      "level": 2,
+      "paragraphs": [
+        "No. Si grabas la misma voz a la misma distancia con un SM7dB (en modo bypass o con el previo activado) y con un SM7B conectado a un buen previo, el carácter tonal es indistinguible. Ambos comparten exactamente la misma cápsula dinámica, la misma rejilla, el mismo filtro antipop de espuma y los mismos dos interruptores de ecualización pasiva en la parte trasera (corte de graves y realce de presencia).",
+        "La diferencia está exclusivamente en la electrónica de etapa de salida: el SM7dB añade un circuito preamplificador discreto de clase A licenciado por Cloud Microphones que eleva el nivel de señal antes de que llegue al cable XLR. Con ello se reduce la sensibilidad al ruido inducido en tiradas largas de cable y se evita exigir al máximo los previos modestos."
+      ]
+    },
+    {
+      "id": "ruido-ein-y-matematicas-ganancia",
+      "heading": "Ruido EIN y matemáticas reales: cuándo hace falta el previo integrado",
+      "level": 2,
+      "paragraphs": [
+        "Un Shure SM7B tiene una sensibilidad de -59 dBV/Pa. Para grabar voz hablada a 10 centímetros y alcanzar un nivel saludable en tu DAW (picos en torno a -12 dBFS), necesitas entre 55 y 62 dB de ganancia total.",
+        "El problema con interfaces antiguas o económicas (como una Scarlett 2i2 de 2.ª o 3.ª generación con 56 dB máximos, o una Behringer básica) es doble: vas al límite del recorrido del potenciómetro y el ruido propio del previo (EIN) suele subir bastante en el último 15 % del dial. En cambio, en interfaces actuales con 69 a 76 dB de rango limpio y EIN de -128 a -131 dBu, tienes margen de sobra sin añadir ningún circuito activo."
+      ],
+      "callout": {
+        "label": "Tabla rápida de compatibilidad sin activador",
+        "text": "NO necesitas SM7dB ni Cloudlifter si usas: Focusrite Vocaster One/Two (70 dB), Scarlett 2i2/4i4 4th Gen (69 dB), RødeCaster Duo/Pro II (76 dB), Elgato Wave XLR (75 dB) o Audient iD14 MKII (58 dB con EIN muy bajo, aunque en +28 dB el SM7dB da más holgura si hablas flojo)."
+      }
+    },
+    {
+      "id": "cuentas-economicas-sm7db-vs-fethead",
+      "heading": "Las cuentas claras: SM7dB vs SM7B + FetHead vs SM7B + Cloudlifter",
+      "level": 2,
+      "paragraphs": [
+        "Si ya sabes que tu interfaz actual se queda corta de ganancia (por ejemplo, una Focusrite Scarlett 2i2 3rd Gen, Yamaha AG03 o GoXLR Mini) y vas a comprar el micrófono desde cero, toca comparar tres cestas de compra reales en Amazon.",
+        "Comprar el Shure SM7B (unos 390 €) + Cloudlifter CL-1 (unos 155 €) + cable XLR extra (15 €) suma alrededor de 560 euros. El Shure SM7dB ronda los 510 euros todo integrado, ahorrándote unos 50 euros y una caja encima de la mesa. La única combinación más barata sigue siendo Shure SM7B (390 €) + Triton Audio FetHead (unos 70 €), que se queda en torno a 460 euros acoplando un pequeño cilindro metálico en la base del micro."
+      ],
+      "bullets": [
+        "Opción más barata si tienes interfaz moderna: Shure SM7B solo (~390 €).",
+        "Opción más limpia si tienes interfaz antigua: Shure SM7dB (~510 €).",
+        "Opción más económica para rescatar interfaz antigua: SM7B + Triton FetHead (~460 €)."
+      ]
+    },
+    {
+      "id": "peso-brazo-articulado-y-48v",
+      "heading": "Detalles prácticos: alimentación +48V y peso en el brazo articulado",
+      "level": 2,
+      "paragraphs": [
+        "Recuerda que el previo interno del SM7dB no funciona por arte de magia: necesita que actives el botón +48V (alimentación phantom) en tu interfaz de audio. Si grabas con dos micrófonos y tu interfaz solo tiene un botón global de +48V para todos los canales, no pasa nada malo por enviar +48V a otro dinámico moderno, aunque debes asegurarte de no conectar nunca un micrófono de cinta vintage sensible en el canal vecino.",
+        "Por último, ambos micrófonos superan los 760 gramos (837 g en el SM7dB). No los montes en brazos articulados baratos de muelles visibles de 20 euros porque cederán hacia abajo con las semanas; acompáñalos de un brazo robusto como el Røde PSA1+, Elgato Wave Mic Arm LP o Blue Compass."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Veredicto final: cuál comprar según tu interfaz actual",
+    "paragraphs": [
+      "Compra el Shure SM7B estándar si vas a conectarlo a una RødeCaster Pro II/Duo, Focusrite Scarlett 4th Gen, Focusrite Vocaster, Elgato Wave XLR o cualquier interfaz moderna con 69 dB o más de ganancia limpia. Te ahorras más de 100 euros y obtienes exactamente el mismo sonido de estudio.",
+      "Compra el Shure SM7dB si ya tienes una interfaz más antigua o modesta (50–58 dB de ganancia), si quieres la comodidad absoluta de no tener activadores en línea colgando del cable, o si alquilas o cambias de estudio con frecuencia y quieres la garantía de que el micrófono sonará fuerte y limpio en cualquier mesa de mezclas con +48V."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Se puede apagar el preamplificador interno del Shure SM7dB?",
+      "answer": "Sí. En el panel trasero tiene un interruptor físico con tres posiciones: Bypass (desactiva por completo el previo y funciona como un SM7B pasivo sin necesitar +48V), +18 dB y +28 dB."
+    },
+    {
+      "question": "¿Puedo estropear el Shure SM7B si activo por error el botón +48V en mi interfaz?",
+      "answer": "No. Un micrófono dinámico profesional moderno como el SM7B está protegido frente a la alimentación phantom siempre que uses cables XLR balanceados estándar en buen estado, simplemente ignora los 48 voltios."
+    },
+    {
+      "question": "¿Qué diferencia hay entre el ajuste +18 dB y +28 dB del SM7dB?",
+      "answer": "Usa +28 dB para podcasting, locución hablada o voces suaves a distancia normal. Reserva el modo +18 dB para cantantes con mucha proyección, streamers que gritan con frecuencia o grabación de amplificadores de guitarra y batería."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-microfonos-podcast",
+    "microfono-dinamico-vs-condensador-podcast",
+    "como-ajustar-ganancia-microfono-podcast",
+    "usb-vs-xlr-microfono-podcast",
+    "mejores-microfonos-inalambricos-solapa-podcast",
+    "mejores-grabadoras-portatiles-podcast"
+  ]
+}

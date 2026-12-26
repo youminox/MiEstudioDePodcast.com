@@ -1,0 +1,189 @@
+{
+  "id": 182,
+  "slug": "por-que-microfono-dinamico-suena-bajo-pc",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "microfonos-podcast",
+  "title": "Por Qué tu Micrófono Dinámico Suena Bajo y Cómo Solucionarlo",
+  "metaDescription": "Aprende a calcular la sensibilidad en dBV de tu micro frente a los dB de tu interfaz para saber si falla la ganancia o la configuración de Windows/Mac.",
+  "primaryKeyword": "por que mi microfono dinamico suena muy bajo",
+  "secondaryKeywords": [
+    "por que mi microfono dinamico suena muy bajo guia",
+    "por que mi microfono dinamico suena muy bajo estudio podcast",
+    "microfonos podcast"
+  ],
+  "searchIntentSummary": "Intención educativa y técnica paso a paso para resolver: por que mi microfono dinamico suena muy bajo.",
+  "amazonBrandsModels": [],
+  "gearSpecBadge": {
+    "category": "Diagnóstico de Ganancia y Sensibilidad",
+    "connectivity": "XLR (previo) · USB-C · Configuración Windows / macOS",
+    "gainOrResolution": "Sensibilidad dinámica típica: -59 a -51 dBV/Pa",
+    "idealRoom": "Nivel óptimo de grabación en DAW: picos entre -12 dBFS y -6 dBFS",
+    "keyAlert": "Nunca uses un cable XLR-a-Jack 3,5 mm directo a la placa base del PC"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-25",
+  "publishedAt": "2027-02-25",
+  "updatedAt": "2027-02-25",
+  "readTime": "6 min de lectura",
+  "wordCount": 1159,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Un micrófono dinámico suena bajo casi siempre por una de tres razones: hablas demasiado lejos de la cápsula (más de 15 cm), tu interfaz de audio tiene menos de 55 dB de ganancia limpia para la baja sensibilidad del micro (-55 a -59 dBV/Pa), o Windows/macOS tienen el deslizador de volumen de entrada reducido o aplicando mejoras de audio.",
+  "comparisonTable": {
+    "caption": "Sensibilidad típica de micrófonos dinámicos y ganancia mínima recomendada en interfaz",
+    "headers": [
+      "Micrófono dinámico",
+      "Sensibilidad (dBV/Pa)",
+      "Ganancia mínima recomendada",
+      "¿Requiere activador en interfaz básica (50 dB)?"
+    ],
+    "rows": [
+      [
+        "Shure SM7B",
+        "-59 dBV/Pa (muy baja)",
+        "60 – 65 dB",
+        "Sí (o interfaz moderna de 69–76 dB)"
+      ],
+      [
+        "Røde PodMic",
+        "-57 dBV/Pa (baja)",
+        "55 – 60 dB",
+        "Recomendable si la interfaz mete silbido al 90 %"
+      ],
+      [
+        "Shure SM58 / MV7X",
+        "-54,5 a -55 dBV/Pa",
+        "50 – 55 dB",
+        "Normalmente no, hablando a 5–10 cm"
+      ],
+      [
+        "Electro-Voice RE20",
+        "-57 dBV/Pa",
+        "55 – 62 dB",
+        "Sí en previos antiguos de 45–50 dB"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Triton Audio FetHead",
+      "badge": "Activador Compacto",
+      "bestFor": "Interfaces antiguas con poca ganancia (45–55 dB) que meten ruido al subir el potenciómetro al máximo.",
+      "category": "Preamplificador en Línea (+27 dB)",
+      "connectivity": "XLR macho-hembra directo (consume +48V Phantom)",
+      "keySpecHighlight": "+27 dB ganancia limpia · Ultra compacto",
+      "priceRange": "75 € – 89 €",
+      "keySpecs": [
+        "Añade 27 dB de ganancia clase A antes del previo de tu interfaz",
+        "Se conecta directamente en la trasera del micrófono o en la entrada XLR sin cables extra",
+        "Bloquea los +48V para que nunca lleguen a la cápsula dinámica"
+      ],
+      "pros": [
+        "Soluciona al instante el volumen bajo y el silbido de previos económicos",
+        "No requiere un segundo cable XLR como las cajas de escritorio"
+      ],
+      "cons": [
+        "Exige que tu interfaz tenga botón de alimentación phantom +48V"
+      ],
+      "analysis": "Si ya tienes una interfaz con 50 dB de ganancia y tu Shure SM7B o Røde PodMic suena apagado o con hiss al subir la rueda al tope, el Triton Audio FetHead te da 27 dB limpios usando la alimentación phantom de tu propia interfaz.",
+      "queryES": "Triton Audio FetHead preamplificador",
+      "queryUS": "Triton Audio FetHead preamp"
+    },
+    {
+      "name": "Cloud Microphones Cloudlifter CL-1",
+      "badge": "Estándar de Estudio",
+      "bestFor": "Estudios fijos que buscan +25 dB limpios en formato caja metálica robusta sobre la mesa.",
+      "category": "Activador de Micrófono (+25 dB)",
+      "connectivity": "XLR entrada/salida (requiere +48V Phantom)",
+      "keySpecHighlight": "+25 dB JFET · Chasis acero",
+      "priceRange": "155 € – 185 €",
+      "keySpecs": [
+        "Circuitería JFET discreta que entrega +25 dB sin colorear la voz",
+        "Chasis metálico prácticamente indestructible para mesa o suelo",
+        "Compatible con cualquier micrófono dinámico o de cinta pasivo"
+      ],
+      "pros": [
+        "Referencia histórica en estudios profesionales de podcast y radio",
+        "Mantiene intacto el carácter natural del micrófono"
+      ],
+      "cons": [
+        "Cuesta casi el doble que el FetHead y necesita un cable XLR adicional"
+      ],
+      "analysis": "El Cloudlifter CL-1 cumple exactamente la misma función que el FetHead con una construcción de tanque. Si vas a comprar interfaz nueva, antes de gastar 160 € en un Cloudlifter valora invertir directamente en una interfaz moderna de 70 dB como la Focusrite Vocaster o Scarlett 4th Gen.",
+      "queryES": "Cloudlifter CL-1 activador microfono",
+      "queryUS": "Cloudlifter CL-1 mic activator"
+    }
+  ],
+  "sections": [
+    {
+      "id": "sensibilidad-dbv-explicada",
+      "heading": "El cálculo real: sensibilidad en dBV frente a ganancia de tu interfaz",
+      "level": 2,
+      "paragraphs": [
+        "La razón física por la que un micrófono dinámico suena mucho más flojo que un condensador está impresa en su ficha técnica bajo el parámetro 'Sensibilidad'. Mientras un condensador suele marcar entre -32 y -38 dBV/Pa, un dinámico de broadcast como el Shure SM7B baja hasta -59 dBV/Pa: genera casi veinte veces menos voltaje ante la misma voz.",
+        "Para que tu voz llegue a un nivel saludable de grabación (picos entre -12 dBFS y -6 dBFS en tu programa), un micrófono de -57 a -59 dBV/Pa exige entre 58 y 65 dB de ganancia en el previo. Si tu interfaz económica entrega solo 50 dB —o si al pasar del 80 % del recorrido empieza a meter un silbido de fondo—, el micrófono sonará débil por pura falta de empuje eléctrico."
+      ]
+    },
+    {
+      "id": "distancia-y-cable-correcto",
+      "heading": "Distancia a la cápsula y el error del cable XLR a Jack 3,5 mm",
+      "level": 2,
+      "paragraphs": [
+        "Antes de comprar nada, comprueba la distancia. Un micrófono dinámico está diseñado para trabajar a 5 o 10 centímetros de la boca (el ancho de un puño). Si lo colocas a 35 centímetros para que no salga en cámara, pierdes más de 10 dB de presión sonora útil y además recoges todo el eco del cuarto.",
+        "El segundo error frecuente es intentar conectar un micrófono XLR directamente a la entrada rosa de micrófono del ordenador mediante un cable adaptador de XLR a minijack 3,5 mm. La tarjeta integrada de un PC no tiene previo balanceado ni ganancia suficiente; necesitas obligatoriamente una interfaz de audio USB o una grabadora."
+      ],
+      "callout": {
+        "label": "Prueba rápida de nivel correcto",
+        "text": "No intentes ver la onda llegando al 0 dB al grabar. Si tus picos al hablar normal marcan entre -15 dBFS y -10 dBFS en Audacity, Reaper o OBS, la señal es perfecta y el volumen final se sube luego con compresión y limitador hasta -16 LUFS."
+      }
+    },
+    {
+      "id": "ajustes-windows-macos",
+      "heading": "Dónde recorta volumen Windows 11 o macOS sin que te des cuenta",
+      "level": 2,
+      "paragraphs": [
+        "Incluso con un micrófono dinámico USB o una buena interfaz, el sistema operativo puede estar estrangulando tu señal. En Windows 11, entra en Configuración > Sistema > Sonido > Más opciones de configuración de sonido > pestaña Grabar > Propiedades de tu interfaz o micro > Niveles, y asegúrate de que el deslizador esté entre el 85 % y el 100 %.",
+        "Revisa también que programas como Discord, Zoom o Microsoft Teams no tengan activado el 'Ajuste automático de volumen del micrófono', porque bajan el nivel global de entrada de Windows cada vez que te ríes o hablas fuerte. En macOS, abre Ajustes del Sistema > Sonido > Entrada y sube el deslizador de volumen de entrada al máximo si el dispositivo lo permite."
+      ],
+      "bullets": [
+        "Desactiva 'Mejoras de audio' o cancelación de ruido de Windows sobre dispositivos de estudio.",
+        "En OBS Studio, puedes añadir un filtro de Ganancia digital (+6 a +10 dB) si tu señal limpia entra alrededor de -20 dBFS sin ruido."
+      ]
+    },
+    {
+      "id": "cuando-usar-activador-o-subir-en-daw",
+      "heading": "¿Cuándo comprar un FetHead/Cloudlifter y cuándo basta con edición?",
+      "level": 2,
+      "paragraphs": [
+        "Graba diez segundos de silencio absoluto tras hablar y sube luego el volumen de la pista en tu editor de audio hasta que la voz alcance -16 LUFS. Si el sonido resulta limpio y apenas oyes ruido electrónico en el silencio, no necesitas comprar ningún preamplificador externo: simplemente estabas confundiendo nivel de grabación seguro (-12 dBFS) con volumen de emisión comercial.",
+        "En cambio, si al normalizar la pista aparece un siseo constante y tu rueda de ganancia ya está al 95–100 %, entonces sí compensa añadir un activador en línea (+25/+27 dB) o actualizar a una interfaz con previos de 70 dB reales."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Si pongo el botón de +48V en un micrófono dinámico sonará más fuerte?",
+      "answer": "No. Un micrófono dinámico conectado directamente a la interfaz ignora los +48V y no gana ni un decibelio. El +48V solo sirve para alimentar un activador externo (FetHead o Cloudlifter) colocado entre el micro y la interfaz."
+    },
+    {
+      "question": "¿Un micrófono dinámico USB puede sonar bajo también?",
+      "answer": "Sí, si estás a más de 15 cm de la rejilla, si el volumen de entrada de Windows/Mac está por debajo del 70 % o si su propio dial físico de ganancia en el cuerpo está bajo."
+    },
+    {
+      "question": "¿Es malo subir la ganancia de la interfaz al 85 %?",
+      "answer": "Depende de la interfaz. En interfaces modernas como Focusrite 4th Gen o Vocaster es completamente normal trabajar al 80–85 % sin ruido. En interfaces muy antiguas de gama baja suele aparecer hiss a partir del 75 %."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-microfonos-podcast",
+    "shure-sm7b",
+    "shure-mv7-plus",
+    "rode-podmic-usb",
+    "mejores-microfonos-inalambricos-solapa-podcast",
+    "mejores-grabadoras-portatiles-podcast"
+  ]
+}

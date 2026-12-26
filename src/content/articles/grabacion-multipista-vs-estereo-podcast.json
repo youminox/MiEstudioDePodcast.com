@@ -1,0 +1,204 @@
+{
+  "id": 44,
+  "slug": "grabacion-multipista-vs-estereo-podcast",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "interfaces-mezcladoras-audio",
+  "title": "Grabación Multipista vs Mezcla Estéreo: Por Qué Separar Voces",
+  "metaDescription": "Cómo configurar pistas individuales por micrófono para silenciar toses, nivelar voces distintas y acelerar la edición final.",
+  "primaryKeyword": "grabacion multipista vs estereo podcast",
+  "secondaryKeywords": [
+    "grabacion multipista vs estereo podcast guia",
+    "grabacion multipista vs estereo podcast estudio podcast",
+    "interfaces mezcladoras audio"
+  ],
+  "searchIntentSummary": "Intención educativa y técnica paso a paso para resolver: grabacion multipista vs estereo podcast.",
+  "amazonBrandsModels": [],
+  "gearSpecBadge": {
+    "category": "Flujo de Grabación Digital",
+    "connectivity": "Interfaz USB-C multicanal o consola con microSD",
+    "gainOrResolution": "24 bits / 48 kHz WAV por canal independiente",
+    "idealRoom": "Cualquier estudio con 2 o más micrófonos",
+    "keyAlert": "Una mezcla estéreo fusionada impide borrar una tos si coincide con la voz de otro locutor"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-26",
+  "publishedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "readTime": "6 min de lectura",
+  "wordCount": 1254,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Grabar en multipista guarda cada micrófono, llamada remota y pista musical en un archivo de audio independiente, mientras que la grabación estéreo suma todas las fuentes en un único archivo L/R irreversible. Para cualquier podcast con dos o más voces, el multipista es imprescindible porque permite silenciar toses solapadas, nivelar timbres distintos y corregir errores sin afectar al resto del grupo.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica entre grabación multipista y mezcla estéreo directa",
+    "headers": [
+      "Criterio de producción",
+      "Grabación Multipista (Multitrack)",
+      "Mezcla Estéreo (Stereo Mix)"
+    ],
+    "rows": [
+      [
+        "Archivos generados",
+        "1 archivo WAV mono por cada micrófono + pistas estéreo de música/llamadas",
+        "1 único archivo estéreo (L/R) con todo mezclado"
+      ],
+      [
+        "Limpieza de toses o golpes",
+        "Silencias el micrófono afectado sin cortar al que está hablando",
+        "Imposible separar si dos personas suenan a la vez"
+      ],
+      [
+        "Nivelación y ecualización",
+        "Ajuste individual de ganancia, EQ y compresión por cada voz",
+        "Cualquier cambio afecta por igual a todos los participantes"
+      ],
+      [
+        "Control de sangrado (bleed)",
+        "Puedes aplicar puerta de ruido o automix por canal",
+        "El eco cruzado queda incrustado para siempre"
+      ],
+      [
+        "Peso en disco (1 h, 24-bit/48 kHz)",
+        "~1,04 GB para 2 voces + 1 pista estéreo de invitados",
+        "~691 MB para la mezcla final completa"
+      ],
+      [
+        "Velocidad de publicación",
+        "Requiere paso por DAW para mezclar y exportar",
+        "Listo para subir tras recortar inicio y final"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "RØDECaster Pro II",
+      "badge": "Consola Multipista Autónoma",
+      "bestFor": "Estudios de 2 a 4 locutores que quieren grabar pistas separadas directamente en microSD y USB a la vez.",
+      "category": "Consola de Podcast",
+      "connectivity": "4 XLR Combo, USB-C dual y microSD",
+      "keySpecHighlight": "14 pistas multipista · Previos 76 dB",
+      "priceRange": "650 € – 720 €",
+      "keySpecs": [
+        "Grabación multipista de hasta 14 canales en tarjeta microSD o por USB-C hacia tu DAW",
+        "Modo pre-fader seleccionable para guardar la señal limpia sin procesar junto a la mezcla estéreo",
+        "4 previos Revolution con 76 dB de ganancia limpia y alimentación +48V independiente"
+      ],
+      "pros": [
+        "Genera simultáneamente la mezcla estéreo lista y todas las pistas aisladas como respaldo",
+        "Evita depender de un ordenador estable durante entrevistas largas"
+      ],
+      "cons": [
+        "Inversión elevada si solo grabas en solitario frente al ordenador"
+      ],
+      "analysis": "Su mayor ventaja en flujo multipista es la redundancia: puedes grabar en modo pre-fader en la tarjeta microSD mientras tu DAW recibe también los canales separados por USB, eliminando el miedo a perder una entrevista por un cuelgue del sistema.",
+      "queryES": "RODECaster Pro II consola podcast multipista",
+      "queryUS": "RODECaster Pro II podcast production studio"
+    },
+    {
+      "name": "Focusrite Scarlett 4i4 4th Gen",
+      "badge": "Interfaz Multicanal Compacta",
+      "bestFor": "Podcasts de 2 micrófonos locales más una fuente externa que editan directamente en Reaper, Audition o Logic.",
+      "category": "Interfaz de Audio USB",
+      "connectivity": "USB-C · 2 previos XLR + 2 entradas línea",
+      "keySpecHighlight": "69 dB ganancia · Loopback integrado",
+      "priceRange": "240 € – 275 €",
+      "keySpecs": [
+        "4 entradas físicas simultáneas (2 combos XLR frontales y 2 entradas de línea balanceadas traseras)",
+        "Conversión de 24 bits / 192 kHz con 69 dB de rango de ganancia en sus previos",
+        "Canales virtuales de Loopback para capturar llamadas de navegador en pista aparte"
+      ],
+      "pros": [
+        "Envía cada entrada a una pista mono independiente en cualquier DAW sin configuraciones complejas",
+        "Tamaño reducido para escritorios pequeños o grabaciones portátiles con portátil"
+      ],
+      "cons": [
+        "Necesita siempre un ordenador encendido para grabar, no tiene ranura SD"
+      ],
+      "analysis": "A diferencia de las mesas de mezclas económicas que prometen USB pero solo envían un canal estéreo al ordenador, la Scarlett 4i4 expone sus cuatro entradas físicas y el Loopback como canales discretos en el driver ASIO o CoreAudio.",
+      "queryES": "Focusrite Scarlett 4i4 4th Gen interfaz audio",
+      "queryUS": "Focusrite Scarlett 4i4 4th Gen audio interface"
+    }
+  ],
+  "sections": [
+    {
+      "id": "senal-sumada-vs-pistas-aisladas",
+      "heading": "Qué ocurre bajo el capó: señal sumada frente a pistas aisladas",
+      "level": 2,
+      "paragraphs": [
+        "Cuando grabas en estéreo, la mesa de mezclas o el software suma todos los micrófonos, la música y la videollamada en dos únicos canales: izquierdo (L) y derecho (R). Una vez sumadas las ondas en un mismo archivo WAV o MP3, ningún editor puede separarlas con limpieza.",
+        "La grabación multipista asigna un carril digital exclusivo a cada fuente antes de mezclarlas. El micrófono 1 escribe un archivo mono propio; el micrófono 2 escribe otro paralelo sincronizado; y el invitado remoto ocupa una tercera pista. Al terminar, tú decides cómo convive cada elemento."
+      ]
+    },
+    {
+      "id": "problema-toses-risas-solapadas",
+      "heading": "El problema irreversible del sangrado, las toses y las risas solapadas",
+      "level": 2,
+      "paragraphs": [
+        "En una conversación natural, las interrupciones ocurren constantemente: alguien asiente con un «ajá» mientras otro explica un dato clave, un invitado carraspea fuera de plano o alguien golpea sin querer el brazo articulado del micrófono.",
+        "Si grabaste en mezcla estéreo, cortar ese golpe de mesa o esa tos significa mutilar la frase de quien sí estaba hablando bien en ese instante. Con multipista, seleccionas el fragmento exacto en la pista del micrófono culpable, bajas el clip a menos infinito o aplicas un fundido de 50 milisegundos, y la voz principal queda intacta."
+      ],
+      "callout": {
+        "label": "Regla de edición rápida",
+        "text": "En mesas de tres o más personas, silenciar las pistas de quienes no están hablando durante los tramos largos de monólogo elimina hasta el 70 % del ruido ambiental acumulado."
+      }
+    },
+    {
+      "id": "nivelacion-eq-por-timbre",
+      "heading": "Nivelación independiente, puertas de ruido y ecualización por timbre vocal",
+      "level": 2,
+      "paragraphs": [
+        "Es rarísimo que dos personas hablen con la misma proyección. Una voz grave y potente que habla a 8 centímetros del micro convive a menudo con un invitado tímido que se aleja a 25 centímetros. Si ambos comparten una sola pista estéreo, subir la ganancia para rescatar al invitado hará que el presentador sature.",
+        "Tener pistas separadas te permite aplicar cadenas de procesado a medida: un filtro paso alto a 90 Hz y recorte en medios-graves para la voz masculina con mucho cuerpo, frente a un realce suave en 3 kHz y una compresión más agresiva para el invitado que habla bajo. Además, puedes insertar un plugin de automix (como Dugan o los que incluye Reaper) para atenuar automáticamente los micrófonos inactivos."
+      ]
+    },
+    {
+      "id": "configurar-multipista-paso-a-paso",
+      "heading": "Cómo configurar la grabación multipista paso a paso en tu DAW o consola",
+      "level": 2,
+      "paragraphs": [
+        "Muchos principiantes creen que están grabando en multipista cuando en realidad están duplicando la misma mezcla estéreo en dos pistas. Para evitar ese error, sigue esta secuencia antes de pulsar el botón rojo:"
+      ],
+      "bullets": [
+        "Fija la frecuencia de muestreo en 48 kHz y la profundidad en 24 bits en toda la cadena (driver de la interfaz y proyecto del DAW).",
+        "Crea una pista MONO por cada micrófono y asigna exactamente una entrada física distinta a cada una (Input 1 para Pista 1, Input 2 para Pista 2), nunca el par estéreo 1-2.",
+        "Si usas una consola con SD o USB, activa el modo de grabación pre-fader (Raw) para que los movimientos accidentales de volumen o efectos de sala no queden grabados de forma destructiva.",
+        "Arma todas las pistas (Record Arm) y comprueba moviendo un solo micrófono que únicamente oscila el medidor de su pista correspondiente."
+      ]
+    },
+    {
+      "id": "cuando-usar-estereo-directo",
+      "heading": "Cuándo tiene sentido grabar una mezcla estéreo directa",
+      "level": 2,
+      "paragraphs": [
+        "Aunque el multipista es el estándar de producción, la grabación estéreo directa conserva su utilidad en casos concretos. Si emites un directo por YouTube o Twitch con cortinillas lanzadas en vivo y sin edición posterior, la mezcla estéreo te ahorra horas de renderizado.",
+        "También sirve para boletines breves en solitario con un único micrófono y sintonía integrada. Aun así, si tu consola permite guardar el estéreo listo y las pistas sueltas en la tarjeta, activa siempre ambas opciones."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuánto espacio ocupa una hora de grabación multipista frente a estéreo?",
+      "answer": "Una pista mono a 48 kHz y 24 bits consume unos 518 MB por hora. Si grabas 2 micrófonos locales más 1 pista estéreo para música o llamadas, ocuparás alrededor de 2,07 GB por hora frente a los 1,03 GB de una sola mezcla estéreo."
+    },
+    {
+      "question": "¿Se puede grabar en multipista conectando dos micrófonos USB al mismo ordenador?",
+      "answer": "No es recomendable. Aunque sistemas como macOS permiten crear dispositivos agregados, cada micrófono USB tiene su propio reloj digital interno y acaba sufriendo desincronización progresiva (clock drift) tras 20 o 30 minutos de charla."
+    },
+    {
+      "question": "¿Qué diferencia hay entre grabación multipista pre-fader y post-fader?",
+      "answer": "En pre-fader se graba la señal cruda justo después del previo de ganancia, intacta frente a cambios de volumen o ecualización en directo. En post-fader quedan grabados todos los ajustes de faders, paneos y efectos aplicados durante la sesión."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-interfaces-audio-podcast",
+    "mejores-consolas-mezcladoras-podcast",
+    "rodecaster-pro-ii",
+    "focusrite-scarlett-2i2-4th-gen",
+    "mejores-microfonos-podcast",
+    "mejores-microfonos-inalambricos-solapa-podcast"
+  ]
+}

@@ -1,0 +1,256 @@
+{
+  "id": 191,
+  "slug": "audio-technica-ath-m20x",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "auriculares-monitorizacion",
+  "title": "Audio-Technica ATH-M20x: Análisis Económico para Invitados",
+  "metaDescription": "Reseña de los Audio-Technica ATH-M20x: la forma más económica y fiable de equipar una mesa de 3 o 4 invitados sin fugas de audio al micrófono.",
+  "primaryKeyword": "audio technica ath m20x analisis",
+  "secondaryKeywords": [
+    "audio technica ath m20x analisis amazon",
+    "audio technica ath m20x analisis espana",
+    "audio technica ath m20x analisis precio",
+    "auriculares monitorizacion"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product) orientada a comparar y elegir Audio-Technica ATH-M20x, Audio-Technica ATH-M40x, Sony MDR-7506 en Amazon.",
+  "amazonBrandsModels": [
+    "Audio-Technica ATH-M20x",
+    "Audio-Technica ATH-M40x",
+    "Sony MDR-7506",
+    "Sennheiser HD 280 Pro"
+  ],
+  "gearSpecBadge": {
+    "category": "Auriculares Cerrados de Estudio Económicos",
+    "connectivity": "Cable fijo 3 m (3,5 mm + adaptador 6,35 mm)",
+    "gainOrResolution": "47 Ω impedancia · 96 dB sensibilidad · Drivers 40 mm",
+    "idealRoom": "Equipar mesas de 2 a 4 invitados con bajo presupuesto y cero bleed",
+    "keyAlert": "Cable fijo no desmontable; en sesiones de +2 horas las almohadillas aprietan algo más que los M40x"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-02",
+  "publishedAt": "2027-03-02",
+  "updatedAt": "2027-03-02",
+  "readTime": "8 min de lectura",
+  "wordCount": 1498,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Los Audio-Technica ATH-M20x son la opción más rentable en Amazon para equipar los puestos de invitados en una mesa de podcast. Por alrededor de 50 euros ofrecen un diseño cerrado circumaural que evita fugas de sonido hacia el micrófono, una impedancia de 47 ohmios fácil de mover desde cualquier interfaz o distribuidor económico y una resistencia mecánica probada frente a golpes y tirones diarios.",
+  "comparisonTable": {
+    "caption": "Audio-Technica ATH-M20x frente a sus rivales directos de estudio en Amazon",
+    "headers": [
+      "Modelo",
+      "Impedancia",
+      "Cable",
+      "Aislamiento de fugas",
+      "Precio aproximado"
+    ],
+    "rows": [
+      [
+        "Audio-Technica ATH-M20x",
+        "47 Ω",
+        "Fijo recto de 3 m",
+        "Bueno (circumaural cerrado)",
+        "48 € – 59 €"
+      ],
+      [
+        "Audio-Technica ATH-M40x",
+        "35 Ω",
+        "Desmontable (incluye 2 cables)",
+        "Muy bueno (mejor sellado)",
+        "95 € – 110 €"
+      ],
+      [
+        "Sony MDR-7506",
+        "63 Ω",
+        "Fijo en espiral (3 m)",
+        "Bueno (muy ligero)",
+        "95 € – 115 €"
+      ],
+      [
+        "Sennheiser HD 280 Pro",
+        "64 Ω",
+        "Fijo en espiral (1–3 m)",
+        "Máximo (-32 dB pasivo)",
+        "90 € – 115 €"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Audio-Technica ATH-M20x",
+      "badge": "Producto Analizado",
+      "bestFor": "Equipar 2, 3 o 4 puestos de invitados en mesa con auriculares cerrados fiables sin disparar el presupuesto.",
+      "category": "Auriculares Cerrados de Monitorización",
+      "connectivity": "Jack 3,5 mm estéreo + adaptador 6,35 mm a presión",
+      "keySpecHighlight": "47 Ω · Drivers 40 mm · Cable de 3 metros",
+      "priceRange": "48 € – 59 €",
+      "keySpecs": [
+        "Transductores dinámicos de 40 mm con imanes de neodimio y bobinas de aluminio recubierto de cobre",
+        "Diseño cerrado circumaural que rodea la oreja para contener el retorno de voz en grabaciones",
+        "Impedancia de 47 ohmios compatible con grabadoras portátiles, interfaces USB y distribuidores tipo HA400",
+        "Cable recto de 3 metros con salida por un solo lado (izquierdo) para no estorbar en mesa"
+      ],
+      "pros": [
+        "Precio imbatible: puedes comprar 3 unidades por lo que cuesta un solo par de gama alta",
+        "Cable largo de 3 metros muy práctico para llegar al distribuidor bajo la mesa",
+        "Sonido claro en medios vocales sin exceso artificial de agudos fatigantes"
+      ],
+      "cons": [
+        "El cable es fijo y no se puede sustituir fácilmente si se rompe con los años",
+        "No se pliegan y sus copas no giran 90 grados para monitorizar con un solo oído"
+      ],
+      "analysis": "Los Audio-Technica ATH-M20x no pretenden ser unos auriculares de masterización audiófila, y precisamente por eso encajan tan bien en el podcasting real. Cuando montas un estudio para cuatro personas, gastar 150 euros por cabeza en auriculares supone 600 euros antes de comprar el primer micrófono. Con los M20x inviertes menos de 220 euros en los cuatro pares y obtienes un aislamiento sólido que impide que el retorno de voz o el clic de las sintonías se cuele por los micrófonos, además de un cable largo de 3 metros con salida unilateral que evita enredos.",
+      "queryES": "Audio-Technica ATH-M20x auriculares estudio",
+      "queryUS": "Audio-Technica ATH-M20x studio headphones"
+    },
+    {
+      "name": "Audio-Technica ATH-M40x",
+      "badge": "Hermano Mayor Más Preciso",
+      "bestFor": "El puesto del presentador o editor del podcast que busca respuesta más plana y cable desmontable.",
+      "category": "Auriculares Cerrados de Estudio",
+      "connectivity": "2 cables desmontables (espiral + recto) con bloqueo",
+      "keySpecHighlight": "35 Ω · Respuesta plana · Plegables",
+      "priceRange": "95 € – 110 €",
+      "keySpecs": [
+        "Drivers de 40 mm con respuesta en frecuencia más neutra y extendida (15 Hz – 24 kHz)",
+        "Copas giratorias 90 grados y diseño plegable para guardar en mochila",
+        "Sistema de cable desmontable con giro de bloqueo (incluye cable recto y en espiral)"
+      ],
+      "pros": [
+        "Mucho más fiables para editar música, ecualizar voces y controlar niveles LUFS",
+        "Almohadillas ligeramente más suaves y posibilidad de cambiar el cable si se daña"
+      ],
+      "cons": [
+        "Cuestan prácticamente el doble que los ATH-M20x"
+      ],
+      "analysis": "Si comparas dentro de la misma marca, los ATH-M40x son el paso lógico para ti como productor o editor del programa. Suenan más equilibrados que los M20x y permiten sustituir el cable con facilidad, pero para invitados que solo van a escuchar la charla durante una hora, pagar el doble rara vez compensa.",
+      "queryES": "Audio-Technica ATH-M40x auriculares",
+      "queryUS": "Audio-Technica ATH-M40x studio headphones"
+    },
+    {
+      "name": "Sony MDR-7506",
+      "badge": "Clásico Ligero de Radio",
+      "bestFor": "Locutores que graban episodios largos de 2+ horas y priorizan ligereza extrema y claridad en medios-agudos.",
+      "category": "Auriculares Cerrados Broadcast",
+      "connectivity": "Cable fijo en espiral 3 m (3,5 mm + adaptador roscado)",
+      "keySpecHighlight": "63 Ω · 230 gramos · Plegables",
+      "priceRange": "95 € – 115 €",
+      "keySpecs": [
+        "Peso muy contenido de 230 gramos con diadema metálica flexible",
+        "Énfasis marcado en medios-agudos que revela al instante sibilancias y ruidos de boca",
+        "Repuestos de almohadillas muy baratos y fáciles de encontrar en todo el mundo"
+      ],
+      "pros": [
+        "Extremadamente cómodos en sesiones largas y muy ligeros sobre la cabeza",
+        "Detectan al segundo cualquier roce de ropa o zumbido eléctrico durante la grabación"
+      ],
+      "cons": [
+        "El cable en espiral pesa un poco y puede rozar la mesa si el distribuidor está lejos",
+        "Cuestan el doble que los ATH-M20x"
+      ],
+      "analysis": "Los Sony MDR-7506 llevan décadas en emisoras de radio por su ligereza y su capacidad para exponer fallos en la voz al instante. Frente a los ATH-M20x son más cómodos tras dos horas seguidas y revelan más detalle en agudos, pero para equipar tres o cuatro sillas de invitados duplican el presupuesto.",
+      "queryES": "Sony MDR-7506 auriculares estudio",
+      "queryUS": "Sony MDR-7506 professional studio headphones"
+    },
+    {
+      "name": "Sennheiser HD 280 Pro",
+      "badge": "Máximo Aislamiento Pasivo",
+      "bestFor": "Estudios ruidosos o locutores que escuchan el retorno muy alto cerca de micrófonos sensibles.",
+      "category": "Auriculares Cerrados de Alto Aislamiento",
+      "connectivity": "Cable fijo en espiral · 64 Ω",
+      "keySpecHighlight": "Hasta 32 dB de atenuación pasiva",
+      "priceRange": "90 € – 115 €",
+      "keySpecs": [
+        "Atenuación de ruido exterior de hasta 32 dB gracias a su sellado firme",
+        "Diadema acolchada con copas sustituibles y diseño plegable",
+        "Impedancia de 64 ohmios apta para cualquier interfaz de escritorio"
+      ],
+      "pros": [
+        "Aíslan mejor que casi cualquier otro auricular dinámico en este rango de precio",
+        "Cero fugas de audio hacia el micrófono incluso a volúmenes altos"
+      ],
+      "cons": [
+        "La presión de la diadema sobre la cabeza es bastante firme; con gafas pueden apretar",
+        "Precio cercano al doble de los ATH-M20x"
+      ],
+      "analysis": "Si grabas en un entorno con tráfico exterior o tienes un invitado que necesita escuchar el retorno a un volumen altísimo, los Sennheiser HD 280 Pro ofrecen el sellado más hermético de la comparativa. Para mesas normales de estudio doméstico, los ATH-M20x ya aíslan suficiente sin apretar tanto ni costar el doble.",
+      "queryES": "Sennheiser HD 280 Pro auriculares",
+      "queryUS": "Sennheiser HD 280 Pro headphones"
+    }
+  ],
+  "sections": [
+    {
+      "id": "construccion-y-comodidad-invitados",
+      "heading": "Construcción, peso y comodidad para invitados con o sin gafas",
+      "level": 2,
+      "paragraphs": [
+        "Con apenas 190 gramos sin cable, los Audio-Technica ATH-M20x son sorprendentemente ligeros sobre la cabeza. La diadema combina un núcleo metálico flexible con acolchado sintético que se adapta bien a distintos tamaños de cabeza sin dar sensación de fragilidad.",
+        "Las almohadillas son de polipiel suave y rodean la oreja (circumaurales). En grabaciones estándar de 45 a 75 minutos resultan cómodos incluso para invitados con gafas; a partir de la segunda hora continua se nota una presión ligeramente mayor que en unos Beyerdynamic DT 770 Pro de terciopelo, algo normal en esta franja de precio."
+      ]
+    },
+    {
+      "id": "aislamiento-acustico-en-mesa",
+      "heading": "Aislamiento acústico: ¿se cuela el audio en el micrófono?",
+      "level": 2,
+      "paragraphs": [
+        "En un podcast con varios micrófonos abiertos, la primera obligación del auricular no es tener unos graves espectaculares, sino evitar que el sonido salga hacia afuera y entre por el micrófono (bleed). Los ATH-M20x sellan muy bien alrededor del pabellón auditivo siempre que mantengas un volumen de monitorización normal.",
+        "Si además lanzas sintonías de entrada o audios de WhatsApp mientras alguien habla, su diseño cerrado contiene eficazmente esas frecuencias medias para que las pistas de voz queden limpias en edición."
+      ],
+      "callout": {
+        "label": "Nota de mantenimiento",
+        "text": "Con el uso intensivo de muchos invitados distintos, las almohadillas de polipiel suelen pelarse al cabo de 18–24 meses. Puedes comprar recambios compatibles en Amazon por unos 12 euros y dejarlos como nuevos en dos minutos."
+      }
+    },
+    {
+      "id": "perfil-sonoro-y-edicion",
+      "heading": "Cómo suenan: ¿sirven para editar o solo para grabar?",
+      "level": 2,
+      "paragraphs": [
+        "Los ATH-M20x ofrecen un perfil orientado al trabajo vocal: medios presentes para entender cada consonante con claridad, agudos contenidos que no cansan el oído y un ligero refuerzo en graves medios que hace agradable escuchar una conversación.",
+        "Sirven perfectamente para editar diálogos, cortar silencios, limpiar respiraciones y nivelar voces en Audacity, Reaper o Premiere. Si ya compones música o haces diseño sonoro complejo con subgraves profundos, notarás que por debajo de 50 Hz pierden definición frente a los ATH-M40x o ATH-M50x."
+      ]
+    },
+    {
+      "id": "cable-3-metros-y-distribuidores",
+      "heading": "El detalle clave del cable recto de 3 metros y los 47 ohmios",
+      "level": 2,
+      "paragraphs": [
+        "Para montar una mesa fija de 3 o 4 personas, el cable recto de 3 metros con salida única por la copa izquierda es una bendición: llega sin tiranteces hasta un distribuidor de auriculares escondido debajo de la mesa sin necesidad de alargadores.",
+        "Sus 47 ohmios de impedancia y 96 dB de sensibilidad permiten moverlos con holgura tanto desde una RødeCaster o Zoom PodTrak P4 como desde amplificadores económicos tipo Behringer HA400 o Mackie HM-4."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Veredicto de compra: ¿M20x para todos o combinar modelos?",
+    "paragraphs": [
+      "La estrategia más inteligente en Amazon si estás montando un estudio para varias personas es comprar 2 o 3 unidades de Audio-Technica ATH-M20x para los puestos de invitados y reservar un presupuesto algo mayor (como los ATH-M40x, Sony MDR-7506 o Beyerdynamic DT 770 Pro) únicamente para tus propios auriculares de anfitrión y editor.",
+      "Si grabas en solitario y sabes que también vas a mezclar música o trabajar cuatro horas diarias con los cascos puestos, merece la pena estirar hasta los ATH-M40x por su cable desmontable y mayor neutralidad. Pero como auricular de batalla fiable para invitados en mesa, los ATH-M20x siguen siendo imbatibles por debajo de 60 euros."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Los Audio-Technica ATH-M20x incluyen el adaptador grande de 6,35 mm?",
+      "answer": "Sí. Vienen con conector estándar de 3,5 mm e incluyen en la caja un adaptador a presión de 6,35 mm (1/4 pulgada) para enchufarlos directo a interfaces de audio y distribuidores."
+    },
+    {
+      "question": "¿Existe versión Bluetooth de los ATH-M20x y sirve para podcast?",
+      "answer": "Sí existe el modelo ATH-M20xBT, pero no es recomendable para monitorizar grabaciones de podcast porque el Bluetooth introduce latencia (retardo) que te hará escuchar tu propia voz con eco molesto."
+    },
+    {
+      "question": "¿Qué diferencia real hay entre los ATH-M20x y los ATH-M30x?",
+      "answer": "Los M30x añaden diseño plegable y una ligera mejora en detalle de agudos, pero mantienen el cable fijo no desmontable. En relación calidad-precio para invitados suele compensar quedarse en los M20x o saltar directamente a los M40x."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-auriculares-estudio-podcast",
+    "impedancia-auriculares-estudio-32-80-250-ohmios",
+    "auriculares-cerrados-vs-abiertos-podcast",
+    "que-son-lufs-volumen-estandar-podcast-spotify-youtube",
+    "mejores-microfonos-podcast",
+    "mejores-microfonos-inalambricos-solapa-podcast"
+  ]
+}

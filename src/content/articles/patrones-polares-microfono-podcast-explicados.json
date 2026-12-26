@@ -1,0 +1,204 @@
+{
+  "id": 100,
+  "slug": "patrones-polares-microfono-podcast-explicados",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "microfonos-podcast",
+  "title": "Patrones Polares Explicados: Cardioide, Bidireccional y Omni",
+  "metaDescription": "Qué patrón polar necesitas según grabes solo, frente a un invitado o en mesa redonda, y cómo leer un diagrama polar antes de comprar.",
+  "primaryKeyword": "patrones polares microfono cardioide podcast",
+  "secondaryKeywords": [
+    "patrones polares microfono cardioide podcast guia",
+    "patrones polares microfono cardioide podcast estudio podcast",
+    "microfonos podcast"
+  ],
+  "searchIntentSummary": "Intención educativa y técnica paso a paso para resolver: patrones polares microfono cardioide podcast.",
+  "amazonBrandsModels": [],
+  "gearSpecBadge": {
+    "category": "Guía Acústica de Directividad",
+    "connectivity": "Aplica a micrófonos dinámicos, condensador, USB y XLR",
+    "gainOrResolution": "Rechazo cardioide a 180°: -15 a -25 dB · Nulo figura en 8 a 90°: > -30 dB",
+    "idealRoom": "Cardioide en salas sin tratar · Figura en 8/Omni solo en salas tratadas",
+    "keyAlert": "Un patrón omnidireccional recoge todo el eco de la habitación en 360 grados"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-15",
+  "publishedAt": "2027-01-15",
+  "updatedAt": "2027-01-15",
+  "readTime": "6 min de lectura",
+  "wordCount": 1199,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El patrón polar indica desde qué direcciones recoge el sonido un micrófono. Para el 90 % de los podcasts, el patrón cardioide (o supercardioide) es la mejor elección porque capta tu voz frontal y rechaza el eco trasero y el ruido de teclados. El bidireccional sirve para dos voces frente a frente con un solo micro, y el omnidireccional para mesas redondas en salas silenciosas.",
+  "comparisonTable": {
+    "caption": "Comparativa de patrones polares habituales en podcasting",
+    "headers": [
+      "Patrón polar",
+      "Ángulo de captación",
+      "Punto de mayor rechazo",
+      "Efecto de proximidad",
+      "Uso ideal en podcast"
+    ],
+    "rows": [
+      [
+        "Cardioide",
+        "Frontal (~130°)",
+        "Parte trasera (180°)",
+        "Moderado a alto",
+        "Locutor único o entrevistas con un micro por persona"
+      ],
+      [
+        "Supercardioide / Hipercardioide",
+        "Frontal estrecho (~115°)",
+        "Laterales traseros (120°–126°)",
+        "Alto",
+        "Salas ruidosas o mesas con varios micrófonos juntos"
+      ],
+      [
+        "Bidireccional (Figura en 8)",
+        "Frontal y trasero (0° y 180°)",
+        "Laterales exactos (90° y 270°)",
+        "Muy alto",
+        "Entrevista cara a cara compartiendo un único micrófono"
+      ],
+      [
+        "Omnidireccional",
+        "360° completos",
+        "Ninguno",
+        "Nulo (sin realce de graves)",
+        "Mesa redonda en estudio tratado o solapas (lavalier)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Logitech for Creators Blue Yeti",
+      "badge": "Referencia Multipatrón USB",
+      "bestFor": "Creadores que quieren experimentar con cardioide, bidireccional y omnidireccional en un solo micrófono USB.",
+      "category": "Micrófono Condensador Multipatrón",
+      "connectivity": "USB (Mini-USB/USB-C según revisión)",
+      "keySpecHighlight": "4 patrones polares seleccionables con dial físico",
+      "priceRange": "110 € – 135 €",
+      "keySpecs": [
+        "Triple cápsula de condensador de 14 mm con selector físico trasero",
+        "Modos Cardioide, Bidireccional, Omnidireccional y Estéreo",
+        "Control de ganancia físico, botón mute y salida de auriculares sin latencia"
+      ],
+      "pros": [
+        "Permite grabar solo en cardioide o hacer entrevistas cara a cara en bidireccional",
+        "Muy didáctico para escuchar al instante cómo cambia el sonido de la sala"
+      ],
+      "cons": [
+        "Al ser condensador sensible, en modo omni capta muchísimo eco doméstico"
+      ],
+      "analysis": "El Blue Yeti ilustra mejor que ningún otro modelo doméstico cómo cambia la grabación al girar la rueda trasera de patrón polar: en cardioide aísla tu voz, mientras que al pasar a omnidireccional la sala entera entra en la mezcla.",
+      "queryES": "Blue Yeti microfono USB multipatron",
+      "queryUS": "Blue Yeti USB multipattern microphone"
+    },
+    {
+      "name": "Røde PodMic",
+      "badge": "Estándar Cardioide Dinámico",
+      "bestFor": "Podcasters que graban en habitaciones normales y buscan rechazo trasero limpio por XLR.",
+      "category": "Micrófono Dinámico Cardioide",
+      "connectivity": "XLR balanceado",
+      "keySpecHighlight": "Patrón cardioide estricto · Filtro antipop interno",
+      "priceRange": "95 € – 115 €",
+      "keySpecs": [
+        "Cápsula dinámica cardioide optimizada para voz hablada",
+        "Cuerpo metálico con soporte basculante integrado",
+        "Rejilla doble de acero con capa interna contra oclusivas"
+      ],
+      "pros": [
+        "Rechaza eficazmente el ruido del ordenador y el sangrado de otro invitado",
+        "Construcción muy sólida y perfil vocal con presencia en medios"
+      ],
+      "cons": [
+        "Exige interfaz con al menos 55–60 dB de ganancia limpia"
+      ],
+      "analysis": "Frente a los modelos multipatrón, un dinámico cardioide puro como el Røde PodMic sacrifica versatilidad para ofrecer la máxima limpieza en habitaciones sin tratamiento acústico.",
+      "queryES": "Rode PodMic microfono dinamico XLR",
+      "queryUS": "Rode PodMic dynamic XLR microphone"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-leer-diagrama-polar",
+      "heading": "Cómo leer un diagrama polar antes de comprar un micrófono",
+      "level": 2,
+      "paragraphs": [
+        "Cuando abres la ficha técnica de un micrófono, verás un gráfico circular dividido en grados (0° arriba, 90° a la derecha, 180° abajo) con círculos concéntricos que representan atenuación en decibelios, normalmente en saltos de 5 dB.",
+        "El centro del gráfico marca el punto de referencia (0° es hacia donde apunta la cápsula). Cuanto más cerca esté la línea curva del borde exterior en un ángulo concreto, más volumen capta desde esa dirección; cuando la curva se hunde hacia el centro, indica un «nulo» o zona donde el micrófono apenas escucha el sonido."
+      ],
+      "callout": {
+        "label": "Ojo con los micrófonos de dirección lateral",
+        "text": "Muchos micrófonos de condensador (como el Blue Yeti o el Røde NT1) captan por el lateral frontal donde va el logotipo, NO por la punta superior. Hablarles por arriba reduce la claridad y arruina el patrón cardioide."
+      }
+    },
+    {
+      "id": "cardioide-y-supercardioide",
+      "heading": "Cardioide y supercardioide: los reyes del podcast en estudio y casa",
+      "level": 2,
+      "paragraphs": [
+        "El patrón cardioide recibe su nombre porque su gráfico dibuja un corazón invertido. Recoge con máxima fidelidad lo que ocurre frente a la cápsula y atenúa progresivamente los laterales hasta alcanzar su mayor rechazo justo detrás, a 180 grados. Es la razón por la que colocamos el micrófono apuntando hacia nuestra boca y dando la espalda al teclado o al ventilador del ordenador.",
+        "El supercardioide y el hipercardioide estrechan todavía más el cono frontal, lo que ayuda en mesas donde dos locutores se sientan muy juntos. A cambio, generan un pequeño lóbulo de sensibilidad justo por detrás (180°) y desplazan los puntos de silencio máximo hacia los ángulos laterales traseros (unos 120°–126°), por lo que conviene no colocar una pared reflectante o un monitor justo detrás del micrófono."
+      ]
+    },
+    {
+      "id": "patron-bidireccional-figura-8",
+      "heading": "Bidireccional (Figura en 8): cuándo sirve y su truco de rechazo lateral",
+      "level": 2,
+      "paragraphs": [
+        "El patrón bidireccional capta exactamente igual por delante (0°) y por detrás (180°), mientras que crea dos nulos profundos a 90 y 270 grados. Su uso clásico en podcasting es grabar una entrevista rápida con dos personas sentadas frente a frente compartiendo un único micrófono multipatrón en el centro de la mesa.",
+        "Tiene dos contrapartidas importantes: primero, ambos locutores quedan grabados en la misma pista de audio, por lo que no podrás ecualizar o subir el volumen de uno sin afectar al otro; segundo, el efecto de proximidad es más intenso que en el cardioide. Sin embargo, si tienes un ruido constante en un lateral —como una ventana a la calle—, girar el micrófono para que ese ruido quede exactamente a 90 grados aprovecha su rechazo más profundo."
+      ]
+    },
+    {
+      "id": "patron-omnidireccional",
+      "heading": "Omnidireccional: naturalidad sin efecto de proximidad, pero enemigo del eco",
+      "level": 2,
+      "paragraphs": [
+        "Un micrófono omnidireccional mide únicamente la presión del aire y responde igual en los 360 grados. Al no depender de la diferencia de presión entre dos caras del diafragma, carece de efecto de proximidad: aunque te acerques o te alejes unos centímetros, los graves de tu voz no se disparan artificialmente, ofreciendo un timbre muy natural.",
+        "Por eso los micrófonos de solapa (lavalier) inalámbricos suelen ser omnidireccionales: si giras la cabeza al hablar, tu voz no desaparece. En cambio, usar un micrófono de mesa en modo omnidireccional dentro de un dormitorio vacío recogerá la reverberación de las cuatro paredes, las pisadas y cualquier ruido lejano, sonando hueco y distante."
+      ]
+    },
+    {
+      "id": "elegir-patron-segun-tu-grabacion",
+      "heading": "Guía rápida: qué patrón polar elegir según tu formato de podcast",
+      "level": 2,
+      "paragraphs": [
+        "Si grabas en solitario en una habitación normal, usa siempre un micrófono cardioide (dinámico si la sala no está tratada). Si grabáis dos o tres personas en la misma mesa y queréis edición profesional, la regla de oro es un micrófono cardioide o supercardioide para cada boca, colocados de modo que la parte trasera de cada micro apunte hacia el compañero.",
+        "Reserva el modo bidireccional únicamente para emergencias de viaje con un solo micrófono para dos personas, y utiliza el omnidireccional solo con micrófonos de solapa pegados al pecho o en cabinas acústicas muy secas para mesas redondas informales."
+      ],
+      "bullets": [
+        "1 persona en casa: Cardioide dinámico a 8–12 cm.",
+        "2 personas con presupuesto para 2 micros: 2x Cardioide o Supercardioide en pistas separadas.",
+        "2 personas con 1 solo micro multipatrón: Bidireccional cara a cara."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Un micrófono multipatrón suena mejor que uno cardioide fijo?",
+      "answer": "No necesariamente. Un micrófono cardioide dedicado suele optimizar mejor su cámara acústica para el rechazo trasero; los multipatrón aportan flexibilidad si de verdad vas a alternar entre solo, entrevistas cara a cara y música."
+    },
+    {
+      "question": "¿Qué es el efecto de proximidad y en qué patrón se nota más?",
+      "answer": "Es el refuerzo de frecuencias graves que ocurre al acercar mucho la boca a la cápsula. Es inexistente en micrófonos omnidireccionales, notable en cardioides y máximo en los bidireccionales."
+    },
+    {
+      "question": "¿Dónde debo colocar el teclado respecto a un micrófono cardioide?",
+      "answer": "Justo detrás de la cápsula (en la zona de 180 grados), nunca delante o justo debajo del eje frontal de captación, para que el patrón cardioide lo atenúe al máximo."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-microfonos-podcast",
+    "shure-sm7b",
+    "shure-mv7-plus",
+    "rode-podmic-usb",
+    "mejores-microfonos-inalambricos-solapa-podcast",
+    "mejores-grabadoras-portatiles-podcast"
+  ]
+}

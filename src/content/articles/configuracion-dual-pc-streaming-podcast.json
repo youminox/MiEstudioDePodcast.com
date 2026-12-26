@@ -1,0 +1,183 @@
+{
+  "id": 218,
+  "slug": "configuracion-dual-pc-streaming-podcast",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "interfaces-mezcladoras-audio",
+  "title": "Cómo Conectar una Consola de Podcast a Dos Ordenadores (Dual PC)",
+  "metaDescription": "Aprovecha el doble puerto USB-C de consolas modernas para dedicar un equipo a grabar/emitir y otro a invitados o presentaciones.",
+  "primaryKeyword": "como configurar dual pc audio streaming podcast",
+  "secondaryKeywords": [
+    "como configurar dual pc audio streaming podcast guia",
+    "como configurar dual pc audio streaming podcast estudio podcast",
+    "interfaces mezcladoras audio"
+  ],
+  "searchIntentSummary": "Intención educativa y técnica paso a paso para resolver: como configurar dual pc audio streaming podcast.",
+  "amazonBrandsModels": [],
+  "gearSpecBadge": {
+    "category": "Enrutamiento de Audio Dual PC",
+    "connectivity": "Doble puerto USB-C nativo (USB 1 + USB 2)",
+    "gainOrResolution": "24-bit / 48 kHz con Mix-Minus por hardware",
+    "idealRoom": "Estudios de streaming, videopodcast en directo y entrevistas remotas",
+    "keyAlert": "Sin doble USB-C nativo tendrás que enlazar dos interfaces con riesgo de bucles de masa"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-15",
+  "publishedAt": "2027-03-15",
+  "updatedAt": "2027-03-15",
+  "readTime": "6 min de lectura",
+  "wordCount": 1069,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La forma más limpia y sin latencia de configurar audio en Dual PC es usar una consola o interfaz con doble puerto USB-C independiente (como la RødeCaster Pro II, RødeCaster Duo o Mackie DLZ Creator). Conectas el puerto USB 1 al PC de grabación/OBS y el USB 2 al portátil de invitados o juegos; la consola gestiona el Mix-Minus interno para que nadie escuche eco.",
+  "comparisonTable": {
+    "caption": "Métodos para enrutar audio entre dos ordenadores en podcast y streaming",
+    "headers": [
+      "Método de conexión",
+      "Latencia y estabilidad",
+      "Control de Mix-Minus",
+      "Complejidad de cables"
+    ],
+    "rows": [
+      [
+        "Consola con doble USB-C nativo",
+        "Mínima (hardware dedicado)",
+        "Automático por canal USB",
+        "Muy baja (2 cables USB-C)"
+      ],
+      [
+        "Interfaz + cable analógico TRRS/Línea",
+        "Baja, posible zumbido de masa",
+        "Manual (requiere aislador de bucle)",
+        "Media (cables TRS + aislador)"
+      ],
+      [
+        "Red local (VBAN / NDI Audio)",
+        "Variable según red Wi-Fi/Ethernet",
+        "Por software (Voicemeeter)",
+        "Nula en cables, alta en ajustes"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "RødeCaster Pro II",
+      "badge": "Referencia Dual PC 4 Canales",
+      "bestFor": "Estudios de videopodcast o streaming con varios micrófonos que separan grabación e invitados en dos ordenadores.",
+      "category": "Consola de Producción Integrada",
+      "connectivity": "2x USB-C independientes, 4x XLR/TRS, Bluetooth, microSD",
+      "keySpecHighlight": "USB 1 (Principal/Multipista) + USB 2 (Secundario Mix-Minus)",
+      "priceRange": "620 € – 690 €",
+      "keySpecs": [
+        "Dos puertos USB-C simultáneos que aparecen como tarjetas de sonido independientes",
+        "Cuatro previos Revolution de 76 dB y faders físicos asignables",
+        "Matriz de enrutamiento personalizada por salida para evitar retornos de voz"
+      ],
+      "pros": [
+        "Elimina por completo los cables analógicos cruzados y los zumbidos de tierra entre dos PC",
+        "El puerto USB 1 puede enviar multipista al DAW mientras el USB 2 gestiona Zoom o Discord"
+      ],
+      "cons": [
+        "Solo el puerto USB 1 entrega la mezcla multipista completa; el USB 2 envía mezcla estéreo"
+      ],
+      "analysis": "La RødeCaster Pro II está pensada específicamente para flujos Dual PC profesionales. Puedes asignar un fader físico exclusivo al ordenador secundario (USB 2) donde corren Discord, Riverside o un juego, mientras el ordenador principal (USB 1) recibe todas las pistas separadas en OBS o Reaper sin sobrecargar su CPU.",
+      "queryES": "RodeCaster Pro II consola podcast",
+      "queryUS": "RodeCaster Pro II integrated audio production studio"
+    },
+    {
+      "name": "RødeCaster Duo",
+      "badge": "Dual PC Compacta",
+      "bestFor": "Creadores en solitario o dúos que quieren enrutamiento Dual USB-C ocupando la mitad de escritorio.",
+      "category": "Consola de Producción Integrada",
+      "connectivity": "2x USB-C independientes, 2x XLR/TRS, Bluetooth, microSD",
+      "keySpecHighlight": "Misma arquitectura Dual USB-C en formato reducido",
+      "priceRange": "480 € – 540 €",
+      "keySpecs": [
+        "Dos interfaces USB-C integradas con fader físico dedicado para el segundo equipo",
+        "Dos previos de 76 dB y receptor inalámbrico Series IV incorporado",
+        "Procesamiento APHEX en tiempo real antes de enviar la señal a ambos PC"
+      ],
+      "pros": [
+        "Mantiene la misma flexibilidad Dual PC que la Pro II a un precio más contenido",
+        "Permite grabar respaldo en microSD mientras emites desde el PC de streaming"
+      ],
+      "cons": [
+        "Limitada a dos entradas XLR físicas"
+      ],
+      "analysis": "Si grabas solo o con un copresentador presencial y usas un portátil aparte para presentaciones, vídeos o llamadas de invitados, la RødeCaster Duo ofrece exactamente la misma matriz Dual USB-C que su hermana mayor sin ocupar medio escritorio.",
+      "queryES": "RodeCaster Duo consola podcast",
+      "queryUS": "RodeCaster Duo integrated audio production studio"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-usar-dual-pc",
+      "heading": "Por qué separar el PC de grabación del PC de invitados o juegos",
+      "level": 2,
+      "paragraphs": [
+        "En un videopodcast con varias cámaras 4K, captura de pantalla o emisión en directo simultánea, cargar todo en un único ordenador suele provocar caídas de fotogramas, ventiladores al máximo cerca del micrófono o cortes de audio cuando abres un navegador pesado.",
+        "Al dividir tareas en dos equipos, el PC principal (o de streaming) se dedica en exclusiva a codificar vídeo en OBS y grabar las pistas multipista en tu DAW o en tarjeta microSD. El segundo ordenador queda libre para ejecutar Zoom, Riverside, Discord, reproducir vídeos de YouTube o correr un juego sin que sus notificaciones o picos de CPU arruinen la grabación."
+      ]
+    },
+    {
+      "id": "esquema-conexion-usb-c",
+      "heading": "Cómo cablear los puertos USB 1 y USB 2 paso a paso",
+      "level": 2,
+      "paragraphs": [
+        "Conecta el puerto etiquetado como USB 1 de tu consola al ordenador de grabación o streaming. Este puerto principal suele transportar tanto la salida estéreo lista para emitir como los canales multipista independientes (micrófonos, música, invitado) para editar después.",
+        "Conecta el puerto USB 2 al segundo ordenador (el de llamadas, presentaciones o juegos). En Windows o macOS de ese segundo equipo, selecciona la consola (por ejemplo, RødeCaster USB 2) como dispositivo tanto de entrada (micrófono) como de salida (altavoces). De este modo, todo lo que suene en ese portátil entrará en un fader propio de tu consola."
+      ],
+      "callout": {
+        "label": "Regla de oro para evitar ecos",
+        "text": "En la consola, activa siempre Mix-Minus en el canal USB 2 para que el segundo ordenador reciba tus micrófonos y cortinillas, pero nunca reciba su propia señal de vuelta."
+      }
+    },
+    {
+      "id": "enrutamiento-en-obs-y-daw",
+      "heading": "Ajustes clave en OBS Studio y en el software de llamadas",
+      "level": 2,
+      "paragraphs": [
+        "En el ordenador principal donde abres OBS Studio, desactiva los dispositivos de audio de escritorio por defecto para no duplicar sonidos del sistema. Añade únicamente la entrada principal de tu consola (USB 1 Main Stereo) como fuente de audio del directo, y deja que la mezcla final de volúmenes se haga con los faders físicos.",
+        "En el segundo ordenador, dentro de Discord, Zoom o Teams, desactiva la supresión de ruido agresiva y el ajuste automático de ganancia: tu consola ya está aplicando compresión y puerta de ruido limpias por hardware, y el procesado doble suele recortar el final de las palabras."
+      ],
+      "bullets": [
+        "Usa cables USB-C a USB-C certificados para datos de alta velocidad (evita cables solo de carga).",
+        "Fija la frecuencia de muestreo en 48 kHz / 24 bits en ambos ordenadores para evitar desincronización de reloj."
+      ]
+    },
+    {
+      "id": "alternativa-sin-doble-usb",
+      "heading": "Qué hacer si tu interfaz actual solo tiene un puerto USB",
+      "level": 2,
+      "paragraphs": [
+        "Si ya tienes una interfaz tradicional de un solo USB (como una Scarlett 2i2 o Vocaster Two), todavía puedes montar un sistema Dual PC uniendo las salidas de línea de una tarjeta con las entradas de línea del segundo equipo mediante cables TRS balanceados.",
+        "Ten en cuenta dos precauciones: es muy probable que aparezca un zumbido eléctrico (bucle de masa) al compartir corriente entre dos ordenadores, lo que obliga a intercalar un aislador de ruido de tierra (ground loop isolator), y perderás el Mix-Minus automático si la interfaz no permite enrutamiento personalizado por salida."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Necesito dos interfaces de audio distintas para hacer Dual PC?",
+      "answer": "No si utilizas una consola con doble puerto USB-C nativo como la RødeCaster Duo o Pro II. Una sola unidad actúa como dos tarjetas de sonido independientes sin cables analógicos intermedios."
+    },
+    {
+      "question": "¿Por qué escucho un zumbido agudo al conectar dos ordenadores por cable minijack?",
+      "answer": "Se debe a un bucle de masa eléctrico entre las fuentes de alimentación de ambos PC. Se soluciona usando una conexión digital doble USB-C o colocando un aislador pasivo de bucle de masa en el cable de audio."
+    },
+    {
+      "question": "¿Puedo usar el segundo PC como servidor de música y vídeos sin que el invitado escuche eco?",
+      "answer": "Sí. Si la música sale por el USB 2 y tienes activado Mix-Minus en ese canal, el invitado escuchará tu micrófono, pero el USB 2 no recibirá su propio audio de vuelta."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-interfaces-audio-podcast",
+    "mejores-consolas-mezcladoras-podcast",
+    "rodecaster-pro-ii",
+    "focusrite-scarlett-2i2-4th-gen",
+    "mejores-microfonos-podcast",
+    "mejores-microfonos-inalambricos-solapa-podcast"
+  ]
+}

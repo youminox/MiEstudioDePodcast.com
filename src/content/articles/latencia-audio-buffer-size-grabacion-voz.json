@@ -1,0 +1,198 @@
+{
+  "id": 110,
+  "slug": "latencia-audio-buffer-size-grabacion-voz",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "interfaces-mezcladoras-audio",
+  "title": "Latencia de Audio y Buffer Size: Monitoriza tu Voz sin Retraso",
+  "metaDescription": "Qué tamaño de búfer (64, 128 o 256 samples) elegir al grabar vs editar y cómo activar la monitorización directa hardware a latencia cero.",
+  "primaryKeyword": "latencia audio buffer size grabacion podcast",
+  "secondaryKeywords": [
+    "latencia audio buffer size grabacion podcast guia",
+    "latencia audio buffer size grabacion podcast estudio podcast",
+    "interfaces mezcladoras audio"
+  ],
+  "searchIntentSummary": "Intención educativa y técnica paso a paso para resolver: latencia audio buffer size grabacion podcast.",
+  "amazonBrandsModels": [],
+  "gearSpecBadge": {
+    "category": "Guía Técnica de DAW e Interfaz",
+    "connectivity": "USB-C / ASIO (Windows) / CoreAudio (macOS)",
+    "gainOrResolution": "48 kHz · 64–128 samples (grabación) · 512–1024 (edición)",
+    "idealRoom": "Cualquier estudio de podcast con auriculares cerrados",
+    "keyAlert": "Evita monitorizar por software si superas 10 ms de ida y vuelta"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-20",
+  "publishedAt": "2027-01-20",
+  "updatedAt": "2027-01-20",
+  "readTime": "6 min de lectura",
+  "wordCount": 1207,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Al grabar voz para un podcast, configura el buffer size de tu interfaz entre 64 y 128 samples a 48 kHz para mantener la latencia por debajo de 6 milisegundos, o activa la monitorización directa por hardware para escuchar tu voz a latencia cero. Al editar y aplicar plugins pesados, súbelo a 512 o 1024 samples para evitar chasquidos.",
+  "comparisonTable": {
+    "caption": "Relación entre tamaño de búfer a 48 kHz, latencia teórica y uso recomendado",
+    "headers": [
+      "Buffer Size (samples)",
+      "Latencia aproximada (ida y vuelta)",
+      "Carga de CPU",
+      "Uso recomendado en podcast"
+    ],
+    "rows": [
+      [
+        "32 – 64 samples",
+        "2,5 – 4,5 ms",
+        "Muy alta",
+        "Grabación con efectos en vivo (solo ordenadores potentes)"
+      ],
+      [
+        "128 samples",
+        "5,5 – 8,5 ms",
+        "Media-alta",
+        "Grabación estándar de voz sin chasquidos ni eco perceptible"
+      ],
+      [
+        "256 samples",
+        "11 – 15 ms",
+        "Media",
+        "Grabación segura solo si usas monitorización directa hardware"
+      ],
+      [
+        "512 – 1024 samples",
+        "22 – 45 ms",
+        "Baja",
+        "Edición, limpieza de ruido, ecualización y masterización LUFS"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Focusrite Scarlett 2i2 4th Gen",
+      "badge": "Monitorización Directa Instantánea",
+      "bestFor": "Locutores en Windows o Mac que buscan control físico de Direct Monitor y drivers ASIO estables.",
+      "category": "Interfaz USB-C de Estudio",
+      "connectivity": "USB-C, 2x XLR, 1x Auriculares, Salidas balanceadas",
+      "keySpecHighlight": "Botón Direct Monitor + drivers ASIO de baja latencia",
+      "priceRange": "185 € – 215 €",
+      "keySpecs": [
+        "Botón físico Direct Monitor en el panel frontal para escucha a latencia cero",
+        "Previos de cuarta generación con 69 dB de ganancia limpia",
+        "Conversión de hasta 24-bit / 192 kHz compatible con ASIO y CoreAudio"
+      ],
+      "pros": [
+        "Drivers muy maduros en Windows que permiten bajar a 64 samples sin cortes",
+        "Monitorización directa mono o estéreo con un solo toque"
+      ],
+      "cons": [
+        "Solo incorpora una salida de auriculares física"
+      ],
+      "analysis": "La cuarta generación de la Scarlett 2i2 resuelve el problema de la latencia por dos vías: si quieres escuchar tu voz sin pasar por el procesador del ordenador, pulsas Direct Monitor; si prefieres monitorizar con plugins en Reaper o Audition, su driver ASIO mantiene una estabilidad sobresaliente a 64 o 128 samples.",
+      "queryES": "Focusrite Scarlett 2i2 4th Gen interfaz audio",
+      "queryUS": "Focusrite Scarlett 2i2 4th Gen audio interface"
+    },
+    {
+      "name": "Audient iD4 MKII",
+      "badge": "Mezcla Hardware Monitor Mix",
+      "bestFor": "Podcasters que combinan voz en directo con llamadas de Riverside o pistas de acompañamiento.",
+      "category": "Interfaz USB-C Compacta",
+      "connectivity": "USB-C, 1x XLR, 1x JFET Instrumento, Doble toma auriculares",
+      "keySpecHighlight": "Dial físico Monitor Mix (Input vs DAW) a latencia cero",
+      "priceRange": "145 € – 170 €",
+      "keySpecs": [
+        "Dial analógico Monitor Mix para equilibrar tu micrófono directo y el retorno del PC",
+        "Previo de consola Audient con 58 dB de ganancia y ruido ultrabajo",
+        "Doble salida de auriculares (6,35 mm y 3,5 mm) con amplificador potente"
+      ],
+      "pros": [
+        "Ajuste continuo entre señal directa y audio del DAW sin abrir menús",
+        "Conversores de gran rango dinámico y construcción metálica"
+      ],
+      "cons": [
+        "Solo dispone de una entrada de micrófono XLR"
+      ],
+      "analysis": "El potenciómetro Monitor Mix de la Audient iD4 MKII es la forma más intuitiva de trabajar sin retraso: giras la rueda hacia Input para oír tu micrófono al instante y la equilibras con el sonido del ordenador que llega desde tu invitado remoto.",
+      "queryES": "Audient iD4 MKII interfaz audio",
+      "queryUS": "Audient iD4 MKII audio interface"
+    }
+  ],
+  "sections": [
+    {
+      "id": "que-es-latencia-y-por-que-molesta",
+      "heading": "Qué es la latencia de audio y por qué traba tu forma de hablar",
+      "level": 2,
+      "paragraphs": [
+        "La latencia es el tiempo exacto que transcurre desde que pronuncias una palabra frente al micrófono hasta que esa señal atraviesa el conversor analógico-digital, entra en el ordenador, pasa por tu programa de grabación y regresa convertida en sonido a tus auriculares.",
+        "Cuando ese retraso supera los 12 o 15 milisegundos, tu cerebro recibe dos versiones desfasadas de tu propia voz: la que viaja por los huesos del cráneo de forma instantánea y la que llega por los auriculares unas fracciones de segundo tarde. Ese efecto provoca el conocido fenómeno de eco mental, haciendo que arrastres sílabas, pierdas ritmo o te trabes al leer un guion."
+      ]
+    },
+    {
+      "id": "que-es-buffer-size-samples",
+      "heading": "Cómo funciona el Buffer Size y qué número elegir en samples",
+      "level": 2,
+      "paragraphs": [
+        "El tamaño de búfer (Buffer Size), medido en muestras o samples, determina cuántos paquetes de audio acumula tu ordenador antes de procesarlos. Un búfer pequeño (32 o 64 samples) obliga a la CPU a vaciar la memoria decenas de veces por segundo: consigues una respuesta casi instantánea, pero si el procesador se satura escucharás clics, petardeos o microcortes.",
+        "Un búfer grande (512 o 1024 samples) da mucho margen de maniobra al procesador para ejecutar reductores de ruido, compresores y ecualizadores complejos sin despeinarse, pero introduce un retraso enorme que hace imposible hablar escuchándote a través del software."
+      ],
+      "callout": {
+        "label": "Regla práctica de estudio",
+        "text": "Graba siempre a 48 kHz con 64 o 128 samples si monitorizas por software, y cambia a 1024 samples en cuanto termines de grabar y pases a editar."
+      }
+    },
+    {
+      "id": "monitorizacion-directa-hardware",
+      "heading": "Monitorización directa por hardware: la solución definitiva a latencia cero",
+      "level": 2,
+      "paragraphs": [
+        "Casi todas las interfaces de audio modernas y muchos micrófonos USB incluyen una función llamada Direct Monitoring (monitorización directa). Al activarla, una parte de la señal analógica de tu micrófono se desvía directamente hacia el amplificador de auriculares dentro de la propia interfaz, antes incluso de entrar en el cable USB.",
+        "De este modo escuchas tu voz en tiempo real absoluto (menos de 1 ms), sin importar si el ordenador está ejecutando un navegador pesado, una videollamada en Zoom o un proyecto de DAW con un búfer gigante de 1024 samples."
+      ],
+      "bullets": [
+        "Desactiva la pista armada (Input Monitoring / Monitor de entrada) dentro de tu DAW si activas Direct Monitor en la interfaz, o escucharás tu voz doble.",
+        "En Windows, selecciona siempre el driver ASIO propio del fabricante de tu interfaz en lugar de MME o DirectSound, que añaden más de 50 ms de retraso."
+      ]
+    },
+    {
+      "id": "plugins-ocultan-latencia",
+      "heading": "Cuidado con la latencia oculta de los plugins (Lookahead y PDC)",
+      "level": 2,
+      "paragraphs": [
+        "Incluso con un buffer size bajo de 64 samples, ciertos procesadores de audio añaden su propio retraso interno. Los limitadores con lookahead, los reductores de ruido espectrales como iZotope RX o los ecualizadores de fase lineal necesitan analizar varios milisegundos futuros de audio para funcionar, sumando entre 20 y 100 ms extra.",
+        "Si necesitas grabar con procesamiento en vivo, utiliza únicamente ecualizadores y compresores de latencia cero o activa el modo Low Latency Monitoring de Logic Pro, Reaper o Pro Tools para que el programa suspenda temporalmente los plugins pesados mientras el botón de grabación está rojo."
+      ]
+    },
+    {
+      "id": "flujo-recomendado-windows-mac",
+      "heading": "Ajuste paso a paso en Windows (ASIO) y macOS (CoreAudio)",
+      "level": 2,
+      "paragraphs": [
+        "En macOS, CoreAudio gestiona la latencia de forma nativa con gran eficiencia. Abre los ajustes de audio de tu DAW (GarageBand, Logic, Reaper o Audition), selecciona tu interfaz como entrada y salida, fija la frecuencia de muestreo en 48 kHz y ajusta el I/O Buffer Size a 128 samples.",
+        "En Windows, evita los controladores genéricos del sistema y descarga el panel de control oficial de Focusrite, Audient, Universal Audio o Røde. Selecciona ASIO como sistema de audio en tu DAW, abre el panel del fabricante y fija 128 samples. Si grabas en Audacity (que no soporta ASIO de serie), la monitorización directa por hardware en la interfaz o en el micrófono USB es prácticamente obligatoria."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Qué diferencia hay entre grabar a 44,1 kHz y 48 kHz respecto a la latencia?",
+      "answer": "A igual número de samples, 48 kHz ofrece aproximadamente un 8 % menos de latencia que 44,1 kHz porque procesa más muestras por segundo, además de ser el estándar nativo para vídeo y plataformas como YouTube."
+    },
+    {
+      "question": "¿Por qué escucho un eco metálico en mis auriculares cuando activo Direct Monitor?",
+      "answer": "Porque tienes activada simultáneamente la monitorización directa de la interfaz y la monitorización por software dentro de tu programa de grabación. Apaga el icono de altavoz en la pista de tu DAW para dejar solo la señal hardware."
+    },
+    {
+      "question": "¿Un micrófono USB barato tiene latencia en la salida de auriculares?",
+      "answer": "Si el micrófono incorpora toma de auriculares de 3,5 mm integrada, suele ofrecer monitorización directa hardware sin latencia. Si conectas los auriculares a la placa base del ordenador, sí sufrirás un retraso notable."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-interfaces-audio-podcast",
+    "mejores-consolas-mezcladoras-podcast",
+    "rodecaster-pro-ii",
+    "focusrite-scarlett-2i2-4th-gen",
+    "mejores-microfonos-podcast",
+    "mejores-microfonos-inalambricos-solapa-podcast"
+  ]
+}

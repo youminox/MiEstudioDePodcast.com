@@ -1,0 +1,204 @@
+{
+  "id": 164,
+  "slug": "metricas-podcast-retencion-descargas-iab-ctr",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "acustica-kits-produccion",
+  "title": "Métricas de Podcast que Sí Importan: IAB v2, Retención y CTR",
+  "metaDescription": "Aprende a interpretar consumo promedio (%), caídas por minuto y descargas verificadas IAB para mejorar tus episodios con datos.",
+  "primaryKeyword": "metricas importantes podcast descargas iab retencion",
+  "secondaryKeywords": [
+    "metricas importantes podcast descargas iab retencion guia",
+    "metricas importantes podcast descargas iab retencion estudio podcast",
+    "acustica kits produccion"
+  ],
+  "searchIntentSummary": "Intención educativa y técnica paso a paso para resolver: metricas importantes podcast descargas iab retencion.",
+  "amazonBrandsModels": [],
+  "gearSpecBadge": {
+    "category": "Analítica y Estándar IAB v2.1 / v2.2",
+    "connectivity": "Apple Podcasts Connect · Spotify for Creators · Hosting RSS",
+    "gainOrResolution": "Umbral IAB: ≥60 s de reproducción o descarga válida",
+    "idealRoom": "Evaluación por ventana de 7, 30 y 90 días tras publicación",
+    "keyAlert": "Un pico de descargas sin retención >65 % indica título atractivo pero intro o ritmo fallido"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-16",
+  "publishedAt": "2027-02-16",
+  "updatedAt": "2027-02-16",
+  "readTime": "7 min de lectura",
+  "wordCount": 1408,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Las descargas brutas sin filtrar son una métrica engañosa. Para medir la salud real de un podcast debes cruzar tres indicadores: descargas únicas certificadas bajo el estándar IAB v2 (mínimo 60 segundos de audio reproducido o descargado), retención media por episodio (objetivo ≥70 % en formatos de 20–45 min) y conversión de clic o seguimiento en plataformas.",
+  "comparisonTable": {
+    "caption": "Mapa de métricas clave en podcasting: qué miden y dónde consultarlas",
+    "headers": [
+      "Métrica",
+      "Qué mide exactamente",
+      "Dónde verla",
+      "Referencia saludable"
+    ],
+    "rows": [
+      [
+        "Descargas IAB v2",
+        "Peticiones válidas ≥60 s sin bots ni duplicados en 24 h",
+        "Hosting RSS certificado (Buzzsprout, Captivate, Transistor, Ivoox)",
+        "Crecimiento sostenido en ventana de 30 días"
+      ],
+      [
+        "Oyentes únicos",
+        "Dispositivos distintos (IP + User-Agent) en un periodo",
+        "Hosting IAB / Spotify / Apple",
+        "Relación cercana 1:1 a 1:1,3 frente a descargas por episodio"
+      ],
+      [
+        "Consumo promedio (%)",
+        "Porcentaje medio del episodio que escucha la audiencia",
+        "Apple Podcasts Connect y Spotify for Creators",
+        "70 %–85 % (excelente si supera el 75 %)"
+      ],
+      [
+        "Caída en los primeros 5 min",
+        "Porcentaje de oyentes que abandonan en el arranque",
+        "Gráfico de retención por minuto (Apple / Spotify / YouTube)",
+        "Retener ≥80 % tras superar el minuto 3"
+      ],
+      [
+        "Conversión impresión → play",
+        "Porcentaje que pulsa reproducir tras ver portada y título",
+        "Spotify for Creators / YouTube Studio",
+        "3 %–8 % en tráfico frío; mayor en suscriptores"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Røde PodMic USB",
+      "badge": "Retención por Audio Limpio",
+      "bestFor": "Creadores que pierden audiencia en los primeros 3 minutos por eco de sala o volumen irregular y buscan calidad broadcast directa.",
+      "category": "Micrófono Dinámico Broadcast USB-C / XLR",
+      "connectivity": "USB-C (DSP APHEX integrado) y XLR analógico",
+      "keySpecHighlight": "DSP APHEX interno · Filtro antipop integrado · Dual USB/XLR",
+      "priceRange": "195 € – 225 €",
+      "keySpecs": [
+        "Cápsula dinámica cardioide con gran rechazo lateral al ruido ambiental de habitación",
+        "Procesamiento interno APHEX (compresor, puerta de ruido, Aural Exciter y Big Bottom) por USB-C",
+        "Salida de auriculares de latencia cero con control de volumen en el propio cuerpo"
+      ],
+      "pros": [
+        "Entrega una voz presente y equilibrada sin necesidad de plugins complejos en edición",
+        "Permite empezar por USB-C y escalar después a una interfaz XLR sin cambiar de micro"
+      ],
+      "cons": [
+        "Su peso cercano a 1 kg exige un brazo articulado firme como el Røde PSA1+"
+      ],
+      "analysis": "Las gráficas de retención demuestran que el audio fatigoso expulsa oyentes antes del minuto tres. El Røde PodMic USB ataca directamente esa fuga gracias a su cápsula dinámica y al procesamiento APHEX integrado, logrando una locución cálida y estable desde el primer episodio.",
+      "queryES": "Rode PodMic USB microfono",
+      "queryUS": "Rode PodMic USB microphone"
+    },
+    {
+      "name": "Sony ZV-E10",
+      "badge": "Mejora el CTR en Vídeo",
+      "bestFor": "Podcasters que publican en YouTube y Spotify Video y quieren elevar su tasa de clics (CTR) y retención visual.",
+      "category": "Cámara Mirrorless APS-C 4K para Videopodcast",
+      "connectivity": "Micro HDMI limpio · USB-C streaming · Entrada Jack Mic",
+      "keySpecHighlight": "Sensor APS-C 24,2 MP · 4K · Enfoque automático al ojo",
+      "priceRange": "650 € – 760 € (con objetivo kit)",
+      "keySpecs": [
+        "Sensor APS-C de 24,2 megapíxeles con desenfoque natural de fondo (bokeh) superior al móvil",
+        "Grabación 4K con sobremuestreo 6K y salida HDMI limpia para emitir o grabar en estudio",
+        "Enfoque automático continuo al ojo en tiempo real y pantalla abatible lateral"
+      ],
+      "pros": [
+        "Miniaturas y planos mucho más profesionales que disparan el CTR frente a webcams básicas",
+        "Ecosistema de lentes Sony E-mount para adaptar el encuadre a mesas pequeñas"
+      ],
+      "cons": [
+        "Para episodios largos en estudio conviene añadir batería ficticia (dummy battery) por USB-C"
+      ],
+      "analysis": "En YouTube y Spotify Video, la calidad visual influye tanto en el CTR de la portada como en los primeros segundos de retención. La Sony ZV-E10 ofrece imagen cinematográfica en 4K y enfoque fiable al ojo para que el espectador permanezca conectado durante toda la charla.",
+      "queryES": "Sony ZV-E10 camara videopodcast",
+      "queryUS": "Sony ZV-E10 mirrorless camera"
+    }
+  ],
+  "sections": [
+    {
+      "id": "que-es-estandar-iab-v2",
+      "heading": "Qué filtra el estándar IAB v2 y por qué tus cifras bajaron al activarlo",
+      "level": 2,
+      "paragraphs": [
+        "Antes de la estandarización del Interactive Advertising Bureau (IAB Podcast Measurement Technical Guidelines v2.1 y v2.2), cualquier descarga parcial de un archivo MP3, un rastreador automático o un usuario que refrescaba la app tres veces en diez minutos contaba como tres escuchas. Eso inflaba los paneles de control con cifras ficticias.",
+        "Un hosting certificado IAB aplica cuatro filtros estrictos: descarta bots conocidos y centros de datos, exige que se hayan transferido al menos 60 segundos de audio (o los bytes equivalentes para reproducir ese primer minuto), agrupa descargas repetidas desde la misma IP y dispositivo dentro de una ventana de 24 horas y distingue descargas progresivas de precargas automáticas que el usuario nunca llega a reproducir."
+      ],
+      "callout": {
+        "label": "Precaución al comparar hostings",
+        "text": "Nunca compares descargas brutas de un servidor sin certificación IAB con estadísticas certificadas IAB v2: la diferencia suele rondar entre un 20 % y un 40 % menos en cifras reales, pero es el único dato aceptado por patrocinadores."
+      }
+    },
+    {
+      "id": "retencion-consumo-promedio",
+      "heading": "Retención y consumo promedio: la prueba de fuego del guion y el audio",
+      "level": 2,
+      "paragraphs": [
+        "El número de descargas mide si tu título y tu portada convencieron, pero el porcentaje de consumo promedio en Apple Podcasts Connect y Spotify for Creators revela si el episodio cumplió su promesa. Un episodio con 2.000 descargas y un 28 % de consumo promedio indica un problema grave de gancho, ritmo o calidad sonora.",
+        "Observa la curva minuto a minuto para diagnosticar fallos concretos. Si pierdes al 25 % de la audiencia en los primeros 90 segundos, estás alargando demasiado la sintonía inicial, los saludos internos o la lectura de patrocinadores antes de entrar en materia. Si la caída brusca ocurre a mitad del capítulo, suele coincidir con una sección monótona, un cambio de tema sin aviso o un corte publicitario mal integrado."
+      ],
+      "bullets": [
+        "En episodios de 20 a 40 minutos, un consumo promedio superior al 70 % indica buena fidelidad.",
+        "En programas largos de más de 90 minutos, mantener entre el 55 % y el 65 % ya refleja una audiencia muy comprometida."
+      ]
+    },
+    {
+      "id": "ctr-y-conversion-de-descubrimiento",
+      "heading": "CTR y conversión de portada a reproducción en Spotify y YouTube",
+      "level": 2,
+      "paragraphs": [
+        "Cuando publicas videopodcast en YouTube o apareces en las recomendaciones de Spotify, entra en juego el embudo de descubrimiento. En YouTube Studio el indicador clave es el CTR (tasa de clics sobre impresiones), mientras que en Spotify for Creators puedes revisar las impresiones frente a reproducciones iniciadas (starts) y streams efectivos.",
+        "Un CTR bajo (por debajo del 2,5 % en YouTube o una conversión pobre de impresión a play en Spotify) señala que el título es demasiado vago, usa jerga interna que nadie busca o la miniatura tiene demasiado texto ilegible en móvil. Prueba a formular títulos centrados en el conflicto o beneficio concreto del episodio y comprueba si sube la tasa de arranque sin sacrificar la retención posterior."
+      ]
+    },
+    {
+      "id": "seguidores-vs-descargas-episodio",
+      "heading": "Seguidores frente a descargas a 7 y 30 días: cómo medir el crecimiento real",
+      "level": 2,
+      "paragraphs": [
+        "El total de suscriptores o seguidores acumulados puede crecer mientras las escuchas reales bajan, porque mucha gente se suscribe y luego desactiva las descargas automáticas o deja de escuchar. La métrica operativa más fiable para un creador es la mediana de descargas IAB que alcanza un episodio nuevo a los 7 días y a los 30 días de publicarse.",
+        "Comparar cada episodio nuevo contra la mediana de tus últimos cinco capítulos evita el sesgo de un episodio viral puntual con un invitado famoso. Si tus episodios sin invitado estrella pasan de 400 a 550 descargas a los 30 días manteniendo un 74 % de consumo promedio, tu podcast está construyendo una base orgánica sólida."
+      ]
+    },
+    {
+      "id": "como-auditar-datos-cada-mes",
+      "heading": "Rutina mensual de análisis en 15 minutos sin obsesionarse con el tiempo real",
+      "level": 2,
+      "paragraphs": [
+        "Mirar las estadísticas cada hora tras publicar genera ansiedad innecesaria y no aporta decisiones accionables, ya que muchos oyentes consumen el episodio varios días después durante sus desplazamientos. Establece una revisión mensual fija usando una hoja sencilla con cinco columnas: fecha, título, descargas IAB a los 30 días, consumo promedio (%) en Apple/Spotify y minuto de mayor abandono.",
+        "Al cabo de tres meses detectarás patrones claros: qué formato de título atrae más clics, qué duración mantiene mejor la atención y si una mejora en tu cadena de audio (por ejemplo, reducir ruido de sala o equilibrar volúmenes a -16 LUFS) ha reducido los abandonos tempranos."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué Apple Podcasts, Spotify y mi hosting muestran números distintos?",
+      "answer": "Cada plataforma mide su propio ecosistema: Apple y Spotify cuentan reproducciones dentro de sus apps (incluyendo streams sin descarga completa), mientras que tu hosting RSS registra todas las peticiones de archivo de Apple, Pocket Casts, Overcast, Castro y reproductores web, excepto cuando Spotify cachea el audio en sus propios servidores."
+    },
+    {
+      "question": "¿Cuántas descargas necesita un podcast para considerarse exitoso?",
+      "answer": "Según los datos históricos de plataformas como Buzzsprout y Libsyn, superar las 120–150 descargas en los primeros 30 días ya sitúa a un episodio por encima del 50 % de los podcasts activos, y pasar de 1.000 descargas a 30 días te coloca cerca del 20 % superior."
+    },
+    {
+      "question": "¿La calidad de audio afecta realmente a la retención del episodio?",
+      "answer": "Sí, de forma directa. La fatiga auditiva por eco excesivo, sibilancias agudas o diferencias bruscas de volumen entre presentador e invitado provoca abandonos silenciosos en los primeros dos o tres minutos, incluso cuando el tema del episodio interesa al oyente."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-kits-completos-estudio-podcast",
+    "mejores-paneles-acusticos-estudio-podcast",
+    "trampas-graves-paneles-madera-acusticos",
+    "kits-podcast-2-personas-amazon",
+    "mejores-microfonos-podcast",
+    "mejores-microfonos-inalambricos-solapa-podcast"
+  ]
+}

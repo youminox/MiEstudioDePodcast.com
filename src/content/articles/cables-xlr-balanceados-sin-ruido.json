@@ -1,0 +1,250 @@
+{
+  "id": 199,
+  "slug": "cables-xlr-balanceados-sin-ruido",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "interfaces-mezcladoras-audio",
+  "title": "Mejores Cables XLR Balanceados para Estudio sin Interferencias",
+  "metaDescription": "Por qué un buen blindaje y conectores Neutrik evitan zumbidos: comparativa de cables XLR Mogami Gold, Røde XLR, Cordial y Stagg en Amazon.",
+  "primaryKeyword": "mejores cables xlr balanceados estudio",
+  "secondaryKeywords": [
+    "mejores cables xlr balanceados estudio amazon",
+    "mejores cables xlr balanceados estudio espana",
+    "mejores cables xlr balanceados estudio precio",
+    "interfaces mezcladoras audio"
+  ],
+  "searchIntentSummary": "Intención comercial (product-type) orientada a comparar y elegir Mogami Gold Studio XLR, Røde XLR-3 / XLR-6, Cordial CCM FM Neutrik en Amazon.",
+  "amazonBrandsModels": [
+    "Mogami Gold Studio XLR",
+    "Røde XLR-3 / XLR-6",
+    "Cordial CCM FM Neutrik",
+    "Ugreen Cable XLR Profesional"
+  ],
+  "gearSpecBadge": {
+    "category": "Guía por Tipo: Cableado XLR Balanceado",
+    "connectivity": "XLR Macho a Hembra (3 pines) · Conectores Neutrik / Amphenol",
+    "gainOrResolution": "Blindaje trenzado o espiral · Cancelación de fase (CMRR)",
+    "idealRoom": "Estudios junto a regletas eléctricas, routers Wi-Fi y luces LED",
+    "keyAlert": "Evita cables sin marca de 6 € en tiradas largas junto a fuentes de alimentación"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-06",
+  "publishedAt": "2027-03-06",
+  "updatedAt": "2027-03-06",
+  "readTime": "8 min de lectura",
+  "wordCount": 1525,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Un buen cable XLR balanceado no «mejora» mágicamente el timbre de tu micrófono, pero su blindaje de cobre denso y unos conectores precisos (como Neutrik) son la barrera que impide que el zumbido de 50 Hz de las regletas, los cargadores de portátil o los focos LED se cuelen en la grabación. Para la mayoría de estudios de podcast, un Cordial CCM FM con conectores Neutrik o un Røde XLR ofrece rendimiento profesional por 15–25 euros, mientras que Mogami Gold es la referencia absoluta para tiradas exigentes.",
+  "comparisonTable": {
+    "caption": "Comparativa de los mejores cables XLR balanceados disponibles en Amazon",
+    "headers": [
+      "Modelo",
+      "Conectores",
+      "Tipo de blindaje",
+      "Flexibilidad",
+      "Perfil de comprador"
+    ],
+    "rows": [
+      [
+        "Cordial CCM FM Neutrik",
+        "Neutrik / Rean originales",
+        "Espiral de cobre denso",
+        "Alta (muy manejable en brazo)",
+        "Mejor compra calidad-precio para estudio"
+      ],
+      [
+        "Røde XLR-3 / XLR-6",
+        "Conectores profesionales Røde",
+        "Blindaje trenzado de bajo ruido",
+        "Media-Alta (colores identificables)",
+        "Estudios multipista de varios locutores"
+      ],
+      [
+        "Mogami Gold Studio XLR",
+        "Neutrik bañados en oro",
+        "Espiral de ultra alta densidad + Neglex",
+        "Excelente (no coge memoria)",
+        "Estudios pro y micrófonos de muy baja ganancia"
+      ],
+      [
+        "Ugreen Cable XLR Profesional",
+        "Conectores metálicos propios",
+        "Doble blindaje aluminio + malla",
+        "Media (cubierta algo más rígida)",
+        "Alternativa económica para distancias cortas"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Cordial CCM FM Neutrik",
+      "badge": "Mejor Calidad-Precio",
+      "bestFor": "El 90 % de estudios domésticos y brazos articulados que buscan fiabilidad alemana sin pagar sobreprecios.",
+      "category": "Cable XLR Estudio",
+      "connectivity": "XLR 3 pines Hembra a Macho",
+      "keySpecHighlight": "Conectores Neutrik/Rean · Cobre OFC",
+      "priceRange": "12 € – 22 €",
+      "keySpecs": [
+        "Conductor de cobre libre de oxígeno (OFC) de 0,22 mm² con baja capacitancia",
+        "Conectores originales Neutrik/Rean con alivio de tensión interno sólido",
+        "Blindaje en espiral de cobre con cobertura superior al 90 % frente a interferencias RF",
+        "Disponible en múltiples longitudes (1,5 m, 3 m, 5 m, 10 m)"
+      ],
+      "pros": [
+        "Encaje firme en el micrófono e interfaz sin holguras ni chasquidos al mover el brazo",
+        "Precio imbatible para la durabilidad real de sus soldaduras"
+      ],
+      "cons": [
+        "Estética negra clásica sin anillos de colores para distinguir canales rápidamente"
+      ],
+      "analysis": "Cordial es un estándar silencioso en estudios europeos de radio y música. Su serie CCM FM combina cable alemán flexible de cobre libre de oxígeno con conectores fabricados bajo el paraguas de Neutrik. A diferencia de los cables genéricos que desarrollan falsos contactos al doblarse dentro de un brazo articulado de micrófono, el Cordial aguanta años de giros diarios manteniendo la masa intacta y cero zumbidos.",
+      "queryES": "Cordial CCM FM cable XLR Neutrik",
+      "queryUS": "Cordial XLR cable Neutrik"
+    },
+    {
+      "name": "Røde XLR-3 / XLR-6",
+      "badge": "Ideal Multipista por Colores",
+      "bestFor": "Podcasts de 2 a 4 personas que quieren identificar visualmente cada micrófono en la interfaz.",
+      "category": "Cable XLR Podcast",
+      "connectivity": "XLR 3 pines balanceado",
+      "keySpecHighlight": "Disponible en 3 m y 6 m · Varios colores",
+      "priceRange": "24 € – 32 €",
+      "keySpecs": [
+        "Blindaje de ultra bajo ruido pensado para trabajar junto a ordenadores y luces",
+        "Cubierta suave con buena caída en brazos articulados (como PSA1+)",
+        "Disponible en negro, rojo, azul, naranja, verde y rosa para codificar canales"
+      ],
+      "pros": [
+        "Emparejar el color del cable con el color del canal en RødeCaster o DAW agiliza el montaje",
+        "Conectores con agarre ergonómico y pestillo suave"
+      ],
+      "cons": [
+        "Cuesta casi el doble que un Cordial equivalente de la misma longitud"
+      ],
+      "analysis": "Si grabas con varios invitados o desmontas el set cada semana, el Røde XLR-3 (3 metros) o XLR-6 (6 metros) aporta una ventaja práctica enorme: poder elegir cables en distintos colores para saber al instante qué cable va al Canal 1, 2 o 3 sin seguir los hilos por debajo de la mesa.",
+      "queryES": "Rode XLR-3 cable microfono",
+      "queryUS": "Rode XLR-3 microphone cable"
+    },
+    {
+      "name": "Mogami Gold Studio XLR",
+      "badge": "Referencia Profesional",
+      "bestFor": "Estudios exigentes con micrófonos dinámicos de baja salida (SM7B) o tiradas largas cerca de corriente.",
+      "category": "Cable XLR Gama Alta",
+      "connectivity": "XLR 3 pines con Neutrik bañados en oro",
+      "keySpecHighlight": "Cable Neglex Quad/Studio · Garantía de por vida",
+      "priceRange": "55 € – 85 €",
+      "keySpecs": [
+        "Arquitectura Neglex diseñada para minimizar el ruido por manejo y microfonía del cable",
+        "Conectores Neutrik negros con pines bañados en oro resistentes a la oxidación",
+        "Blindaje en espiral de cobre sin oxígeno de altísima densidad"
+      ],
+      "pros": [
+        "Flexibilidad extraordinaria: cae recto sin hacer bucles rígidos",
+        "Rechazo máximo de interferencias electromagnéticas en entornos saturados de electrónica"
+      ],
+      "cons": [
+        "Precio elevado; en tiradas cortas de 2 metros la diferencia audible frente a Cordial es mínima"
+      ],
+      "analysis": "Mogami Gold Studio es el cable que ves en los estudios de grabación comerciales. No hace que tu voz suene más grave o brillante, pero su blindaje Neglex y su nula microfonía (no mete ruido si lo rozas con la silla o el brazo) lo convierten en una inversión definitiva si montas un estudio fijo de alto nivel.",
+      "queryES": "Mogami Gold Studio XLR cable",
+      "queryUS": "Mogami Gold Studio XLR cable"
+    },
+    {
+      "name": "Ugreen Cable XLR Profesional",
+      "badge": "Opción Económica Correcta",
+      "bestFor": "Tiradas cortas de escritorio (1–2 m) con presupuesto ajustado o cable de repuesto en mochila.",
+      "category": "Cable XLR Económico",
+      "connectivity": "XLR 3 pines metálico",
+      "keySpecHighlight": "Doble blindaje · Cubierta trenzada o PVC",
+      "priceRange": "11 € – 16 €",
+      "keySpecs": [
+        "Conductores de cobre estañado y doble capa de blindaje (lámina + malla)",
+        "Carcasa metálica en conectores con bloqueo por resorte",
+        "Buena disponibilidad inmediata en longitudes de 1 m a 5 m"
+      ],
+      "pros": [
+        "Mucho mejor construido y apantallado que los cables sin marca incluidos en kits baratos",
+        "Precio muy accesible para tener uno o dos cables de repuesto"
+      ],
+      "cons": [
+        "Cubierta ligeramente más rígida en versiones trenzadas de nylon y conectores algo más gruesos"
+      ],
+      "analysis": "Si necesitas un cable corto de 1,5 o 2 metros para conectar una interfaz sobre la mesa y no quieres esperar envío especializado, el cable XLR de Ugreen cumple con solvencia y evita los zumbidos típicos de cables sin blindaje real.",
+      "queryES": "Ugreen cable XLR microfono balanceado",
+      "queryUS": "Ugreen XLR microphone cable"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-funciona-senal-balanceada",
+      "heading": "Cómo cancela el ruido un cable XLR balanceado (y por qué falla uno barato)",
+      "level": 2,
+      "paragraphs": [
+        "Un cable XLR profesional transporta la señal del micrófono a través de tres pines: Pin 1 (masa y blindaje), Pin 2 (señal positiva o caliente) y Pin 3 (señal invertida o fría). Cuando una regleta eléctrica o un foco LED cercano induce un zumbido electromagnético en el cable, ese ruido entra por igual en los pines 2 y 3.",
+        "Al llegar a la interfaz de audio, el circuito diferencial vuelve a invertir el Pin 3 y lo suma al Pin 2: tu voz se duplica con fuerza, mientras que el ruido idéntico de ambos hilos se anula por cancelación de fase. Para que esta física funcione, ambos conductores deben estar trenzados con precisión simétrica y rodeados de un blindaje continuo, algo que los cables de 5 euros suelen recortar dejando huecos en la malla."
+      ],
+      "callout": {
+        "label": "Síntoma de cable defectuoso",
+        "text": "Si al tocar el conector metálico del micrófono o mover el brazo articulado escuchas un chasquido o cambia el zumbido de fondo, tienes una soldadura fría en el Pin 1 o un conector con holgura."
+      }
+    },
+    {
+      "id": "conectores-neutrik-y-brazos-articulados",
+      "heading": "Por qué importan los conectores Neutrik en brazos de micrófono",
+      "level": 2,
+      "paragraphs": [
+        "En un podcast de escritorio, el cable XLR sufre una tortura mecánica constante: se dobla en ángulos cerrados dentro de las canaletas del brazo articulado y recibe tirones cada vez que acercas o apartas el micrófono.",
+        "Los conectores de marcas contrastadas como Neutrik o Amphenol utilizan pinzas internas de sujeción (chuck type strain relief) que muerden la funda exterior del cable para que la tensión nunca llegue a las soldaduras de los pines. Además, sus tolerancias milimétricas evitan ese molesto movimiento lateral dentro de la toma XLR del micrófono."
+      ]
+    },
+    {
+      "id": "longitud-ideal-y-enrutamiento",
+      "heading": "Longitud recomendada y cómo evitar cruces con cables de corriente",
+      "level": 2,
+      "paragraphs": [
+        "Comprar cables de 10 metros para un escritorio pequeño genera un ovillo innecesario debajo de la mesa que actúa como antena junto a la fuente de alimentación del ordenador. Mide el recorrido real por dentro del brazo articulado hasta la interfaz y deja solo medio metro de holgura: en la mayoría de escritorios, 3 metros (10 pies) es la medida exacta.",
+        "Para mantener el suelo de ruido al mínimo en tu estudio, respeta estas tres reglas de cableado:"
+      ],
+      "bullets": [
+        "Nunca enrolles el cable XLR sobrante en círculos apretados alrededor de una regleta o transformador de corriente: crea una bobina inductora de zumbido de 50 Hz.",
+        "Si un cable de micrófono tiene que cruzarse con un cable de alimentación de 220V o un foco LED, haz que se crucen en ángulo recto de 90 grados, nunca en paralelo.",
+        "Comprueba que el cable no roce contra las bisagras metálicas del brazo para evitar que los golpes mecánicos viajen por la funda hasta la cápsula."
+      ]
+    },
+    {
+      "id": "cuanto-gastar-en-un-cable-xlr",
+      "heading": "Mito vs realidad: ¿suena mejor un cable XLR de 80 € que uno de 18 €?",
+      "level": 2,
+      "paragraphs": [
+        "En pruebas a ciegas de frecuencia y respuesta vocal con tiradas de 3 metros, un cable Cordial de 18 euros y un Mogami Gold de 75 euros suenan idénticos para la voz hablada. La diferencia no está en un «color mágico» de los graves, sino en el control de calidad, la flexibilidad de la goma exterior, el rechazo a interferencias extremas y la vida útil de los conectores.",
+        "Invierte entre 15 y 30 euros por cable en marcas fiables como Cordial o Røde para todos tus canales habituales, y reserva modelos de gama alta como Mogami Gold únicamente si trabajas en estudios con muchísimo cableado eléctrico alrededor o grabas dinámicos muy exigentes en tiradas de 6 a 10 metros."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Necesito un cable XLR especial si mi micrófono usa alimentación Phantom +48V?",
+      "answer": "No. Todo cable XLR balanceado estándar de 3 pines (Macho a Hembra) transporta correctamente los +48V sin riesgo, siempre que no esté cortocircuitado ni tenga hilos rotos."
+    },
+    {
+      "question": "¿Un cable XLR a Jack TRS funciona igual que un XLR a XLR?",
+      "answer": "Aunque un Jack TRS estéreo también es balanceado, las interfaces de audio modernas suelen reservar el preamplificador de micrófono únicamente para el conector XLR central de la toma combo, mientras que el centro TRS entra como señal de línea con menos ganancia y sin +48V. Usa siempre XLR a XLR para micrófonos."
+    },
+    {
+      "question": "¿Qué longitud de cable XLR conviene comprar para un brazo articulado?",
+      "answer": "Para un escritorio estándar, 3 metros es la medida más versátil: recorre todo el brazo articulado desde la cápsula hasta la parte trasera de la interfaz dejando margen para girar el brazo sin tirones."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-interfaces-audio-podcast",
+    "mejores-consolas-mezcladoras-podcast",
+    "que-es-funcion-loopback-interfaz-audio",
+    "grabacion-multipista-vs-estereo-podcast",
+    "mejores-microfonos-podcast",
+    "mejores-microfonos-inalambricos-solapa-podcast"
+  ]
+}

@@ -1,0 +1,216 @@
+{
+  "id": 283,
+  "slug": "shure-mv7x-vs-rode-podmic",
+  "type": "transactional",
+  "transactionalSubtype": "vs-comparison",
+  "cluster": "microfonos-podcast",
+  "title": "Shure MV7X vs Røde PodMic: Mejor XLR para 2 a 4 Voces",
+  "metaDescription": "Comparativa práctica para estudios de entrevistas: sensibilidad, peso en el brazo articulado, filtro antipop y timbre vocal sin ecualizar.",
+  "primaryKeyword": "shure mv7x vs rode podmic",
+  "secondaryKeywords": [
+    "shure mv7x vs rode podmic amazon",
+    "shure mv7x vs rode podmic espana",
+    "shure mv7x vs rode podmic precio",
+    "microfonos podcast"
+  ],
+  "searchIntentSummary": "Intención comercial (vs-comparison) orientada a comparar y elegir Shure MV7X, Røde PodMic en Amazon.",
+  "amazonBrandsModels": [
+    "Shure MV7X",
+    "Røde PodMic"
+  ],
+  "gearSpecBadge": {
+    "category": "Comparativa Dinámicos XLR Broadcast",
+    "connectivity": "XLR 3 pines balanceado (sin USB, sin +48V)",
+    "gainOrResolution": "MV7X: -55 dBV/Pa · PodMic: -57 dBV/Pa",
+    "idealRoom": "Estudios de 2 a 4 locutores en habitaciones domésticas o tratadas",
+    "keyAlert": "El Røde PodMic pesa 937 g y exige un brazo articulado robusto; el MV7X pesa 550 g"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-17",
+  "publishedAt": "2027-04-17",
+  "updatedAt": "2027-04-17",
+  "readTime": "8 min de lectura",
+  "wordCount": 1485,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Shure MV7X es mejor opción general para estudios de 2 a 4 voces gracias a su menor peso (550 g frente a 937 g), su mayor sensibilidad (+2 dB más fácil de mover), un timbre cálido en medios que perdona voces agudas y una espuma antipop muy eficaz de serie. El Røde PodMic destaca si buscas un cuerpo metálico indestructible más económico para equipar cuatro puestos con presupuesto ajustado y ya tienes brazos articulados resistentes.",
+  "comparisonTable": {
+    "caption": "Especificaciones reales cara a cara: Shure MV7X frente a Røde PodMic",
+    "headers": [
+      "Especificación",
+      "Shure MV7X",
+      "Røde PodMic"
+    ],
+    "rows": [
+      [
+        "Tipo de cápsula",
+        "Dinámica cardioide (tecnología Voice Isolation)",
+        "Dinámica cardioide de neodimio"
+      ],
+      [
+        "Sensibilidad",
+        "-55 dBV/Pa (1,78 mV)",
+        "-57 dBV/Pa (1,6 mV)"
+      ],
+      [
+        "Peso sin cable",
+        "550 gramos",
+        "937 gramos"
+      ],
+      [
+        "Respuesta en frecuencia",
+        "50 Hz – 16.000 Hz",
+        "20 Hz – 20.000 Hz"
+      ],
+      [
+        "Filtro antipop de serie",
+        "Espuma externa gruesa incluida",
+        "Filtro interno en rejilla (sensible a plosivas fuertes)"
+      ],
+      [
+        "Impedancia de salida",
+        "252 ohmios",
+        "320 ohmios"
+      ],
+      [
+        "Precio aproximado",
+        "175 € – 205 €",
+        "95 € – 115 €"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Shure MV7X",
+      "badge": "Ganador en Ergonomía y Timbre",
+      "bestFor": "Estudios de entrevistas y podcasts de 2 a 4 voces que buscan sonido cercano al SM7B sin gastar 400 € por micro.",
+      "category": "Micrófono Dinámico XLR",
+      "connectivity": "XLR 3 pines",
+      "keySpecHighlight": "550 g · -55 dBV/Pa · Antipop de espuma incluido",
+      "priceRange": "175 € – 205 €",
+      "keySpecs": [
+        "Cápsula dinámica cardioide optimizada para aislamiento vocal en salas sin tratar",
+        "Sensibilidad de -55 dBV/Pa (requiere unos 55–60 dB de ganancia limpia)",
+        "Yugo metálico integrado compatible con roscas de 5/8\" y adaptador de 3/8\"",
+        "Incluye paravientos de espuma de alta densidad que frena las P y B sin accesorios extra"
+      ],
+      "pros": [
+        "Pesa 387 gramos menos que el PodMic, por lo que no vence brazos articulados económicos",
+        "Timbre vocal más equilibrado y cálido sin necesidad de ecualización agresiva",
+        "Excelente rechazo trasero y lateral en mesas con varios invitados"
+      ],
+      "cons": [
+        "Cuesta casi el doble que el Røde PodMic cuando multiplicas por cuatro unidades",
+        "El conector XLR apunta recto hacia atrás, algo justo en ciertos ángulos de brazo"
+      ],
+      "analysis": "El Shure MV7X hereda la cápsula dinámica y la filosofía de aislamiento del famoso MV7 eliminando toda la electrónica USB para ofrecer una herramienta XLR pura pensada para mesas de podcast. En grabaciones multipista de dos a cuatro personas brilla por dos motivos prácticos: primero, su perfil sonoro mantiene unos medios presentes y unos graves suaves que encajan sin esfuerzo con voces masculinas y femeninas; segundo, su peso contenido de 550 gramos permite utilizar brazos articulados de gama media sin que el micrófono cabecee hacia abajo a mitad de programa. Además, su espuma frontal amortigua de forma notable las consonantes explosivas incluso con invitados inexpertos que hablan demasiado cerca.",
+      "queryES": "Shure MV7X microfono podcast XLR",
+      "queryUS": "Shure MV7X XLR podcast microphone"
+    },
+    {
+      "name": "Røde PodMic",
+      "badge": "Mejor Presupuesto Multicanal",
+      "bestFor": "Mesas redondas de 3 o 4 locutores con presupuesto ajustado o equipadas con RødeCaster Pro II / Duo.",
+      "category": "Micrófono Dinámico Broadcast XLR",
+      "connectivity": "XLR 3 pines",
+      "keySpecHighlight": "937 g chasis acero · -57 dBV/Pa · Precio imbatible",
+      "priceRange": "95 € – 115 €",
+      "keySpecs": [
+        "Construcción íntegra en acero inoxidable con acabado mate y soporte basculante interno",
+        "Cápsula dinámica cardioide con filtro antipop interno de doble malla",
+        "Suspensión interna que reduce vibraciones leves de escritorio",
+        "Perfil de presencia en medios-altos pensado para destacar la inteligibilidad vocal"
+      ],
+      "pros": [
+        "Cuesta alrededor de la mitad que el MV7X: equipar 4 puestos supone un ahorro de ~320 €",
+        "Construcción tanque prácticamente indestructible en estudios compartidos",
+        "Cuenta con preset dedicado y optimizado dentro de todas las consolas RødeCaster"
+      ],
+      "cons": [
+        "Muy pesado (casi 1 kg): los brazos articulados baratos de muelles visibles ceden bajo su peso",
+        "Su filtro antipop interno deja pasar golpes de aire si no añades una espuma externa Røde WS2"
+      ],
+      "analysis": "El Røde PodMic se ha convertido en el micrófono más visto en videopodcasts de habla hispana por una razón económica evidente: ofrece estética broadcast profesional por unos 100 euros. Cuando montas un estudio de cuatro voces, ahorrar casi 85 euros por cada micrófono te permite invertir esa diferencia en una consola mejor o en paneles acústicos. Eso sí, conviene conocer sus dos exigencias: sus 937 gramos de acero doblan o aflojan brazos articulados endebles de 20 euros, y su curva de frecuencia algo más brillante en medios-altos agradece un toque suave de ecualización (o el preset PodMic de RødeCaster) y una espuma externa si el locutor habla de frente.",
+      "queryES": "Rode PodMic microfono dinamico",
+      "queryUS": "Rode PodMic dynamic podcasting microphone"
+    }
+  ],
+  "sections": [
+    {
+      "id": "sensibilidad-y-ganancia-real",
+      "heading": "Sensibilidad y requisitos de ganancia en tu interfaz o mesa",
+      "level": 2,
+      "paragraphs": [
+        "Ambos son micrófonos dinámicos pasivos de baja sensibilidad que no utilizan alimentación phantom +48V. En las mediciones de laboratorio la diferencia parece pequeña (-55 dBV/Pa en el Shure MV7X frente a -57 dBV/Pa en el Røde PodMic), pero en el uso diario esos 2 dB extra a favor del Shure significan exigir un poco menos al previo de tu interfaz.",
+        "Si utilizas consolas modernas como Focusrite Vocaster, Scarlett 4th Gen, RødeCaster Pro II o Zoom PodTrak P4, cualquiera de los dos micrófonos alcanzará niveles saludables sin silbido. En cambio, si conectas el Røde PodMic a una interfaz antigua con solo 50–54 dB de ganancia, tendrás que llevar el dial al 95 % y es probable que escuches soplido de fondo si un invitado habla suave."
+      ]
+    },
+    {
+      "id": "peso-y-compatibilidad-con-brazos",
+      "heading": "El factor olvidado en estudios de 2 a 4 voces: 550 g frente a 937 g",
+      "level": 2,
+      "paragraphs": [
+        "Cuando equipas cuatro puestos en una mesa, el peso del micrófono deja de ser un dato anecdótico. El Røde PodMic roza el kilo (937 g) y, al sumarle el cable XLR, supera el kilogramo suspendido en la punta del brazo articulado.",
+        "En brazos económicos de muelles externos, ese peso hace que el brazo baje lentamente durante una charla de una hora o que los tornillos de fricción patinen. El Shure MV7X pesa apenas 550 gramos, por lo que se mantiene firme en brazos de gama media y permite reubicarlo rápido entre invitados de distinta estatura."
+      ],
+      "callout": {
+        "label": "Si eliges Røde PodMic",
+        "text": "Asegúrate de emparejarlo con brazos de carga superior a 1 kg (como Røde PSA1+, Elgato Wave Mic Arm o soportes de perfil bajo robustos) y aprieta el yugo lateral con firmeza."
+      }
+    },
+    {
+      "id": "timbre-vocal-sin-ecualizar",
+      "heading": "Timbre vocal sin ecualizar: calidez frente a presencia en medios-altos",
+      "level": 2,
+      "paragraphs": [
+        "Sin aplicar ecualización en postproducción, el Shure MV7X suena más redondo y cercano al carácter clásico de radio FM: controla los picos sibilantes entre 6 y 8 kHz y ofrece un grave natural sin exagerar el efecto proximidad.",
+        "El Røde PodMic presenta una respuesta más adelantada en la zona de 3 a 5 kHz para priorizar la claridad y cortar mejor entre música o varias voces. En voces graves suena nítido al instante, pero en voces finas o con tendencia a la 's' marcada puede resultar algo metálico si no suavizas un par de decibelios en edición."
+      ]
+    },
+    {
+      "id": "filtro-antipop-y-rechazo-en-mesa",
+      "heading": "Control de plosivas y rechazo entre micrófonos cercanos",
+      "level": 2,
+      "paragraphs": [
+        "El Shure MV7X llega listo para grabar gracias a su espuma frontal gruesa, que disipa bien las ráfagas de aire de las letras P y B cuando hablas a 8–10 cm. Además, su diseño alargado permite hablar ligeramente en ángulo de 45 grados de forma muy intuitiva.",
+        "El Røde PodMic integra una rejilla metálica con filtro interno que resiste golpes leves, pero si un invitado habla directamente de frente a menos de un palmo, las plosivas se cuelan. Añadir una espuma externa tipo Røde WS2 (unos 15 €) iguala prácticamente el control de plosivas respecto al Shure. En rechazo fuera de eje para mesas de 2 a 4 personas, ambos rinden a gran nivel y aíslan eficazmente las voces vecinas."
+      ],
+      "bullets": [
+        "Para invitados rotativos que no saben técnica de micro: el Shure MV7X con su espuma perdona más errores de distancia.",
+        "Para equipos fijos con consola RødeCaster: el PodMic + WS2 ofrece un resultado muy sólido por menos dinero."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Veredicto final: cuándo comprar el Shure MV7X y cuándo el Røde PodMic",
+    "paragraphs": [
+      "Compra el Shure MV7X si montas un estudio de 1 o 2 voces (o de 4 con presupuesto holgado), si vas a usar brazos articulados ligeros o si grabas en una interfaz con ganancia justa de 55–60 dB. Su sonido listo de fábrica, su ligereza y su filtro antipop incluido ahorran tiempo en cada edición.",
+      "Elige el Røde PodMic si necesitas comprar tres o cuatro micrófonos de golpe manteniendo el presupuesto bajo control, especialmente si ya cuentas con una consola potente como la RødeCaster Pro II o Duo que incluye su perfil de ecualización oficial y 76 dB de ganancia limpia. En un kit de cuatro unidades, el ahorro acumulado supera los 300 euros."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El Shure MV7X suena exactamente igual que el Shure MV7+ o MV7 por XLR?",
+      "answer": "Sí en el caso del MV7 original por XLR, ya que comparten la misma cápsula dinámica y respuesta acústica. El MV7X simplemente elimina la placa USB, el panel táctil y la salida de auriculares para bajar el precio."
+    },
+    {
+      "question": "¿Necesita el Røde PodMic una espuma antipop externa obligatoriamente?",
+      "answer": "Si hablas en un ángulo de 45 grados a unos 12 cm de distancia, el filtro interno suele bastar. Sin embargo, para locutores que hablan de frente o muy cerca, añadir una espuma Røde WS2 elimina casi por completo los golpes de aire."
+    },
+    {
+      "question": "¿Se puede usar cualquiera de los dos sin Cloudlifter en una Focusrite Scarlett 2i2 4th Gen?",
+      "answer": "Sí. La Scarlett 2i2 de 4ª generación ofrece 69 dB de ganancia limpia, margen suficiente para mover tanto el Shure MV7X como el Røde PodMic sin necesidad de preamplificadores en línea."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-microfonos-podcast",
+    "microfono-dinamico-vs-condensador-podcast",
+    "como-ajustar-ganancia-microfono-podcast",
+    "usb-vs-xlr-microfono-podcast",
+    "mejores-microfonos-inalambricos-solapa-podcast",
+    "mejores-grabadoras-portatiles-podcast"
+  ]
+}

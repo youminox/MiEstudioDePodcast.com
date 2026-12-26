@@ -1,0 +1,308 @@
+{
+  "id": 209,
+  "slug": "microfonos-auriculares-audio-technica",
+  "type": "transactional",
+  "transactionalSubtype": "brand",
+  "cluster": "auriculares-monitorizacion",
+  "title": "Mejores Auriculares y Micrófonos Audio-Technica para Podcast",
+  "metaDescription": "Comparamos toda la serie ATH-M (M20x, M40x, M50x) y los micrófonos AT2020, AT2040 y ATR2100x-USB para grabación y monitorización en estudio.",
+  "primaryKeyword": "mejores productos audio technica podcast",
+  "secondaryKeywords": [
+    "mejores productos audio technica podcast amazon",
+    "mejores productos audio technica podcast espana",
+    "mejores productos audio technica podcast precio",
+    "auriculares monitorizacion"
+  ],
+  "searchIntentSummary": "Intención comercial (brand) orientada a comparar y elegir Audio-Technica ATH-M50x, Audio-Technica ATH-M40x, Audio-Technica ATH-M20x en Amazon.",
+  "amazonBrandsModels": [
+    "Audio-Technica ATH-M50x",
+    "Audio-Technica ATH-M40x",
+    "Audio-Technica ATH-M20x",
+    "Audio-Technica AT2020",
+    "Audio-Technica AT2040",
+    "Audio-Technica ATR2100x-USB"
+  ],
+  "gearSpecBadge": {
+    "category": "Catálogo de Estudio Audio-Technica",
+    "connectivity": "Auriculares Jack 3,5/6,3 mm · Micrófonos XLR y USB-C",
+    "gainOrResolution": "Auriculares 38–47 Ω · Micrófonos dinámicos y condensador",
+    "idealRoom": "Desde escritorios sin tratar (AT2040 / ATR2100x) hasta cabinas tratadas (AT2020)",
+    "keyAlert": "Los ATH-M20x no tienen cable desmontable; si se rompe el conector, exige reparación con soldador"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-11",
+  "publishedAt": "2027-03-11",
+  "updatedAt": "2027-03-11",
+  "readTime": "9 min de lectura",
+  "wordCount": 1728,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Dentro del catálogo de Audio-Technica para podcasting, los auriculares ATH-M40x ofrecen la respuesta más neutra para editar y monitorizar sin fatiga, mientras que los ATH-M50x aportan mejor aislamiento, construcción plegable y graves más marcados. En micrófonos, el AT2040 (dinámico XLR) es la mejor opción para habitaciones sin tratar, el ATR2100x-USB destaca por su doble conexión USB-C/XLR y el AT2020 sigue siendo un clásico de condensador para salas silenciosas.",
+  "comparisonTable": {
+    "caption": "Comparativa rápida de auriculares y micrófonos Audio-Technica para podcast",
+    "headers": [
+      "Modelo",
+      "Categoría",
+      "Conectividad / Impedancia",
+      "Firma o patrón",
+      "Uso principal en podcast"
+    ],
+    "rows": [
+      [
+        "Audio-Technica ATH-M50x",
+        "Auricular cerrado",
+        "Cable desmontable · 38 Ω",
+        "Graves y agudos realzados",
+        "Monitorización intensa y edición diaria"
+      ],
+      [
+        "Audio-Technica ATH-M40x",
+        "Auricular cerrado",
+        "Cable desmontable · 35 Ω",
+        "Respuesta plana y precisa",
+        "Edición crítica, EQ y mezcla de voces"
+      ],
+      [
+        "Audio-Technica ATH-M20x",
+        "Auricular cerrado",
+        "Cable fijo 3 m · 47 Ω",
+        "Balance neutro-cálido",
+        "Puestos de invitados y presupuestos ajustados"
+      ],
+      [
+        "Audio-Technica AT2040",
+        "Micrófono dinámico",
+        "XLR (sin phantom)",
+        "Hipercardioide",
+        "Estudios sin paneles acústicos o 2+ voces"
+      ],
+      [
+        "Audio-Technica ATR2100x-USB",
+        "Micrófono dinámico",
+        "USB-C y XLR",
+        "Cardioide",
+        "Primer micrófono evolutivo y grabaciones en viaje"
+      ],
+      [
+        "Audio-Technica AT2020",
+        "Micrófono condensador",
+        "XLR (+48V Phantom)",
+        "Cardioide",
+        "Locución detallada en habitaciones tratadas"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Audio-Technica ATH-M50x",
+      "badge": "Tope de Gama Monitorización",
+      "bestFor": "Productores y presentadores que editan sus propios episodios y buscan máxima durabilidad.",
+      "category": "Auricular Cerrado de Estudio",
+      "connectivity": "Cable desmontable (incluye 3 cables: recto 3 m, corto 1,2 m y espiral)",
+      "keySpecHighlight": "Transductores 45 mm · 38 Ω · Plegables",
+      "priceRange": "135 € – 160 €",
+      "keySpecs": [
+        "Transductores de 45 mm con imanes de tierras raras y bobinas de aluminio revestido de cobre",
+        "Copas giratorias 90° para escucha con un solo oído durante la grabación",
+        "Baja impedancia de 38 ohmios compatible con cualquier interfaz, portátil o grabadora"
+      ],
+      "pros": [
+        "Aislamiento pasivo sólido que evita que el retorno de los auriculares se cuele en el micrófono",
+        "Incluye tres cables intercambiables con bloqueo por giro muy resistentes"
+      ],
+      "cons": [
+        "Presión lateral algo firme en sesiones de más de tres horas si usas gafas"
+      ],
+      "analysis": "Los ATH-M50x son un estándar en cabinas de radio y estudios de montaje porque aguantan golpes diarios en mochila y entregan una pegada en graves que ayuda a detectar golpes en la mesa o ruidos de manipulación de inmediato. Sus tres cables incluidos permiten pasar del escritorio al portátil sin adaptadores incómodos.",
+      "queryES": "Audio-Technica ATH-M50x auriculares estudio",
+      "queryUS": "Audio-Technica ATH-M50x studio headphones"
+    },
+    {
+      "name": "Audio-Technica ATH-M40x",
+      "badge": "Mejor Calidad-Precio en Edición",
+      "bestFor": "Quien busca la respuesta de frecuencias más equilibrada para ecualizar voces con precisión.",
+      "category": "Auricular Cerrado de Estudio",
+      "connectivity": "Cable desmontable (incluye cable recto y cable en espiral)",
+      "keySpecHighlight": "Transductores 40 mm · 35 Ω · Respuesta plana",
+      "priceRange": "95 € – 115 €",
+      "keySpecs": [
+        "Transductores de 40 mm afinados para una monitorización más lineal que el M50x",
+        "Impedancia de 35 ohmios fácil de amplificar en interfaces básicas o Zoom PodTrak",
+        "Diseño plegable con copas giratorias y adaptador roscado de 6,3 mm"
+      ],
+      "pros": [
+        "Menos coloración en graves que el M50x, lo que facilita detectar sibilancias o barro vocal",
+        "Cable desmontable con sistema de bayoneta para alargar su vida útil"
+      ],
+      "cons": [
+        "Las almohadillas de serie son algo finas y conviene cambiarlas tras un par de años de uso"
+      ],
+      "analysis": "Muchos ingenieros de sonido prefieren los ATH-M40x frente a los M50x precisamente porque no exageran los graves ni los agudos. Cuando editas un podcast de una hora y aplicas ecualización o compresión, esa neutralidad evita que recortes cuerpo de más a la voz.",
+      "queryES": "Audio-Technica ATH-M40x auriculares",
+      "queryUS": "Audio-Technica ATH-M40x studio headphones"
+    },
+    {
+      "name": "Audio-Technica ATH-M20x",
+      "badge": "Mejor Opción para Invitados",
+      "bestFor": "Equipar dos o cuatro puestos de invitados en un estudio sin disparar el presupuesto.",
+      "category": "Auricular Cerrado Básico",
+      "connectivity": "Cable fijo recto de 3 metros (salida izquierda)",
+      "keySpecHighlight": "Transductores 40 mm · 47 Ω · Peso ligero",
+      "priceRange": "49 € – 60 €",
+      "keySpecs": [
+        "Diseño circumaural cerrado que cubre toda la oreja para contener el retorno vocal",
+        "Peso contenido de 190 g que resulta cómodo durante entrevistas largas",
+        "Cable de 3 metros ideal para llegar sin alargadores hasta una mesa de mezclas"
+      ],
+      "pros": [
+        "Precio imbatible para comprar 3 o 4 unidades idénticas para un videopodcast grupal",
+        "Sonido claro en el rango medio vocal sin estridencias"
+      ],
+      "cons": [
+        "Cable fijo no reemplazable y diadema que no se pliega"
+      ],
+      "analysis": "Los ATH-M20x cumplen con nota como auriculares de invitado: cubren la oreja lo suficiente para evitar acoples con el micrófono, pesan poco y permiten escuchar con claridad la voz propia. No tienen el detalle en subgraves de sus hermanos mayores, pero para monitorizar habla en vivo sobran.",
+      "queryES": "Audio-Technica ATH-M20x auriculares",
+      "queryUS": "Audio-Technica ATH-M20x studio headphones"
+    },
+    {
+      "name": "Audio-Technica AT2040",
+      "badge": "Dinámico de Estudio Hipercardioide",
+      "bestFor": "Podcasters que graban en habitaciones con eco o mesas compartidas y ya tienen interfaz XLR.",
+      "category": "Micrófono Dinámico Broadcast",
+      "connectivity": "XLR balanceado (no requiere +48V)",
+      "keySpecHighlight": "Patrón hipercardioide · Filtro antipop interno",
+      "priceRange": "95 € – 115 €",
+      "keySpecs": [
+        "Cápsula dinámica hipercardioide que rechaza sonidos laterales y de techo",
+        "Suspensión elástica integrada y pantalla antiviento multietapa en la rejilla",
+        "Construcción totalmente metálica con soporte basculante incluido"
+      ],
+      "pros": [
+        "Gran rechazo del ruido de teclado, ventiladores y voces de otros compañeros en la mesa",
+        "Estética broadcast limpia sin necesidad de acoplar un antipop externo grande"
+      ],
+      "cons": [
+        "Exige un previo con al menos 55–60 dB de ganancia limpia para rendir sin ruido"
+      ],
+      "analysis": "El AT2040 compite de tú a tú con el Røde PodMic ofreciendo un patrón hipercardioide todavía más cerrado por los laterales. Su cápsula ofrece un timbre cálido en graves medios y controla muy bien las oclusivas ('p' y 'b') gracias a la espuma interna multicapa.",
+      "queryES": "Audio-Technica AT2040 microfono podcast",
+      "queryUS": "Audio-Technica AT2040 dynamic podcast microphone"
+    },
+    {
+      "name": "Audio-Technica ATR2100x-USB",
+      "badge": "Mejor Híbrido USB-C / XLR",
+      "bestFor": "Quienes empiezan conectando al portátil por USB-C y quieren saltar luego a una interfaz XLR.",
+      "category": "Micrófono Dinámico Dual",
+      "connectivity": "USB-C (24-bit/192 kHz) y XLR + salida auriculares",
+      "keySpecHighlight": "Doble salida USB-C/XLR · Monitorización directa",
+      "priceRange": "75 € – 95 €",
+      "keySpecs": [
+        "Salidas simultáneas USB-C y XLR para grabar en ordenador e interfaz a la vez",
+        "Toma de auriculares de 3,5 mm en la base con control físico de volumen",
+        "Interruptor de encendido/apagado rápido y trípode de mesa incluido"
+      ],
+      "pros": [
+        "Excelente rechazo ambiental a un precio muy contenido",
+        "Sirve tanto en casa como en viajes conectado directamente a un portátil o móvil"
+      ],
+      "cons": [
+        "El trípode incluido es muy bajo y conviene montarlo en un brazo articulado"
+      ],
+      "analysis": "El ATR2100x-USB es uno de los micrófonos más recomendados para empezar sin tirar el dinero: su cápsula dinámica perdona salas sin acústica tratada y, cuando compras una interfaz como una Scarlett o Vocaster, simplemente conectas el cable XLR y sigues usando el mismo micrófono.",
+      "queryES": "Audio-Technica ATR2100x-USB microfono",
+      "queryUS": "Audio-Technica ATR2100x-USB microphone"
+    },
+    {
+      "name": "Audio-Technica AT2020",
+      "badge": "Clásico Condensador XLR",
+      "bestFor": "Locutores en solitario, audiolibros y voces en off dentro de espacios silenciosos y tratados.",
+      "category": "Micrófono de Condensador",
+      "connectivity": "XLR (requiere alimentación Phantom +48V)",
+      "keySpecHighlight": "Diafragma medio 16 mm · Alta definición",
+      "priceRange": "89 € – 109 €",
+      "keySpecs": [
+        "Cápsula de condensador cardioide con respuesta extendida de 20 Hz a 20 kHz",
+        "Soporta niveles de presión sonora de hasta 144 dB SPL sin distorsión",
+        "Incluye pinza pivotante con rosca para pie o brazo de estudio"
+      ],
+      "pros": [
+        "Claridad y detalle vocal muy superiores a cualquier micro económico de diadema o solapa",
+        "Fiabilidad contrastada durante más de una década en estudios domésticos"
+      ],
+      "cons": [
+        "Capta reverberación de paredes vacías y ruidos lejanos si la habitación no está tratada"
+      ],
+      "analysis": "El AT2020 entrega ese brillo característico de estudio musical en agudos que hace destacar narraciones y locuciones íntimas. Eso sí, al ser un condensador sensible, conviene acompañarlo de un filtro antipop externo y algo de absorción detrás y delante del locutor.",
+      "queryES": "Audio-Technica AT2020 microfono condensador",
+      "queryUS": "Audio-Technica AT2020 condenser microphone"
+    }
+  ],
+  "sections": [
+    {
+      "id": "serie-ath-m-diferencias",
+      "heading": "Serie ATH-M cara a cara: M20x vs M40x vs M50x",
+      "paragraphs": [
+        "A simple vista los tres auriculares comparten una estética industrial casi idéntica, pero están pensados para tareas distintas. El salto del ATH-M20x al ATH-M40x es el más rentable de toda la gama: ganas transductores más definidos, copas giratorias que permiten liberar una oreja al hablar, chasis plegable y, sobre todo, cable desmontable. En un estudio donde los cables sufren tirones constantes contra la silla, poder cambiar un cable de 15 euros salva el auricular entero.",
+        "Entre el ATH-M40x y el ATH-M50x la decisión no es de calidad bruta, sino de perfil sonoro y uso. El M50x tiene transductores de 45 mm con un realce notable en subgraves y agudos que hace más agradable la escucha prolongada y destaca defectos graves en exteriores. El M40x mantiene una curva más plana, ideal si editas voces y aplicas ecualización."
+      ]
+    },
+    {
+      "id": "microfonos-audio-technica-voz",
+      "heading": "Micrófonos Audio-Technica: AT2040, ATR2100x-USB y AT2020",
+      "paragraphs": [
+        "Elegir entre estos tres micrófonos depende casi por completo de tu habitación y de cómo conectes el equipo. Si grabas en un salón o dormitorio con eco, descarta el AT2020 y quédate con un dinámico: el ATR2100x-USB si aún no tienes interfaz de audio, o el AT2040 si ya cuentas con una mesa o interfaz XLR con buena ganancia.",
+        "El AT2040 aporta un cuerpo vocal más lleno y un rechazo lateral superior gracias a su cápsula hipercardioide, lo que reduce el cruce de voces cuando dos personas hablan frente a frente. El AT2020, por su parte, brilla en cabinas con cortinas gruesas, paneles o alfombras donde su sensibilidad extra añade aire y naturalidad a narraciones."
+      ]
+    },
+    {
+      "id": "combinaciones-segun-presupuesto",
+      "heading": "Combinaciones recomendadas según tu tipo de podcast",
+      "bullets": [
+        "Podcaster solitario sin interfaz (presupuesto ajustado): ATR2100x-USB + ATH-M40x. Conectas el micro por USB-C al ordenador y monitorizas directo sin latencia.",
+        "Estudio de 2 personas con interfaz XLR (sala sin tratar): 2x AT2040 + 2x ATH-M20x (o M40x para el anfitrión). Máximo aislamiento entre voces.",
+        "Locución, audiolibros y voz en off en cabina tratada: AT2020 + brazo articulado con araña + ATH-M40x para detectar cada respiración o clic bucal."
+      ]
+    },
+    {
+      "id": "almohadillas-y-mantenimiento",
+      "heading": "Almohadillas, confort y reemplazos a largo plazo",
+      "paragraphs": [
+        "Uno de los puntos débiles de toda la serie ATH-M es que la polipiel original de las almohadillas tiende a pelarse tras dos años de uso diario, especialmente con calor. Por suerte, la compatibilidad de recambios en Amazon es enorme: unas almohadillas de terciopelo o cuero proteico grueso mejoran la comodidad con gafas sin alterar en exceso el aislamiento necesario durante la grabación.",
+        "Ten en cuenta también la impedancia: al moverse entre 35 y 47 ohmios, cualquiera de estos auriculares sonará fuerte en portátiles, grabadoras portátiles e interfaces USB sin necesidad de amplificador dedicado."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Guía rápida para comprar equipo Audio-Technica en Amazon",
+    "paragraphs": [
+      "Antes de añadir al carrito, comprueba siempre la versión exacta de los auriculares: los ATH-M50xBT2 son Bluetooth y aunque incluyen cable, tienen algo más de peso por la batería; si solo los quieres para estudio fijo, los ATH-M50x cableados clásicos son más ligeros y económicos. En micrófonos, recuerda que el AT2040 y el AT2020 no traen cable XLR en la caja ni brazo articulado, así que inclúyelos en el presupuesto inicial.",
+      "Si buscas la compra más equilibrada de toda la marca para empezar a producir con nivel profesional, la pareja formada por unos auriculares ATH-M40x y un micrófono AT2040 (o ATR2100x-USB si aún no tienes interfaz) cubre el 90% de necesidades de un podcast moderno."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuál es la diferencia real entre los Audio-Technica ATH-M40x y M50x?",
+      "answer": "Los M40x ofrecen una respuesta de frecuencia más plana y neutra por unos 40 euros menos, ideal para editar voz y mezclar sin exagerar los graves. Los M50x tienen transductores más grandes (45 mm), mayor realce en graves y agudos, mejor construcción de bisagras e incluyen tres cables en lugar de dos."
+    },
+    {
+      "question": "¿El Audio-Technica AT2040 necesita Cloudlifter o amplificador de ganancia?",
+      "answer": "En interfaces modernas con al menos 58–65 dB de ganancia limpia (como Scarlett 4ª Gen, Vocaster o RødeCaster) funciona perfectamente directo por XLR. En interfaces antiguas de 45–50 dB de ganancia máxima tendrás que subir mucho el dial y podría aparecer algo de siseo, en cuyo caso sí ayudaría un activador en línea."
+    },
+    {
+      "question": "¿Puedo usar el ATR2100x-USB directamente en un iPhone o iPad?",
+      "answer": "Sí. Incluye un cable USB-C a USB-C que funciona de forma nativa en iPadOS, Mac, Windows y móviles Android o iPhone 15/16 con puerto USB-C sin instalar controladores."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-auriculares-estudio-podcast",
+    "impedancia-auriculares-estudio-32-80-250-ohmios",
+    "auriculares-cerrados-vs-abiertos-podcast",
+    "que-son-lufs-volumen-estandar-podcast-spotify-youtube",
+    "mejores-microfonos-podcast",
+    "mejores-microfonos-inalambricos-solapa-podcast"
+  ]
+}

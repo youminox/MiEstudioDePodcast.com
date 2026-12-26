@@ -1,0 +1,199 @@
+{
+  "id": 124,
+  "slug": "como-crear-media-kit-podcast-patrocinadores",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "acustica-kits-produccion",
+  "title": "Cómo Crear un Media Kit de Podcast para Cerrar Patrocinios",
+  "metaDescription": "Estructura ganadora en 2 páginas: perfil demográfico de audiencia, tasa de consumo, formatos de anuncio y tarifas claras.",
+  "primaryKeyword": "como hacer media kit podcast patrocinadores",
+  "secondaryKeywords": [
+    "como hacer media kit podcast patrocinadores guia",
+    "como hacer media kit podcast patrocinadores estudio podcast",
+    "acustica kits produccion"
+  ],
+  "searchIntentSummary": "Intención educativa y técnica paso a paso para resolver: como hacer media kit podcast patrocinadores.",
+  "amazonBrandsModels": [],
+  "gearSpecBadge": {
+    "category": "Monetización y Gestión Comercial de Podcast",
+    "connectivity": "PDF interactivo en 2 páginas (Canva / Figma / Notion)",
+    "gainOrResolution": "Métricas clave: CPM, tasa de retención >70 % y descargas a 30 días",
+    "idealRoom": "Podcasts consolidados desde 500–1.000 descargas por episodio",
+    "keyAlert": "Nunca infles cifras con reproducciones totales históricas; los sponsors piden datos a 30 días"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-27",
+  "publishedAt": "2027-01-27",
+  "updatedAt": "2027-01-27",
+  "readTime": "6 min de lectura",
+  "wordCount": 1218,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Un media kit de podcast eficaz cabe en dos páginas en formato PDF y responde en treinta segundos a lo que busca cualquier marca: quién te escucha, cuántas descargas reales logra cada episodio en 30 días, qué porcentaje del programa completa la audiencia y cuánto cuesta patrocinar menciones pre-roll, mid-roll o episodios completos.",
+  "comparisonTable": {
+    "caption": "Estructura recomendada de un Media Kit de podcast en 2 páginas",
+    "headers": [
+      "Bloque del Media Kit",
+      "Ubicación",
+      "Datos imprescindibles que incluir",
+      "Error habitual a evitar"
+    ],
+    "rows": [
+      [
+        "Propuesta de valor y ficha técnica",
+        "Página 1 (Mitad superior)",
+        "Nombre, temática en 1 frase, frecuencia, duración media y enlaces a Spotify/YouTube",
+        "Escribir biografías largas de los presentadores sin explicar el nicho"
+      ],
+      [
+        "Métricas de audiencia y retención",
+        "Página 1 (Mitad inferior)",
+        "Descargas a 30 días por episodio, tasa de consumo (%), país, edad y profesión",
+        "Mostrar solo descargas acumuladas desde el episodio 1 para inflar el número"
+      ],
+      [
+        "Formatos de patrocinio y tarifas",
+        "Página 2 (Mitad superior)",
+        "Precios claros para Pre-roll (15 s), Mid-roll (60 s) y paquete de 4 episodios",
+        "Poner 'consultar precio' en todo o cobrar sin explicar qué incluye"
+      ],
+      [
+        "Casos previos y contacto directo",
+        "Página 2 (Mitad inferior)",
+        "Logos de marcas anteriores o testimonios, código de descuento y email directo",
+        "Enviar un archivo pesado de 25 MB sin enlaces clicables"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Elgato Stream Deck MK.2 (15 Teclas)",
+      "badge": "Flujo Comercial y Directos",
+      "bestFor": "Disparar jingles de patrocinadores, marcas de tiempo de capítulos y clips de lectura en vivo sin errores.",
+      "category": "Controlador de Producción",
+      "connectivity": "USB-C desmontable (Windows y macOS)",
+      "keySpecHighlight": "15 teclas LCD · Perfiles por patrocinador",
+      "priceRange": "140 € – 160 €",
+      "keySpecs": [
+        "15 teclas LCD personalizables con iconos para cortinillas y cuñas de marcas",
+        "Integración nativa con OBS Studio, Adobe Audition, Reaper y Spotify",
+        "Soporte inclinado antideslizante y carátula intercambiable"
+      ],
+      "pros": [
+        "Permite lanzar la música de entrada del patrocinador con un toque exacto",
+        "Agiliza la grabación de menciones leídas por el locutor (host-read)"
+      ],
+      "cons": [
+        "Requiere tener el ordenador encendido para operar"
+      ],
+      "analysis": "Cuando cierras tus primeros patrocinios mediante un buen media kit, la profesionalidad en la ejecución del anuncio asegura renovaciones. El Stream Deck te permite tener una carpeta por sponsor con su cortinilla, temporizador de 45 segundos para el mid-roll y marcador automático en la grabación.",
+      "queryES": "Elgato Stream Deck MK.2 15 teclas",
+      "queryUS": "Elgato Stream Deck MK.2 studio controller"
+    },
+    {
+      "name": "Shure MV7+ Micrófono Podcast USB-C / XLR",
+      "badge": "Estándar Comercial de Voz",
+      "bestFor": "Programas que venden menciones host-read y necesitan voz limpia de estudio en cada entrega.",
+      "category": "Micrófono Dinámico Híbrido",
+      "connectivity": "USB-C y XLR",
+      "keySpecHighlight": "DSP vocal integrado · Estética reconocible",
+      "priceRange": "275 € – 310 €",
+      "keySpecs": [
+        "Cápsula dinámica cardioide optimizada para voz hablada sin eco de sala",
+        "Doble salida USB-C y XLR con panel táctil LED personalizable",
+        "Procesamiento en tiempo real para mantener volumen estable en cuñas comerciales"
+      ],
+      "pros": [
+        "Las marcas valoran un sonido impecable y consistente en sus menciones pagadas",
+        "Visualmente reconocible en clips verticales y videopodcast"
+      ],
+      "cons": [
+        "Precio superior a modelos de entrada como Maono o FIFINE"
+      ],
+      "analysis": "Un media kit vende la promesa de tu audiencia, pero la calidad técnica del audio y el vídeo cierra la renovación del contrato. Contar con un estándar reconocido como el Shure MV7+ proyecta solvencia en cada entrega comercial.",
+      "queryES": "Shure MV7+ microfono podcast",
+      "queryUS": "Shure MV7+ podcast microphone"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-dos-paginas-bastan",
+      "heading": "Por qué tu media kit debe tener exactamente dos páginas",
+      "level": 2,
+      "paragraphs": [
+        "Los responsables de marketing y las agencias de medios reciben decenas de propuestas cada semana. Un documento de diez diapositivas con párrafos largos sobre tu pasión por la radio acaba cerrado a los quince segundos. El estándar profesional que mejor convierte es un PDF horizontal o vertical de dos páginas limpias, escaneables en menos de medio minuto.",
+        "En la primera página presentas qué es el podcast y quién está al otro lado de los auriculares. En la segunda página traduces esa atención en formatos comerciales concretos, paquetes mensuales y una llamada a la acción directa para agendar una reunión o reservar fechas del trimestre."
+      ]
+    },
+    {
+      "id": "metricas-que-importan-marcas",
+      "heading": "Las 5 métricas reales que miran los patrocinadores (y las que sobran)",
+      "level": 2,
+      "paragraphs": [
+        "Olvida el número total de descargas acumuladas desde hace tres años: a una marca le interesa cuánta gente escuchará su anuncio el mes que viene. Extrae de tu hosting (Spotify for Creators, Ivoox, Buzzsprout, Transistor o Megaphone) el promedio de descargas únicas por episodio a 30 días desde la publicación.",
+        "Añade dos datos que en nichos especializados valen oro incluso con audiencias modestas (de 500 a 2.500 oyentes): la tasa de consumo medio (por encima del 70 % demuestra fidelidad altísima) y el perfil demográfico real —país principal, franja de edad y sector profesional—."
+      ],
+      "callout": {
+        "label": "Nicho vs Volumen",
+        "text": "Un podcast B2B de 1.000 oyentes que son directores financieros o desarrolladores suele venderse mejor y a mayor tarifa fija que un programa generalista de 15.000 descargas sin perfil definido."
+      }
+    },
+    {
+      "id": "formatos-anuncio-y-tarifas",
+      "heading": "Cómo estructurar formatos de anuncio y calcular tus tarifas",
+      "level": 2,
+      "paragraphs": [
+        "El mercado del podcasting trabaja principalmente con menciones leídas por el propio presentador (host-read), ya que generan mucha más confianza que una cuña enlatada. Divide tu oferta en tres opciones claras: Pre-roll (15–20 segundos al inicio), Mid-roll (45–60 segundos integrado en la parte central, el más caro y efectivo) y Patrocinio de episodio completo o sección fija.",
+        "Si tienes más de 5.000 descargas por episodio puedes calcular tarifas por CPM (coste por cada mil impresiones, habitualmente entre 20 € y 45 € para mid-roll en español). Si tienes entre 500 y 3.000 oyentes de nicho, fija una tarifa plana por paquete de 4 episodios (por ejemplo, 250 € – 600 € el mes completo según tu sector) e incluye mención en la newsletter o clips en redes sociales."
+      ]
+    },
+    {
+      "id": "diseno-y-prueba-social",
+      "heading": "Diseño visual, enlaces clicables y prueba social",
+      "level": 2,
+      "paragraphs": [
+        "Maqueta el documento en Canva, Figma o Notion manteniendo la misma paleta de colores y tipografía de la carátula de tu podcast. Incluye capturas limpias de tus gráficas de retención en Spotify o YouTube para respaldar visualmente los números y aporta credibilidad inmediata.",
+        "Asegúrate de que todos los enlaces del PDF funcionen: acceso directo a tu mejor episodio, enlace al canal de YouTube si haces videopodcast y un botón o correo electrónico clicable en el pie de página. Si ya colaboraste con alguna marca o hiciste un intercambio, añade su logotipo y una frase breve de resultados."
+      ]
+    },
+    {
+      "id": "como-enviar-media-kit",
+      "heading": "Cómo enviar el media kit por correo sin acabar en spam",
+      "level": 2,
+      "paragraphs": [
+        "Nunca envíes el media kit en frío como archivo adjunto en el primer correo sin contexto. Primero escribe un mensaje de cuatro líneas explicando por qué el producto de esa empresa encaja con un episodio próximo o con el perfil de tu audiencia, y pregunta si puedes enviarles el media kit de 2 páginas.",
+        "Cuando respondan afirmativamente, adjunta el PDF ligero (menos de 2 MB) o comparte un enlace directo de Google Drive o Notion con seguimiento de lectura y propón dos franjas horarias del mes siguiente que todavía tengas libres."
+      ],
+      "bullets": [
+        "Actualiza tus cifras de descargas y demografía cada trimestre.",
+        "Ofrece siempre paquetes de 3 o 4 episodios: un anuncio suelto rara vez convierte.",
+        "Incluye un código de descuento o URL UTM para demostrar retorno al cliente."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuántas descargas necesito para crear un media kit y buscar patrocinios?",
+      "answer": "En nichos muy concretos (software, finanzas, salud, marketing, ingeniería) puedes empezar a cerrar acuerdos con tarifa plana a partir de 400 o 500 descargas reales por episodio a 30 días. En temáticas de entretenimiento general suele hacer falta superar las 2.000–3.000 descargas."
+    },
+    {
+      "question": "¿Debo incluir los precios directamente en el media kit?",
+      "answer": "Sí, es muy recomendable mostrar precios orientativos o paquetes mensuales cerrados. Ahorra correos innecesarios con marcas sin presupuesto y transmite transparencia comercial desde el primer contacto."
+    },
+    {
+      "question": "¿Qué diferencia hay entre Pre-roll, Mid-roll y Post-roll?",
+      "answer": "El Pre-roll dura unos 15–20 segundos al principio del episodio; el Mid-roll dura 45–60 segundos en mitad de la charla (el de mayor retención y precio); y el Post-roll va al final del capítulo con menor impacto."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-kits-completos-estudio-podcast",
+    "mejores-paneles-acusticos-estudio-podcast",
+    "trampas-graves-paneles-madera-acusticos",
+    "kits-podcast-2-personas-amazon",
+    "mejores-microfonos-podcast",
+    "mejores-microfonos-inalambricos-solapa-podcast"
+  ]
+}

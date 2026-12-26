@@ -1,0 +1,198 @@
+{
+  "id": 57,
+  "slug": "como-leer-teleprompter-naturalidad-camara",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "brazos-tripodes-accesorios",
+  "title": "Cómo Leer un Teleprompter sin Que Se Note en Cámara",
+  "metaDescription": "Distancia mínima a la lente (1,5–2 m), ancho estrecho de columna, velocidad en palabras por minuto y pausas conversacionales.",
+  "primaryKeyword": "como leer teleprompter natural sin que se note",
+  "secondaryKeywords": [
+    "como leer teleprompter natural sin que se note guia",
+    "como leer teleprompter natural sin que se note estudio podcast",
+    "brazos tripodes accesorios"
+  ],
+  "searchIntentSummary": "Intención educativa y técnica paso a paso para resolver: como leer teleprompter natural sin que se note.",
+  "amazonBrandsModels": [],
+  "gearSpecBadge": {
+    "category": "Óptica y Locución en Cámara",
+    "connectivity": "Cristal divisor 70/30 · USB-C o Bluetooth",
+    "gainOrResolution": "Distancia 1,5–2 m · Ritmo 135–155 palabras/min",
+    "idealRoom": "Set de videopodcast con cámara frontal en eje",
+    "keyAlert": "Acercar el teleprompter a 60 cm delata el movimiento lateral de los ojos"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-26",
+  "publishedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "readTime": "6 min de lectura",
+  "wordCount": 1164,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para leer un teleprompter sin que se note en cámara, coloca la lente y el cristal entre 1,5 y 2 metros de distancia, estrecha los márgenes del texto a un máximo de 5–7 palabras por línea para anular el movimiento horizontal de los ojos y ajusta la velocidad entre 135 y 155 palabras por minuto redactando frases cortas como hablas normalmente.",
+  "comparisonTable": {
+    "caption": "Parámetros técnicos para lectura invisible en teleprompter",
+    "headers": [
+      "Ajuste técnico",
+      "Valor incorrecto (se nota)",
+      "Valor óptimo (natural)",
+      "Por qué funciona"
+    ],
+    "rows": [
+      [
+        "Distancia cámara-locutor",
+        "50 – 80 cm (encima del escritorio)",
+        "1,5 – 2,0 metros",
+        "Reduce el ángulo de barrido ocular al mínimo"
+      ],
+      [
+        "Ancho de columna",
+        "Pantalla completa (12–15 palabras/línea)",
+        "Estrecho (5–7 palabras/línea)",
+        "Permite leer cada línea de un solo golpe visual"
+      ],
+      [
+        "Posición del texto",
+        "Parte inferior del cristal",
+        "Tercio superior, sobre el centro de la lente",
+        "Alinea la pupila con el eje óptico real"
+      ],
+      [
+        "Velocidad de desplazamiento",
+        "Rígida y rápida (+180 ppm)",
+        "135 – 155 ppm con control de voz o pedal",
+        "Deja margen para respirar y enfatizar ideas"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Elgato Prompter",
+      "badge": "Integración Directa PC/Mac",
+      "bestFor": "Creadores que graban solos desde el escritorio y quieren usar el teleprompter como pantalla secundaria sin tablet.",
+      "category": "Teleprompter con Monitor Integrado",
+      "connectivity": "USB-C único (pantalla 9\" + Camera Hub)",
+      "keySpecHighlight": "Pantalla 9 pulgadas integrada · Cristal 70/30",
+      "priceRange": "280 € – 300 €",
+      "keySpecs": [
+        "Monitor integrado de 9 pulgadas alimentado por un solo cable USB-C",
+        "Compatible con cámaras DSLR/Mirrorless, webcams y smartphones",
+        "Software Camera Hub con desplazamiento automático por voz (Voice Sync)"
+      ],
+      "pros": [
+        "No necesitas acoplar iPad ni móvil aparte ni pelear con apps externas",
+        "Sirve también para colocar la ventana de tu invitado en videollamada mirando a cámara"
+      ],
+      "cons": [
+        "Al ser de 9 pulgadas, si te alejas más de 2 metros necesitarás letra grande"
+      ],
+      "analysis": "Su mayor ventaja en un podcast en solitario es el modo de sincronización por voz: el texto avanza al ritmo real de tu habla y se detiene cuando haces una pausa o improvisas.",
+      "queryES": "Elgato Prompter teleprompter estudio",
+      "queryUS": "Elgato Prompter"
+    },
+    {
+      "name": "NEEWER X12 / X14 Teleprompter",
+      "badge": "Gran Formato para Distancia",
+      "bestFor": "Estudios con cámara alejada a 1,8–2,5 metros que necesitan cristal amplio para leer con comodidad.",
+      "category": "Teleprompter para Tablet",
+      "connectivity": "Bluetooth (mando incluido) + app iOS/Android",
+      "keySpecHighlight": "Cristal divisor 12\" o 14\" · Chasis de aluminio",
+      "priceRange": "115 € – 155 €",
+      "keySpecs": [
+        "Cristal divisor de haz de 12 o 14 pulgadas con transmisión de luz 70/30",
+        "Soporte universal para tablets de hasta 11–12,9 pulgadas",
+        "Mando Bluetooth silencioso para pausar o variar la velocidad en mano"
+      ],
+      "pros": [
+        "Permite alejar mucho la cámara sin perder legibilidad del guion",
+        "Estructura metálica robusta compatible con trípodes estándar"
+      ],
+      "cons": [
+        "Requiere un trípode resistente por el peso conjunto de cámara, cristal y tablet"
+      ],
+      "analysis": "Cuando puedes separar la cámara más allá del escritorio, un cristal de 12 o 14 pulgadas te permite mantener una columna de texto estrecha y nítida sin forzar la vista.",
+      "queryES": "NEEWER X12 teleprompter aluminio",
+      "queryUS": "NEEWER X12 aluminum teleprompter"
+    }
+  ],
+  "sections": [
+    {
+      "id": "geometria-ojo-lente",
+      "heading": "Geometría ocular: distancia mínima y ancho de columna",
+      "level": 2,
+      "paragraphs": [
+        "El público detecta que estás leyendo por dos señales físicas muy concretas: el movimiento de ping-pong de tus pupilas de izquierda a derecha y una mirada fija que apunta ligeramente por debajo del objetivo. Ambos delatores tienen solución puramente geométrica.",
+        "Primero, aleja la cámara y el teleprompter entre 1,5 y 2 metros de tu silla (usando una focal de 35 mm o 50 mm para mantener el mismo encuadre). A mayor distancia, el ángulo que recorren tus ojos de un extremo al otro de la línea se vuelve imperceptible. Segundo, reduce los márgenes laterales en el software para que cada línea tenga como máximo de cinco a siete palabras, centradas exactamente sobre la circunferencia de la lente."
+      ],
+      "callout": {
+        "label": "Prueba del tercio superior",
+        "text": "Coloca la línea activa de lectura en el tercio superior del cristal, justo a la altura del centro del objetivo, nunca en el borde inferior."
+      }
+    },
+    {
+      "id": "escribir-para-el-oido",
+      "heading": "Escribir para hablar, no para ser leído en papel",
+      "level": 2,
+      "paragraphs": [
+        "Incluso con la mejor técnica visual, un guion redactado como un artículo académico sonará robótico en cuanto lo pronuncies. La escritura oral utiliza frases cortas, verbos activos, contracciones naturales y conectores sencillos que facilitan la respiración.",
+        "Antes de grabar, lee el texto en voz alta y tacha cualquier subordinada larga que te obligue a quedarte sin aire. Sustituye los signos de puntuación formales por saltos de línea claros y usa marcadores visuales propios: mayúsculas o negritas para palabras que quieres enfatizar, y barras (/) o puntos suspensivos donde debas hacer una pausa breve."
+      ]
+    },
+    {
+      "id": "velocidad-pausas-expresion",
+      "heading": "Velocidad en palabras por minuto y control de pausas",
+      "level": 2,
+      "paragraphs": [
+        "El error más habitual de los principiantes es configurar el desplazamiento demasiado lento por miedo a perderse, o demasiado rápido y acabar persiguiendo las palabras con voz acelerada y monótona. Una locución conversacional natural en español oscila entre 135 y 155 palabras por minuto.",
+        "Si tu software no incluye seguimiento automático por voz, utiliza un pedal Bluetooth bajo la mesa o un mando silencioso en la mano fuera de plano para detener el texto cuando quieras improvisar un ejemplo o sonreír. Las manos, las cejas y los hombros deben moverse igual que en una charla sin guion: si inmovilizas el cuerpo por concentrarte en leer, el espectador notará rigidez al instante."
+      ],
+      "bullets": [
+        "Usa tipografía sin serifa (Arial, Inter o Roboto) en blanco sobre fondo negro puro.",
+        "Mantén una iluminación controlada para evitar reflejos de la ventana sobre el cristal 70/30."
+      ]
+    },
+    {
+      "id": "alternativa-guion-por-bloques",
+      "heading": "El método híbrido: bloques de ideas en lugar de guion palabra por palabra",
+      "level": 2,
+      "paragraphs": [
+        "En un podcast de opinión o entrevista, leer cada sílaba suele restar espontaneidad. Una técnica muy eficaz consiste en cargar en el teleprompter únicamente la introducción exacta (los primeros 30 segundos para enganchar sin titubeos), los datos numéricos difíciles y los títulos de cada bloque en forma de viñetas breves.",
+        "Al ver solo la idea clave reflejada frente a la lente, explicas el concepto con tus propias palabras manteniendo contacto visual constante con la audiencia. Combinas la seguridad de no olvidar ningún punto con la cadencia real de una conversación."
+      ]
+    },
+    {
+      "id": "compensar-luz-cristal",
+      "heading": "Ajuste de exposición: compensar la pérdida de luz del cristal 70/30",
+      "level": 2,
+      "paragraphs": [
+        "El espejo divisor de un teleprompter refleja el texto hacia tus ojos y deja pasar alrededor del 70 % de la luz hacia el sensor de la cámara. Eso equivale a perder aproximadamente medio paso de luz (0,5 EV) respecto a grabar con la lente descubierta.",
+        "Compensa esa pérdida abriendo ligeramente el diafragma o subiendo un poco la potencia de tu luz principal, nunca disparando el ISO al máximo si puedes evitarlo. Ajusta además el balance de blancos manualmente con el teleprompter ya montado, ya que algunos cristales económicos introducen un ligerísimo tinte verdoso o cálido fácil de corregir antes de grabar."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué se nota que llevo gafas cuando leo un teleprompter?",
+      "answer": "El cristal de las gafas refleja el texto blanco luminoso del monitor. Reduce el brillo del teleprompter al 35–45 %, baja ligeramente el ángulo de la pantalla y sube tus luces principales unos centímetros para evitar reflejos directos."
+    },
+    {
+      "question": "¿Puedo usar un teleprompter con un objetivo gran angular?",
+      "answer": "Por debajo de 24 mm en formato completo (o 16 mm en APS-C) suelen verse los bordes negros de la capucha del teleprompter en las esquinas. Lo ideal es trabajar entre 35 mm y 50 mm equivalentes."
+    },
+    {
+      "question": "¿Es mejor texto blanco sobre fondo negro o negro sobre blanco?",
+      "answer": "Siempre texto blanco o amarillo claro sobre fondo negro puro. El fondo negro no emite luz, por lo que no contamina la imagen que entra en la lente ni refleja en tus ojos."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-brazos-articulados-microfono-podcast",
+    "mejores-tripodes-soportes-camara-podcast",
+    "elgato-stream-deck-plus",
+    "elgato-wave-mic-arm-lp",
+    "mejores-microfonos-podcast",
+    "mejores-microfonos-inalambricos-solapa-podcast"
+  ]
+}

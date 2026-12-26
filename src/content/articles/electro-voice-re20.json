@@ -1,0 +1,270 @@
+{
+  "id": 97,
+  "slug": "electro-voice-re20",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "microfonos-podcast",
+  "title": "Electro-Voice RE20: Análisis Variable-D sin Efecto Proximidad",
+  "metaDescription": "Reseña técnica del legendario Electro-Voice RE20: tecnología Variable-D para hablar sin variaciones de graves y comparativa frente al Shure SM7B.",
+  "primaryKeyword": "electro voice re20 analisis",
+  "secondaryKeywords": [
+    "electro voice re20 analisis amazon",
+    "electro voice re20 analisis espana",
+    "electro voice re20 analisis precio",
+    "microfonos podcast"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product) orientada a comparar y elegir Electro-Voice RE20, Shure SM7B, Shure SM7dB en Amazon.",
+  "amazonBrandsModels": [
+    "Electro-Voice RE20",
+    "Shure SM7B",
+    "Shure SM7dB",
+    "Røde Procaster"
+  ],
+  "gearSpecBadge": {
+    "category": "Micrófono Dinámico Broadcast Variable-D",
+    "connectivity": "XLR balanceado (no requiere +48V)",
+    "gainOrResolution": "1,5 mV/Pa (-56,5 dBV/Pa) · 45 Hz – 18 kHz",
+    "idealRoom": "Estudios de radio, podcasting y locución con movimiento libre",
+    "keyAlert": "Pesa 737 g: exige un brazo articulado robusto (Røde PSA1+ o Elgato LP)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-14",
+  "publishedAt": "2027-01-14",
+  "updatedAt": "2027-01-14",
+  "readTime": "9 min de lectura",
+  "wordCount": 1713,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Electro-Voice RE20 es la referencia absoluta en radio y podcast profesional para locutores que se mueven al hablar, gracias a su tecnología patentada Variable-D que elimina prácticamente por completo el efecto proximidad. A diferencia del Shure SM7B, mantiene el mismo equilibrio de graves y agudos tanto si hablas pegado a la rejilla como a 20 centímetros.",
+  "comparisonTable": {
+    "caption": "Electro-Voice RE20 frente a los grandes micrófonos broadcast en Amazon",
+    "headers": [
+      "Modelo",
+      "Tecnología / Efecto proximidad",
+      "Perfil sonoro",
+      "Ganancia necesaria",
+      "Ideal para"
+    ],
+    "rows": [
+      [
+        "Electro-Voice RE20",
+        "Dinámico Variable-D (efecto proximidad nulo)",
+        "Abierto, articulado y natural en medios-agudos",
+        "~55–60 dB limpios",
+        "Locutores expresivos que se mueven o buscan claridad"
+      ],
+      [
+        "Shure SM7B",
+        "Dinámico estándar (efecto proximidad marcado)",
+        "Cálido, denso y suave en agudos",
+        "~60 dB limpios",
+        "Voces sibilantes o quien habla pegado al filtro"
+      ],
+      [
+        "Shure SM7dB",
+        "Dinámico con previo +18/+28 dB integrado",
+        "Idéntico al SM7B con mayor salida",
+        "~35–40 dB (usa +48V)",
+        "Interfaces modestas sin comprar Cloudlifter"
+      ],
+      [
+        "Røde Procaster",
+        "Dinámico cardioide estándar",
+        "Enfocado en medios vocales, algo más cerrado",
+        "~55 dB limpios",
+        "Presupuestos medios que buscan estética broadcast"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Electro-Voice RE20",
+      "badge": "Producto Analizado",
+      "bestFor": "Podcasters, locutores de radio e invitados inquietos que quieren un sonido consistente aunque cambien de postura.",
+      "category": "Micrófono Dinámico Broadcast",
+      "connectivity": "XLR de 3 pines",
+      "keySpecHighlight": "Variable-D · Cero efecto proximidad · Bobina Humbucker",
+      "priceRange": "440 € – 520 €",
+      "keySpecs": [
+        "Diseño acústico patentado Variable-D que anula la coloración en graves al acercarse",
+        "Diafragma grande Acoustalloy con respuesta de 45 Hz a 18 kHz",
+        "Bobina humbucking interna contra interferencias electromagnéticas de monitores y fuentes",
+        "Interruptor trasero de corte de graves (bass roll-off) y suspensión interna contra golpes"
+      ],
+      "pros": [
+        "Suena idéntico a 5 cm o a 20 cm, ideal para tertulias e invitados sin técnica de micro",
+        "Agudos más abiertos y definidos que el SM7B, reduciendo la necesidad de ecualizar",
+        "Aislamiento interno excelente frente a vibraciones de mesa y zumbidos eléctricos"
+      ],
+      "cons": [
+        "Muy pesado (737 g) y voluminoso: dobla la tensión de brazos articulados baratos",
+        "La araña oficial (EV 309A) y el antipop externo suelen venderse aparte"
+      ],
+      "analysis": "Si el Shure SM7B es el rey visual de YouTube, el Electro-Voice RE20 es el estándar histórico de la radiodifusión estadounidense desde los años sesenta por pura física acústica. Su secreto es el sistema Variable-D: una serie de ranuras traseras calibradas a distintas distancias de la cápsula que equilibran las frecuencias graves independientemente de lo cerca que estés de la rejilla. En un podcast con invitados que se echan hacia atrás al reírse o se acercan para enfatizar una idea, el RE20 evita esos cambios bruscos de cuerpo retumbante que obligan a pasar horas automatizando ecualizadores. Además, su registro agudo llega con soltura hasta los 18 kHz, entregando una voz nítida y presente sin sonar estridente.",
+      "queryES": "Electro Voice RE20 microfono broadcast",
+      "queryUS": "Electro-Voice RE20 broadcast dynamic microphone"
+    },
+    {
+      "name": "Shure SM7B",
+      "badge": "Rival Histórico #1",
+      "bestFor": "Voces brillantes o sibilantes y locutores que graban siempre pegados al filtro de espuma.",
+      "category": "Micrófono Dinámico Vocal",
+      "connectivity": "XLR de 3 pines",
+      "keySpecHighlight": "Sonido cálido clásico · Filtro antipop integrado",
+      "priceRange": "365 € – 415 €",
+      "keySpecs": [
+        "Cápsula dinámica cardioide con respuesta de 50 Hz a 20 kHz",
+        "Dos interruptores traseros: corte de graves y realce de presencia media",
+        "Incluye dos paravientos intercambiables y montura tipo yugo integrada"
+      ],
+      "pros": [
+        "Domestica sibilancias agresivas mejor que casi cualquier otro micrófono",
+        "Suele costar entre 70 y 100 € menos que el RE20 en Amazon"
+      ],
+      "cons": [
+        "Fuerte efecto proximidad: si te alejas 15 cm la voz adelgaza de golpe",
+        "Requiere un previo con al menos 60 dB limpios o un activador externo"
+      ],
+      "analysis": "El Shure SM7B y el Electro-Voice RE20 son los dos titanes del podcasting profesional. El SM7B gana cuando grabas solo, mantienes una distancia fija de cinco centímetros y buscas ese tono grueso, íntimo y oscuro. El RE20 lo supera en claridad natural, inteligibilidad en voces graves y consistencia cuando te mueves frente a la cámara.",
+      "queryES": "Shure SM7B microfono",
+      "queryUS": "Shure SM7B dynamic microphone"
+    },
+    {
+      "name": "Shure SM7dB",
+      "badge": "Alternativa con Previo",
+      "bestFor": "Quienes quieren el sonido del SM7B sin preocuparse por la ganancia de su interfaz.",
+      "category": "Micrófono Dinámico Activo",
+      "connectivity": "XLR (+48V para previo interno)",
+      "keySpecHighlight": "Previo integrado +18 / +28 dB",
+      "priceRange": "490 € – 540 €",
+      "keySpecs": [
+        "Misma cápsula del SM7B con preamplificador diseñado por Shure bajo licencia Cloud",
+        "Ganancia conmutable de +18 dB o +28 dB alimentada por +48V, o modo bypass",
+        "Elimina la necesidad de Cloudlifter o FetHead en interfaces básicas"
+      ],
+      "pros": [
+        "Funciona sin esfuerzo en interfaces de gama de entrada como la Scarlett Solo",
+        "Mantiene el mismo filtro antipop y ergonomía del SM7B"
+      ],
+      "cons": [
+        "Cuesta prácticamente lo mismo o más que el Electro-Voice RE20",
+        "Sigue teniendo el mismo efecto proximidad si te mueves de la cápsula"
+      ],
+      "analysis": "En el rango de los 500 euros, el Shure SM7dB compite directamente en precio con el Electro-Voice RE20. Si ya tienes una interfaz potente como la Vocaster Two o la RødeCaster Duo, el RE20 ofrece una ingeniería acústica superior por el mismo dinero; el SM7dB solo compensa si tu interfaz actual tiene poca ganancia.",
+      "queryES": "Shure SM7dB microfono",
+      "queryUS": "Shure SM7dB active dynamic microphone"
+    },
+    {
+      "name": "Røde Procaster",
+      "badge": "Alternativa Presupuesto Medio",
+      "bestFor": "Estudios que buscan estética de cañón broadcast y buen rechazo ambiental por menos de 200 euros.",
+      "category": "Micrófono Dinámico Broadcast",
+      "connectivity": "XLR de 3 pines",
+      "keySpecHighlight": "Antipop interno · 75 Hz – 18 kHz",
+      "priceRange": "175 € – 205 €",
+      "keySpecs": [
+        "Cápsula dinámica de diafragma grande optimizada para voz hablada",
+        "Filtro antipop interno integrado y montura antivibración interna",
+        "Chasis totalmente metálico de 745 gramos con acabado mate"
+      ],
+      "pros": [
+        "Cuesta menos de la mitad que el Electro-Voice RE20",
+        "Muy buen rechazo de ruido lateral en habitaciones sin tratar"
+      ],
+      "cons": [
+        "Presenta efecto proximidad notable y unos medios-graves más secos",
+        "Requiere también un brazo articulado resistente por su peso"
+      ],
+      "analysis": "El Røde Procaster bebe directamente de la estética del RE20 a menos de mitad de precio. Cumple con creces en claridad vocal y aislamiento, aunque carece del sistema Variable-D y suena algo más comprimido y áspero en voces exigentes.",
+      "queryES": "Rode Procaster microfono",
+      "queryUS": "Rode Procaster dynamic microphone"
+    }
+  ],
+  "sections": [
+    {
+      "id": "tecnologia-variable-d-explicada",
+      "heading": "Qué es la tecnología Variable-D y por qué importa en un podcast",
+      "level": 2,
+      "paragraphs": [
+        "Cualquier micrófono direccional cardioide convencional sufre el llamado efecto proximidad: cuanto más acercas los labios a la rejilla, más se disparan las frecuencias graves por debajo de los 200 Hz. En música puede quedar atractivo, pero en un podcast de una hora provoca que la voz pase de retumbar a sonar delgada cada vez que el locutor gira la cabeza para mirar sus notas.",
+        "Electro-Voice resolvió este fenómeno físico mediante su patente Variable-D (Distancia Variable). A lo largo del cuerpo ranurado del RE20 existen aberturas acústicas situadas a distintas distancias de la parte posterior del diafragma. Las ondas de baja frecuencia entran por las ranuras más alejadas y cancelan el exceso de presión trasera, manteniendo la respuesta en graves prácticamente plana tanto a 3 cm como a 25 cm."
+      ],
+      "callout": {
+        "label": "Ventaja en videopodcast",
+        "text": "Gracias al Variable-D, puedes colocar el RE20 ligeramente más retirado y por debajo del encuadre de cámara sin perder cuerpo vocal ni sonar lejano."
+      }
+    },
+    {
+      "id": "comparativa-acustica-re20-vs-sm7b",
+      "heading": "Electro-Voice RE20 vs Shure SM7B: diferencias reales de timbre",
+      "level": 2,
+      "paragraphs": [
+        "Aunque ambos son micrófonos dinámicos de gran formato, su carácter sonoro es casi opuesto. El Shure SM7B recorta suavemente los agudos por encima de los 10 kHz y refuerza la sensación de calidez densa, lo que perdona voces nasales o muy brillantes pero puede sonar algo apagado en locutores con voz muy grave.",
+        "El Electro-Voice RE20 suena mucho más abierto, rápido y articulado, casi cercano a la claridad de un buen micrófono de condensador pero conservando el rechazo ambiental de un dinámico. En voces masculinas profundas o femeninas con mucho matiz, el RE20 aporta una inteligibilidad cristalina que requiere poquísima ecualización en postproducción."
+      ]
+    },
+    {
+      "id": "ganancia-y-bobina-humbucker",
+      "heading": "Requisitos de ganancia, bobina humbucker y filtro bass roll-off",
+      "level": 2,
+      "paragraphs": [
+        "Con una sensibilidad de 1,5 mV/Pa (-56,5 dBV/Pa), el RE20 es un micrófono de baja salida, aunque ligeramente más fácil de mover que un SM7B clásico. Necesitarás una interfaz que entregue entre 55 y 60 dB de ganancia limpia (como una Focusrite Vocaster, Scarlett 2i2 4th Gen, RødeCaster Duo o Audient iD14) o bien un activador en línea como el Triton FetHead si usas una interfaz antigua.",
+        "En su interior esconde además una bobina humbucking que anula las interferencias electromagnéticas (zumbidos de 50/60 Hz) procedentes de pantallas de ordenador o transformadores cercanos, y en la base junto al XLR incluye un interruptor de corte de graves para limpiar vibraciones subgraves."
+      ]
+    },
+    {
+      "id": "peso-brazo-y-accesorios",
+      "heading": "El factor peso: qué brazo articulado y antipop necesitas",
+      "level": 2,
+      "paragraphs": [
+        "El punto que suele pillar por sorpresa al comprar un Electro-Voice RE20 es su tamaño y peso: 737 gramos de acero macizo (y casi un kilo si le sumas su araña antivibración 309A). Los brazos articulados económicos de 20 o 30 euros ceden por los muelles en cuestión de días bajo ese peso.",
+        "Para trabajar cómodo y seguro conviene emparejarlo con un brazo de gama alta como el Røde PSA1+, el Elgato Wave Mic Arm LP o el soporte específico OC White. Aunque su rejilla frontal incorpora un filtro de espuma interno decente, si hablas muy pegado y pronuncias consonantes oclusivas fuertes, añadir un antipop fino externo garantiza tomas impecables."
+      ],
+      "bullets": [
+        "Si el presupuesto aprieta, el soporte rígido de pinza 320 incluido en la caja sujeta bien el micro en brazos fuertes sin gastar en la araña 309A.",
+        "Evita la variante Electro-Voice RE320 si buscas el sonido exacto del RE20: el RE320 es más brillante y tiene un perfil distinto."
+      ]
+    },
+    {
+      "id": "para-quien-es-el-re20",
+      "heading": "Para quién merece la pena invertir en el Electro-Voice RE20",
+      "level": 2,
+      "paragraphs": [
+        "El Electro-Voice RE20 es una inversión de estudio definitiva para locutores profesionales, presentadores de videopodcast que gesticulan mucho, entrevistas presenciales donde los invitados no saben guardar la distancia al micro y voces graves que suelen emborronarse con el SM7B.",
+        "En cambio, si tu habitación tiene eco muy acusado y tu voz tiende a ser sibilante, el Shure SM7B será más permisivo con los agudos. Y si estás empezando con un presupuesto ajustado, un Røde PodMic o un Samson Q2U te darán un resultado excelente invirtiendo una cuarta parte."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Veredicto de compra: ¿Electro-Voice RE20 o Shure SM7B?",
+    "paragraphs": [
+      "Ambos micrófonos están diseñados para durar décadas y mantienen un valor de reventa altísimo. La decisión entre el Electro-Voice RE20 y el Shure SM7B no va de cuál es objetivamente mejor, sino de cómo hablas y cómo suena tu voz.",
+      "Elige el Electro-Voice RE20 si te mueves al hablar, si quieres mantener el micro algo más apartado de tu cara en cámara o si buscas una voz clara y articulada desde el primer segundo sin efecto proximidad. Elige el SM7B si prefieres un timbre más oscuro y cálido con un precio algo inferior."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El Electro-Voice RE20 necesita alimentación phantom +48V?",
+      "answer": "No. Es un micrófono dinámico pasivo y no utiliza +48V. Solo debes activar los +48V si intercalas un preamplificador en línea como un Cloudlifter CL-1 o Triton FetHead."
+    },
+    {
+      "question": "¿Cuál es la diferencia entre el Electro-Voice RE20 y el RE20 Black?",
+      "answer": "Únicamente el acabado estético: el RE20 clásico tiene un tono gris cálido (fawn beige) y el RE20 Black viene en negro mate. Acústica y electrónicamente son idénticos."
+    },
+    {
+      "question": "¿Necesita un Cloudlifter el Electro-Voice RE20?",
+      "answer": "Depende de tu interfaz. Con interfaces modernas de 69–76 dB (Scarlett 2i2 4th Gen, Vocaster Two, RødeCaster Duo) funciona directo sin Cloudlifter; con interfaces de 50–55 dB sí agradecerás un activador en línea."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-microfonos-podcast",
+    "microfono-dinamico-vs-condensador-podcast",
+    "como-ajustar-ganancia-microfono-podcast",
+    "usb-vs-xlr-microfono-podcast",
+    "mejores-microfonos-inalambricos-solapa-podcast",
+    "mejores-grabadoras-portatiles-podcast"
+  ]
+}

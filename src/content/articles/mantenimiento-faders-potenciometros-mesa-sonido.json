@@ -1,0 +1,189 @@
+{
+  "id": 282,
+  "slug": "mantenimiento-faders-potenciometros-mesa-sonido",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "interfaces-mezcladoras-audio",
+  "title": "Mantenimiento de Faders, Potenciómetros y Conectores XLR",
+  "metaDescription": "Cómo proteger tu consola del polvo, limpiar potenciómetros que generan ruido al girar con limpiacontactos dieléctrico y alargar su vida útil.",
+  "primaryKeyword": "limpiar faders potenciometros rascan mesa mezclas",
+  "secondaryKeywords": [
+    "limpiar faders potenciometros rascan mesa mezclas guia",
+    "limpiar faders potenciometros rascan mesa mezclas estudio podcast",
+    "interfaces mezcladoras audio"
+  ],
+  "searchIntentSummary": "Intención educativa y técnica paso a paso para resolver: limpiar faders potenciometros rascan mesa mezclas.",
+  "amazonBrandsModels": [],
+  "gearSpecBadge": {
+    "category": "Mantenimiento Preventivo y Electrónica",
+    "connectivity": "Faders lineales · Potenciómetros rotativos · XLR y TRS",
+    "gainOrResolution": "Limpieza dieléctrica residuo cero + lubricación de pistas",
+    "idealRoom": "Estudios con mesas de mezclas, interfaces y consolas de podcast",
+    "keyAlert": "Nunca uses WD-40 multiusos ni aceites domésticos: destruyen la pista de carbón"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-16",
+  "publishedAt": "2027-04-16",
+  "updatedAt": "2027-04-16",
+  "readTime": "6 min de lectura",
+  "wordCount": 1156,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Cuando un fader o potenciómetro rasca al moverlo, casi siempre se debe a polvo acumulado y micro-oxidación sobre su pista resistiva de carbón. Para repararlo de forma segura debes desconectar la mesa de la corriente, expulsar la suciedad con aire comprimido seco, aplicar limpiacontactos dieléctrico específico para electrónica (o DeoxIT Fader F5 si es un fader) mientras accionas el mando treinta veces y dejar evaporar por completo antes de encender.",
+  "comparisonTable": {
+    "caption": "Productos adecuados y prohibidos para mantener una mesa de sonido",
+    "headers": [
+      "Producto / Herramienta",
+      "Uso correcto",
+      "Riesgo o precaución"
+    ],
+    "rows": [
+      [
+        "Limpiacontactos dieléctrico residuo cero",
+        "Conectores XLR, jacks TRS, interruptores y conmutadores",
+        "En faders de carbón puede dejar el tacto seco si no se lubrica"
+      ],
+      [
+        "Lubricante específico para faders (DeoxIT F5)",
+        "Faders lineales y potenciómetros de pistas conductoras",
+        "Aplicar en dosis mínima; el exceso atrae nuevo polvo"
+      ],
+      [
+        "Aire comprimido seco en aerosol",
+        "Expulsar polvo suelto de ranuras de faders y chasis",
+        "Mantener el bote vertical para no proyectar líquido congelante"
+      ],
+      [
+        "Funda antipolvo textil o metacrilato",
+        "Cubrir la consola al terminar cada sesión",
+        "Evita el 90 % de los problemas de rascado a medio plazo"
+      ],
+      [
+        "WD-40 multiusos o aceite 3 en 1",
+        "NO USAR NUNCA en equipos de audio",
+        "Disuelve pistas de carbón, retiene suciedad y arruina el fader"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "CAIG DeoxIT Fader F5",
+      "badge": "Estándar para Faders",
+      "bestFor": "Limpiar y devolver el deslizamiento suave a faders lineales y potenciómetros de pistas plásticas o de carbón.",
+      "category": "Limpiador y Lubricante Electrónico",
+      "connectivity": "Aerosol con cánula de precisión",
+      "keySpecHighlight": "Fórmula específica para pistas conductivas",
+      "priceRange": "24 € – 32 €",
+      "keySpecs": [
+        "Disuelve óxidos ligeros sin atacar el plástico ni la capa resistiva de carbón",
+        "Deja una micro-película lubricante que restaura el tacto original de fábrica",
+        "Seguro para consolas analógicas, interfaces y mesas de podcast"
+      ],
+      "pros": [
+        "Evita que el fader quede áspero tras la limpieza",
+        "Un solo bote dura años en un estudio doméstico"
+      ],
+      "cons": [
+        "Precio superior al de un limpiacontactos genérico de ferretería"
+      ],
+      "analysis": "Un limpiacontactos seco normal elimina la suciedad de un fader, pero suele arrastrar la grasa amortiguadora de fábrica y dejar el deslizador duro o arenoso. El DeoxIT Fader F5 está formulado precisamente para pistas conductoras, limpiando el contacto sin destruir la suavidad mecánica.",
+      "queryES": "CAIG DeoxIT Fader F5 limpiador faders",
+      "queryUS": "CAIG DeoxIT Fader F5 spray"
+    },
+    {
+      "name": "WD-40 Specialist Limpiador de Contactos",
+      "badge": "Para Conectores y Jacks",
+      "bestFor": "Limpiar clavijas XLR, entradas TRS/TS, interruptores +48V y placas electrónicas sin dejar residuos.",
+      "category": "Limpiacontactos Dieléctrico Seco",
+      "connectivity": "Spray de secado rápido",
+      "keySpecHighlight": "Secado rápido · Sin residuos conductores",
+      "priceRange": "9 € – 14 €",
+      "keySpecs": [
+        "Fórmula dieléctrica de evaporación rápida apta para circuitos eléctricos",
+        "Elimina grasa, humedad y suciedad de pines XLR y contactos metálicos",
+        "Cánula abatible para dirigir el chorro sin manchar el panel frontal"
+      ],
+      "pros": [
+        "Muy económico y fácil de encontrar para mantenimiento general de conectores",
+        "No deja película grasa sobre conectores metálicos"
+      ],
+      "cons": [
+        "No confundir jamás con el bote azul y amarillo de WD-40 multiusos lubricante"
+      ],
+      "analysis": "Dentro de la gama Specialist de WD-40 existe este limpiador de contactos de residuo cero, completamente distinto al WD-40 multiusos tradicional. Resulta excelente para limpiar conectores TRS que chisporrotean o interruptores mecánicos, aunque en faders largos conviene acompañarlo de un lubricante específico.",
+      "queryES": "WD-40 Specialist limpiador de contactos",
+      "queryUS": "WD-40 Specialist Electrical Contact Cleaner"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-rascan-los-controles",
+      "heading": "Por qué rascan los faders y potenciómetros al girarlos",
+      "level": 2,
+      "paragraphs": [
+        "Ese crujido seco que aparece en los auriculares cuando subes la ganancia de un canal o mueves un deslizador no suele ser una avería electrónica grave. En el interior de casi todos los potenciómetros y faders hay una pista resistiva de carbón o plástico conductor sobre la que se desliza un pequeño cursor metálico.",
+        "Las ranuras abiertas de los faders de una mesa de mezclas actúan como embudos para el polvo en suspensión, pelusas y micropartículas de humedad. Cuando ese polvo se mezcla con la grasa del mecanismo o se forma una fina película de óxido en el cursor, el contacto eléctrico se interrumpe durante milisegundos al moverlo, generando chasquidos audibles en la grabación."
+      ]
+    },
+    {
+      "id": "protocolo-paso-a-paso-limpieza",
+      "heading": "Protocolo paso a paso para limpiar faders y potenciómetros sin abrir la mesa",
+      "level": 2,
+      "paragraphs": [
+        "Antes de acercar cualquier spray a tu consola, apágala por completo y desconecta el cable de alimentación eléctrica y el USB del ordenador. Espera un par de minutos a que se descarguen los condensadores internos.",
+        "Empieza aplicando ráfagas cortas de aire comprimido seco en ángulo oblicuo por la ranura del fader para sacar la pelusa acumulada sin empujarla hacia el fondo. A continuación, introduce la cánula del limpiador específico para faders, aplica una pulsación mínima de medio segundo y mueve el fader de arriba abajo entre veinte y treinta veces seguidas para que el cursor barra la suciedad disuelta. Deja reposar la mesa al menos quince minutos antes de volver a encenderla."
+      ],
+      "callout": {
+        "label": "Advertencia crítica sobre potenciómetros sellados",
+        "text": "Muchos potenciómetros rotativos modernos están sellados por detrás. Si no hay abertura accesible sin desmontar la placa, no fuerces líquido bajo la perilla de plástico porque solo lavarás la grasa del eje sin llegar a la pista interna."
+      }
+    },
+    {
+      "id": "mantenimiento-conectores-xlr-y-trs",
+      "heading": "Limpieza de conectores XLR, salidas de auriculares y cables",
+      "level": 2,
+      "paragraphs": [
+        "Los zumbidos intermitentes cuando alguien roza un cable suelen nacer en los conectores TRS de auriculares o en los pines XLR oxidados por la humedad ambiental. Para limpiar un conector hembra TRS sin inundar la consola, rocía limpiacontactos dieléctrico directamente sobre la punta metálica de un jack macho limpio e insértalo y sácalo cinco o seis veces seguidas.",
+        "En los cables XLR, revisa visualmente que los tres pines no presenten manchas verdosas o negruzcas y limpia el barril exterior con un paño de microfibra ligeramente humedecido en alcohol isopropílico. Comprueba también que las pestañas de bloqueo mecánico de la mesa enganchan con firmeza sin holguras."
+      ]
+    },
+    {
+      "id": "prevencion-polvo-y-humedad",
+      "heading": "Prevención diaria: fundas antipolvo y hábitos de estudio",
+      "level": 2,
+      "paragraphs": [
+        "La limpieza química es un recurso correctivo, no una rutina semanal; limpiar en exceso termina desgastando la lubricación original de los controles. La medida más rentable para alargar cinco o diez años la vida de una interfaz o mesa de podcast es colocar una funda antipolvo cada vez que terminas de grabar.",
+        "Evita también comer o apoyar tazas de café abiertas junto a la consola, ya que una gota de bebida azucarada dentro de un fader motorizado o de carbón requiere desmontaje completo y sustitución de pieza. Con mantener la mesa cubierta, los cables enrollados sin tensión en los puertos y los potenciómetros en posición estable, tus previos se mantendrán silenciosos durante años."
+      ],
+      "bullets": [
+        "Usa una brocha suave de cerdas sintéticas una vez al mes para retirar el polvo superficial alrededor de las perillas.",
+        "No dejes los faders completamente arriba si la consola está apagada; llevarlos a cero cierra parte del recorrido expuesto en muchos modelos."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo usar alcohol isopropílico para limpiar un fader que rasca?",
+      "answer": "El alcohol isopropílico limpia la suciedad, pero desengrasa por completo la pista y el raíl mecánico. Si lo usas en un fader, notarás que luego se desliza duro o a tirones salvo que apliques después un lubricante específico como DeoxIT Fader."
+    },
+    {
+      "question": "¿Cada cuánto tiempo conviene limpiar los conectores de la interfaz?",
+      "answer": "Solo cuando aparezcan síntomas reales (ruido al mover el mando, pérdida de un canal en auriculares o crujidos al tocar el cable). De forma preventiva basta con pasar una brocha seca y usar funda antipolvo."
+    },
+    {
+      "question": "¿Por qué no sirve el WD-40 tradicional de ferretería?",
+      "answer": "El WD-40 multiusos clásico es un desplazador de humedad con aceites minerales que no se evapora limpio: deja una película aceitosa que atrapa polvo nuevo, puede ablandar plásticos internos y deteriora las pistas de carbón."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-interfaces-audio-podcast",
+    "mejores-consolas-mezcladoras-podcast",
+    "rodecaster-pro-ii",
+    "focusrite-scarlett-2i2-4th-gen",
+    "mejores-microfonos-podcast",
+    "mejores-microfonos-inalambricos-solapa-podcast"
+  ]
+}

@@ -1,0 +1,204 @@
+{
+  "id": 46,
+  "slug": "impedancia-auriculares-estudio-32-80-250-ohmios",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "auriculares-monitorizacion",
+  "title": "Impedancia en Auriculares (32, 80 y 250 Ω): Cuál Elegir",
+  "metaDescription": "Descubre qué impedancia mueve tu interfaz de audio o portátil con volumen suficiente y por qué 80 Ohmios suele ser el equilibrio ideal.",
+  "primaryKeyword": "impedancia auriculares 32 vs 80 vs 250 ohmios",
+  "secondaryKeywords": [
+    "impedancia auriculares 32 vs 80 vs 250 ohmios guia",
+    "impedancia auriculares 32 vs 80 vs 250 ohmios estudio podcast",
+    "auriculares monitorizacion"
+  ],
+  "searchIntentSummary": "Intención educativa y técnica paso a paso para resolver: impedancia auriculares 32 vs 80 vs 250 ohmios.",
+  "amazonBrandsModels": [],
+  "gearSpecBadge": {
+    "category": "Ingeniería Eléctrica de Monitorización",
+    "connectivity": "Jack 3,5 mm / 6,35 mm en interfaces y portátiles",
+    "gainOrResolution": "32 Ω (portátiles) · 80 Ω (interfaces) · 250 Ω (amplis dedicados)",
+    "idealRoom": "Cualquier cabina o mesa de edición",
+    "keyAlert": "Una impedancia alta (250 Ω) sin voltaje suficiente suena apagada y sin graves"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-26",
+  "publishedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "readTime": "7 min de lectura",
+  "wordCount": 1270,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La impedancia de unos auriculares, medida en ohmios (Ω), indica la resistencia eléctrica que oponen al amplificador. Los modelos de 32 Ω sirven para portátiles, móviles y grabadoras; los de 80 Ω equilibran volumen y limpieza en interfaces USB y consolas; y los de 250 Ω exigen amplificadores de estudio con alto voltaje para rendir bien.",
+  "comparisonTable": {
+    "caption": "Guía rápida de impedancias en auriculares de estudio (32 Ω vs 80 Ω vs 250 Ω)",
+    "headers": [
+      "Criterio eléctrico y de uso",
+      "32 Ohmios (Baja)",
+      "80 Ohmios (Media)",
+      "250 Ohmios (Alta)"
+    ],
+    "rows": [
+      [
+        "Fuente recomendada",
+        "Portátil, móvil, tablet, grabadora portátil",
+        "Interfaz USB-C, consola podcast, MacBook Pro moderno",
+        "Amplificador dedicado o interfaz alimentada a red"
+      ],
+      [
+        "Exigencia de voltaje",
+        "Muy baja: suena fuerte al 40–50 % de rueda",
+        "Moderada: suena cómodo al 55–70 % de rueda",
+        "Alta: suele pedir 85–100 % en interfaces USB básicas"
+      ],
+      [
+        "Control de bobina y transitorios",
+        "Bueno, algo más sensible a impedancia de salida alta",
+        "Muy equilibrado entre pegada y limpieza",
+        "Bobina más ligera: respuesta algo más rápida en agudos"
+      ],
+      [
+        "Riesgo de ruido de fondo (hiss)",
+        "Mayor si el ampli barato tiene ruido eléctrico",
+        "Muy bajo en la mayoría de interfaces",
+        "Prácticamente nulo: filtra el ruido residual del ampli"
+      ],
+      [
+        "Uso óptimo en podcasting",
+        "Edición en viaje y grabación móvil",
+        "Todo terreno: grabación y edición en estudio",
+        "Mezcla y masterización crítica en estudio fijo"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "beyerdynamic DT 770 PRO (80 Ohmios)",
+      "badge": "Equilibrio Perfecto 80 Ω",
+      "bestFor": "Locutores y editores que conectan los auriculares a interfaces USB-C, consolas de podcast o distribuidores de estudio.",
+      "category": "Auriculares Cerrados de Estudio",
+      "connectivity": "Cable recto 3 m · Jack 3,5 mm + adaptador 6,35 mm",
+      "keySpecHighlight": "80 Ω · 96 dB SPL · Almohadillas de terciopelo",
+      "priceRange": "135 € – 160 €",
+      "keySpecs": [
+        "Impedancia nominal de 80 Ohmios optimizada para salidas de estudio e interfaces modernas",
+        "Diseño circumaural cerrado con aislamiento pasivo de hasta 18 dBA",
+        "Almohadillas suaves de terciopelo reemplazables ideales para sesiones largas"
+      ],
+      "pros": [
+        "Alcanza volumen sobrado en casi cualquier interfaz USB sin distorsionar ni quedarse corto",
+        "Cable recto de 3 metros muy cómodo para moverse en la mesa del estudio"
+      ],
+      "cons": [
+        "En un teléfono móvil antiguo o portátil básico puede sonar algo justo si el audio original es bajo"
+      ],
+      "analysis": "La versión de 80 Ohmios del DT 770 PRO se ha convertido en el estándar de facto de los estudios de podcasting porque evita tanto el ruido de fondo de las versiones de 32 Ω en mesas potentes como la falta de volumen del modelo de 250 Ω en interfaces alimentadas por USB.",
+      "queryES": "beyerdynamic DT 770 PRO 80 Ohmios",
+      "queryUS": "beyerdynamic DT 770 PRO 80 Ohm"
+    },
+    {
+      "name": "Audio-Technica ATH-M50x",
+      "badge": "Alta Sensibilidad 38 Ω",
+      "bestFor": "Podcasters que editan con el portátil en cafeterías, viajan con grabadoras pequeñas o buscan volumen inmediato.",
+      "category": "Auriculares Cerrados Portátiles",
+      "connectivity": "Cable desmontable · Jack 3,5 mm / 6,35 mm",
+      "keySpecHighlight": "38 Ω · 99 dB/mW sensibilidad",
+      "priceRange": "139 € – 165 €",
+      "keySpecs": [
+        "Baja impedancia de 38 Ohmios combinada con alta sensibilidad de 99 dB/mW",
+        "Transductores de 45 mm con imanes de neodimio y diseño plegable",
+        "Incluye tres cables intercambiables (rizado, recto largo y recto corto)"
+      ],
+      "pros": [
+        "Suena con gran volumen y pegada conectado directamente a cualquier ordenador o grabadora",
+        "Aislamiento muy firme gracias a sus almohadillas de polipiel"
+      ],
+      "cons": [
+        "La presión de la diadema y la polipiel generan más calor que unas almohadillas de terciopelo"
+      ],
+      "analysis": "Ejemplifica cómo la baja impedancia (38 Ω) unida a una sensibilidad elevada garantiza una escucha potente en cualquier dispositivo móvil o interfaz de entrada sin necesidad de amplificación adicional.",
+      "queryES": "Audio-Technica ATH-M50x auriculares estudio",
+      "queryUS": "Audio-Technica ATH-M50x studio headphones"
+    }
+  ],
+  "sections": [
+    {
+      "id": "que-es-impedancia-electrica",
+      "heading": "Qué es la impedancia eléctrica y por qué no equivale a «calidad de sonido»",
+      "level": 2,
+      "paragraphs": [
+        "Existe la creencia extendida de que unos auriculares de 250 Ohmios suenan automáticamente mejor que unos de 32 Ohmios, como si los ohmios midieran la resolución del sonido. En realidad, la impedancia es simplemente la oposición eléctrica que presenta la bobina del altavoz al paso de la corriente alterna procedente del amplificador.",
+        "Para fabricar un auricular de alta impedancia se enrolla un hilo de cobre más fino en la bobina. Al pesar menos esa masa móvil, el diafragma responde con algo más de agilidad en agudos, pero solo si el amplificador entrega suficiente voltaje para moverlo."
+      ]
+    },
+    {
+      "id": "impedancia-vs-sensibilidad",
+      "heading": "Impedancia frente a sensibilidad: los dos datos que deciden el volumen real",
+      "level": 2,
+      "paragraphs": [
+        "Mirar solo los ohmios lleva a errores de compra frecuentes. El segundo número obligatorio en la ficha técnica es la sensibilidad, expresada en decibelios por milivatio (dB/mW) o por voltio (dB/V). Unos auriculares de 80 Ω con baja sensibilidad (92 dB/mW) pueden sonar más flojos que unos de 120 Ω con sensibilidad alta (105 dB/mW).",
+        "Por la ley de Ohm aplicada al audio, cuando la impedancia sube mucho, el circuito pide más voltaje (swing de voltios) para entregar los mismos milivatios. Los puertos USB de 5 voltios que alimentan a las interfaces económicas tienen un techo de voltaje limitado, razón por la que los auriculares de 250 o 300 Ω suelen quedarse cortos de volumen en ellas."
+      ],
+      "callout": {
+        "label": "Fórmula rápida de estudio",
+        "text": "Si tu interfaz se alimenta únicamente por el cable USB sin transformador de corriente externo, evita auriculares por encima de 100–120 Ohmios salvo que su sensibilidad supere los 102 dB/mW."
+      }
+    },
+    {
+      "id": "factor-amortiguamiento-graves",
+      "heading": "La regla del factor de amortiguamiento (1:8) y cómo afecta a los graves",
+      "level": 2,
+      "paragraphs": [
+        "No solo importa la impedancia de los auriculares, sino también la impedancia de salida del conector donde los enchufas. Muchas mesas de mezclas antiguas e interfaces económicas tienen una impedancia de salida elevada en su toma de auriculares, a menudo entre 10 y 50 Ohmios.",
+        "La regla del factor de amortiguamiento (1:8) establece que la impedancia del auricular debe ser al menos 8 veces superior a la de salida del amplificador. Si enchufas unos de 32 Ω a una salida de 22 Ω, los graves suenan abombados; con 80 Ω o 250 Ω ese desajuste desaparece."
+      ]
+    },
+    {
+      "id": "prueba-escenario-32-80-250",
+      "heading": "Prueba de escenario: qué ocurre en interfaces USB, portátiles y consolas",
+      "level": 2,
+      "paragraphs": [
+        "Para aterrizar estos números en un estudio de podcast real, conviene observar cómo responde cada impedancia en los equipos más habituales del mercado:"
+      ],
+      "bullets": [
+        "En un portátil estándar o grabadora portátil (Zoom H4n/H5, Tascam): los de 32 Ω alcanzan volumen completo sin esfuerzo; los de 80 Ω funcionan bien si la pista ya está normalizada, pero pueden quedarse justos al grabar voces muy bajas sin comprimir.",
+        "En interfaces USB modernas (Scarlett 4th Gen, Audient iD4/iD14, Volt) y consolas RØDECaster: los de 80 Ω trabajan en su punto dulce entre el 50 % y el 70 % del potenciómetro, con reserva limpia para invitados que piden más volumen.",
+        "En estudios con amplificador de auriculares dedicado (Schiit Magni, Topping, o distribuidores con fuente propia): los de 250 Ω despliegan toda su dinámica sin saturar y mantienen un silencio absoluto en pausas."
+      ]
+    },
+    {
+      "id": "como-elegir-version-exacta",
+      "heading": "Cómo elegir la versión exacta de tus auriculares sin equivocarte",
+      "level": 2,
+      "paragraphs": [
+        "Cuando un modelo profesional como el DT 770 PRO se vende en tres impedancias, elige según dónde pasará el 90 % de su uso. Si editas en movilidad directo al portátil o usas una grabadora de campo, compra la versión de 32 Ohmios.",
+        "Si vivirá conectado a tu interfaz USB, consola de podcast o distribuidor de estudio, elige 80 Ohmios: es la opción más versátil. Reserva los 250 Ohmios solo si ya tienes un amplificador dedicado potente."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Suena objetivamente mejor la versión de 250 Ohmios que la de 80 Ohmios?",
+      "answer": "La diferencia sonora entre ambas versiones del mismo modelo es muy sutil: algo más de limpieza en transitorios agudos y graves ligeramente más contenidos en el de 250 Ω. Para monitorizar voces y editar podcasts, esa diferencia resulta irrelevante frente a la pérdida de volumen si tu interfaz no puede moverlos."
+    },
+    {
+      "question": "¿Qué pasa si conecto auriculares de 250 Ohmios a una interfaz alimentada solo por USB?",
+      "answer": "No se rompe nada, pero tendrás que girar la rueda de volumen hasta el 90 o 100 %. Al grabar voces sin procesar (alrededor de -18 dBFS), escucharás demasiado bajo, perderás detalle para detectar ruidos de boca y el amplificador interno trabajará forzado."
+    },
+    {
+      "question": "¿Se pueden dañar unos auriculares de 32 Ohmios en una consola de podcast potente?",
+      "answer": "No en condiciones normales de escucha, pero tendrás un recorrido de potenciómetro muy corto (al 25 % ya sonará altísimo) y podrías percibir un ligero siseo eléctrico de fondo en momentos de silencio."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-auriculares-estudio-podcast",
+    "audio-technica-ath-m50x",
+    "beyerdynamic-dt-770-pro",
+    "audio-technica-ath-m50x-vs-beyerdynamic-dt-770-pro",
+    "mejores-microfonos-podcast",
+    "mejores-microfonos-inalambricos-solapa-podcast"
+  ]
+}

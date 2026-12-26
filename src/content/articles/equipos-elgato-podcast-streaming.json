@@ -1,0 +1,322 @@
+{
+  "id": 207,
+  "slug": "equipos-elgato-podcast-streaming",
+  "type": "transactional",
+  "transactionalSubtype": "brand",
+  "cluster": "brazos-tripodes-accesorios",
+  "title": "Mejores Equipos Elgato para Podcast y Streaming: Ecosistema",
+  "metaDescription": "Guía completa del ecosistema Elgato: Wave:3, Wave XLR, Stream Deck +, Facecam MK.2, Cam Link 4K, Key Light, Wave Arm LP y Prompter.",
+  "primaryKeyword": "mejores equipos elgato podcast streaming",
+  "secondaryKeywords": [
+    "mejores equipos elgato podcast streaming amazon",
+    "mejores equipos elgato podcast streaming espana",
+    "mejores equipos elgato podcast streaming precio",
+    "brazos tripodes accesorios"
+  ],
+  "searchIntentSummary": "Intención comercial (brand) orientada a comparar y elegir Elgato Wave:3, Elgato Wave XLR, Elgato Stream Deck + en Amazon.",
+  "amazonBrandsModels": [
+    "Elgato Wave:3",
+    "Elgato Wave XLR",
+    "Elgato Stream Deck +",
+    "Elgato Facecam MK.2",
+    "Elgato Key Light",
+    "Elgato Wave Mic Arm LP"
+  ],
+  "gearSpecBadge": {
+    "category": "Ecosistema Modular de Podcast y Streaming",
+    "connectivity": "USB-C / USB-A · Integración unificada Wave Link + Stream Deck",
+    "gainOrResolution": "Wave XLR: 75 dB ganancia · Facecam MK.2: 1080p60 HDR · Key Light: 2.800 lm",
+    "idealRoom": "Escritorios individuales de creadores, videopodcasters y streamers",
+    "keyAlert": "El software mezclador Wave Link funciona únicamente si tienes conectado un Wave:3, Wave XLR o Stream Deck +"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-10",
+  "publishedAt": "2027-03-10",
+  "updatedAt": "2027-03-10",
+  "readTime": "10 min de lectura",
+  "wordCount": 1895,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El ecosistema Elgato destaca frente a otras marcas porque une micrófonos, iluminación, vídeo y control físico bajo un mismo software (Wave Link y Stream Deck) sin fricciones. Si empiezas desde cero en un escritorio individual, el dúo más rentable es el Elgato Wave XLR (con 75 dB de ganancia para cualquier micrófono dinámico) o el Wave:3 USB junto al brazo articulado Elgato Wave Mic Arm LP y un Stream Deck + para mezclar pistas al vuelo con diales giratorios.",
+  "comparisonTable": {
+    "caption": "Piezas clave del ecosistema Elgato para podcast y videopodcast",
+    "headers": [
+      "Equipo Elgato",
+      "Categoría",
+      "Dato técnico clave",
+      "Precio aprox.",
+      "Para quién es imprescindible"
+    ],
+    "rows": [
+      [
+        "Elgato Wave:3",
+        "Micrófono USB-C",
+        "Condensador + Clipguard + Wave Link",
+        "140 € – 170 €",
+        "Podcasters en solitario sin interfaz XLR"
+      ],
+      [
+        "Elgato Wave XLR",
+        "Interfaz XLR USB-C",
+        "75 dB ganancia limpia + +48V + Wave Link",
+        "150 € – 170 €",
+        "Quien usa Shure SM7B o Røde PodMic en PC/Mac"
+      ],
+      [
+        "Elgato Stream Deck +",
+        "Controlador con diales",
+        "8 teclas LCD + 4 diales + barra táctil",
+        "195 € – 225 €",
+        "Mezcla física de audio y control de OBS/luces"
+      ],
+      [
+        "Elgato Facecam MK.2",
+        "Webcam Full HD",
+        "1080p60 sin compresión + HDR + tapa",
+        "145 € – 160 €",
+        "Videopodcast rápido sin cámara mirrorless"
+      ],
+      [
+        "Elgato Key Light",
+        "Panel LED escritorio",
+        "2.800 lúmenes · 2.900–7.000 K Wi-Fi",
+        "170 € – 200 €",
+        "Iluminación suave sin trípodes en el suelo"
+      ],
+      [
+        "Elgato Wave Mic Arm LP",
+        "Brazo perfil bajo",
+        "Pasa por debajo del monitor · 2 kg carga",
+        "95 € – 110 €",
+        "Videopodcast limpio sin tapar la cara"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Elgato Wave:3",
+      "badge": "Mejor Micrófono USB-C",
+      "bestFor": "Creadores que graban solos en habitaciones tranquilas y quieren calidad inmediata con mezclador virtual Wave Link.",
+      "category": "Micrófono Condensador USB-C",
+      "connectivity": "USB-C, Salida auriculares 3,5 mm",
+      "keySpecHighlight": "Tecnología anticlipping Clipguard · 24-bit / 96 kHz",
+      "priceRange": "140 € – 170 €",
+      "keySpecs": [
+        "Cápsula cardioide de condensador desarrollada junto a Lewitt",
+        "Tecnología Clipguard que redirige picos altos a una segunda ruta para evitar distorsión",
+        "Dial multifunción capacitivo para ganancia, volumen de cascos y mezcla PC/Mic",
+        "Desbloquea el mezclador virtual Wave Link con soporte de plugins VST"
+      ],
+      "pros": [
+        "Wave Link incluido permite separar música, Discord, navegador y voz sin cables virtuales complejos",
+        "Imposible saturar la grabación al reír o hablar fuerte gracias a Clipguard"
+      ],
+      "cons": [
+        "Al ser condensador capta más eco ambiental que un micrófono dinámico",
+        "No tiene salida XLR si en el futuro pasas a consola multipista"
+      ],
+      "analysis": "El Elgato Wave:3 sigue siendo una de las compras más inteligentes en micrófonos USB no solo por su cápsula nítida, sino porque actúa como llave de acceso al software Wave Link y protege tu voz con Clipguard. Si tu habitación tiene algo de mobiliario y no grabas con otras personas al lado, resuelve audio y enrutamiento en un solo cable USB-C.",
+      "queryES": "Elgato Wave 3 microfono",
+      "queryUS": "Elgato Wave:3 USB condenser microphone"
+    },
+    {
+      "name": "Elgato Wave XLR",
+      "badge": "Mejor Interfaz Individual",
+      "bestFor": "Locutores con micrófono XLR exigente (SM7B, PodMic, MV7X) que buscan 75 dB reales y control táctil.",
+      "category": "Interfaz de Audio XLR 1 Canal",
+      "connectivity": "XLR (+48V), USB-C, Auriculares 3,5 mm",
+      "keySpecHighlight": "75 dB de ganancia ultralimpia · Botón Mute capacitivo",
+      "priceRange": "150 € – 170 €",
+      "keySpecs": [
+        "Previo de micrófono con 75 dB de ganancia limpia sin necesidad de Cloudlifter",
+        "Tecnología Clipguard integrada en hardware y alimentación phantom +48V",
+        "Botón superior capacitivo para silenciar al instante sin ruido mecánico",
+        "Integración total con Wave Link, efectos VST y placas frontales intercambiables"
+      ],
+      "pros": [
+        "Mueve cualquier micrófono dinámico del mercado con enorme margen limpio",
+        "Ocupa poquísimo espacio en el escritorio y silencia el micro con solo rozar la parte superior"
+      ],
+      "cons": [
+        "Solo tiene una entrada XLR (no sirve para dos micrófonos presenciales en la misma mesa)"
+      ],
+      "analysis": "La Elgato Wave XLR es prácticamente perfecta para el podcaster individual que graba entrevistas por internet o monólogos con un micrófono XLR profesional. Sus 75 dB superan a muchas interfaces musicales del doble de precio y el mute capacitivo silencioso es una maravilla en directo.",
+      "queryES": "Elgato Wave XLR interfaz",
+      "queryUS": "Elgato Wave XLR audio interface"
+    },
+    {
+      "name": "Elgato Stream Deck +",
+      "badge": "Centro de Control Físico",
+      "bestFor": "Creadores que quieren manejar volúmenes, cortinillas, escenas de OBS y luces desde la mesa.",
+      "category": "Controlador Modular con Diales",
+      "connectivity": "USB-C · Compatible con Windows y macOS",
+      "keySpecHighlight": "8 teclas LCD + 4 diales infinitos + barra táctil",
+      "priceRange": "195 € – 225 €",
+      "keySpecs": [
+        "Cuatro diales giratorios con pulsación para regular canales independientes en Wave Link",
+        "Ocho teclas LCD personalizables para lanzar intros, silenciar pistas o cambiar escenas",
+        "Barra táctil horizontal con páginas deslizables y medidores visuales",
+        "También desbloquea el software Wave Link sin necesitar un Wave:3 ni Wave XLR"
+      ],
+      "pros": [
+        "Convierte cualquier ordenador en una mesa de mezclas física muy intuitiva",
+        "Compatible con centenares de plugins (OBS, Premiere, DaVinci, Spotify, Philips Hue)"
+      ],
+      "cons": [
+        "El precio es superior al de un Stream Deck MK.2 estándar si no usas los diales"
+      ],
+      "analysis": "Frente al Stream Deck clásico de solo botones, el Stream Deck + transforma el flujo de un podcast gracias a sus cuatro potenciómetros físicos. Puedes asignar la ganancia del micrófono, el volumen de invitados de Discord, la música de fondo y tus auriculares a diales reales, y usar los botones superiores como pads de efectos o disparadores de escenas.",
+      "queryES": "Elgato Stream Deck Plus",
+      "queryUS": "Elgato Stream Deck +"
+    },
+    {
+      "name": "Elgato Facecam MK.2",
+      "badge": "Webcam Sin Complicaciones",
+      "bestFor": "Quienes buscan imagen limpia 1080p60 con control manual completo sin gastar 800 € en una mirrorless.",
+      "category": "Webcam Profesional USB-C",
+      "connectivity": "USB-C (3.0) · Rosca 1/4 para trípode",
+      "keySpecHighlight": "Sensor Sony STARVIS · 1080p60 HDR sin compresión",
+      "priceRange": "145 € – 160 €",
+      "keySpecs": [
+        "Sensor Sony STARVIS CMOS optimizado para interiores con luz controlada",
+        "Vídeo 1080p60 sin compresión y modo HDR para equilibrar ventanas o luces RGB",
+        "Tapa de privacidad física integrada y memoria flash interna para guardar ajustes",
+        "Software Camera Hub con control manual de ISO, obturación y temperatura de color"
+      ],
+      "pros": [
+        "Guarda los ajustes manuales en la propia cámara incluso al cambiar de ordenador",
+        "Imagen mucho más natural y fluida que las webcams de portátil o oficina"
+      ],
+      "cons": [
+        "Sin micrófono integrado (pensada para usarse con micro dedicado) y sin 4K"
+      ],
+      "analysis": "La Elgato Facecam MK.2 resuelve el principal defecto de casi todas las webcams: el parpadeo y los cambios automáticos de color cuando mueves las manos. Al bloquear ISO, balance de blancos y velocidad de obturación en Camera Hub, ofrece una consistencia de estudio muy cercana a una cámara dedicada, aunque sin el desenfoque óptico de un sensor grande.",
+      "queryES": "Elgato Facecam MK.2 webcam",
+      "queryUS": "Elgato Facecam MK.2 1080p60 webcam"
+    },
+    {
+      "name": "Elgato Key Light",
+      "badge": "Iluminación Integrada en Mesa",
+      "bestFor": "Escritorios pegados a la pared donde no caben trípodes ni softboxes grandes en el suelo.",
+      "category": "Panel LED de Estudio con Pinza",
+      "connectivity": "Wi-Fi (Control Center App / Stream Deck) · Pinza de mesa",
+      "keySpecHighlight": "2.800 lúmenes · 2.900 K a 7.000 K · Difusión multicapa",
+      "priceRange": "170 € – 200 €",
+      "keySpecs": [
+        "Panel LED Edge-Lit de 2.800 lúmenes que evita el deslumbramiento directo",
+        "Mástil telescópico metálico con pinza robusta acoplable al borde del escritorio",
+        "Ajuste continuo de temperatura (2.900 K a 7.000 K) y brillo por Wi-Fi",
+        "Encendido automático sincronizado con botones de Stream Deck"
+      ],
+      "pros": [
+        "No ocupa suelo ni estorba al caminar alrededor del escritorio",
+        "Luz muy suave y uniforme incluso sin añadir difusores externos"
+      ],
+      "cons": [
+        "Bastante más caro que un foco Bowens tradicional si sí tienes espacio para trípode"
+      ],
+      "analysis": "En habitaciones pequeñas donde montar un pie de iluminación con softbox de 80 cm resulta inviable, el Elgato Key Light se sujeta directamente al tablero trasero de la mesa. Al proyectar los LED hacia los bordes sobre un difusor opalino, entrega una luz amplia y agradable a la vista durante grabaciones largas.",
+      "queryES": "Elgato Key Light panel LED",
+      "queryUS": "Elgato Key Light studio LED panel"
+    },
+    {
+      "name": "Elgato Wave Mic Arm LP",
+      "badge": "Brazo Más Limpio en Cámara",
+      "bestFor": "Videopodcasts y escritorios con monitores grandes donde un brazo alto cruzaría por delante de la cara.",
+      "category": "Brazo Articulado Perfil Bajo",
+      "connectivity": "Roscas 1/4, 3/8 y 5/8 incluidas · Canal magnético oculto",
+      "keySpecHighlight": "Perfil bajo por debajo del hombro · Soporta hasta 2 kg",
+      "priceRange": "95 € – 110 €",
+      "keySpecs": [
+        "Diseño de perfil bajo que pasa por debajo de la línea de visión del monitor y cámara",
+        "Construcción metálica con canales magnéticos integrados para ocultar el cable XLR o USB",
+        "Soporta micrófonos pesados como el Shure SM7B o Røde PodMic sin ceder",
+        "Rotación horizontal de 360 grados y rótula de bola superior"
+      ],
+      "pros": [
+        "Despeja por completo el encuadre de cámara y no tapa los monitores",
+        "Silencioso al moverlo y con gestión de cables impecable"
+      ],
+      "cons": [
+        "Si tu mesa tiene poco fondo o un cajón justo bajo el tablero, verifica el espacio de la mordaza"
+      ],
+      "analysis": "El Elgato Wave Mic Arm LP es probablemente el producto más copiado del catálogo reciente de Elgato, y con razón: su diseño articulado bajo permite acercar un micrófono pesado justo por debajo de la barbilla sin cruzar un tubo metálico delante de tu rostro ni bloquear la pantalla.",
+      "queryES": "Elgato Wave Mic Arm LP brazo",
+      "queryUS": "Elgato Wave Mic Arm LP low profile"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-ecosistema-elgato",
+      "heading": "La ventaja real del ecosistema Elgato: todo habla el mismo idioma",
+      "level": 2,
+      "paragraphs": [
+        "Comprar componentes de seis marcas distintas suele derivar en media docena de programas abiertos en segundo plano, cables colgando y atajos incompatibles. El punto fuerte de Elgato es que su hardware de audio, vídeo e iluminación converge en tres aplicaciones muy ligeras: Wave Link para el sonido, Camera Hub para imagen y Control Center para luces, todas gobernables desde Stream Deck.",
+        "Con un solo botón de Stream Deck puedes encender tus Key Light al 45 %, abrir OBS Studio, cambiar el perfil de ecualización en Wave Link y activar el texto del Elgato Prompter si grabas guiones a cámara."
+      ]
+    },
+    {
+      "id": "wave-link-y-plugins-vst",
+      "heading": "Wave Link: el mezclador virtual que evita comprar consolas caras",
+      "level": 2,
+      "paragraphs": [
+        "El software Wave Link permite crear hasta nueve canales virtuales independientes (Micrófono, Navegador, Música, Llamada, Juego, Sistema) y enviar dos mezclas distintas: una para lo que tú escuchas en tus auriculares y otra limpia para OBS o tu grabador.",
+        "Además, admite plugins VST3 y Audio Units directamente sobre la entrada de micrófono, por lo que puedes aplicar puerta de ruido, ecualizador y compresor en tiempo real sin consumir apenas recursos ni comprar procesadores externos."
+      ],
+      "callout": {
+        "label": "Dato importante de compatibilidad",
+        "text": "Para grabar mesas de 2, 3 o 4 micrófonos XLR presenciales en el mismo estudio, Elgato no es la opción adecuada (Wave XLR solo tiene 1 entrada); en ese caso ve a una Focusrite Vocaster Two o RødeCaster Duo."
+      }
+    },
+    {
+      "id": "video-elgato-facecam-camlink-prompter",
+      "heading": "Vídeo en Elgato: Facecam MK.2, Cam Link 4K y el papel del Prompter",
+      "level": 2,
+      "paragraphs": [
+        "En vídeo, Elgato cubre dos escalones muy claros. Si quieres enchufar y grabar sin complicaciones, la Facecam MK.2 ofrece 1080p60 limpios con ajuste manual en Camera Hub. Si ya tienes o planeas comprar una cámara mirrorless (como la Sony ZV-E10), la capturadora Elgato Cam Link 4K convierte su señal HDMI en una entrada USB lista para OBS o Riverside.",
+        "A esto se suma el Elgato Prompter, un teleprompter compacto con pantalla propia de 9 pulgadas integrada por USB que funciona como monitor secundario: resulta utilísimo para leer guiones mirando exactamente al objetivo o para colocar la ventana de tu invitado de videollamada justo sobre la lente."
+      ]
+    },
+    {
+      "id": "orden-compra-inteligente",
+      "heading": "Qué piezas comprar primero y dónde ahorrar sin perder calidad",
+      "level": 2,
+      "paragraphs": [
+        "No necesitas adquirir todo el catálogo de golpe el primer día. El orden lógico de inversión en escritorio empieza por el audio y la ergonomía: Wave XLR (con un dinámico decente) o Wave:3 junto al brazo Wave Mic Arm LP para tener voz limpia y encuadre despejado.",
+        "El segundo paso es la luz (Key Light si te falta espacio de suelo) y el control (Stream Deck +). Deja el Prompter o el salto de Facecam MK.2 a cámara mirrorless con Cam Link 4K para cuando tu formato de videopodcast ya tenga ritmo semanal."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Resumen de compra del ecosistema Elgato",
+    "paragraphs": [
+      "El catálogo de Elgato brilla especialmente en estudios individuales de escritorio donde la limpieza visual, la falta de espacio y la rapidez para ponerse a grabar mandan por encima de todo. La combinación Wave XLR + Wave Mic Arm LP + Stream Deck + ofrece una experiencia de estudio profesional en apenas medio metro cuadrado.",
+      "Solo busca alternativas fuera de la marca si grabas podcasts presenciales con varios micrófonos XLR en la misma mesa (donde mandan Focusrite, RødeCaster o Zoom) o si prefieres iluminación Bowens de mayor potencia bruta para salas amplias."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Necesito el Wave:3 o Wave XLR para usar el software Elgato Wave Link?",
+      "answer": "Necesitas al menos un dispositivo Elgato compatible conectado por USB: un Wave:3, un Wave:1, una interfaz Wave XLR o un controlador Stream Deck +."
+    },
+    {
+      "question": "¿El brazo Elgato Wave Mic Arm LP aguanta el peso del Shure SM7B o Røde PodMic?",
+      "answer": "Sí. Soporta hasta 2 kilogramos de carga y tanto el Shure SM7B (765 g) como el Røde PodMic (937 g) quedan muy por debajo de ese límite sin perder tensión."
+    },
+    {
+      "question": "¿Es mejor comprar la Elgato Facecam MK.2 o una cámara con Cam Link 4K?",
+      "answer": "Si buscas sencillez total y presupuesto ajustado (~150 €), la Facecam MK.2 es excelente. Si quieres desenfoque cinematográfico de fondo y calidad 4K real, una cámara APS-C con Cam Link 4K ofrece un salto visual muy superior."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-brazos-articulados-microfono-podcast",
+    "mejores-tripodes-soportes-camara-podcast",
+    "mejores-teleprompters-camaras-podcast",
+    "como-colocar-brazo-microfono-sin-tapar-cara",
+    "mejores-microfonos-podcast",
+    "mejores-microfonos-inalambricos-solapa-podcast"
+  ]
+}

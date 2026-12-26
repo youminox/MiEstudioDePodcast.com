@@ -1,0 +1,184 @@
+{
+  "id": 246,
+  "slug": "puerta-ruido-noise-gate-vs-expansor-podcast",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "microfonos-podcast",
+  "title": "Puerta de Ruido (Noise Gate) vs Expansor: Cómo Usarlos Bien",
+  "metaDescription": "Por qué un expansor suave suele sonar mucho más natural que una puerta de ruido agresiva para eliminar respiraciones y ruido de fondo.",
+  "primaryKeyword": "puerta de ruido vs expansor voz podcast",
+  "secondaryKeywords": [
+    "puerta de ruido vs expansor voz podcast guia",
+    "puerta de ruido vs expansor voz podcast estudio podcast",
+    "microfonos podcast"
+  ],
+  "searchIntentSummary": "Intención educativa y técnica paso a paso para resolver: puerta de ruido vs expansor voz podcast.",
+  "amazonBrandsModels": [],
+  "gearSpecBadge": {
+    "category": "Procesamiento Dinámico de Voz",
+    "connectivity": "Aplicable en plugins DAW (Reaper, Audition, Logic) y consolas DSP",
+    "gainOrResolution": "Expansor: Ratio 1.5:1–2.5:1 · Rango -10 a -15 dB · Release 200 ms",
+    "idealRoom": "Grabaciones domésticas con ruido de PC, aire acondicionado o 2+ micrófonos",
+    "keyAlert": "Una puerta de ruido con umbral alto corta sílabas finales y deja silencio artificial"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-29",
+  "publishedAt": "2027-03-29",
+  "updatedAt": "2027-03-29",
+  "readTime": "6 min de lectura",
+  "wordCount": 1185,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para limpiar voces de podcast, un expansor descendente (downward expander) suele sonar mucho más natural que una puerta de ruido (noise gate). Mientras la puerta silencia la pista de golpe al bajar de un umbral —creando cortes robóticos y haciendo evidente el ruido de fondo cada vez que abres la boca—, el expansor atenúa gradualmente los sonidos débiles entre 8 y 15 dB según un ratio suave (1.5:1 a 2.5:1), conservando la naturalidad de las colas de palabra.",
+  "comparisonTable": {
+    "caption": "Diferencias técnicas entre Puerta de Ruido y Expansor Descendente en voz hablada",
+    "headers": [
+      "Parámetro",
+      "Puerta de Ruido (Noise Gate)",
+      "Expansor Descendente (Expander)"
+    ],
+    "rows": [
+      [
+        "Comportamiento bajo el umbral",
+        "Cierra el canal por completo (ratio ∞:1 o muy alto)",
+        "Atenúa gradualmente según ratio (1.5:1 a 3:1)"
+      ],
+      [
+        "Transición al empezar a hablar",
+        "Brusca: puede comerse la primera consonante",
+        "Progresiva y transparente sin saltos de ruido"
+      ],
+      [
+        "Sensación en auriculares",
+        "Efecto 'bombeo' entre silencio total y ruido de sala",
+        "Piso de ruido constante y discreto (-12 dB menos)"
+      ],
+      [
+        "Uso ideal en podcast",
+        "Mesas con 3–4 micrófonos para cortar sangrado entre pistas",
+        "Limpieza de respiraciones, teclado y ventilador en voz principal"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "RødeCaster Duo",
+      "badge": "Consola con Procesador APHEX",
+      "bestFor": "Locutores que quieren aplicar puerta de ruido o expansor suave en tiempo real por hardware sin configurar plugins en el DAW.",
+      "category": "Consola de Producción Podcast",
+      "connectivity": "2x XLR/TRS, Dual USB-C, Bluetooth, microSD",
+      "keySpecHighlight": "76 dB ganancia · Noise Gate y De-esser APHEX integrados",
+      "priceRange": "480 € – 540 €",
+      "keySpecs": [
+        "Procesamiento DSP interno APHEX con Noise Gate ajustable por umbral, ataque y liberación",
+        "Previos Revolution de 76 dB con piso de ruido de -131,5 dBV",
+        "Grabación multipista en microSD para guardar la señal limpia o procesada"
+      ],
+      "pros": [
+        "Permite ajustar la puerta de ruido visualmente en la pantalla táctil por canal",
+        "Puedes grabar la pista en bruto sin procesar en paralelo como respaldo"
+      ],
+      "cons": [
+        "Inversión elevada si ya grabas en ordenador y puedes usar plugins gratuitos"
+      ],
+      "analysis": "Si grabas entrevistas en directo o haces videopodcast en OBS sin pasar por posproducción, contar con un procesador DSP en la propia consola como el de la RødeCaster Duo te permite domar el sangrado entre dos micrófonos al vuelo, siempre que ajustes el rango de atenuación con suavidad.",
+      "queryES": "RodeCaster Duo consola podcast",
+      "queryUS": "RodeCaster Duo audio production studio"
+    },
+    {
+      "name": "dbx 286s",
+      "badge": "Previo Analógico Hardware",
+      "bestFor": "Estudios fijos con interfaz estándar que buscan un expansor/gate analógico dedicado antes de entrar al ordenador.",
+      "category": "Channel Strip de Micrófono",
+      "connectivity": "1x XLR entrada con +48V, salida TRS balanceada",
+      "keySpecHighlight": "Previo + Compresor + De-esser + Expander/Gate",
+      "priceRange": "155 € – 185 €",
+      "keySpecs": [
+        "Módulo independiente Expander/Gate con controles físicos de Threshold y Ratio",
+        "Incluye previo de 60 dB, compresor OverEasy y filtro Enhancer",
+        "Formato rack 1U robusto para escritorios o muebles de estudio"
+      ],
+      "pros": [
+        "Control táctil inmediato del ratio del expansor para evitar cortes bruscos",
+        "Alivia la carga de CPU y mejora la voz en videollamadas o directos"
+      ],
+      "cons": [
+        "Solo procesa un micrófono por unidad y los cambios quedan grabados de forma permanente"
+      ],
+      "analysis": "El dbx 286s es un clásico de las cabinas de radio porque su módulo final combina expansor y puerta en dos sencillos diales: ajustando el ratio a un nivel moderado atenúa el ruido del ordenador entre frases sin cortar jamás el inicio de una palabra.",
+      "queryES": "dbx 286s previo microfono procesador",
+      "queryUS": "dbx 286s microphone preamp processor"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-la-puerta-de-ruido-suena-artificial",
+      "heading": "Por qué una puerta de ruido agresiva arruina la naturalidad del podcast",
+      "level": 2,
+      "paragraphs": [
+        "Cuando colocas una puerta de ruido tradicional en una pista de voz grabada en una habitación con ventilador o eco, la puerta permanece cerrada mientras callas —dejando un silencio digital absoluto— y se abre de golpe en cuanto pronuncias una sílaba. El oído humano detecta al instante ese contraste brusco: cada vez que hablas aparece un 'soplido' de fondo detrás de tu voz que desaparece en seco al terminar la frase.",
+        "Ese efecto, conocido como gating chatter o respiración artificial, resulta mucho más fatigoso para el oyente que un ruido de fondo leve pero constante. Además, si el umbral está demasiado alto, la puerta amputa las consonantes suaves al principio de las palabras (como la 'f' o la 's') y corta las terminaciones cuando bajas el volumen al final de una oración."
+      ]
+    },
+    {
+      "id": "como-funciona-un-expansor-descendente",
+      "heading": "Cómo funciona un expansor descendente y por qué es superior para voz",
+      "level": 2,
+      "paragraphs": [
+        "Un expansor descendente es el inverso exacto de un compresor: en lugar de aplastar los picos fuertes, empuja suavemente hacia abajo todo lo que cae por debajo de un umbral establecido. Si configuras un ratio de 2:1, por cada decibelio que una respiración o ruido cae bajo el umbral, el expansor lo reduce 2 decibelios.",
+        "En lugar de apagar el micrófono a cero, puedes limitar la reducción máxima (parámetro Range o Floor) a unos -10 o -12 dB. De este modo, las respiraciones profundas y el zumbido del ordenador retroceden a un segundo plano discreto sin desaparecer por completo, manteniendo una cama acústica orgánica que no distrae al oyente."
+      ],
+      "callout": {
+        "label": "Regla de oro antes de comprimir",
+        "text": "Coloca siempre el expansor o la puerta de ruido ANTES del compresor en tu cadena de efectos. Si comprimes primero, subirás el volumen del ruido de fondo y será mucho más difícil separarlo de tu voz."
+      }
+    },
+    {
+      "id": "ajustes-exactos-umbral-ataque-y-release",
+      "heading": "Ajustes exactos de umbral, ataque, hold y liberación paso a paso",
+      "level": 2,
+      "paragraphs": [
+        "Tanto si usas ReaGate en Reaper, Dynamics en Adobe Audition o FabFilter Pro-G, empieza midiendo el nivel de tu silencio en sala: suele rondar entre -50 y -45 dBFS. Ajusta el umbral (Threshold) unos 4 o 5 dB por encima de ese piso de ruido (por ejemplo, en -42 dBFS) para que tu voz normal lo supere con holgura.",
+        "Configura un ataque ultrarrápido (1 a 3 ms) para que no se pierda el inicio de ninguna palabra, añade un tiempo de retención (Hold) de 50 a 100 ms para que no parpadee entre sílabas rápidas, y fija una liberación (Release) lenta de entre 200 y 350 ms para que el ruido se desvanezca con elegancia al terminar cada frase."
+      ],
+      "bullets": [
+        "Si grabas a una sola persona, usa un expansor con ratio 2:1 y rango de -12 dB.",
+        "Si grabas una mesa con 3 o 4 locutores presenciales, usa una puerta suave con rango de -15 a -20 dB en cada pista para evitar el eco cruzado.",
+        "Si el plugin ofrece función Lookahead (anticipación de 2–5 ms), actívala para que abra milisegundos antes de que llegue la consonante."
+      ]
+    },
+    {
+      "id": "cuando-sustituir-gate-por-reduccion-de-ruido",
+      "heading": "Cuándo dejar de lado el expansor y usar eliminación espectral de ruido",
+      "level": 2,
+      "paragraphs": [
+        "Ni la mejor puerta de ruido ni el expansor más fino pueden limpiar el zumbido del aire acondicionado mientras estás hablando, porque en ese momento la puerta está abierta. Para ruidos estacionarios continuos (como el ventilador de un portátil o un zumbido eléctrico), utiliza primero una reducción espectral ligera (como iZotope RX Voice De-noise o Waves Clarity Vx al 15–20 %) y deja el expansor únicamente para atenuar respiraciones fuertes y silencios entre frases."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuál es la diferencia principal entre un noise gate y un expansor?",
+      "answer": "La puerta de ruido cierra la señal casi por completo al caer bajo el umbral (como un interruptor), mientras que el expansor reduce el volumen de forma proporcional y gradual según un ratio ajustable."
+    },
+    {
+      "question": "¿Qué valor de umbral (Threshold) debo usar en mi podcast?",
+      "answer": "No existe un número fijo porque depende de tu ganancia. Sitúalo justo por encima del nivel que marcan tus respiraciones suaves o el ruido de la habitación, normalmente entre -45 dBFS y -38 dBFS."
+    },
+    {
+      "question": "¿Es mejor usar puerta de ruido en directo o editar los silencios después?",
+      "answer": "En directo (streaming o videollamada) un expansor suave es muy útil. En un podcast pregrabado, lo ideal es grabar la señal limpia sin gate y aplicar el expansor en la mezcla donde puedes ajustar cada parámetro sin riesgo."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-microfonos-podcast",
+    "shure-sm7b",
+    "shure-mv7-plus",
+    "rode-podmic-usb",
+    "mejores-microfonos-inalambricos-solapa-podcast",
+    "mejores-grabadoras-portatiles-podcast"
+  ]
+}

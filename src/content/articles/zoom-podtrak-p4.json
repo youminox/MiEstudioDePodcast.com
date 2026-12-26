@@ -1,0 +1,259 @@
+{
+  "id": 25,
+  "slug": "zoom-podtrak-p4",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "microfonos-inalambricos-grabadoras",
+  "title": "Zoom PodTrak P4: Análisis de la Grabadora 4 XLR Económica",
+  "metaDescription": "Análisis completo de la Zoom PodTrak P4: 4 previos XLR, 4 salidas de auriculares, pads de sonido, Mix-Minus y pilas AA para grabar en cualquier sitio.",
+  "primaryKeyword": "zoom podtrak p4 analisis",
+  "secondaryKeywords": [
+    "zoom podtrak p4 analisis amazon",
+    "zoom podtrak p4 analisis espana",
+    "zoom podtrak p4 analisis precio",
+    "microfonos inalambricos grabadoras"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product) orientada a comparar y elegir Zoom PodTrak P4, Zoom PodTrak P8, Focusrite Vocaster Two en Amazon.",
+  "amazonBrandsModels": [
+    "Zoom PodTrak P4",
+    "Zoom PodTrak P8",
+    "Focusrite Vocaster Two",
+    "RødeCaster Duo"
+  ],
+  "gearSpecBadge": {
+    "category": "Grabadora Multipista Portátil para Podcast",
+    "connectivity": "4x XLR (+48V) · 4x Auriculares 3,5 mm · USB-C · TRRS",
+    "gainOrResolution": "Hasta ~70 dB ganancia · 16-bit / 44,1 kHz en tarjeta SD",
+    "idealRoom": "Mesas redondas de 3–4 personas, cafeterías, ferias y estudios móviles",
+    "keyAlert": "Bluetooth opcional mediante adaptador Zoom BTA-2; calidad fija a 16-bit / 44,1 kHz"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-26",
+  "publishedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "readTime": "9 min de lectura",
+  "wordCount": 1687,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La Zoom PodTrak P4 es la grabadora portátil más rentable para podcasts de hasta cuatro participantes presenciales. Por menos de 190 euros ofrece cuatro entradas XLR con alimentación phantom +48V, cuatro salidas independientes de auriculares con control de volumen individual, pads de sonido y grabación multipista en tarjeta SD funcionando con solo dos pilas AA o una batería externa USB-C.",
+  "comparisonTable": {
+    "caption": "Zoom PodTrak P4 frente a sus alternativas directas en Amazon",
+    "headers": [
+      "Modelo",
+      "Entradas XLR",
+      "Salidas de auriculares",
+      "Grabación autónoma SD",
+      "Alimentación portátil"
+    ],
+    "rows": [
+      [
+        "Zoom PodTrak P4",
+        "4 XLR (+48V)",
+        "4 (3,5 mm independientes)",
+        "Sí (16-bit / 44,1 kHz)",
+        "2 pilas AA o USB-C"
+      ],
+      [
+        "Zoom PodTrak P8",
+        "6 XLR (+48V)",
+        "6 (3,5 mm independientes)",
+        "Sí (16-bit / 44,1 kHz)",
+        "4 pilas AA o adaptador AD-14"
+      ],
+      [
+        "Focusrite Vocaster Two",
+        "2 XLR (+48V)",
+        "2 (6,35 mm independientes)",
+        "No (requiere PC/móvil)",
+        "Solo bus USB-C"
+      ],
+      [
+        "RødeCaster Duo",
+        "2 XLR/TRS (+48V)",
+        "2 (6,35 mm independientes)",
+        "Sí (24-bit / 48 kHz)",
+        "USB-C PD (powerbank potente)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Zoom PodTrak P4",
+      "badge": "Producto Analizado",
+      "bestFor": "Podcasts de 3 o 4 personas, entrevistas itinerantes y grabaciones autónomas sin depender de un portátil.",
+      "category": "Grabadora Portátil de 4 Canales",
+      "connectivity": "4x XLR, 4x Auriculares 3,5 mm, TRRS, USB-C, ranura SDHC/SDXC",
+      "keySpecHighlight": "4 XLR + 4 Auriculares · Funciona con 2 pilas AA",
+      "priceRange": "155 € – 190 €",
+      "keySpecs": [
+        "Cuatro entradas XLR con previos de hasta ~70 dB y alimentación phantom +48V conmutable",
+        "Cuatro salidas de auriculares independientes de 3,5 mm con dial propio",
+        "Grabación multipista en tarjeta SD (pistas separadas + mezcla estéreo) a 16-bit / 44,1 kHz",
+        "4 pads de efectos programables, entrada TRRS con Mix-Minus y puerto USB-C"
+      ],
+      "pros": [
+        "Cabe en una mano y permite grabar a cuatro personas en cualquier lugar sin ordenador",
+        "Incluye cuatro amplificadores de auriculares independientes, algo rarísimo en este precio",
+        "Funciona horas con una batería externa USB-C o dos pilas AA recargables"
+      ],
+      "cons": [
+        "Audio limitado a 16-bit / 44,1 kHz (suficiente para voz, pero menos margen que 24-bit)",
+        "Cuerpo de plástico ligero y Bluetooth disponible solo comprando el módulo BTA-2 aparte"
+      ],
+      "analysis": "La Zoom PodTrak P4 resolvió un cuello de botella histórico en el mundo del podcast: antes de su llegada, grabar a cuatro personas con cuatro auriculares independientes y pistas separadas en tarjeta SD exigía gastar más de 500 euros en una consola pesada o cargar con un portátil, una interfaz de cuatro canales y un amplificador de auriculares múltiple. La P4 compacta todo eso en menos de 300 gramos. Aunque su resolución de 16-bit / 44,1 kHz y sus previos no tienen la limpieza quirúrgica de una RødeCaster Duo, en condiciones reales de conversación con micrófonos dinámicos como el Shure SM58, el Røde PodMic o el Behringer XM8500 ofrece resultados sólidos y fiables.",
+      "queryES": "Zoom PodTrak P4 grabadora podcast",
+      "queryUS": "Zoom PodTrak P4 podcast recorder"
+    },
+    {
+      "name": "Zoom PodTrak P8",
+      "badge": "Hermana Mayor de Estudio",
+      "bestFor": "Mesas fijas de 5 o 6 tertulianos que prefieren faders físicos y pantalla táctil.",
+      "category": "Consola Grabadora de 6 Canales",
+      "connectivity": "6x XLR, 6x Auriculares, USB-C, TRRS, SD",
+      "keySpecHighlight": "6 entradas XLR · Pantalla táctil a color y faders",
+      "priceRange": "390 € – 460 €",
+      "keySpecs": [
+        "Seis entradas XLR con alimentación phantom y faders físicos dedicados",
+        "Seis salidas de auriculares independientes de 3,5 mm",
+        "Pantalla táctil en color para editar cortes simples y configurar ecualización básica",
+        "9 pads de sonido en cuatro bancos y grabación en tarjeta SD"
+      ],
+      "pros": [
+        "Ideal para tertulias grandes sin necesidad de llevar un ordenador al estudio",
+        "Faders físicos más cómodos que los diales pequeños de la P4"
+      ],
+      "cons": [
+        "Mantiene la misma calidad de grabación a 16-bit / 44,1 kHz que la P4 costando más del doble",
+        "Demasiado grande para llevarla en una mochila pequeña"
+      ],
+      "analysis": "La Zoom PodTrak P8 amplía la fórmula de la P4 a seis canales con faders largos y pantalla táctil, pero mantiene exactamente la misma arquitectura de audio de 16-bit / 44,1 kHz. Si realmente necesitas 5 o 6 micrófonos simultáneos en una mesa de tertulia fija, cumple su papel con creces. Sin embargo, para cuatro locutores o menos, la P4 hace prácticamente lo mismo por menos de la mitad de dinero.",
+      "queryES": "Zoom PodTrak P8 consola podcast",
+      "queryUS": "Zoom PodTrak P8 podcast recorder"
+    },
+    {
+      "name": "Focusrite Vocaster Two",
+      "badge": "Alternativa USB de Escritorio",
+      "bestFor": "Estudios fijos de 1 o 2 personas que siempre graban conectados a un ordenador.",
+      "category": "Interfaz USB-C de Podcast",
+      "connectivity": "2x XLR, USB-C, Bluetooth, TRRS, Salida Cámara",
+      "keySpecHighlight": "24-bit / 48 kHz · 70 dB reales + Bluetooth nativo",
+      "priceRange": "150 € – 200 €",
+      "keySpecs": [
+        "Dos previos de 70 dB muy silenciosos con Auto Gain y preajustes Enhance",
+        "Grabación a 24-bit / 48 kHz directamente en DAW",
+        "Bluetooth integrado con Mix-Minus automático sin adaptadores extra",
+        "Dos salidas independientes de auriculares"
+      ],
+      "pros": [
+        "Previos más silenciosos y mayor resolución (24-bit / 48 kHz) que la PodTrak P4",
+        "Bluetooth integrado de serie y salida dedicada para cámara DSLR"
+      ],
+      "cons": [
+        "Solo tiene dos entradas XLR y no graba en tarjeta SD sin ordenador",
+        "No funciona de forma autónoma para entrevistas en exteriores"
+      ],
+      "analysis": "Por el mismo rango de precio que la PodTrak P4, la Focusrite Vocaster Two ofrece mejor calidad de conversión (24-bit / 48 kHz), previos más limpios y Bluetooth nativo para llamadas. La elección entre ambas es muy clara según tu flujo: si grabas siempre en tu escritorio con 1 o 2 voces y un portátil, la Vocaster Two suena mejor; si necesitas 3–4 micrófonos o grabar en cualquier sitio sin ordenador, la PodTrak P4 es insustituible.",
+      "queryES": "Focusrite Vocaster Two interfaz",
+      "queryUS": "Focusrite Vocaster Two audio interface"
+    },
+    {
+      "name": "RødeCaster Duo",
+      "badge": "Salto Profesional de 2 Canales",
+      "bestFor": "Creadores que buscan grabación en microSD a 24-bit, procesamiento APHEX y faders pro.",
+      "category": "Consola Autónoma de Estudio",
+      "connectivity": "2x XLR/TRS, Dual USB-C, Bluetooth, microSD",
+      "keySpecHighlight": "76 dB Revolution · 24-bit / 48 kHz en microSD",
+      "priceRange": "480 € – 540 €",
+      "keySpecs": [
+        "Previos Revolution de 76 dB con piso de ruido ultrabajo",
+        "Grabación multipista en microSD a 24-bit / 48 kHz",
+        "Procesamiento DSP APHEX completo, 6 pads SMART y receptor inalámbrico integrado",
+        "Doble interfaz USB-C y Bluetooth avanzado"
+      ],
+      "pros": [
+        "Calidad de estudio profesional en grabación autónoma sin ordenador",
+        "Integra receptores para micrófonos inalámbricos Røde Series IV"
+      ],
+      "cons": [
+        "Solo admite dos micrófonos XLR con cable y cuesta casi el triple que la P4"
+      ],
+      "analysis": "Si tu presupuesto alcanza los 500 euros y solo grabas con dos micrófonos XLR, la RødeCaster Duo supera a la PodTrak P4 en todos los apartados técnicos: previos más silenciosos, grabación a 24-bit / 48 kHz, pantalla táctil y compresión/ecualización en tiempo real. Pero si tu proyecto es una mesa de cuatro voces o buscas una grabadora ligera de respaldo para viajar, la PodTrak P4 sigue siendo la reina de la relación utilidad-precio.",
+      "queryES": "RodeCaster Duo consola podcast",
+      "queryUS": "RodeCaster Duo podcast console"
+    }
+  ],
+  "sections": [
+    {
+      "id": "ergonomia-y-conexiones",
+      "heading": "Cuatro XLR y cuatro auriculares en el tamaño de un libro de bolsillo",
+      "level": 2,
+      "paragraphs": [
+        "Lo primero que sorprende al sacar la Zoom PodTrak P4 de la caja es lo compacta y ligera que resulta. En los laterales izquierdo y derecho se reparten las cuatro entradas XLR con pestillo de bloqueo, mientras que el borde inferior aloja cuatro salidas minijack de 3,5 mm, cada una con su propia rueda analógica de volumen.",
+        "En la parte superior tienes cuatro diales numerados para ajustar la ganancia de cada micrófono, cuatro botones de silencio individuales y cuatro pads de sonido para disparar sintonías o efectos almacenados en la tarjeta SD. Todo es directo, sin menús profundos, pensado para que puedas operar la grabadora en mitad de una entrevista sin distraerte."
+      ]
+    },
+    {
+      "id": "calidad-previos-y-16-bit",
+      "heading": "Previos, límite de 16-bit / 44,1 kHz y cómo evitar ruido de fondo",
+      "level": 2,
+      "paragraphs": [
+        "Los previos de la PodTrak P4 alcanzan alrededor de 70 dB de ganancia, suficientes para trabajar con micrófonos dinámicos populares como el Shure SM58, el Røde PodMic o el Audio-Technica ATR2100x. Eso sí, al subir el dial por encima del 8 o 9 con micrófonos muy exigentes como el Shure SM7B, empieza a asomar algo de silbido térmico.",
+        "Su mayor limitación técnica es la grabación fija a 16-bit / 44,1 kHz. Para podcast hablado y plataformas como Spotify o YouTube es un formato perfectamente válido, pero a diferencia de los 24 o 32 bits, deja menos margen de error si grabas demasiado bajo y luego necesitas subir 20 dB en edición. La solución práctica es ajustar bien la ganancia antes de empezar para que los picos de voz ronden entre -12 y -6 dB en pantalla."
+      ],
+      "callout": {
+        "label": "Consejo de campo",
+        "text": "Activa siempre el filtro paso alto (Lo Cut) y el limitador dentro del menú de cada canal para frenar golpes accidentales en la mesa o ráfagas de aire sin recortar la señal."
+      }
+    },
+    {
+      "id": "mix-minus-llamadas-y-usb",
+      "heading": "Llamadas telefónicas con Mix-Minus y uso como interfaz USB-C",
+      "level": 2,
+      "paragraphs": [
+        "El canal 3 de la PodTrak P4 puede alternar entre el micrófono XLR 3, la entrada de teléfono TRRS (o el adaptador Bluetooth opcional BTA-2) y el audio entrante por USB-C desde tu ordenador. En cualquiera de esos modos remotos, la grabadora aplica Mix-Minus automático por hardware.",
+        "Esto significa que puedes grabar una videollamada de Zoom, Riverside o una llamada de teléfono tradicional sin que el invitado escuche su propia voz con eco. Ten en cuenta únicamente ese detalle de diseño: si usas la entrada TRRS o USB para un invitado remoto, solo te quedarán tres entradas XLR disponibles para micrófonos presenciales."
+      ]
+    },
+    {
+      "id": "autonomia-pilas-y-powerbank",
+      "heading": "Pilas AA vs. batería externa USB-C: cómo alimentarla en rodajes largos",
+      "level": 2,
+      "paragraphs": [
+        "Con dos pilas alcalinas AA estándar, la PodTrak P4 aguanta entre 3 y 4 horas de grabación si usas micrófonos dinámicos sin phantom power. Sin embargo, si activas los +48V para alimentar tres o cuatro micrófonos de condensador, las pilas AA pueden agotarse en poco más de una hora.",
+        "Para episodios largos fuera del estudio, conecta una batería externa (powerbank) de 10.000 mAh al puerto USB-C lateral de alimentación y deja las dos pilas AA puestas dentro como respaldo ininterrumpido: si el cable USB se desconecta por accidente, la grabadora sigue grabando sin perder el archivo."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Veredicto de compra: ¿merece la pena la Zoom PodTrak P4 hoy?",
+    "paragraphs": [
+      "Si necesitas grabar mesas de tres o cuatro personas con micrófonos XLR, quieres que cada invitado escuche su propia mezcla en auriculares y valoras poder meter todo el equipo en una mochila pequeña sin depender de un enchufe ni de un ordenador, la Zoom PodTrak P4 sigue siendo imbatible por debajo de 200 euros.",
+      "Solo te conviene descartarla si grabas siempre solo o en pareja frente al ordenador (donde la Focusrite Vocaster Two ofrece 24-bit / 48 kHz y Bluetooth nativo por un precio similar) o si buscas procesamiento profesional en directo y cuentas con presupuesto para una RødeCaster Duo."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿La Zoom PodTrak P4 graba cada micrófono en una pista separada?",
+      "answer": "Sí. En tarjeta SD guarda un archivo WAV independiente para cada uno de los cuatro canales, además de una pista estéreo con la mezcla completa y los pads de sonido."
+    },
+    {
+      "question": "¿Puedo usar la PodTrak P4 como interfaz de audio conectada al ordenador?",
+      "answer": "Sí. Al conectarla por su puerto USB-C de datos a Windows, Mac o iPad funciona como interfaz de audio de 2 entradas / 2 salidas (mezcla estéreo) y te permite grabar al mismo tiempo una copia multipista de seguridad en la tarjeta SD."
+    },
+    {
+      "question": "¿Necesita tarjeta microSD o SD normal?",
+      "answer": "Utiliza tarjetas SD estándar (SD, SDHC y SDXC hasta 512 GB). Conviene usar tarjetas de marcas fiables de clase 10 o UHS-I como SanDisk Extreme o Lexar para evitar errores de escritura."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-microfonos-inalambricos-solapa-podcast",
+    "mejores-grabadoras-portatiles-podcast",
+    "como-grabar-podcast-a-distancia-invitados-remotos",
+    "que-es-mix-minus-grabar-llamadas-podcast",
+    "mejores-microfonos-podcast",
+    "mejores-interfaces-audio-podcast"
+  ]
+}

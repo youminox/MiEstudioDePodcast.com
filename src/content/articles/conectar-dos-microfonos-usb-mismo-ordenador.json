@@ -1,0 +1,173 @@
+{
+  "id": 198,
+  "slug": "conectar-dos-microfonos-usb-mismo-ordenador",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "microfonos-podcast",
+  "title": "Cómo Conectar Dos Micrófonos USB al Mismo PC o Mac",
+  "metaDescription": "Métodos reales con Dispositivo Agregado en Mac y Voicemeeter en Windows, riesgos de desincronización (clock drift) y cuándo pasar a XLR.",
+  "primaryKeyword": "conectar dos microfonos usb mismo pc mac",
+  "secondaryKeywords": [
+    "conectar dos microfonos usb mismo pc mac guia",
+    "conectar dos microfonos usb mismo pc mac estudio podcast",
+    "microfonos podcast"
+  ],
+  "searchIntentSummary": "Intención educativa y técnica paso a paso para resolver: conectar dos microfonos usb mismo pc mac.",
+  "amazonBrandsModels": [],
+  "gearSpecBadge": {
+    "category": "Configuración Multipista USB",
+    "connectivity": "macOS Audio MIDI (Dispositivo Agregado) · Windows Voicemeeter",
+    "gainOrResolution": "48 kHz / 24-bit unificado + Corrección de Deriva (Drift)",
+    "idealRoom": "Grabaciones puntuales de 2 personas con micrófonos USB existentes",
+    "keyAlert": "Dos micrófonos USB idénticos a veces comparten ID en Windows y crean conflicto"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-05",
+  "publishedAt": "2027-03-05",
+  "updatedAt": "2027-03-05",
+  "readTime": "5 min de lectura",
+  "wordCount": 1006,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Sí puedes conectar dos micrófonos USB al mismo ordenador, pero los programas de grabación tradicionales solo leen un dispositivo de audio a la vez. En Mac debes crear un «Dispositivo Agregado» en Configuración de Audio MIDI activando la corrección de deriva; en Windows necesitas un mezclador virtual como Voicemeeter Banana o usar software multipista compatible con WASAPI como OBS o Reaper, asumiendo cierto riesgo de desincronización (clock drift) en sesiones largas.",
+  "comparisonTable": {
+    "caption": "Opciones para grabar con dos micrófonos USB en un solo ordenador",
+    "headers": [
+      "Sistema / Método",
+      "Pistas separadas",
+      "Dificultad de ajuste",
+      "Riesgo de desincronización",
+      "Recomendación"
+    ],
+    "rows": [
+      [
+        "macOS: Dispositivo Agregado",
+        "Sí (Canal 1 y Canal 2)",
+        "Baja (nativo del sistema)",
+        "Bajo si activas Corrección de deriva",
+        "Mejor solución sin hardware extra en Mac"
+      ],
+      [
+        "Windows: Voicemeeter Banana",
+        "Sí (vía salidas B1/B2 o ASIO)",
+        "Media-Alta (enrutado virtual)",
+        "Medio-Alto tras 45–60 min",
+        "Útil para emergencias si ya tienes 2 USB"
+      ],
+      [
+        "Software Røde Connect / Shure",
+        "Sí (solo marcas compatibles)",
+        "Muy baja (automático)",
+        "Bajo dentro de la misma marca",
+        "Ideal si ambos micros son Røde USB"
+      ],
+      [
+        "Interfaz XLR 2 canales + 2 micros XLR",
+        "Sí (hardware dedicado)",
+        "Nula (enchufar y grabar)",
+        "Cero (reloj único maestro)",
+        "Solución definitiva para podcasts semanales"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Focusrite Vocaster Two (o Scarlett 2i2 4th Gen)",
+      "badge": "Solución Definitiva XLR",
+      "bestFor": "Evitar conflictos de drivers USB y clock drift cuando grabas un podcast fijo de 2 locutores.",
+      "category": "Interfaz de Audio 2 Canales",
+      "connectivity": "USB-C al PC/Mac · 2x XLR",
+      "keySpecHighlight": "70 dB ganancia · Reloj único sincronizado",
+      "priceRange": "150 € – 200 €",
+      "keySpecs": [
+        "Dos entradas XLR sincronizadas con un único reloj maestro (cero desfase)",
+        "Doble salida independiente de auriculares para monitorización real",
+        "Previos de 70 dB capaces de mover micrófonos dinámicos sin ruido"
+      ],
+      "pros": [
+        "Elimina para siempre crujidos de búfer y cortes de Windows/macOS",
+        "Permite monitorizar ambas voces a la vez sin retardo"
+      ],
+      "cons": [
+        "Exige micrófonos con salida XLR (los híbridos USB+XLR como MV7+ o PodMic USB sirven)"
+      ],
+      "analysis": "Si ya has probado a juntar dos micrófonos USB por software y has sufrido desfase progresivo o clics digitales, pasar a una interfaz XLR de dos canales como la Vocaster Two resuelve el problema de raíz porque ambos micrófonos comparten un único conversor y reloj digital.",
+      "queryES": "Focusrite Vocaster Two interfaz podcast",
+      "queryUS": "Focusrite Vocaster Two podcast audio interface"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-da-problemas-dos-usb",
+      "heading": "El problema técnico real: dos relojes digitales independientes (clock drift)",
+      "level": 2,
+      "paragraphs": [
+        "Un micrófono USB no es un simple transductor: lleva dentro su propio preamplificador, su conversor analógico-digital y su propio reloj de cuarzo interno para muestrear a 48.000 Hz. Cuando conectas dos micrófonos USB distintos al ordenador, tienes dos relojes independientes que nunca laten exactamente a la misma velocidad.",
+        "Al principio de la grabación no notas nada, pero tras 30 o 45 minutos una desviación de apenas unas décimas de hercio provoca que una pista se adelante respecto a la otra o aparezcan pequeños chasquidos digitales (buffer underruns) cuando el sistema operativo intenta compensar la diferencia."
+      ]
+    },
+    {
+      "id": "metodo-mac-dispositivo-agregado",
+      "heading": "Cómo hacerlo en Mac paso a paso con Dispositivo Agregado",
+      "level": 2,
+      "paragraphs": [
+        "macOS gestiona este escenario mucho mejor que Windows gracias a su arquitectura Core Audio integrada. Sigue estos pasos antes de abrir GarageBand, Logic o Audacity:"
+      ],
+      "bullets": [
+        "Conecta ambos micrófonos USB directamente a puertos del Mac (evita hubs USB baratos sin alimentación).",
+        "Abre la app nativa «Configuración de Audio MIDI» (búscala con Spotlight).",
+        "Pulsa el botón «+» abajo a la izquierda y elige «Crear dispositivo agregado».",
+        "Marca la casilla de ambos micrófonos en la lista derecha. El primero que marques actuará como reloj maestro.",
+        "Muy importante: activa la casilla «Corrección de deriva» en el segundo micrófono y pon ambos a la misma frecuencia (48.000 Hz).",
+        "En tu programa de grabación, selecciona «Dispositivo Agregado» como entrada y asigna Entrada 1 a la pista del Locutor A y Entrada 2 a la pista del Locutor B."
+      ]
+    },
+    {
+      "id": "metodo-windows-voicemeeter-y-obs",
+      "heading": "Cómo hacerlo en Windows con Voicemeeter Banana o directamente en OBS",
+      "level": 2,
+      "paragraphs": [
+        "Windows no permite agrupar dos dispositivos USB de forma nativa en un solo driver para Audacity. La solución clásica gratuita es instalar Voicemeeter Banana: asignas el Micrófono 1 al Hardware Input 1 y el Micrófono 2 al Hardware Input 2 (usando drivers WDM o KS), y luego envías cada canal a una salida virtual distinta (B1 y B2) o los paneas duro a izquierda y derecha (L/R) hacia tu grabador.",
+        "Si grabas videopodcast o usas un grabador multipista moderno como OBS Studio, ni siquiera necesitas Voicemeeter: añade dos fuentes independientes de «Captura de entrada de audio», selecciona cada micrófono USB en una pista de audio distinta dentro de Propiedades de Audio Avanzadas y graba en formato MKV/MP4 con pistas separadas."
+      ],
+      "callout": {
+        "label": "Alerta con dos micrófonos idénticos",
+        "text": "Si compras dos unidades exactas del mismo micrófono USB barato (por ejemplo dos modelos genéricos con el mismo número de serie USB), Windows puede confundirlos y bloquear uno de ellos al reiniciar. En ese caso, el método USB no es fiable."
+      }
+    },
+    {
+      "id": "problema-auriculares-y-cuando-pasar-xlr",
+      "heading": "El problema olvidado de los auriculares y cuándo pasar a XLR",
+      "level": 2,
+      "paragraphs": [
+        "Incluso cuando consigues grabar las dos voces por separado, surge otro cuello de botella: la monitorización. En un micrófono USB solo te escuchas a ti mismo por su toma de auriculares inferior; el invitado no oye tu voz en sus cascos salvo que actives el retorno por software, lo que introduce un molesto eco de latencia mientras habláis.",
+        "Por eso, conectar dos micrófonos USB es un excelente recurso de emergencia o para probar tus primeros tres episodios, pero si el podcast es semanal y presencial, dar el salto a una interfaz de 2 canales XLR (como la Vocaster Two o la PodTrak P4) ahorra horas de configuración y garantiza sincronía perfecta."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo usar Audacity directamente con dos micrófonos USB a la vez?",
+      "answer": "Audacity solo deja elegir un dispositivo de entrada. En Mac sí funciona si seleccionas el «Dispositivo Agregado» que creaste en Audio MIDI; en Windows necesitas pasar antes por Voicemeeter o grabar en OBS/Reaper."
+    },
+    {
+      "question": "¿Hay alguna marca de micrófonos USB que permita conectar varios sin líos?",
+      "answer": "Sí. El software gratuito Røde Connect permite conectar hasta cuatro micrófonos USB compatibles de la marca (como NT-USB Mini, NT-USB+ o PodMic USB) en Windows y Mac gestionando él mismo los niveles y auriculares."
+    },
+    {
+      "question": "¿Qué hago si tras 40 minutos una voz suena ligeramente desfasada respecto a la otra?",
+      "answer": "En edición (Reaper, Audacity o Premiere) corta los silencios de la pista desfasada cada 10 o 15 minutos y deslízala unos milisegundos hasta alinearla de nuevo con la otra pista."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-microfonos-podcast",
+    "shure-sm7b",
+    "shure-mv7-plus",
+    "rode-podmic-usb",
+    "mejores-microfonos-inalambricos-solapa-podcast",
+    "mejores-grabadoras-portatiles-podcast"
+  ]
+}

@@ -1,0 +1,203 @@
+{
+  "id": 52,
+  "slug": "esquema-iluminacion-3-puntos-videopodcast",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "iluminacion-estudio-podcast",
+  "title": "Esquema de Iluminación de 3 Puntos para Videopodcast",
+  "metaDescription": "Colocación exacta de Key Light a 45°, luz de relleno (Fill) y contra-luz (Hair Light) para dar volumen cinematográfico en cualquier cuarto.",
+  "primaryKeyword": "esquema iluminacion 3 puntos videopodcast",
+  "secondaryKeywords": [
+    "esquema iluminacion 3 puntos videopodcast guia",
+    "esquema iluminacion 3 puntos videopodcast estudio podcast",
+    "iluminacion estudio podcast"
+  ],
+  "searchIntentSummary": "Intención educativa y técnica paso a paso para resolver: esquema iluminacion 3 puntos videopodcast.",
+  "amazonBrandsModels": [],
+  "gearSpecBadge": {
+    "category": "Diseño Lumínico de Estudio",
+    "connectivity": "Focos LED COB con Softbox y Paneles Edge-Lit",
+    "gainOrResolution": "CRI ≥ 95 · TLCI ≥ 95 · Temperatura 5600K emparejada",
+    "idealRoom": "Habitaciones desde 6 m² hasta estudios multicámara",
+    "keyAlert": "Una luz frontal plana elimina las sombras del rostro y aplana la profundidad de la toma"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-26",
+  "publishedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "readTime": "6 min de lectura",
+  "wordCount": 1143,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El esquema de iluminación de 3 puntos para videopodcast utiliza una luz principal (Key Light) a 45 grados laterales y elevada por encima de los ojos con difusor amplio, una luz de relleno (Fill Light) en el lado opuesto al 25–50 % de potencia para suavizar sombras y una contraluz (Hair Light) trasera elevada que separa tu silueta del fondo.",
+  "comparisonTable": {
+    "caption": "Posición, intensidad y función de cada fuente en el esquema de 3 puntos",
+    "headers": [
+      "Punto de luz",
+      "Ángulo horizontal",
+      "Altura vertical",
+      "Intensidad relativa",
+      "Objetivo visual"
+    ],
+    "rows": [
+      [
+        "Key Light (Principal)",
+        "35° a 45° respecto a cámara",
+        "30° a 45° sobre los ojos",
+        "100 % (referencia)",
+        "Modelar el rostro y definir volumen"
+      ],
+      [
+        "Fill Light (Relleno)",
+        "35° a 45° lado opuesto",
+        "Altura de los ojos",
+        "25 % a 50 % (o reflector)",
+        "Controlar el contraste sin borrar sombras"
+      ],
+      [
+        "Back / Hair Light (Contra)",
+        "135° a 160° detrás",
+        "45°+ fuera de cuadro",
+        "40 % a 70 %",
+        "Crear halo sutil en hombros y pelo"
+      ],
+      [
+        "Práctica / Fondo (Opcional)",
+        "Sobre pared o estantería",
+        "Variable",
+        "15 % a 30 %",
+        "Añadir profundidad y color ambiental"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Amaran 100x S",
+      "badge": "Key Light Cinematográfica",
+      "bestFor": "Actuar como luz principal con softbox parabólico para lograr transiciones de sombra suaves.",
+      "category": "Foco LED COB Bicolor",
+      "connectivity": "Red eléctrica · Control por App Sidus Link",
+      "keySpecHighlight": "100W · 2700K–6500K · CRI 95+ / SSI 89",
+      "priceRange": "240 € – 275 €",
+      "keySpecs": [
+        "Chip LED dual actualizado con fidelidad cromática mejorada en tonos piel",
+        "Montura Bowens estándar compatible con softboxes octogonales y parabólicos",
+        "Ventilador ultrasilencioso apto para grabación con micrófonos sensibles"
+      ],
+      "pros": [
+        "Potencia sobrada para trabajar al 30–40 % con doble difusor sin ruido",
+        "Permite igualar la temperatura de color exacta de cualquier ventana"
+      ],
+      "cons": [
+        "El softbox y el pie de estudio se adquieren por separado"
+      ],
+      "analysis": "Un foco COB con montura Bowens como el Amaran 100x S marca la diferencia frente a los paneles pequeños porque te permite acoplar un softbox de 60 u 80 cm, envolviendo el rostro con luz suave y profesional.",
+      "queryES": "Amaran 100x S foco LED",
+      "queryUS": "Amaran 100x S LED video light"
+    },
+    {
+      "name": "Elgato Key Light",
+      "badge": "Relleno o Escritorio Compacto",
+      "bestFor": "Estudios en escritorios pegados a la pared que necesitan iluminación uniforme con pinza de mesa.",
+      "category": "Panel LED Edge-Lit",
+      "connectivity": "Wi-Fi (Control desde PC/Mac/Stream Deck)",
+      "keySpecHighlight": "2800 lúmenes · 2900K–7000K · Pinza de escritorio",
+      "priceRange": "175 € – 200 €",
+      "keySpecs": [
+        "80 LEDs OSRAM con difusión multicapa sin puntos de luz visibles",
+        "Mástil telescópico acoplable al borde del escritorio sin ocupar suelo",
+        "Control preciso por porcentaje de brillo y Kelvin desde el ordenador"
+      ],
+      "pros": [
+        "No ocupa espacio de trípodes en habitaciones pequeñas",
+        "Cero emisión de ruido al no llevar ventilador activo"
+      ],
+      "cons": [
+        "Su superficie de difusión es menor que la de un softbox de 65 cm"
+      ],
+      "analysis": "Funciona especialmente bien como luz de relleno suave o como Key Light en cuartos donde no cabe un pie de iluminación con softbox, manteniendo estabilidad térmica y silenciosa durante horas.",
+      "queryES": "Elgato Key Light panel LED",
+      "queryUS": "Elgato Key Light studio panel"
+    }
+  ],
+  "sections": [
+    {
+      "id": "key-light-a-45-grados",
+      "heading": "Paso 1: coloca la Key Light a 45° para esculpir el rostro",
+      "level": 2,
+      "paragraphs": [
+        "Apaga el resto de luces de la habitación y empieza únicamente con la luz principal o Key Light. Colócala a unos 45 grados hacia un lado de la cámara y elévala unos 30–45 grados por encima de la altura de tus ojos, apuntando ligeramente hacia abajo.",
+        "Esta posición clásica genera un pequeño triángulo de luz bajo el ojo del lado opuesto (iluminación Rembrandt) o una sombra suave junto a la nariz. Gracias a la ley de la inversa del cuadrado, cuanto más cerca sitúes el softbox de tu cara (sin entrar en cuadro), más suave y envolvente será la luz y más oscuro caerá el fondo."
+      ]
+    },
+    {
+      "id": "fill-light-y-ratios-contraste",
+      "heading": "Paso 2: controla las sombras con la Fill Light o un reflector pasivo",
+      "level": 2,
+      "paragraphs": [
+        "Si dejas solo la Key Light, un lado de tu cara quedará muy iluminado y el otro casi negro. Para suavizar ese salto sin aplanar la imagen, coloca la luz de relleno (Fill Light) en el lado contrario a la principal, casi a la altura de la cámara.",
+        "No cometas el error de igualar ambas luces al 100 %. Ajusta la Fill Light entre el 25 % y el 40 % de la intensidad de la Key Light (un ratio de contraste de 3:1 o 4:1). En habitaciones blancas pequeñas, ni siquiera necesitas un segundo foco: una simple cartulina blanca o un reflector plegable de 80 cm rebotará la luz principal con un resultado muy natural."
+      ],
+      "callout": {
+        "label": "Regla del micrófono y la sombra",
+        "text": "Sitúa la Key Light en el lado opuesto al brazo articulado del micrófono o ligeramente por encima de él para evitar que el filtro antipop proyecte una sombra gigante sobre tu mejilla."
+      }
+    },
+    {
+      "id": "hair-light-separacion-fondo",
+      "heading": "Paso 3: añade la contraluz (Hair Light) para despegar el cuerpo del fondo",
+      "level": 2,
+      "paragraphs": [
+        "El tercer punto es el que aporta sensación tridimensional inmediata. Coloca un foco pequeño o tubo LED detrás de ti, fuera de encuadre y elevado, apuntando hacia la parte superior de tus hombros y el contorno de tu cabeza.",
+        "Esta línea fina de luz recorta tu silueta sobre una pared oscura o estantería, evitando que tu camiseta negra se funda con el fondo. Si tienes poco pelo o calvicie, reduce su intensidad al 20 % y muévela más hacia el lateral trasero (kicker) para iluminar los hombros sin crear brillo en la coronilla."
+      ]
+    },
+    {
+      "id": "luces-practicas-y-calidad-cri",
+      "heading": "Paso 4: profundidad con luces prácticas y calidad cromática (CRI/TLCI)",
+      "level": 2,
+      "paragraphs": [
+        "Una vez resuelto el sujeto con los 3 puntos principales, añade una cuarta capa opcional en el fondo: una lámpara de mesa cálida (2700K–3200K) o una barra LED indirecta bañando la pared trasera. Ese contraste entre tu rostro a 5600K y un fondo cálido o ligeramente azulado aporta profundidad cinematográfica.",
+        "Al comprar focos, exige siempre un índice CRI ≥ 95 y TLCI ≥ 95. Las bombillas domésticas económicas tienen picos verdes o magentas en su espectro que hacen que la piel luzca enfermiza aunque corrijas el balance de blancos en la cámara."
+      ]
+    },
+    {
+      "id": "adaptar-3-puntos-dos-personas",
+      "heading": "Cómo adaptar los 3 puntos en una mesa con dos personas",
+      "level": 2,
+      "paragraphs": [
+        "Cuando grabas a dos locutores frente a frente, la iluminación cruzada ahorra equipo y espacio. La Key Light del invitado A situada detrás del hombro del anfitrión B actúa al mismo tiempo como contraluz suave para B, y viceversa.",
+        "Asegúrate de colocar rejillas tipo nido de abeja (grid) en los softboxes para dirigir el haz únicamente hacia la persona que corresponde, impidiendo que la luz contamine la pared de fondo o deslumbre al invitado de enfrente."
+      ],
+      "bullets": [
+        "Mantén todos los focos principales en la misma temperatura Kelvin (por ejemplo, 5600K).",
+        "Apaga la luz de techo de la habitación: casi siempre crea sombras duras bajo los ojos."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo hacer iluminación de 3 puntos con solo dos focos?",
+      "answer": "Sí. Usa tu mejor foco con softbox como Key Light, coloca un reflector blanco o pared cercana como relleno pasivo en el lado opuesto y destina el segundo foco exclusivamente como contraluz trasera."
+    },
+    {
+      "question": "¿Qué temperatura de color conviene usar: 3200K o 5600K?",
+      "answer": "5600K (luz día) es el estándar más versátil porque coincide con la luz natural de cualquier ventana y ofrece tonos de piel neutros sobre los que resulta muy fácil aplicar calidez ligera en edición."
+    },
+    {
+      "question": "¿Por qué se ve un círculo blanco en mis ojos?",
+      "answer": "Ese brillo en la pupila se llama catchlight y es deseable porque da vida a la mirada. Con un softbox octogonal o rectangular a 45 grados el reflejo se ve natural, a diferencia del aro artificial de un ring light."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-kits-iluminacion-led-videopodcast",
+    "elgato-key-light",
+    "amaran-100x-s",
+    "amaran-60d-s-vs-godox-sl60iid",
+    "mejores-microfonos-podcast",
+    "mejores-microfonos-inalambricos-solapa-podcast"
+  ]
+}

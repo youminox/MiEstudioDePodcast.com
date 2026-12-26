@@ -1,0 +1,263 @@
+{
+  "id": 165,
+  "slug": "mejores-teleprompters-camaras-podcast",
+  "type": "transactional",
+  "transactionalSubtype": "top-ranking",
+  "cluster": "brazos-tripodes-accesorios",
+  "title": "Mejores Teleprompters para Vídeos, Guiones y Podcast",
+  "metaDescription": "Comparamos teleprompters con monitor integrado y para tablet/móvil: Elgato Prompter, Neewer X12, Desview T3 y Glide Gear TMP100 en Amazon.",
+  "primaryKeyword": "mejores teleprompters para camara y podcast",
+  "secondaryKeywords": [
+    "mejores teleprompters para camara y podcast amazon",
+    "mejores teleprompters para camara y podcast espana",
+    "mejores teleprompters para camara y podcast precio",
+    "brazos tripodes accesorios"
+  ],
+  "searchIntentSummary": "Intención comercial (top-ranking) orientada a comparar y elegir Elgato Prompter, Neewer X12, Desview T3 en Amazon.",
+  "amazonBrandsModels": [
+    "Elgato Prompter",
+    "Neewer X12",
+    "Desview T3",
+    "Glide Gear TMP100"
+  ],
+  "gearSpecBadge": {
+    "category": "Teleprompters para Cámara y Videopodcast",
+    "connectivity": "USB-C Display (Elgato) · Tablet/Móvil + Mando BT",
+    "gainOrResolution": "Cristal divisor 70/30 · Lentes desde 24 mm",
+    "idealRoom": "Escritorios de videopodcast en solitario y entrevistas remotas",
+    "keyAlert": "Comprueba el diámetro del filtro de tu objetivo y el peso máximo de tu trípode antes de montar el cristal"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-17",
+  "publishedAt": "2027-02-17",
+  "updatedAt": "2027-02-17",
+  "readTime": "8 min de lectura",
+  "wordCount": 1600,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Elgato Prompter es el mejor teleprompter de escritorio para videopodcast y entrevistas remotas porque integra su propia pantalla USB-C y funciona como monitor secundario sin necesitar tablet ni móvil. Si grabas con cámara independiente o buscas mayor tamaño de lectura a dos o tres metros de distancia, el Neewer X12 o el Desview T3 ofrecen excelente nitidez por menos dinero.",
+  "comparisonTable": {
+    "caption": "Comparativa de los mejores teleprompters para estudio de podcast y vídeo",
+    "headers": [
+      "Modelo",
+      "Pantalla / Dispositivo",
+      "Tamaño cristal",
+      "Montaje en cámara",
+      "Ideal para"
+    ],
+    "rows": [
+      [
+        "Elgato Prompter",
+        "Pantalla integrada 9\" (1024×600 USB-C)",
+        "9 pulgadas",
+        "Anillos 49–82 mm + funda universal",
+        "Escritorio PC/Mac, videopodcast y llamadas Zoom/Riverside"
+      ],
+      [
+        "Neewer X12",
+        "Tablet o móvil hasta 11\"",
+        "12 pulgadas",
+        "Base de aluminio con zapata y rosca 1/4\"",
+        "Lectura a 1,5–3 m de distancia en estudio fijo"
+      ],
+      [
+        "Desview T3",
+        "Móvil o tablet hasta 11\"",
+        "8 pulgadas",
+        "Anillos 49–82 mm",
+        "Equipos ligeros, viajes y presupuesto ajustado"
+      ],
+      [
+        "Glide Gear TMP100",
+        "Tablet o móvil hasta 10,5\"",
+        "10 pulgadas",
+        "Jaula metálica plegable para trípode o rieles 15 mm",
+        "Rodajes resistentes y transporte frecuente"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Elgato Prompter",
+      "badge": "Mejor para Escritorio y Entrevistas",
+      "bestFor": "Podcasters frente al ordenador que quieren leer guiones o mirar a los ojos a su invitado en videollamada.",
+      "category": "Teleprompter con Monitor Integrado",
+      "connectivity": "USB-C único (datos y vídeo vía DisplayLink)",
+      "keySpecHighlight": "Pantalla integrada 9\" · Compatible con Stream Deck",
+      "priceRange": "275 € – 300 €",
+      "keySpecs": [
+        "Pantalla LCD de 9\" integrada (sin depender de iPad ni móvil)",
+        "Funciona como monitor secundario o con Elgato Camera Hub",
+        "9 anillos adaptadores (49–82 mm) y funda universal",
+        "Desplazamiento automático por voz (Voice Sync) o Stream Deck"
+      ],
+      "pros": [
+        "Permite situar Riverside o Zoom sobre la lente para contacto visual real",
+        "Un solo cable USB-C evita baterías agotadas y reflejos"
+      ],
+      "cons": [
+        "Requiere ordenador con DisplayLink conectado",
+        "Las 9\" quedan justas a más de 2 metros de distancia"
+      ],
+      "analysis": "El Elgato Prompter eliminó la necesidad de sacrificar una tablet o invertir el texto en una app móvil. Al comportarse como un monitor más del ordenador, lees tu escaleta en Camera Hub o colocas la cara de tu invitado remoto delante del objetivo, mientras Voice Sync avanza el texto al ritmo de tu voz.",
+      "queryES": "Elgato Prompter teleprompter",
+      "queryUS": "Elgato Prompter teleprompter"
+    },
+    {
+      "name": "Neewer X12",
+      "badge": "Mejor Relación Calidad-Tamaño",
+      "bestFor": "Estudios con cámara en trípode a 1,5 o 3 metros donde se necesita texto grande y cristal amplio.",
+      "category": "Teleprompter para Tablet/Móvil",
+      "connectivity": "Mando Bluetooth RT110 + App iOS/Android",
+      "keySpecHighlight": "Cristal HD 12\" · Chasis de aluminio",
+      "priceRange": "135 € – 170 €",
+      "keySpecs": [
+        "Cristal divisor 70/30 de 12\" con 75 % de transmisión",
+        "Chasis de aluminio que apoya en el trípode, no en la lente",
+        "Admite tablets hasta 11\" (iPad Air / Pro 11\")",
+        "Incluye maletín rígido y mando Bluetooth RT110"
+      ],
+      "pros": [
+        "No fuerza la montura ni la rosca frontal del objetivo",
+        "Cristal amplio para lentes de 24 mm y lectura a distancia"
+      ],
+      "cons": [
+        "Más voluminoso que los modelos plegables de plástico",
+        "App propietaria sencilla frente a opciones de pago"
+      ],
+      "analysis": "Si grabas desde un sofá o mesa separada a dos metros de la cámara, una pantalla pequeña obliga a forzar la vista. El Neewer X12 ofrece un cristal de 12 pulgadas sobre una guía de aluminio que descarga todo el peso en el trípode, protegiendo las roscas frontales de tus objetivos.",
+      "queryES": "Neewer X12 teleprompter aluminio",
+      "queryUS": "Neewer X12 aluminum teleprompter"
+    },
+    {
+      "name": "Desview T3",
+      "badge": "Mejor Opción Económica",
+      "bestFor": "Creadores que empiezan con presupuesto ajustado y graban con móvil o tablet pequeña.",
+      "category": "Teleprompter Compacto",
+      "connectivity": "Mando Bluetooth + App Desview",
+      "keySpecHighlight": "Ligero · Anillos 49–82 mm incluidos",
+      "priceRange": "75 € – 105 €",
+      "keySpecs": [
+        "Cristal divisor de 8 pulgadas compatible con smartphones y tablets hasta 11 pulgadas",
+        "Abrazadera extensible superior para sujetar tablets en horizontal o vertical",
+        "Compatible con lentes gran angular de hasta 24 mm en formato horizontal",
+        "Incluye 9 anillos adaptadores para objetivos de 49 mm a 82 mm y zapatas frías"
+      ],
+      "pros": [
+        "Muy ligero y fácil de montar en trípodes de escritorio pequeños",
+        "Precio muy accesible para probar si el flujo con teleprompter encaja en tu canal"
+      ],
+      "cons": [
+        "Cuerpo de plástico ABS que se cuelga de la rosca del filtro del objetivo",
+        "No recomendable para objetivos con frontal telescópico pesado o enfoque externo frágil"
+      ],
+      "analysis": "El Desview T3 es la puerta de entrada más popular en Amazon por menos de 100 euros. Su abrazadera superior permite usar tanto un teléfono como un iPad estándar, y sus dos zapatas frías superiores facilitan montar un receptor inalámbrico o una pequeña luz LED de relleno. Eso sí, al colgarse directamente de la rosca frontal de la lente, conviene usarlo con objetivos fijos o zooms internos robustos.",
+      "queryES": "Desview T3 teleprompter",
+      "queryUS": "Desview T3 teleprompter"
+    },
+    {
+      "name": "Glide Gear TMP100",
+      "badge": "Más Resistente para Rodajes",
+      "bestFor": "Productoras y creadores móviles que montan y desmontan el estudio cada semana.",
+      "category": "Teleprompter Plegable Metálico",
+      "connectivity": "Requiere tablet/móvil y app externa (no incluye mando)",
+      "keySpecHighlight": "Jaula metálica plegable · Cristal 10x10\"",
+      "priceRange": "180 € – 220 €",
+      "keySpecs": [
+        "Cristal óptico 70/30 de 10×10 pulgadas protegido en marco metálico",
+        "Se pliega por completo en segundos sin desmontar tornillos",
+        "Base universal con roscas 1/4\" y 3/8\" compatible con trípodes y rieles de 15 mm",
+        "Soportes ajustables para smartphones y tablets de hasta 10,5 pulgadas"
+      ],
+      "pros": [
+        "Construcción casi indestructible frente a golpes en mochilas o maleteros",
+        "No carga ningún peso sobre el objetivo de la cámara"
+      ],
+      "cons": [
+        "No incluye aplicación propia ni mando Bluetooth en la caja",
+        "La capucha de tela requiere algo más de cuidado para que no entre luz lateral"
+      ],
+      "analysis": "El Glide Gear TMP100 es un clásico en rodajes corporativos y podcasts itinerantes porque se pliega plano en su bolsa acolchada en diez segundos. Al ser puramente mecánico y metálico, no depende de cables propietarios ni drivers, y te da total libertad para usar la app de teleprompter que prefieras en tu iPad.",
+      "queryES": "Glide Gear TMP100 teleprompter",
+      "queryUS": "Glide Gear TMP100 teleprompter"
+    }
+  ],
+  "sections": [
+    {
+      "id": "monitor-integrado-vs-tablet",
+      "heading": "Teleprompter con pantalla integrada frente a modelos de tablet o móvil",
+      "level": 2,
+      "paragraphs": [
+        "La primera decisión al comprar un teleprompter es elegir entre un sistema con monitor integrado (Elgato Prompter) o una estructura óptica para tu propio móvil o tablet (Neewer X12, Desview T3, Glide Gear TMP100).",
+        "En un escritorio fijo conectado a un ordenador, el monitor integrado ahorra fricción: evitas enviar guiones al iPad, vigilar baterías o invertir el texto, y puedes colocar la videollamada frente a la lente. Si grabas lejos del PC o a más de dos metros, un modelo para tablet de 10–12 pulgadas ofrece letras más grandes sin cables."
+      ]
+    },
+    {
+      "id": "evitar-movimiento-de-ojos",
+      "heading": "Cómo colocar el teleprompter para que no se note que estás leyendo",
+      "level": 2,
+      "paragraphs": [
+        "El error más habitual no es el teleprompter, sino la distancia y el tamaño de fuente. Si colocas la cámara a 60 centímetros de tu cara y pones un texto ancho que ocupa todo el cristal, tus ojos barrerán de izquierda a derecha en cada línea, delatando la lectura de inmediato.",
+        "Para lograr una mirada natural, reduce los márgenes laterales del texto a una columna estrecha centrada justo sobre la lente y sitúa la cámara al menos a 1,10–1,50 metros de distancia. Cuanto menor sea el ángulo de desplazamiento ocular, más imperceptible resultará el movimiento de las pupilas."
+      ],
+      "callout": {
+        "label": "Ajuste rápido de naturalidad",
+        "text": "Estrecha los márgenes del guion al 50 % del ancho del cristal y sube el tamaño de letra: leerás bloques de 4 a 5 palabras por golpe de vista sin mover la cabeza."
+      }
+    },
+    {
+      "id": "compatibilidad-lentes-y-vinieteo",
+      "heading": "Distancia focal mínima, viñeteo y peso sobre el objetivo",
+      "level": 2,
+      "paragraphs": [
+        "Cuando montas un cristal delante de una cámara, la campana trasera del teleprompter puede aparecer en las esquinas de la imagen si utilizas un objetivo demasiado angular. La mayoría de teleprompters de 8 a 12 pulgadas admiten focales de hasta 24 mm en sensor Full Frame (o 16 mm en APS-C) sin generar viñeteo.",
+        "Vigila también el sistema de anclaje. Los modelos ligeros como el Desview T3 se enroscan al filtro frontal de la lente; si usas objetivos con barril motorizado o de plástico ligero, el peso de una tablet de 500 gramos puede forzar el mecanismo de enfoque. Para cámaras con objetivos pesados o tablets grandes, elige siempre una base independiente sobre zapata de trípode como la del Neewer X12."
+      ]
+    },
+    {
+      "id": "iluminacion-y-reflejos-en-cristal",
+      "heading": "Iluminación y control de reflejos en el cristal divisor 70/30",
+      "level": 2,
+      "paragraphs": [
+        "Un cristal beamsplitter deja pasar alrededor del 70 % de la luz hacia el sensor de la cámara y refleja el 30 % restante desde la pantalla inferior. Esa pérdida de luz equivale aproximadamente a medio paso de exposición (0,5 stops), por lo que conviene compensarlo subiendo ligeramente el ISO o la potencia de tu foco principal.",
+        "Asegúrate de que la capucha negra trasera envuelva por completo el barril de la lente sin dejar rendijas: si entra luz de una ventana o de una lámpara trasera por detrás del cristal, aparecerán velos fantasma o reflejos de la propia habitación sobre el vídeo."
+      ],
+      "bullets": [
+        "Configura el fondo del texto en negro puro (#000000) y las letras en blanco con brillo alto para maximizar el contraste.",
+        "Limpia el cristal divisor únicamente con gamuza de microfibra seca o líquido específico para ópticas; nunca uses limpiacristales con amoniaco."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué teleprompter comprar según tu formato de podcast",
+    "paragraphs": [
+      "Si produces un videopodcast en escritorio, haces entrevistas por Riverside o Zoom y grabas frente al monitor de tu PC o Mac, el Elgato Prompter es la compra más cómoda por su pantalla integrada USB-C y su integración con Voice Sync.",
+      "Si tu estudio está separado de la mesa del ordenador o grabas en un sofá a dos metros de la cámara, el Neewer X12 te da el tamaño de lectura y la estabilidad de aluminio que necesitas sin forzar el objetivo. Y si buscas probar la lectura con guion con la mínima inversión posible en cámara ligera, el Desview T3 cumple con creces."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Se ve el texto del teleprompter en la grabación final de la cámara?",
+      "answer": "No. El cristal divisor tiene un recubrimiento unidireccional: refleja el texto hacia tu cara por el lado frontal, pero la cámara situada detrás solo ve a través del cristal transparente siempre que la capucha negra esté bien cerrada."
+    },
+    {
+      "question": "¿Qué distancia focal de objetivo necesito para que no salgan los bordes en el plano?",
+      "answer": "En cámaras Full Frame funciona bien entre 24 mm y 50 mm (en APS-C, entre 16 mm y 35 mm). Las focales estándar para hablar a cámara en podcast, como 28 mm o 35 mm equivalente, nunca producen viñeteo en estos modelos."
+    },
+    {
+      "question": "¿Necesito un trípode especial para montar un teleprompter?",
+      "answer": "No necesitas un trípode de cine, pero sí uno estable con rótula de aluminio que soporte al menos 3 a 4 kg de carga combinada (cámara + objetivo + teleprompter + tablet), evitando trípodes de plástico endebles."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-brazos-articulados-microfono-podcast",
+    "mejores-tripodes-soportes-camara-podcast",
+    "como-colocar-brazo-microfono-sin-tapar-cara",
+    "gestion-cables-cable-management-mesa-podcast",
+    "mejores-microfonos-podcast",
+    "mejores-microfonos-inalambricos-solapa-podcast"
+  ]
+}

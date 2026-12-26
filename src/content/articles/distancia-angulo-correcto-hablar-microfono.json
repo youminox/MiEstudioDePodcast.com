@@ -1,0 +1,199 @@
+{
+  "id": 96,
+  "slug": "distancia-angulo-correcto-hablar-microfono",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "microfonos-podcast",
+  "title": "Distancia y Ángulo Exactos al Hablar al Micrófono",
+  "metaDescription": "Evita plosivas P/B y controla el efecto proximidad posicionando tu micrófono dinámico o condensador a la distancia y eje de 45 grados ideales.",
+  "primaryKeyword": "distancia correcta hablar microfono podcast",
+  "secondaryKeywords": [
+    "distancia correcta hablar microfono podcast guia",
+    "distancia correcta hablar microfono estudio podcast",
+    "microfonos podcast"
+  ],
+  "searchIntentSummary": "Intención educativa y técnica paso a paso para resolver: distancia correcta hablar microfono podcast.",
+  "amazonBrandsModels": [],
+  "gearSpecBadge": {
+    "category": "Técnica Microfónica de Estudio",
+    "connectivity": "Válido para micrófonos USB y XLR",
+    "gainOrResolution": "8–12 cm (dinámico) · 15–20 cm (condensador)",
+    "idealRoom": "Colocación a 45° fuera de eje para eliminar golpes de aire P/B",
+    "keyAlert": "Acercarse a menos de 5 cm dispara los graves por efecto proximidad"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-13",
+  "publishedAt": "2027-01-13",
+  "updatedAt": "2027-01-13",
+  "readTime": "6 min de lectura",
+  "wordCount": 1244,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La distancia correcta para hablar a un micrófono dinámico de podcast es de 8 a 12 centímetros (el ancho de un puño), y en un condensador entre 15 y 20 centímetros. Coloca la cápsula en un ángulo de 45 grados hacia la comisura de la boca para evitar golpes de aire en las letras P y B.",
+  "products": [
+    {
+      "name": "Røde PodMic USB",
+      "badge": "Dinámico con Antipop Interno",
+      "bestFor": "Practicar técnica vocal cercana a 8–10 cm sin que las oclusivas saturen la cápsula.",
+      "category": "Micrófono Dinámico",
+      "connectivity": "USB-C y XLR",
+      "keySpecHighlight": "Incluye espuma antipop WS14 de perfil bajo",
+      "priceRange": "210 € – 240 €",
+      "keySpecs": [
+        "Filtro antipop interno multicapa más espuma externa WS14 incluida",
+        "Cápsula dinámica cardioide optimizada para uso cercano de estudio",
+        "Horquilla basculante integrada para fijar ángulos de 45 grados con precisión"
+      ],
+      "pros": [
+        "Resiste muy bien las consonantes oclusivas incluso a corta distancia",
+        "El anclaje basculante mantiene firme la inclinación durante horas"
+      ],
+      "cons": [
+        "Su peso de 900 g exige un brazo articulado robusto"
+      ],
+      "analysis": "Un ejemplo práctico de cómo el diseño físico ayuda a mantener la distancia correcta: su espuma WS14 y su filtro interno frenan las ráfagas de aire cuando trabajas a un puño de distancia, mientras la horquilla permite orientar la cápsula hacia la comisura de los labios.",
+      "queryES": "Rode PodMic USB microfono podcast",
+      "queryUS": "Rode PodMic USB broadcast microphone"
+    },
+    {
+      "name": "Røde PSA1+",
+      "badge": "Brazo Articulado Silencioso",
+      "bestFor": "Situar cualquier micrófono a la altura exacta de la boca y a 45 grados sin invadir la cámara.",
+      "category": "Soporte y Brazo de Estudio",
+      "connectivity": "Rosca estándar 3/8\" y 5/8\"",
+      "keySpecHighlight": "Soporta hasta 1,2 kg · Muelles internos silenciosos",
+      "priceRange": "115 € – 135 €",
+      "keySpecs": [
+        "Brazos amortiguados en neopreno que eliminan ruidos mecánicos al reajustar",
+        "Soporta micrófonos pesados de 94 g hasta 1,2 kg como el SM7B o PodMic",
+        "Rotación de 360 grados con canales integrados para ocultar cables USB o XLR"
+      ],
+      "pros": [
+        "Mantiene el micrófono estable exactamente donde lo dejas sin ceder",
+        "Aísla la cápsula de golpes en la mesa y vibraciones del teclado"
+      ],
+      "cons": [
+        "Precio superior al de los brazos genéricos de tijera con muelles expuestos"
+      ],
+      "analysis": "Sin un brazo articulado fiable es imposible mantener una técnica microfónica constante. El Røde PSA1+ permite colocar el micrófono desde un lateral a 45 grados y retirarlo en un segundo al terminar de grabar.",
+      "queryES": "Rode PSA1+ brazo microfono estudio",
+      "queryUS": "Rode PSA1+ studio boom arm"
+    }
+  ],
+  "sections": [
+    {
+      "id": "punto-dulce-8-12-cm",
+      "heading": "El punto dulce de los 8 a 12 centímetros en micrófonos dinámicos",
+      "level": 2,
+      "paragraphs": [
+        "En un micrófono dinámico cardioide, el margen óptimo entre tus labios y la rejilla está entre 8 y 12 centímetros. Una referencia visual infalible antes de empezar cada episodio es extender la mano formando el gesto de llamada telefónica (pulgar hacia los labios y meñique hacia el micrófono) o simplemente medir el ancho de un puño cerrado.",
+        "Si te alejas a 25 o 30 centímetros para que el micrófono no salga en el plano de vídeo, obligas al previo a subir la ganancia entre 8 y 12 dB adicionales. Esa subida multiplica el eco de las paredes de tu habitación y hace que la voz pierda autoridad y presencia frontal."
+      ]
+    },
+    {
+      "id": "angulo-45-grados-plosivas",
+      "heading": "Ángulo de 45 grados fuera de eje para eliminar las plosivas P y B",
+      "level": 2,
+      "paragraphs": [
+        "Cuando pronuncias consonantes oclusivas como la P, la B o la T, tus labios liberan una pequeña ráfaga de aire comprimido hacia delante. Si el micrófono está justo frente a tu boca en un eje de 0 grados, ese chorro de aire golpea el diafragma y genera un golpe grave seco imposible de arreglar limpiamente en edición.",
+        "La solución de estudio más eficaz no es solo añadir un filtro antipop, sino colocar el micrófono a un lado de la cara, girado unos 45 grados apuntando hacia la comisura de los labios. Así tu voz entra con total claridad en el lóbulo de captación cardioide mientras la columna de aire frontal pasa de largo sin tocar la cápsula."
+      ],
+      "callout": {
+        "label": "Truco rápido de comprobación",
+        "text": "Pon la palma de tu mano a 10 cm frente a la boca y di «papá, bebé, patata». Notarás el aire golpear la palma; mueve la mano 45 grados hacia un lado y el impacto desaparece."
+      }
+    },
+    {
+      "id": "efecto-proximidad-graves",
+      "heading": "Cómo controlar el efecto proximidad sin sonar retumbante",
+      "level": 2,
+      "paragraphs": [
+        "Todos los micrófonos direccionales (cardioides y supercardioides) experimentan un fenómeno físico llamado efecto proximidad: a medida que acercas la fuente sonora por debajo de los 10 centímetros, la respuesta en frecuencias graves por debajo de 200 Hz se refuerza progresivamente.",
+        "Usado con cabeza, ese refuerzo da a una voz fina el peso cálido típico de la radio. Sin embargo, si tienes una voz grave natural o te pegas a menos de 4 centímetros, el resultado suena embarrado e inteligible. Si buscas cuerpo extra, acércate a 6–8 cm y activa un filtro paso alto a 80 Hz en tu interfaz o DAW; si tu voz ya es profunda, mantén los 12 cm exactos."
+      ],
+      "table": {
+        "caption": "Guía de distancia, ángulo y efecto acústico resultante",
+        "headers": [
+          "Distancia a la cápsula",
+          "Ángulo recomendado",
+          "Efecto en la voz",
+          "Uso recomendado"
+        ],
+        "rows": [
+          [
+            "4 – 6 cm",
+            "45° lateral con antipop",
+            "Graves muy reforzados (efecto proximidad alto)",
+            "Voces agudas o estilo radio íntimo con filtro paso alto"
+          ],
+          [
+            "8 – 12 cm",
+            "45° hacia comisura labial",
+            "Equilibrio óptimo entre calidez y rechazo de eco",
+            "Estándar para 90 % de podcasts con micrófono dinámico"
+          ],
+          [
+            "15 – 20 cm",
+            "30° – 45° con pantalla antipop",
+            "Tono natural sin realce artificial de graves",
+            "Micrófonos de condensador en habitaciones tratadas"
+          ],
+          [
+            "25 cm o más",
+            "Eje directo",
+            "Voz fina con mucha reverberación de sala",
+            "Evitar salvo con cañón supercardioide en vídeo tratado"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "dinamico-vs-condensador-distancia",
+      "heading": "Diferencia de distancia entre dinámicos y condensadores",
+      "level": 2,
+      "paragraphs": [
+        "Mientras los dinámicos de podcast agradecen el rango de 8 a 12 centímetros, los condensadores de diafragma grande tienen una sensibilidad mucho mayor y saturan antes ante ráfagas de aire. Con un condensador en sala tratada, la distancia saludable sube a 15–20 centímetros, siempre con un filtro antipop de malla de tela o metal interpuesto a mitad de camino.",
+        "Una excepción frecuente en vídeo podcast es el micrófono de cañón (shotgun) colocado por encima del encuadre a unos 35–45 centímetros apuntando hacia el esternón. Ese montaje exige obligatoriamente una habitación bien absorbida con alfombras y paneles; de lo contrario recogerá el eco de todo el cuarto."
+      ]
+    },
+    {
+      "id": "postura-y-consistencia",
+      "heading": "Postura corporal y consistencia de volumen durante todo el episodio",
+      "level": 2,
+      "paragraphs": [
+        "El error más común en grabaciones largas no ocurre en el primer minuto, sino a partir del minuto veinte, cuando el locutor se recuesta en la silla o gira la cabeza para mirar un guion en otra pantalla. Cada vez que te alejas el doble de distancia, pierdes aproximadamente 6 dB de señal directa y cambia el timbre de la voz.",
+        "Ajusta el brazo articulado después de sentarte con tu postura cómoda habitual, nunca antes. Coloca tus notas o guion justo detrás o debajo de la línea de visión hacia el micrófono para no girar el cuello al leer, y recuerda al invitado antes de empezar que mueva la silla o la postura lo menos posible."
+      ],
+      "bullets": [
+        "Sitúa el micrófono por debajo de la línea de los ojos si grabas vídeo para no tapar tu rostro.",
+        "Orienta la rejilla hacia la boca, no hacia la barbilla ni hacia el pecho.",
+        "Evita inclinar la cabeza arriba y abajo entre el guion y el micrófono."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Es mejor colocar el micrófono arriba apuntando hacia abajo o desde abajo hacia arriba?",
+      "answer": "Desde un lateral o ligeramente por encima de la boca apuntando hacia abajo a 45 grados suele ser más limpio, ya que reduce la captación de ruidos del teclado y respiraciones nasales."
+    },
+    {
+      "question": "¿Necesito filtro antipop si ya hablo a 45 grados de ángulo?",
+      "answer": "En micrófonos dinámicos con espuma gruesa integrada como el SM7B o el PodMic USB puede bastar el ángulo de 45 grados, pero en un condensador siempre conviene mantener el filtro antipop puesto."
+    },
+    {
+      "question": "¿A qué altura exacta debo fijar la ganancia tras colocar el micrófono?",
+      "answer": "Hablando a tu distancia definitiva de 8–12 cm, ajusta la ganancia para que tus picos normales en el medidor del DAW se sitúen entre -12 dBFS y -6 dBFS."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-microfonos-podcast",
+    "shure-sm7b",
+    "shure-mv7-plus",
+    "rode-podmic-usb",
+    "mejores-microfonos-inalambricos-solapa-podcast",
+    "mejores-grabadoras-portatiles-podcast"
+  ]
+}

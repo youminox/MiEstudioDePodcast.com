@@ -1,0 +1,198 @@
+{
+  "id": 80,
+  "slug": "como-publicar-optimizar-videopodcast-youtube",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "acustica-kits-produccion",
+  "title": "Cómo Publicar y Posicionar un Videopodcast en YouTube",
+  "metaDescription": "Configuración de playlist oficial de Podcast, capítulos con marcas de tiempo, pruebas A/B de miniaturas y retención en los primeros 60s.",
+  "primaryKeyword": "como subir optimizar podcast en youtube",
+  "secondaryKeywords": [
+    "como subir optimizar podcast en youtube guia",
+    "como subir optimizar podcast en youtube estudio podcast",
+    "acustica kits produccion"
+  ],
+  "searchIntentSummary": "Intención educativa y técnica paso a paso para resolver: como subir optimizar podcast en youtube.",
+  "amazonBrandsModels": [],
+  "gearSpecBadge": {
+    "category": "Guía de Distribución y SEO en YouTube",
+    "connectivity": "YouTube Studio · YouTube Music · Shorts",
+    "gainOrResolution": "Vídeo 1080p/4K 16:9 · Audio -14 LUFS",
+    "idealRoom": "Estudio con buena iluminación frontal y micro fuera de boca",
+    "keyAlert": "No uses la ingesta automática por RSS si ya subes el vídeo editado manualmente"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-05",
+  "publishedAt": "2027-01-05",
+  "updatedAt": "2027-01-05",
+  "readTime": "6 min de lectura",
+  "wordCount": 1205,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para publicar y posicionar un videopodcast en YouTube, crea una lista de reproducción marcada oficialmente como Podcast en YouTube Studio para habilitar la pestaña dedicada y YouTube Music. Optimiza los primeros 60 segundos con un gancho directo, añade capítulos con marcas de tiempo para el SEO, realiza pruebas A/B de miniaturas y deriva tráfico desde Shorts.",
+  "comparisonTable": {
+    "caption": "Elementos clave de optimización para un videopodcast en YouTube",
+    "headers": [
+      "Elemento en YouTube",
+      "Impacto en el algoritmo",
+      "Configuración recomendada"
+    ],
+    "rows": [
+      [
+        "Playlist oficial de Podcast",
+        "Habilita YouTube Music y pestaña Podcasts",
+        "Crear desde Studio > Crear > Nuevo podcast (orden del más nuevo al más antiguo)"
+      ],
+      [
+        "Primeros 60 segundos",
+        "Define la retención inicial y las impresiones",
+        "Gancho de 15–20 s extraído del episodio; cero intros musicales de 30 s"
+      ],
+      [
+        "Capítulos con marcas de tiempo",
+        "Posiciona momentos clave en Google y YouTube",
+        "Mínimo 3 marcas empezando por 00:00 con palabras clave reales"
+      ],
+      [
+        "Pruebas A/B de miniaturas",
+        "Maximiza el CTR en la página de inicio",
+        "Probar 2 o 3 diseños con rostro expresivo y 2–4 palabras de alto contraste"
+      ],
+      [
+        "Clips en YouTube Shorts",
+        "Atrae audiencia nueva sin coste publicitario",
+        "2–4 clips verticales por episodio enlazados al vídeo largo como vídeo relacionado"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Shure MV7+",
+      "badge": "Audio Limpio en Cámara",
+      "bestFor": "Creadores de videopodcast que buscan voz broadcast limpia por USB-C o XLR sin ruido de sala.",
+      "category": "Micrófono Dinámico Híbrido",
+      "connectivity": "USB-C y XLR",
+      "keySpecHighlight": "Aislamiento vocal · Panel táctil LED",
+      "priceRange": "275 € – 310 €",
+      "keySpecs": [
+        "Cápsula dinámica cardioide con rechazo ambiental para planos abiertos",
+        "Salida simultánea USB-C y XLR para grabar directo al PC o a interfaz/cámara",
+        "Reductor de ruido en tiempo real y nivelador automático en la app MOTIV Mix"
+      ],
+      "pros": [
+        "Mantiene la voz consistente incluso si el locutor se mueve ligeramente frente a cámara",
+        "Estética discreta y profesional en planos medios o cerrados"
+      ],
+      "cons": [
+        "Precio superior al de micrófonos dinámicos básicos como el FIFINE K688"
+      ],
+      "analysis": "En YouTube el espectador perdona antes una cámara normal que un audio con eco o volumen irregular. El Shure MV7+ resuelve ese cuello de botella con nivelación automática y salida dual USB/XLR.",
+      "queryES": "Shure MV7+ microfono podcast youtube",
+      "queryUS": "Shure MV7+ podcast microphone"
+    },
+    {
+      "name": "Sony ZV-E10",
+      "badge": "Cámara Referencia Videopodcast",
+      "bestFor": "Estudios fijos que buscan imagen 4K nítida, enfoque al ojo fiable y objetivos intercambiables.",
+      "category": "Cámara Mirrorless APS-C",
+      "connectivity": "USB-C, HDMI limpio, Entrada Mic 3,5 mm",
+      "keySpecHighlight": "Sensor APS-C 4K · Enfoque automático al ojo",
+      "priceRange": "650 € – 750 €",
+      "keySpecs": [
+        "Sensor APS-C de 24,2 MP con grabación 4K sin recorte a 24/25p",
+        "Enfoque automático en tiempo real al ojo incluso con cambios de postura",
+        "Pantalla abatible lateral y alimentación continua por USB-C o batería falsa"
+      ],
+      "pros": [
+        "Calidad de imagen muy superior a cualquier webcam en salas con luz controlada",
+        "No sufre cortes por límite de grabación de 30 minutos"
+      ],
+      "cons": [
+        "Requiere un objetivo luminoso (como un Sigma 16 mm f/1.4) para lograr fondo desenfocado"
+      ],
+      "analysis": "La Sony ZV-E10 es la cámara más extendida en estudios domésticos de videopodcast por su fiabilidad en sesiones largas de más de una hora y su salida HDMI limpia para grabar o emitir en directo.",
+      "queryES": "Sony ZV-E10 camara videopodcast",
+      "queryUS": "Sony ZV-E10 mirrorless camera"
+    }
+  ],
+  "sections": [
+    {
+      "id": "playlist-oficial-podcast-youtube-studio",
+      "heading": "Crear una playlist oficial de Podcast en YouTube Studio y activar YouTube Music",
+      "level": 2,
+      "paragraphs": [
+        "Subir un episodio largo como un vídeo corriente ya no es suficiente. En YouTube Studio debes ir a Crear > Nuevo podcast (o convertir una lista de reproducción existente en Podcast desde Contenido > Listas de reproducción). Al hacerlo, YouTube asigna la insignia oficial de podcast, activa la reproducción en segundo plano en YouTube Music y desbloquea tarjetas de recomendación específicas entre episodios.",
+        "Configura la carátula cuadrada en 1280×1280 píxeles, escribe una descripción clara de la temática del programa y ordena los vídeos para que el episodio más reciente aparezca arriba. Es fundamental que todos los episodios completos vivan dentro de esa playlist oficial, dejando los clips cortos en listas separadas para no ensuciar el flujo de escucha en YouTube Music."
+      ]
+    },
+    {
+      "id": "retencion-primeros-60-segundos",
+      "heading": "Cómo estructurar los primeros 60 segundos para evitar caídas de retención",
+      "level": 2,
+      "paragraphs": [
+        "La gráfica de retención de la mayoría de videopodcasts fracasa en el primer minuto por dos errores clásicos: empezar con una sintonía animada de 20 segundos y dedicar otro minuto a saludar sin contexto ni promesa de valor. En YouTube el espectador decide en los primeros 30 segundos si se queda una hora o vuelve al feed.",
+        "La fórmula más eficaz consiste en abrir con un corte de 15 a 25 segundos del momento más tenso, curioso o polémico de la charla (cold open), pasar directamente a una transición limpia de máximo 2 segundos y formular en una frase qué va a aprender o descubrir quien vea la entrevista completa."
+      ],
+      "callout": {
+        "label": "Regla de oro en edición",
+        "text": "Si tu tasa de retención al minuto 1 cae por debajo del 55 %, recorta las presentaciones largas y entra directo al tema central del título y la miniatura."
+      }
+    },
+    {
+      "id": "capitulos-marcas-tiempo-seo",
+      "heading": "Capítulos con marcas de tiempo: navegación, Google y retención",
+      "level": 2,
+      "paragraphs": [
+        "Los capítulos no solo ayudan al usuario a saltar a la pregunta que le interesa dentro de una charla de 70 minutos; también permiten que YouTube y el buscador de Google indexen fragmentos concretos del episodio como resultados independientes.",
+        "Para que funcionen correctamente, incluye el listado en la descripción empezando obligatoriamente por 00:00, añade al menos tres marcas temporales separadas por un mínimo de 10 segundos y redacta cada título con el tema específico en lugar de etiquetas genéricas como Parte 1 o Pregunta 3."
+      ]
+    },
+    {
+      "id": "miniaturas-titulos-pruebas-ab",
+      "heading": "Miniaturas, títulos y pruebas A/B en YouTube Studio",
+      "level": 2,
+      "paragraphs": [
+        "Un error habitual al pasar del audio al vídeo es titular los episodios como Ep. 42: Charla con Laura Gómez. Salvo que el invitado sea extremadamente famoso, ese título no genera clic en el algoritmo de recomendación. Construye títulos centrados en la historia, la controversia o el beneficio concreto del episodio.",
+        "Aprovecha la herramienta nativa Probar y comparar de YouTube Studio para lanzar pruebas A/B con dos o tres miniaturas distintas en cada estreno. Evita repetir el título exacto dentro de la imagen: usa la miniatura para reforzar la emoción o mostrar un dato visual breve de máximo tres palabras legible en pantalla móvil."
+      ]
+    },
+    {
+      "id": "clips-shorts-y-rss-youtube",
+      "heading": "Estrategia de Shorts, clips verticales y cuándo evitar la ingesta automática por RSS",
+      "level": 2,
+      "paragraphs": [
+        "YouTube permite conectar tu feed RSS para generar vídeos automáticamente con una imagen estática de portada. Sin embargo, si ya grabas con cámara, evita la ingesta por RSS: los vídeos estáticos tienen una retención muy baja y perjudican el rendimiento general del canal. Sube siempre el vídeo editado manualmente y selecciona únicamente una lista como fuente si solo publicas audio.",
+        "Por último, extrae entre dos y cuatro YouTube Shorts verticales (9:16) de cada episodio con subtítulos dinámicos y vincúlalos mediante la opción Vídeo relacionado hacia el episodio largo. Es la vía más constante para convertir espectadores ocasionales en suscriptores de formato largo."
+      ],
+      "bullets": [
+        "Exporta el episodio largo en 16:9 a 1080p o 4K con sonoridad normalizada en torno a -14 LUFS.",
+        "Programa los Shorts de forma escalonada durante la semana posterior al estreno del episodio."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Es mejor subir el vídeo editado o usar la importación automática por feed RSS en YouTube?",
+      "answer": "Si grabas en vídeo, sube siempre el archivo editado manualmente. La importación por RSS crea un vídeo con portada fija que genera menor retención y menos impresiones en el algoritmo de YouTube."
+    },
+    {
+      "question": "¿Cuánto debe durar un episodio de videopodcast en YouTube?",
+      "answer": "No existe una duración fija; en YouTube funcionan muy bien episodios de 40 a 90 minutos siempre que el ritmo sea ágil, haya cambios de plano o apoyo visual y la retención inicial sea sólida."
+    },
+    {
+      "question": "¿Los capítulos automáticos de YouTube funcionan igual que los manuales?",
+      "answer": "No. Los capítulos manuales en la descripción te permiten controlar exactamente las palabras clave que indexa Google y aseguran que cada bloque empiece en el segundo preciso."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-kits-completos-estudio-podcast",
+    "mejores-paneles-acusticos-estudio-podcast",
+    "trampas-graves-paneles-madera-acusticos",
+    "kits-podcast-2-personas-amazon",
+    "mejores-microfonos-podcast",
+    "mejores-microfonos-inalambricos-solapa-podcast"
+  ]
+}

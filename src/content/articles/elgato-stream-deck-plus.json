@@ -1,0 +1,264 @@
+{
+  "id": 20,
+  "slug": "elgato-stream-deck-plus",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "brazos-tripodes-accesorios",
+  "title": "Elgato Stream Deck +: Análisis con Diales para Audio y OBS",
+  "metaDescription": "Análisis del Elgato Stream Deck +: 8 teclas LCD, barra táctil y 4 diales giratorios para mezclar pistas Wave Link, cámaras y luces en vivo.",
+  "primaryKeyword": "elgato stream deck plus analisis",
+  "secondaryKeywords": [
+    "elgato stream deck plus analisis amazon",
+    "elgato stream deck plus analisis espana",
+    "elgato stream deck plus analisis precio",
+    "brazos tripodes accesorios"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product) orientada a comparar y elegir Elgato Stream Deck +, Elgato Stream Deck MK.2, Elgato Stream Deck Neo en Amazon.",
+  "amazonBrandsModels": [
+    "Elgato Stream Deck +",
+    "Elgato Stream Deck MK.2",
+    "Elgato Stream Deck Neo",
+    "Elgato Wave XLR"
+  ],
+  "gearSpecBadge": {
+    "category": "Controlador de Estudio USB-C",
+    "connectivity": "USB-C a ordenador (ampliable con módulo XLR Dock opcional)",
+    "gainOrResolution": "8 teclas LCD · Barra táctil · 4 diales giratorios con pulsación",
+    "idealRoom": "Creadores de podcast, OBS, edición de vídeo y control de audio Wave Link",
+    "keyAlert": "No es una interfaz de audio por sí solo salvo que añadas el módulo XLR Dock trasero"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-26",
+  "publishedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "readTime": "8 min de lectura",
+  "wordCount": 1669,
+  "requiresImage": true,
+  "image": "/images/articles/elgato-stream-deck-plus.webp",
+  "imageAlt": "Controlador Elgato Stream Deck + con 8 teclas LCD iluminadas, barra táctil y cuatro diales giratorios sobre escritorio de podcast",
+  "imageWidth": 840,
+  "imageHeight": 560,
+  "directAnswer": "El Elgato Stream Deck + transforma el clásico panel de botones en un verdadero centro de control físico para podcast y vídeo gracias a sus cuatro diales giratorios y su barra táctil. Te permite ajustar volúmenes independientes en Wave Link o OBS, regular la intensidad y temperatura de tus focos, hacer zoom o mover el timeline en Premiere y DaVinci Resolve, e incluso añadir una entrada XLR mediante el módulo XLR Dock.",
+  "comparisonTable": {
+    "caption": "Elgato Stream Deck + frente a otros controladores y módulos Elgato en Amazon",
+    "headers": [
+      "Modelo",
+      "Teclas / Diales",
+      "Barra táctil",
+      "Software audio incluido",
+      "Enfoque principal"
+    ],
+    "rows": [
+      [
+        "Elgato Stream Deck +",
+        "8 LCD + 4 diales",
+        "Sí (multitáctil)",
+        "Wave Link desbloqueado",
+        "Mezcla de audio, luces, OBS y edición con diales"
+      ],
+      [
+        "Elgato Stream Deck MK.2",
+        "15 LCD (sin diales)",
+        "No",
+        "No (requiere hardware Wave)",
+        "Disparo rápido de escenas, macros y cortinillas"
+      ],
+      [
+        "Elgato Stream Deck Neo",
+        "8 LCD + 2 puntos táctiles",
+        "Infobar básica (hora/páginas)",
+        "No",
+        "Control esencial económico y compacto"
+      ],
+      [
+        "Elgato Wave XLR",
+        "1 dial multifunción + Mute",
+        "No",
+        "Wave Link desbloqueado",
+        "Interfaz USB-C de 75 dB para 1 micrófono XLR"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Elgato Stream Deck +",
+      "badge": "Producto Analizado",
+      "bestFor": "Podcasters en solitario, streamers y editores de vídeo que quieren control táctil de audio, luces y línea de tiempo.",
+      "category": "Controlador Modular con Diales",
+      "connectivity": "USB-C (admite módulos traseros XLR Dock o USB Hub opcionales)",
+      "keySpecHighlight": "4 diales infinitos · Barra táctil · Wave Link",
+      "priceRange": "195 € – 225 €",
+      "keySpecs": [
+        "Ocho teclas LCD personalizables con carpetas y perfiles automáticos según la app activa",
+        "Cuatro diales rotatorios continuos con clic (Mute / Reset) y función Stack para múltiples capas",
+        "Barra táctil dinámica que muestra niveles en tiempo real y permite deslizar entre páginas",
+        "Desbloquea el mezclador digital Elgato Wave Link aunque uses micrófonos de otras marcas"
+      ],
+      "pros": [
+        "Los diales cambian por completo la comodidad para mezclar pistas, luces o editar vídeo",
+        "Incluye acceso completo al software Wave Link para enrutar audio y aplicar plugins VST",
+        "Ampliable por detrás con el XLR Dock para convertirlo en interfaz de micrófono todo en uno"
+      ],
+      "cons": [
+        "Solo incluye 8 teclas físicas por página frente a las 15 del MK.2",
+        "Los módulos traseros (XLR Dock o USB Hub) se venden por separado"
+      ],
+      "analysis": "La gran aportación del Elgato Stream Deck + no son sus ocho botones, sino la combinación de barra táctil y cuatro diales giratorios con pulsación. En un estudio de videopodcast conectado a OBS y Wave Link, puedes tener en el primer dial el volumen de tu micrófono (y silenciarlo al pulsar), en el segundo el retorno de tus invitados por Discord o Riverside, en el tercero la música de fondo y en el cuarto la intensidad de tu foco Key Light. Además, al pulsar la barra táctil o girar la página pasas a controlar el timeline de DaVinci Resolve o Premiere Pro, convirtiendo un accesorio de directo en una herramienta que acelera la posproducción.",
+      "queryES": "Elgato Stream Deck Plus",
+      "queryUS": "Elgato Stream Deck Plus"
+    },
+    {
+      "name": "Elgato Stream Deck MK.2",
+      "badge": "Alternativa de Botones",
+      "bestFor": "Realizadores de directos con muchas escenas de cámara, jingles y macros que no necesitan potenciómetros.",
+      "category": "Controlador de 15 Teclas LCD",
+      "connectivity": "USB-C desmontable con soporte inclinado",
+      "keySpecHighlight": "15 teclas LCD · Carátulas intercambiables",
+      "priceRange": "140 € – 165 €",
+      "keySpecs": [
+        "Matriz de 15 teclas LCD totalmente programables con iconos animados",
+        "Cambio automático de perfil al abrir OBS, Zoom, Audition o Chrome",
+        "Soporte de escritorio con ángulo de 45 grados y cable USB-C extraíble",
+        "Ecosistema de cientos de plugins gratuitos en Elgato Marketplace"
+      ],
+      "pros": [
+        "Casi el doble de botones visibles a la vez que el Stream Deck +",
+        "Alrededor de 55 euros más barato"
+      ],
+      "cons": [
+        "Sin diales físicos para regular volúmenes o brillos de forma progresiva",
+        "No desbloquea el software mezclador Wave Link por sí solo"
+      ],
+      "analysis": "Si ya tienes una mesa de mezclas física como la RødeCaster Pro II con sus propios faders, el Stream Deck MK.2 suele tener más sentido porque te da 15 botones inmediatos para lanzar rótulos, cambiar planos de cámara en OBS o disparar sonidos sin navegar entre páginas. En cambio, si mezclas todo el audio dentro del ordenador y quieres tocar volúmenes y luces con precisión física, el Stream Deck + es muy superior.",
+      "queryES": "Elgato Stream Deck MK.2",
+      "queryUS": "Elgato Stream Deck MK.2"
+    },
+    {
+      "name": "Elgato Stream Deck Neo",
+      "badge": "Alternativa Económica",
+      "bestFor": "Principiantes que quieren automatizar grabaciones, silencios y escenas en OBS gastando menos de 100 euros.",
+      "category": "Controlador Compacto",
+      "connectivity": "Cable USB-C integrado",
+      "keySpecHighlight": "8 teclas LCD · Barra informativa",
+      "priceRange": "85 € – 100 €",
+      "keySpecs": [
+        "Ocho teclas LCD personalizables en acabado blanco minimalista",
+        "Dos puntos táctiles laterales para cambiar de página al instante",
+        "Pequeña pantalla central Infobar para reloj o indicador de página",
+        "Compatible con perfiles de OBS, Teams, Zoom y Spotify"
+      ],
+      "pros": [
+        "Cuesta menos de la mitad que el Stream Deck +",
+        "Ocupa poquísimo espacio y ofrece exactamente las mismas 8 teclas LCD"
+      ],
+      "cons": [
+        "Sin diales giratorios, sin Wave Link y cable USB-C fijo no desmontable",
+        "Sin soporte para módulos traseros XLR o USB"
+      ],
+      "analysis": "El Stream Deck Neo democratiza el acceso al ecosistema Elgato por debajo de los 100 euros. Cumple sobradamente para iniciar o detener la grabación en OBS, silenciar el micrófono o lanzar una cortinilla, pero renuncia a los cuatro diales, a la barra táctil interactiva y al desbloqueo de Wave Link que justifican al Stream Deck +.",
+      "queryES": "Elgato Stream Deck Neo",
+      "queryUS": "Elgato Stream Deck Neo"
+    },
+    {
+      "name": "Elgato Wave XLR",
+      "badge": "Alternativa Interfaz Audio",
+      "bestFor": "Podcasters individuales que necesitan conectar un micrófono XLR y controlar el audio en Wave Link.",
+      "category": "Interfaz USB-C + Mezclador",
+      "connectivity": "USB-C, 1x XLR trasero, 1x Auriculares 3,5 mm",
+      "keySpecHighlight": "75 dB de ganancia · Clipguard · Mute capacitivo",
+      "priceRange": "155 € – 175 €",
+      "keySpecs": [
+        "Previo limpio con hasta 75 dB de ganancia capaz de mover un Shure SM7B",
+        "Tecnología anti-saturación Clipguard y alimentación phantom +48V",
+        "Botón superior capacitivo para silenciar sin ruido mecánico",
+        "Integra Wave Link con soporte para efectos VST"
+      ],
+      "pros": [
+        "Mueve micrófonos dinámicos duros sin preamplificador externo",
+        "Control rápido de ganancia, auriculares y mezcla monitor/PC desde un dial"
+      ],
+      "cons": [
+        "Un solo micrófono XLR y sin botones programables para OBS o vídeo"
+      ],
+      "analysis": "Muchos usuarios dudan entre el Wave XLR y el Stream Deck + (o combinarlos). Ten en cuenta que el Stream Deck + por sí solo no tiene entrada de micrófono XLR: si ya posees una interfaz como una Scarlett o un micro USB, el Stream Deck + es el complemento perfecto. Si todavía no tienes interfaz XLR y quieres ahorrar espacio en la mesa, hoy puedes comprar el Stream Deck + junto con su módulo trasero XLR Dock, fusionando ambos dispositivos en uno solo.",
+      "queryES": "Elgato Wave XLR",
+      "queryUS": "Elgato Wave XLR"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diales-y-barra-tactil",
+      "heading": "Para qué sirven realmente los cuatro diales y la barra táctil",
+      "level": 2,
+      "paragraphs": [
+        "La diferencia entre pulsar un botón y girar un potenciómetro es enorme cuando estás grabando o editando. Cada uno de los cuatro diales del Stream Deck + tiene giro infinito con pasos suaves, admite pulsación para ejecutar una segunda acción (por ejemplo, silenciar un canal o resetear un ajuste) y se puede apilar en funciones 'Dial Stack' para alternar entre varias tareas con un clic.",
+        "Justo encima de los diales se sitúa la barra táctil LCD. Además de mostrar etiquetas gráficas y vúmetros o porcentajes en vivo, responde a toques y deslizamientos horizontales: puedes cambiar entre tus páginas de trabajo con un gesto de dedo o tocar el icono correspondiente para activar una acción rápida."
+      ]
+    },
+    {
+      "id": "wave-link-para-podcast",
+      "heading": "Wave Link desbloqueado: mezcla virtual de audio y plugins VST",
+      "level": 2,
+      "paragraphs": [
+        "Un valor oculto del Elgato Stream Deck + es que su mera conexión al PC o Mac desbloquea la licencia de Elgato Wave Link, incluso si tu micrófono es un Shure MV7 por USB o entra a través de una interfaz Focusrite o Audient.",
+        "Wave Link crea canales virtuales independientes (Micrófono, Navegador, Discord/Riverside, Música, Sistema) y te permite generar dos mezclas distintas: lo que escuchas tú en tus auriculares y lo que enviamos a OBS o a la grabación. Además, puedes insertar plugins VST (puerta de ruido, compresor, ecualizador o supresor de ruido Nvidia/Elgato) en tiempo real y mapear cada pista a los cuatro diales físicos."
+      ],
+      "callout": {
+        "label": "Flujo ideal en estudio",
+        "text": "Asigna los diales 1-3 a Micrófono, Invitado y Música en Wave Link, y el dial 4 al brillo de tu luz principal. Si pulsas el dial 1 silencias tu micro al instante para toser sin editar."
+      }
+    },
+    {
+      "id": "edicion-video-y-obs",
+      "heading": "Acelerando OBS Studio, Premiere Pro y DaVinci Resolve",
+      "level": 2,
+      "paragraphs": [
+        "Más allá del directo, el Stream Deck + brilla durante la edición posterior del episodio. Gracias al cambio automático de perfil, al abrir DaVinci Resolve o Adobe Premiere Pro los botones y diales cambian de función sin que tengas que tocar nada.",
+        "Con un dial recorres la línea de tiempo fotograma a fotograma (jog/shuttle), con otro haces zoom horizontal en la secuencia, con el tercero ajustas el volumen de un clip y con las teclas superiores cortas, borras huecos (ripple delete) o añades marcadores para extraer clips verticales de TikTok y Reels."
+      ],
+      "bullets": [
+        "Control de escenas, fuentes, inicio de grabación y Replay Buffer en OBS Studio.",
+        "Ajuste fino de temperatura Kelvin y brillo en focos Elgato Key Light o Philips Hue.",
+        "Ampliable mediante el módulo trasero XLR Dock (previo de 75 dB) o USB Hub con lector SD."
+      ]
+    },
+    {
+      "id": "modulo-xlr-dock",
+      "heading": "El as bajo la manga: expansión trasera con XLR Dock",
+      "level": 2,
+      "paragraphs": [
+        "Elgato diseñó la parte trasera del Stream Deck + con un compartimento modular. Si añades el accesorio XLR Dock (se vende aparte), integras un previo de micrófono XLR de 75 dB con phantom +48V, Clipguard y salida de auriculares directamente en la carcasa del Stream Deck +.",
+        "Esta combinación elimina cables de la mesa y sustituye a una interfaz de audio dedicada para podcasters individuales que quieren todo centralizado en un único bloque elegante."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Veredicto de compra: ¿Stream Deck + o Stream Deck MK.2?",
+    "paragraphs": [
+      "El Elgato Stream Deck + es la elección superior si grabas o editas en solitario frente al ordenador, trabajas con software de mezcla como Wave Link u OBS, regulas luces de estudio y editas tus propios vídeos en Premiere o DaVinci Resolve.",
+      "Solo te conviene elegir el Stream Deck MK.2 (15 botones) si ya dispones de una mesa de mezclas física con faders —como la RødeCaster Duo o Pro II— y lo único que necesitas es el máximo número posible de botones físicos visibles sin diales."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El Elgato Stream Deck + sirve como interfaz de audio para conectar un micrófono XLR?",
+      "answer": "De serie no tiene entrada XLR; es un controlador USB-C. Sin embargo, puedes acoplarle en la parte trasera el módulo oficial Elgato XLR Dock (vendido por separado) para añadir un previo de 75 dB y salida de auriculares."
+    },
+    {
+      "question": "¿Puedo usar el software Wave Link si mi micrófono no es de la marca Elgato?",
+      "answer": "Sí. Al conectar el Stream Deck + al ordenador, el software Wave Link queda desbloqueado y permite añadir cualquier micrófono USB o interfaz de audio de terceros como fuente de entrada."
+    },
+    {
+      "question": "¿Funciona igual en macOS y Windows?",
+      "answer": "Sí, tanto la aplicación Stream Deck como Wave Link son nativas en Windows 10/11 y macOS (incluidos Macs con procesador Apple Silicon)."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-brazos-articulados-microfono-podcast",
+    "mejores-tripodes-soportes-camara-podcast",
+    "como-colocar-brazo-microfono-sin-tapar-cara",
+    "gestion-cables-cable-management-mesa-podcast",
+    "mejores-microfonos-podcast",
+    "mejores-microfonos-inalambricos-solapa-podcast"
+  ]
+}

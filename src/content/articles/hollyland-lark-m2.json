@@ -1,0 +1,271 @@
+{
+  "id": 141,
+  "slug": "hollyland-lark-m2",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "microfonos-inalambricos-grabadoras",
+  "title": "Hollyland Lark M2: Análisis del Micro Botón Ultracompacto",
+  "metaDescription": "Reseña del Hollyland Lark M2: transmisor magnético tamaño moneda de 9 gramos, 48 kHz/24-bit y gran relación calidad-precio para vídeo y móvil.",
+  "primaryKeyword": "hollyland lark m2 analisis",
+  "secondaryKeywords": [
+    "hollyland lark m2 analisis amazon",
+    "hollyland lark m2 analisis espana",
+    "hollyland lark m2 analisis precio",
+    "microfonos inalambricos grabadoras"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product) orientada a comparar y elegir Hollyland Lark M2, DJI Mic Mini, Hollyland Lark Max en Amazon.",
+  "amazonBrandsModels": [
+    "Hollyland Lark M2",
+    "DJI Mic Mini",
+    "Hollyland Lark Max",
+    "Røde Wireless ME"
+  ],
+  "gearSpecBadge": {
+    "category": "Sistema Inalámbrico Botón 2,4 GHz",
+    "connectivity": "Combo: Cámara TRS 3,5 mm · USB-C · Lightning",
+    "gainOrResolution": "48 kHz / 24-bit · 115 dB SPL máximo · 9 g por emisor",
+    "idealRoom": "Videopodcast discreto, vlogs, entrevistas móviles y redes sociales",
+    "keyAlert": "No incluye grabación interna en tarjeta ni entrada de solapa externa jack"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-05",
+  "publishedAt": "2027-02-05",
+  "updatedAt": "2027-02-05",
+  "readTime": "9 min de lectura",
+  "wordCount": 1710,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Hollyland Lark M2 destaca como uno de los micrófonos inalámbricos más cómodos y discretos para vídeo podcast y móvil gracias a sus transmisores redondos de apenas 9 gramos que no tiran de la camiseta. Graba a 48 kHz / 24-bit con cancelación ambiental efectiva y ofrece hasta 40 horas de autonomía con el estuche, aunque prescinde de memoria interna de respaldo.",
+  "comparisonTable": {
+    "caption": "Hollyland Lark M2 frente a sus tres competidores directos en Amazon",
+    "headers": [
+      "Modelo",
+      "Peso transmisor",
+      "Grabación interna",
+      "Autonomía total",
+      "Enfoque principal"
+    ],
+    "rows": [
+      [
+        "Hollyland Lark M2 (Combo)",
+        "9 gramos (botón)",
+        "No",
+        "40 horas con estuche",
+        "Máxima discreción y receptores USB-C/Lightning/Cámara"
+      ],
+      [
+        "DJI Mic Mini",
+        "10 gramos",
+        "No",
+        "48 horas con estuche",
+        "Integración directa con ecosistema DJI Osmo y Bluetooth"
+      ],
+      [
+        "Hollyland Lark Max",
+        "33 gramos (cuadrado)",
+        "Sí (8 GB / 14 h)",
+        "22 horas con estuche",
+        "Entrevistas críticas con respaldo interno y jack lavalier"
+      ],
+      [
+        "Røde Wireless ME",
+        "32 gramos (cuadrado)",
+        "No",
+        "7 horas por carga",
+        "Simplicidad GainAssist y micrófono integrado en receptor"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Hollyland Lark M2",
+      "badge": "Producto Analizado",
+      "bestFor": "Creadores de vídeo podcast, entrevistas callejeras y grabaciones en móvil que odian los bloques pesados en el cuello.",
+      "category": "Micrófono Inalámbrico Botón",
+      "connectivity": "2,4 GHz · Receptor Cámara TRS, USB-C y Lightning (versión Combo)",
+      "keySpecHighlight": "9 gramos · 48 kHz / 24-bit · 300 m alcance",
+      "priceRange": "115 € – 145 €",
+      "keySpecs": [
+        "Transmisores circulares de 26 mm de diámetro y solo 9 gramos de peso",
+        "Audio digital de 48 kHz / 24-bit con 70 dB de relación señal-ruido y 115 dB SPL máximo",
+        "Estuche de carga compacto con hasta 40 horas totales (10 horas por carga)",
+        "Cancelación activa de ruido ambiental (ENC) activable desde el botón amarillo"
+      ],
+      "pros": [
+        "No deforma camisetas finas ni cuellos de polo gracias al imán y al colgante incluidos",
+        "La versión Combo trae tres receptores dedicados (cámara, USB-C y Lightning) sin adaptadores sueltos",
+        "Incluye pegatinas para ocultar el logotipo si quieres máxima discreción en cámara"
+      ],
+      "cons": [
+        "No graba copia de seguridad interna en el transmisor si falla la radiofrecuencia",
+        "No dispone de conector de 3,5 mm para enchufar un micrófono lavalier con cable"
+      ],
+      "analysis": "El Hollyland Lark M2 resuelve el problema estético más molesto de los sistemas inalámbricos clásicos: llevar una caja cuadrada colgando del cuello de la camisa. Con tamaño de moneda de dos euros y nueve gramos de peso, se fija con un imán potente, una pinza o un collar magnético incluido en la caja. En sonido entrega voces nítidas a 48 kHz y 24 bits con muy buena tolerancia a risas fuertes (115 dB SPL). La versión Combo brilla especialmente si alternas entre cámara mirrorless, iPhone y Android, ya que incluye un receptor específico para cada puerto sin cables adaptadores colgando.",
+      "queryES": "Hollyland Lark M2 microfono inalambrico combo",
+      "queryUS": "Hollyland Lark M2 wireless lavalier microphone combo"
+    },
+    {
+      "name": "DJI Mic Mini",
+      "badge": "Rival Directo Botón",
+      "bestFor": "Usuarios de cámaras DJI Osmo Action/Pocket que buscan tamaño mini y emparejamiento Bluetooth directo.",
+      "category": "Micrófono Inalámbrico Ultracompacto",
+      "connectivity": "2,4 GHz, Bluetooth directo, USB-C, TRS 3,5 mm",
+      "keySpecHighlight": "10 g · 48 horas autonomía · Safety Track",
+      "priceRange": "155 € – 175 €",
+      "keySpecs": [
+        "Transmisores de 10 gramos con dos niveles de cancelación de ruido",
+        "Autonomía total de hasta 48 horas con el estuche de carga",
+        "Safety Track automático de -6 dB en la salida hacia cámara",
+        "Conexión directa por Bluetooth a Osmo Action 4/5 Pro y Osmo Pocket 3 sin receptor"
+      ],
+      "pros": [
+        "Incluye pista de seguridad -6 dB en el receptor de cámara",
+        "El receptor permite conectar por Bluetooth directo con cámaras de acción DJI"
+      ],
+      "cons": [
+        "El pack completo suele costar algo más y el receptor Lightning se vende aparte"
+      ],
+      "analysis": "El DJI Mic Mini es el competidor más cercano en formato y peso. Supera al Lark M2 en autonomía máxima (48 h) y añade Safety Track de -6 dB para cámara, además de integrarse sin receptor con cámaras DJI. A cambio, el Lark M2 suele encontrarse más barato en versión Combo completa incluyendo el receptor Lightning.",
+      "queryES": "DJI Mic Mini microfono inalambrico",
+      "queryUS": "DJI Mic Mini wireless microphone"
+    },
+    {
+      "name": "Hollyland Lark Max",
+      "badge": "Alternativa con Respaldo",
+      "bestFor": "Entrevistas profesionales irrepetibles que exigen grabación interna de seguridad en el transmisor.",
+      "category": "Micrófono Inalámbrico Pro",
+      "connectivity": "2,4 GHz, USB-C, TRS 3,5 mm, Entrada Lavalier",
+      "keySpecHighlight": "8 GB memoria interna · Pantalla táctil AMOLED",
+      "priceRange": "210 € – 250 €",
+      "keySpecs": [
+        "Grabación interna autónoma de 14 horas en formato WAV de 48 kHz / 24-bit",
+        "Receptor con pantalla táctil AMOLED y salida dual para cámara y ordenador",
+        "Entrada de 3,5 mm en cada emisor para conectar micrófonos lavalier externos",
+        "Tecnología MaxTimbre de cápsula multicapa"
+      ],
+      "pros": [
+        "Protege tus entrevistas con grabación interna si hay interferencias de radio",
+        "Pantalla clara para ver los niveles de audio exactos en tiempo real"
+      ],
+      "cons": [
+        "Los transmisores pesan más del triple que los del Lark M2 (33 g frente a 9 g)"
+      ],
+      "analysis": "Dentro de la propia casa Hollyland, el Lark Max sacrifica la ligereza invisible del Lark M2 a cambio de funciones profesionales de seguridad: memoria interna de 8 GB, pantalla táctil en el receptor y entrada para esconder una solapa cableada bajo la ropa.",
+      "queryES": "Hollyland Lark Max microfono inalambrico",
+      "queryUS": "Hollyland Lark Max wireless microphone"
+    },
+    {
+      "name": "Røde Wireless ME",
+      "badge": "Alternativa Sencilla Røde",
+      "bestFor": "Creadores que buscan un sistema sencillo con micrófono adicional integrado en el propio receptor.",
+      "category": "Micrófono Inalámbrico 2,4 GHz",
+      "connectivity": "2,4 GHz, USB-C, TRS 3,5 mm",
+      "keySpecHighlight": "Micro en el receptor · GainAssist automático",
+      "priceRange": "135 € – 160 €",
+      "keySpecs": [
+        "Tecnología GainAssist inteligente que nivela el volumen sin tocar menús",
+        "Micrófono ME integrado también en el receptor para grabar voz del cámara",
+        "Compatible con las aplicaciones Røde Capture y Røde Central",
+        "Entrada de 3,5 mm para lavalier externo en el transmisor"
+      ],
+      "pros": [
+        "Muy fácil de usar sin experiencia previa gracias a GainAssist",
+        "Permite grabar al entrevistado y al entrevistador detrás de cámara con el pack básico"
+      ],
+      "cons": [
+        "No incluye estuche de carga ni alcanza la autonomía del Lark M2"
+      ],
+      "analysis": "El Røde Wireless ME juega la baza de la sencillez extrema y el micrófono integrado en el receptor para entrevistas improvisadas. No obstante, frente al Hollyland Lark M2 resulta más voluminoso sobre la ropa, ofrece mucha menos autonomía sin estuche de carga y exige comprar cables aparte para ciertos móviles.",
+      "queryES": "Rode Wireless ME microfono inalambrico",
+      "queryUS": "Rode Wireless ME wireless microphone"
+    }
+  ],
+  "sections": [
+    {
+      "id": "tamano-y-ergonomia-boton",
+      "heading": "Diseño tamaño moneda: qué cambia llevar 9 gramos frente a una petaca clásica",
+      "level": 2,
+      "paragraphs": [
+        "Quien haya grabado entrevistas con transmisores cuadrados de 30 gramos conoce el problema: si el invitado lleva una camiseta ligera de algodón, el peso del transmisor dobla el cuello hacia delante y obliga a buscar una chaqueta o una pinza incómoda.",
+        "El Hollyland Lark M2 reduce el emisor a un disco de 26 milímetros y solo 9 gramos. Puedes sujetarlo con la pinza trasera, pegarlo mediante el imán interno bajo cualquier prenda sin dañar la tela, o colgarlo con el cordón magnético incluido. Además, Hollyland incluye pegatinas negras y de colores para tapar el logotipo brillante si grabas en un entorno corporativo o formal."
+      ]
+    },
+    {
+      "id": "calidad-de-sonido-y-cancelacion",
+      "heading": "Calidad de voz a 24 bits y cómo responde su cancelación de ruido",
+      "level": 2,
+      "paragraphs": [
+        "A nivel acústico, el Lark M2 captura en 48 kHz / 24-bit con una respuesta vocal equilibrada y un techo de presión sonora de 115 dB SPL, suficiente para que una carcajada fuerte o un aplauso no distorsionen la cápsula si has calibrado bien el receptor.",
+        "Pulsando una vez el botón lateral amarillo de cualquier transmisor (o el botón del receptor) activas la cancelación de ruido ambiental (ENC), indicada por un LED verde. En la app LarkSound puedes elegir entre nivel bajo y alto: el nivel bajo limpia suavemente el zumbido del aire acondicionado o tráfico lejano sin dejar la voz robótica; el nivel alto conviene reservarlo solo para calles muy ruidosas."
+      ],
+      "callout": {
+        "label": "Truco para móvil",
+        "text": "Cuando conectas el receptor USB-C o Lightning al teléfono, puedes reproducir el vídeo grabado para comprobar el audio sin tener que desenchufar el receptor del puerto."
+      }
+    },
+    {
+      "id": "versiones-combo-movil-camara",
+      "heading": "Qué versión comprar: Combo, Cámara, USB-C o Lightning",
+      "level": 2,
+      "paragraphs": [
+        "Hollyland comercializa el Lark M2 en cuatro paquetes distintos, y acertar con la versión correcta evita gastar dinero en adaptadores después. Las versiones USB-C y Lightning traen un estuche compacto con dos emisores y un único receptor directo para teléfono.",
+        "La versión Combo (la más recomendable para podcasters híbridos) incluye un estuche algo más alto que aloja dos transmisores, el receptor de cámara con dial de volumen físico de tres niveles, un receptor USB-C para Android/iPhone 15-16/PC y un receptor Lightning certificado MFi para iPhone anteriores."
+      ]
+    },
+    {
+      "id": "alcance-bateria-y-doble-pista",
+      "heading": "Autonomía real de 40 horas, alcance y modo Mono/Estéreo",
+      "level": 2,
+      "paragraphs": [
+        "Cada transmisor aguanta alrededor de 10 horas de grabación continua fuera del estuche, y la caja aporta tres cargas completas adicionales para llegar a 40 horas totales. En la práctica, puedes cubrir un congreso entero de fin de semana sin buscar un enchufe.",
+        "El receptor de cámara ofrece un botón de cambio rápido entre modo Mono (ambas voces sumadas, LED azul) y modo Estéreo (emisor 1 en canal izquierdo y emisor 2 en derecho, LED verde). Si grabas entrevistas de dos personas para vídeo podcast, usa siempre el modo Estéreo para poder ajustar volúmenes y silenciar toses por separado en edición."
+      ],
+      "bullets": [
+        "Alcance nominal de hasta 300 metros en línea de vista directa (unos 40–60 metros con obstáculos normales).",
+        "Control remoto de disparo: doble clic en el botón del transmisor inicia/detiene la grabación en la app de cámara del móvil.",
+        "Paravientos peludos incluidos para días de viento en exteriores."
+      ]
+    },
+    {
+      "id": "puntos-debiles-que-debes-saber",
+      "heading": "Lo que le falta al Lark M2 frente a modelos más caros",
+      "level": 2,
+      "paragraphs": [
+        "Para lograr un tamaño tan diminuto y un precio por debajo de 150 euros, Hollyland ha recortado dos funciones que sí están en el Lark Max o en el DJI Mic 2: no hay memoria interna de respaldo dentro de los botones ni pantalla de vúmetros en el receptor de cámara.",
+        "Tampoco puedes enchufar un micrófono de solapa con cable al transmisor. Si grabas bodas, documentales irrepetibles o eventos donde un corte de radiofrecuencia de dos segundos sería catastrófico, necesitarás un modelo con grabación interna en 24 o 32 bits."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Veredicto de compra: ¿merece la pena el Hollyland Lark M2?",
+    "paragraphs": [
+      "Para el 90 % de creadores de vídeo podcast, entrevistas de calle, Reels y grabaciones con móvil o cámara mirrorless, el Hollyland Lark M2 Combo es hoy una de las compras más redondas de Amazon. Combina discreción estética real, excelente autonomía y un sonido limpio por menos de la mitad de lo que cuesta un DJI Mic 2 o Røde Wireless PRO.",
+      "Solo te recomendamos saltar al DJI Mic Mini si usas cámaras de acción DJI por Bluetooth sin receptor, o subir al Hollyland Lark Max / Røde Wireless PRO si tu trabajo exige copia de seguridad interna en memoria o sincronización por Timecode."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El Hollyland Lark M2 funciona conectado directamente a un ordenador por USB-C?",
+      "answer": "Sí. Puedes conectar el receptor USB-C (o el propio receptor de cámara mediante cable USB-C a USB-C) al PC o Mac para usarlo directamente en OBS Studio, Zoom o Riverside como micrófono estéreo."
+    },
+    {
+      "question": "¿Tiene el Hollyland Lark M2 Safety Track o grabación interna?",
+      "answer": "No. El Lark M2 transmite en 24 bits con buena resistencia a picos (115 dB SPL), pero no incluye memoria interna en los transmisores ni canal de seguridad atenuado."
+    },
+    {
+      "question": "¿Es seguro el imán del Lark M2 cerca del pecho o de tarjetas?",
+      "answer": "Es un imán de neodimio pequeño pensado para sujetar los 9 gramos en ropa. Como ocurre con cualquier accesorio magnético, los fabricantes recomiendan mantenerlo alejado de marcapasos y tarjetas con banda magnética."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-microfonos-inalambricos-solapa-podcast",
+    "mejores-grabadoras-portatiles-podcast",
+    "como-grabar-podcast-a-distancia-invitados-remotos",
+    "que-es-mix-minus-grabar-llamadas-podcast",
+    "mejores-microfonos-podcast",
+    "mejores-interfaces-audio-podcast"
+  ]
+}

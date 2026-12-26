@@ -1,0 +1,184 @@
+{
+  "id": 274,
+  "slug": "electricidad-segura-sai-ups-home-studio",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "brazos-tripodes-accesorios",
+  "title": "Electricidad Segura y SAI/UPS en tu Estudio de Grabación",
+  "metaDescription": "Protege cámaras, interfaces y ordenadores contra picos de tensión y apagones que corrompen archivos MP4/WAV a mitad de entrevista.",
+  "primaryKeyword": "proteccion electrica sai ups estudio grabacion",
+  "secondaryKeywords": [
+    "proteccion electrica sai ups estudio grabacion guia",
+    "proteccion electrica sai ups estudio grabacion estudio podcast",
+    "brazos tripodes accesorios"
+  ],
+  "searchIntentSummary": "Intención educativa y técnica paso a paso para resolver: proteccion electrica sai ups estudio grabacion.",
+  "amazonBrandsModels": [],
+  "gearSpecBadge": {
+    "category": "Seguridad Eléctrica y Respaldo",
+    "connectivity": "Tomas Schuko / IEC protegidas + Regulación AVR",
+    "gainOrResolution": "850 VA – 1500 VA · Onda senoidal pura recomendada",
+    "idealRoom": "Estudios domésticos con PC, consola multipista y focos LED",
+    "keyAlert": "Un corte de luz sin batería corrompe archivos MP4 en cámaras y tarjetas SD"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-12",
+  "publishedAt": "2027-04-12",
+  "updatedAt": "2027-04-12",
+  "readTime": "6 min de lectura",
+  "wordCount": 1096,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Instalar un SAI (Sistema de Alimentación Ininterrumpida o UPS) de 900 VA a 1500 VA con regulación automática de voltaje (AVR) protege tu ordenador, interfaz de audio y cámaras conectadas a corriente contra apagones y picos de tensión. Así dispones de 10 a 20 minutos de batería para cerrar la grabación de forma segura y evitar archivos MP4 o WAV corruptos.",
+  "comparisonTable": {
+    "caption": "Niveles de protección eléctrica para un home studio de podcast",
+    "headers": [
+      "Solución eléctrica",
+      "Protege contra picos",
+      "Da tiempo tras apagón",
+      "Uso recomendado en estudio"
+    ],
+    "rows": [
+      [
+        "Regleta con supresor de picos (SPD)",
+        "Sí (básico)",
+        "No (0 segundos)",
+        "Focos LED secundarios o cargadores"
+      ],
+      [
+        "SAI Interactiva (Onda simulada)",
+        "Sí + AVR",
+        "Sí (10–25 minutos)",
+        "Router, interfaz USB, grabadora y monitores"
+      ],
+      [
+        "SAI Interactiva (Onda senoidal pura)",
+        "Sí + AVR preciso",
+        "Sí (15–30 minutos)",
+        "PC con fuente PFC activa, Mac Studio, consolas"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "CyberPower CP1500EPFCLCD",
+      "badge": "Referencia Onda Senoidal Pura",
+      "bestFor": "Estudios con ordenador de sobremesa, Mac, monitores, interfaz y router que requieren máxima estabilidad.",
+      "category": "SAI / UPS Interactiva",
+      "connectivity": "6 tomas Schuko respaldadas con batería y protección",
+      "keySpecHighlight": "1500 VA / 900 W · Onda senoidal pura",
+      "priceRange": "240 € – 290 €",
+      "keySpecs": [
+        "Capacidad de 1500 VA / 900 W con salida de onda senoidal pura y AVR",
+        "Pantalla LCD frontal con consumo en vatios y autonomía restante en tiempo real",
+        "Silencioso en modo red para no interferir en grabaciones de voz"
+      ],
+      "pros": [
+        "Compatible con fuentes de alimentación modernas con PFC activo sin zumbidos",
+        "Permite apagar la alarma acústica para no arruinar la pista de audio si salta la luz"
+      ],
+      "cons": [
+        "Pesa más de 10 kg y ocupa espacio bajo la mesa del estudio"
+      ],
+      "analysis": "Para un estudio de videopodcast completo con ordenador potente, dos pantallas, interfaz de audio y cámaras alimentadas por corriente, 900 W reales y onda senoidal pura evitan apagones bruscos y ruidos eléctricos en los previos.",
+      "queryES": "CyberPower CP1500EPFCLCD SAI onda senoidal",
+      "queryUS": "CyberPower CP1500PFCLCD Sinewave UPS"
+    },
+    {
+      "name": "APC Back-UPS BX950MI-GR",
+      "badge": "Opción Compacta y Económica",
+      "bestFor": "Setups basados en portátil, grabadora multipista o consola de podcast con bajo consumo total.",
+      "category": "SAI / UPS Doméstica",
+      "connectivity": "4 tomas Schuko con batería y AVR",
+      "keySpecHighlight": "950 VA / 520 W · Regulación AVR",
+      "priceRange": "110 € – 145 €",
+      "keySpecs": [
+        "950 VA / 520 W suficientes para portátil, interfaz, router y una cámara",
+        "Regulador automático de voltaje (AVR) que corrige caídas y subidas leves sin gastar batería",
+        "Protección contra sobretensiones en línea de red Gigabit"
+      ],
+      "pros": [
+        "Precio muy contenido frente al coste de perder una entrevista importante",
+        "Tamaño reducido fácil de ocultar detrás del escritorio"
+      ],
+      "cons": [
+        "Onda aproximada por pasos: no es la ideal para fuentes de PC gaming de muy alta potencia"
+      ],
+      "analysis": "Si grabas con un portátil (que ya tiene su propia batería) pero alimentas por enchufe una RødeCaster, un monitor externo, el router de fibra y las cámaras por dummy battery, este SAI mantiene todo encendido el tiempo necesario para despedir al invitado y guardar el proyecto.",
+      "queryES": "APC Back-UPS BX950MI-GR SAI",
+      "queryUS": "APC Back-UPS 950VA UPS"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-un-corte-arruina-tu-podcast",
+      "heading": "Por qué un microcorte de luz corrompe archivos MP4 y WAV",
+      "level": 2,
+      "paragraphs": [
+        "Cuando grabas vídeo en una cámara mirrorless o audio multipista en una consola con tarjeta SD, el dispositivo va escribiendo los datos de imagen y sonido de forma continua, pero la cabecera final del archivo (el índice moov atom en MP4) solo se cierra al pulsar Stop.",
+        "Si salta el diferencial de tu casa o hay un microcorte de medio segundo mientras usas una batería falsa conectada a la pared, la cámara se apaga de golpe sin escribir ese índice. El resultado es un archivo de 40 GB ilegible que puede exigir horas de recuperación con software especializado, o perderse por completo."
+      ]
+    },
+    {
+      "id": "como-calcular-potencia-sai",
+      "heading": "Cómo calcular los vatios (W) y VA que necesita tu estudio",
+      "level": 2,
+      "paragraphs": [
+        "No compres un SAI a ojo. Suma el consumo real en vatios de los equipos críticos que quieres mantener encendidos si se va la luz: ordenador o portátil (65–350 W), monitor principal (30–50 W), interfaz o consola de audio (15–30 W), router de internet (15 W) y cámaras conectadas por dummy battery (15 W cada una).",
+        "Multiplica esa suma por 1,4 para dejar margen de seguridad y evitar que el SAI trabaje cerca de su límite térmico. Por ejemplo, un estudio que consume 300 W reales necesita un SAI de al menos 450–500 W (aproximadamente 850–950 VA). Recuerda que no debes enchufar focos LED potentes de 150W o estufas a la batería del SAI: los focos pueden ir en una regleta con supresor de picos aparte."
+      ],
+      "callout": {
+        "label": "Truco para silencio en estudio",
+        "text": "Desactiva el pitido de alarma del SAI desde su software USB o botón frontal; así, si hay un microcorte en mitad de una frase, no quedará un pitido agudo grabado en la pista de voz."
+      }
+    },
+    {
+      "id": "ruido-electrico-y-bucles-de-masa",
+      "heading": "Bucles de masa, zumbidos de 50 Hz y cableado ordenado",
+      "level": 2,
+      "paragraphs": [
+        "Además de proteger contra apagones, una instalación eléctrica desordenada provoca el clásico zumbido grave de 50 Hz (o 60 Hz en América) en interfaces de audio y monitores. Esto suele ocurrir cuando enchufas el ordenador en una toma de pared y la interfaz o los altavoces en otro enchufe distinto con diferente potencial de tierra.",
+        "Para evitar bucles de masa, centraliza todo tu equipo de audio y ordenador en el mismo circuito o regleta principal conectada a tierra, mantén los cables XLR balanceados alejados en paralelo de regletas y fuentes de alimentación conmutadas, y utiliza siempre cables con toma de tierra intacta."
+      ],
+      "bullets": [
+        "Conecta audio, PC y pantallas a la misma toma de pared principal.",
+        "Cruza cables de audio y corriente en ángulo de 90 grados si tienen que tocarse.",
+        "Revisa cada dos o tres años el estado de las baterías internas de plomo del SAI."
+      ]
+    },
+    {
+      "id": "onda-senoidal-pura-vs-simulada",
+      "heading": "Onda senoidal pura frente a onda simulada: cuándo importa",
+      "level": 2,
+      "paragraphs": [
+        "Los SAI económicos generan una onda escalonada (aproximada) cuando entran en modo batería. Funciona bien con cargadores simples, routers y portátiles, pero muchas fuentes de alimentación de ordenadores de sobremesa modernos con PFC activo pueden apagarse o emitir un zumbido fuerte al recibir onda escalonada.",
+        "Si tu estudio gira en torno a un PC torre, un Mac Studio o una mesa de audio con fuente lineal sensible, merece mucho la pena elegir un SAI de onda senoidal pura. Garantiza una transición limpia en menos de 8 milisegundos sin caídas ni ruidos en la señal de micrófono."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Debo conectar también los focos LED del estudio al SAI?",
+      "answer": "En general no hace falta. Los focos de 60W a 200W consumen mucha batería y reducirían la autonomía de tu ordenador. Conecta los focos a una buena regleta con protección contra sobretensiones y reserva el SAI para PC, router, audio y cámaras."
+    },
+    {
+      "question": "¿Un SAI protege igual que un estabilizador de voltaje?",
+      "answer": "Los SAI de tecnología interactiva (Line-Interactive) integran regulación automática de voltaje (AVR), por lo que corrigen subidas y bajadas de tensión sin gastar batería y además añaden respaldo ante apagones totales."
+    },
+    {
+      "question": "¿Cuánto dura la batería interna de un SAI?",
+      "answer": "Las baterías selladas de los SAI domésticos suelen durar entre 3 y 5 años según la temperatura de la habitación y los cortes que hayan sufrido. En la mayoría de modelos de APC o CyberPower puedes reemplazar la batería por unos 30–60 € sin tirar el aparato."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-brazos-articulados-microfono-podcast",
+    "mejores-tripodes-soportes-camara-podcast",
+    "mejores-teleprompters-camaras-podcast",
+    "elgato-stream-deck-plus",
+    "mejores-microfonos-podcast",
+    "mejores-microfonos-inalambricos-solapa-podcast"
+  ]
+}

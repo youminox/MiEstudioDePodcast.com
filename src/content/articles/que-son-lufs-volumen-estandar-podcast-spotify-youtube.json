@@ -1,0 +1,205 @@
+{
+  "id": 48,
+  "slug": "que-son-lufs-volumen-estandar-podcast-spotify-youtube",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "auriculares-monitorizacion",
+  "title": "Qué Son los LUFS y a Qué Volumen Masterizar un Podcast",
+  "metaDescription": "Estándares reales de sonoridad (-16 LUFS estéreo, -19 LUFS mono, -14 LUFS YouTube y True Peak -1 dBTP) para sonar igual de fuerte que los grandes.",
+  "primaryKeyword": "cuantos lufs podcast spotify apple youtube",
+  "secondaryKeywords": [
+    "cuantos lufs podcast spotify apple youtube guia",
+    "cuantos lufs podcast spotify apple youtube estudio podcast",
+    "auriculares monitorizacion"
+  ],
+  "searchIntentSummary": "Intención educativa y técnica paso a paso para resolver: cuantos lufs podcast spotify apple youtube.",
+  "amazonBrandsModels": [],
+  "gearSpecBadge": {
+    "category": "Masterización y Normalización",
+    "connectivity": "Medición ITU-R BS.1770 / EBU R128 en DAW",
+    "gainOrResolution": "-16 LUFS (Estéreo) · -19 LUFS (Mono) · -14 LUFS (YouTube)",
+    "idealRoom": "Monitorización plana sin realce artificial de graves",
+    "keyAlert": "Mantén siempre el True Peak en -1,0 dBTP o inferior para evitar distorsión al codificar a MP3/AAC"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-26",
+  "publishedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "readTime": "7 min de lectura",
+  "wordCount": 1261,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Los LUFS (Loudness Units relative to Full Scale) miden la sonoridad percibida por el oído humano a lo largo del tiempo, no solo los picos eléctricos. El estándar profesional para podcasts en Spotify y Apple Podcasts es -16 LUFS integrados en estéreo (o -19 LUFS en mono), y -14 LUFS para videopodcasts en YouTube, manteniendo siempre un techo máximo de True Peak en -1,0 dBTP.",
+  "comparisonTable": {
+    "caption": "Objetivos oficiales de sonoridad (LUFS) y True Peak por plataforma de distribución",
+    "headers": [
+      "Plataforma / Norma",
+      "Objetivo Integrado",
+      "True Peak Máximo",
+      "Comportamiento si superas el límite"
+    ],
+    "rows": [
+      [
+        "Apple Podcasts / AES (Estéreo)",
+        "-16 LUFS (±1 LU)",
+        "-1,0 dBTP",
+        "Ajusta el nivel con Sound Check si el usuario lo activa"
+      ],
+      [
+        "Podcast en Mono (AES)",
+        "-19 LUFS (±1 LU)",
+        "-1,0 dBTP",
+        "Equivale perceptualmente a -16 LUFS en dos canales"
+      ],
+      [
+        "Spotify (Podcasts y Música)",
+        "-14 a -16 LUFS",
+        "-1,0 dBTP (-2 dBTP si es muy fuerte)",
+        "Atenúa el volumen general al reproducir"
+      ],
+      [
+        "YouTube (Videopodcast)",
+        "-14 LUFS",
+        "-1,0 dBTP",
+        "Baja automáticamente la ganancia sin subir pistas bajas"
+      ],
+      [
+        "Radio y TV Europa (EBU R128)",
+        "-23 LUFS (±0,5 LU)",
+        "-1,0 dBTP",
+        "Rechazo técnico automático en control de calidad"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Audio-Technica ATH-M40x",
+      "badge": "Monitorización Neutra",
+      "bestFor": "Editores que ajustan compresores y limitadores para clavar los -16 LUFS sin dejarse engañar por graves inflados.",
+      "category": "Auriculares de Estudio Planos",
+      "connectivity": "Cable desmontable · Jack 3,5 mm / 6,35 mm",
+      "keySpecHighlight": "35 Ω · Respuesta plana sin realce",
+      "priceRange": "95 € – 115 €",
+      "keySpecs": [
+        "Transductores de 40 mm calibrados con respuesta plana en todo el espectro",
+        "Impedancia de 35 Ohmios compatible con cualquier interfaz o portátil",
+        "Copas giratorias 90° con diseño cerrado para editar en cualquier entorno"
+      ],
+      "pros": [
+        "Más neutros en graves que los M50x, lo que facilita detectar cuándo un limitador aplasta la voz",
+        "Precio muy contenido para su precisión en mezcla vocal"
+      ],
+      "cons": [
+        "El cable incluido es algo largo si editas muy pegado al portátil"
+      ],
+      "analysis": "Al masterizar hacia -16 LUFS, unos auriculares con graves exagerados hacen que cortes demasiada calidez de la voz. Los ATH-M40x muestran el equilibrio real para que tu episodio suene consistente en el coche, el móvil y unos altavoces.",
+      "queryES": "Audio-Technica ATH-M40x auriculares estudio",
+      "queryUS": "Audio-Technica ATH-M40x studio monitor headphones"
+    },
+    {
+      "name": "TC Electronic Clarity M Stereo",
+      "badge": "Medidor Hardware LUFS",
+      "bestFor": "Estudios profesionales y productoras que supervisan sonoridad ITU-R BS.1770 y True Peak en pantalla dedicada.",
+      "category": "Medidor de Sonoridad",
+      "connectivity": "USB, AES3 y S/PDIF óptico",
+      "keySpecHighlight": "Medición LUFS, LRA y True Peak en tiempo real",
+      "priceRange": "240 € – 285 €",
+      "keySpecs": [
+        "Pantalla LCD de alta resolución de 7 pulgadas con medidores EBU R128 y ATSC A/85",
+        "Lectura simultánea de LUFS Integrado, Short-Term, Rango Dinámico (LRA) y True Peak",
+        "Conexión directa vía plugin USB al DAW o por entrada digital óptica"
+      ],
+      "pros": [
+        "Libera espacio en el monitor del ordenador mostrando siempre el volumen real de emisión",
+        "Compatible con todas las normas internacionales de podcasting y broadcast"
+      ],
+      "cons": [
+        "Es un lujo prescindible si empiezas y puedes usar medidores gratuitos en software"
+      ],
+      "analysis": "Aunque existen plugins gratuitos excelentes para medir LUFS, un medidor hardware dedicado como el Clarity M ilustra la importancia industrial de vigilar en tiempo real la sonoridad integrada y los picos intermuestra.",
+      "queryES": "TC Electronic Clarity M Stereo medidor LUFS",
+      "queryUS": "TC Electronic Clarity M Stereo loudness meter"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-dbfs-enganan-que-son-lufs",
+      "heading": "Por qué los decibelios (dBFS) engañan al oído y qué miden exactamente los LUFS",
+      "level": 2,
+      "paragraphs": [
+        "Cuando miras el medidor verde de tu programa de edición, ves decibelios respecto al fondo de escala digital (dBFS), donde 0 dBFS es el límite absoluto antes de distorsionar. El problema es que dos archivos que tocan ambos los -1 dBFS en un pico aislado (como una palmada o una letra «P» fuerte) pueden sonar a volúmenes completamente distintos.",
+        "El oído percibe el volumen según la energía media sostenida y es más sensible entre 1 y 4 kHz que en subgraves. Los LUFS aplican el filtro K-weighting para imitar la escucha humana y promedian todo el episodio."
+      ]
+    },
+    {
+      "id": "estandares-reales-16-19-14-lufs",
+      "heading": "Estándares reales: -16 LUFS estéreo, -19 LUFS mono y el caso de YouTube (-14 LUFS)",
+      "level": 2,
+      "paragraphs": [
+        "La Audio Engineering Society (AES) y Apple Podcasts fijaron el estándar de oro para audio hablado en -16 LUFS integrados para archivos estéreo. Si exportas tu episodio en un solo canal mono —práctica habitual y muy eficiente en podcasts puramente hablados—, el objetivo equivalente es -19 LUFS (3 decibelios más bajo porque al reproducirse por ambos altavoces se suma energía).",
+        "En YouTube la referencia sube a -14 LUFS. Si subes un archivo a -16 LUFS a YouTube, la plataforma no lo amplificará (por regla general atenúa lo que pasa de -14, pero rara vez sube mucho lo que queda por debajo). Si tu formato principal es el videopodcast, masterizar a -14 o -15 LUFS te mantiene al nivel exacto de los grandes canales."
+      ]
+    },
+    {
+      "id": "true-peak-lra-evitar-clipping",
+      "heading": "True Peak (-1,0 dBTP) y LRA: cómo evitar el clipping tras comprimir a MP3",
+      "level": 2,
+      "paragraphs": [
+        "Un error clásico consiste en poner el techo del limitador en -0,1 dBFS. Cuando conviertes tu archivo WAV maestro a MP3 o AAC para subirlo al servidor RSS, el algoritmo de compresión con pérdida altera ligeramente la forma de onda y genera picos intermuestra que superan los 0 dBFS, provocando chasquidos digitales.",
+        "Por eso debes activar el modo True Peak (oversampling) en tu limitador y fijar el techo en -1,0 dBTP (o -1,5 dBTP si exportas a MP3 de 128 kbps). Vigila también el LRA (Loudness Range): un rango dinámico entre 4 y 8 LU mantiene la conversación viva y natural, mientras que bajar de 3 LU aplasta la voz de forma fatigosa."
+      ],
+      "callout": {
+        "label": "Por qué suena bajo tu podcast",
+        "text": "Si tu voz marca picos de -1 dBFS pero el integrado marca -25 LUFS, te falta compresión y nivelación: los oyentes en el metro o en el coche no podrán oírte aunque suban el móvil al máximo."
+      }
+    },
+    {
+      "id": "cadena-masterizacion-paso-a-paso",
+      "heading": "Cadena de masterización paso a paso para clavar los -16 LUFS sin aplastar la voz",
+      "level": 2,
+      "paragraphs": [
+        "Llegar a -16 LUFS subiendo simplemente el fader maestro hará que los picos saturen antes de alcanzar el volumen objetivo. Aplica esta cadena en orden sobre tus pistas y bus maestro:"
+      ],
+      "bullets": [
+        "Filtro paso alto (HPF) entre 80 y 100 Hz en cada voz para eliminar energía subgrave invisible que consume margen de volumen.",
+        "Compresor vocal suave (ratio 3:1, ataque medio de 10–15 ms, liberación de 80–120 ms) reduciendo entre 3 y 6 dB en las sílabas más fuertes.",
+        "Nivelador automático de volumen o automatización manual para igualar a los locutores que hablan lejos del micro.",
+        "Limitador True Peak al final del bus maestro con techo fijo en -1,0 dBTP, subiendo la ganancia de entrada hasta que el medidor marque -16 LUFS integrados."
+      ]
+    },
+    {
+      "id": "herramientas-gratuitas-medir-lufs",
+      "heading": "Herramientas gratuitas para comprobar tus LUFS antes de publicar",
+      "level": 2,
+      "paragraphs": [
+        "No necesitas software de pago para verificar tus episodios con precisión de estudio. El estándar gratuito en cualquier DAW (Reaper, Audacity, GarageBand, DaVinci Resolve) es Youlean Loudness Meter Free, que muestra los LUFS integrados y el True Peak en tiempo real y permite arrastrar un archivo WAV o MP3 ya exportado para analizarlo en segundos.",
+        "Si editas en Reaper, la extensión gratuita SWS incluye la acción «Analyze and display item loudness» y la función de normalización directa a -16 LUFS o -19 LUFS. También puedes comprobar cómo afectarán Spotify o YouTube a tu archivo final subiéndolo a la web gratuita Loudness Penalty antes de distribuir el episodio."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Debo exportar una versión a -16 LUFS para Spotify/Apple y otra a -14 LUFS para YouTube?",
+      "answer": "Si publicas versión en vídeo para YouTube, ajustar la pista de audio del vídeo a -14 o -15 LUFS aprovecha mejor su volumen estándar. Si solo quieres generar un único máster de audio, -16 LUFS estéreo funciona bien en todas las plataformas."
+    },
+    {
+      "question": "¿Qué diferencia hay entre LUFS integrado, Short-Term y Momentary?",
+      "answer": "Momentary mide ventanas rápidas de 400 milisegundos, Short-Term promedia los últimos 3 segundos (útil para vigilar frases concretas) e Integrado calcula la media total desde el segundo cero hasta el final del episodio."
+    },
+    {
+      "question": "¿Es mejor exportar un podcast hablado en mono a -19 LUFS o en estéreo a -16 LUFS?",
+      "answer": "Si el programa no tiene música ni efectos panoramizados en estéreo, exportar en mono a -19 LUFS reduce el tamaño del archivo MP3 a la mitad manteniendo exactamente la misma sonoridad percibida."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-auriculares-estudio-podcast",
+    "audio-technica-ath-m50x",
+    "beyerdynamic-dt-770-pro",
+    "audio-technica-ath-m50x-vs-beyerdynamic-dt-770-pro",
+    "mejores-microfonos-podcast",
+    "mejores-microfonos-inalambricos-solapa-podcast"
+  ]
+}

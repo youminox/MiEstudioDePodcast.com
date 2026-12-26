@@ -1,0 +1,196 @@
+{
+  "id": 224,
+  "slug": "como-vestir-videopodcast-colores-efecto-moire",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "iluminacion-estudio-podcast",
+  "title": "Cómo Vestir en un Videopodcast: Colores y Efecto Moiré",
+  "metaDescription": "Qué tejidos y tonos favorecen en cámara 4K y por qué evitar rayas finas, cuadros apretados, blanco puro o ropa ruidosa con lavaliers.",
+  "primaryKeyword": "que ropa colores usar videopodcast camara",
+  "secondaryKeywords": [
+    "que ropa colores usar videopodcast camara guia",
+    "que ropa colores usar videopodcast camara estudio podcast",
+    "iluminacion estudio podcast"
+  ],
+  "searchIntentSummary": "Intención educativa y técnica paso a paso para resolver: que ropa colores usar videopodcast camara.",
+  "amazonBrandsModels": [],
+  "gearSpecBadge": {
+    "category": "Guía de Vestuario y Óptica en Cámara",
+    "connectivity": "Aplicable a cámaras 4K, webcams y micrófonos lavalier",
+    "gainOrResolution": "Sensores 4K (3840x2160) · Compresión H.264 / H.265",
+    "idealRoom": "Estudios con luz LED bicolor y fondos neutros o cálidos",
+    "keyAlert": "Evita rayas finas, tejidos sintéticos ruidosos y blanco puro sobreexponible"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-18",
+  "publishedAt": "2027-03-18",
+  "updatedAt": "2027-03-18",
+  "readTime": "6 min de lectura",
+  "wordCount": 1198,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para grabar un videopodcast en 4K sin problemas técnicos, elige prendas de colores lisos en tonos medios (azul marino, verde oliva, terracota, gris antracita o burdeos) y tejidos mates de algodón grueso o punto. Evita rayas finas, cuadros pequeños y espigas que provocan efecto moiré en el sensor, así como el blanco puro, el negro absoluto y las telas sintéticas que rozan el micrófono de solapa.",
+  "comparisonTable": {
+    "caption": "Comportamiento en cámara 4K y audio según tejido y color",
+    "headers": [
+      "Tipo de prenda / color",
+      "Riesgo en sensor 4K",
+      "Impacto en audio (lavalier)",
+      "Recomendación práctica"
+    ],
+    "rows": [
+      [
+        "Tonos medios lisos (azul marino, oliva, teja)",
+        "Ninguno: exponen bien la piel",
+        "Bajo en algodón o lana fina",
+        "Opción principal para host e invitados"
+      ],
+      [
+        "Rayas finas, cuadros vichy o pata de gallo",
+        "Alto: genera efecto moiré arcoíris",
+        "Variable según tejido",
+        "Evitar siempre en cámara"
+      ],
+      [
+        "Blanco puro (#FFFFFF)",
+        "Alto: quema altas luces y rebota luz",
+        "Neutro",
+        "Sustituir por hueso, crema o gris claro"
+      ],
+      [
+        "Negro azabache",
+        "Medio: aplasta detalle y atrae pelusas",
+        "Neutro",
+        "Usar gris marengo o negro lavado"
+      ],
+      [
+        "Nylon, poliéster rígido o seda",
+        "Brillos especulares bajo focos LED",
+        "Muy alto: crujidos al respirar",
+        "Descartar si usas micrófono de solapa"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Elgato Key Light",
+      "badge": "Iluminación de Referencia",
+      "bestFor": "Ajustar temperatura de color (2900K–7000K) y evitar dominantes verdosas o magentas en el vestuario.",
+      "category": "Panel LED Bicolor de Estudio",
+      "connectivity": "Wi-Fi (Control Deck / App PC-Mac)",
+      "keySpecHighlight": "2800 lúmenes · CRI >94 % · Difusor opalino",
+      "priceRange": "175 € – 200 €",
+      "keySpecs": [
+        "Índice de reproducción cromática CRI superior al 94 % para tonos de piel y ropa fieles",
+        "Difusión suave multi-capa que reduce brillos en tejidos ligeramente satinados",
+        "Regulación exacta de brillo y Kelvin desde escritorio sin moverse del plano"
+      ],
+      "pros": [
+        "Mantiene la fidelidad cromática de prendas oscuras y tonos tierra",
+        "Ocupa muy poco espacio gracias a su pinza de escritorio"
+      ],
+      "cons": [
+        "Su precio es superior al de paneles LED básicos con trípode"
+      ],
+      "analysis": "Un panel LED con buen CRI evita que un jersey azul marino se vea morado o que la piel adquiera un tinte cetrino cuando grabas con ropa de colores cálidos. Su difusor opalino también suaviza reflejos indeseados en gafas y tejidos.",
+      "queryES": "Elgato Key Light panel led estudio",
+      "queryUS": "Elgato Key Light studio LED panel"
+    },
+    {
+      "name": "DJI Mic 2",
+      "badge": "Lavalier y Transmisor Compacto",
+      "bestFor": "Grabar entrevistas en vídeo con grabación interna 32-bit float y mínima visibilidad en la ropa.",
+      "category": "Sistema de Micrófono Inalámbrico",
+      "connectivity": "USB-C, TRS 3,5 mm, Bluetooth",
+      "keySpecHighlight": "32-bit float interno · Imán oculto",
+      "priceRange": "220 € – 350 €",
+      "keySpecs": [
+        "Pinza magnética que permite fijar el transmisor sin deformar cuellos de camiseta finos",
+        "Grabación interna de respaldo de 32 bits flotantes ante roces o picos inesperados",
+        "Compatible con cápsulas lavalier externas para ocultar el cuerpo en el cinturón"
+      ],
+      "pros": [
+        "Sujeción magnética muy limpia en camisas y sudaderas sin solapa rígida",
+        "La cápsula omnidireccional capta bien incluso con giros naturales de cabeza"
+      ],
+      "cons": [
+        "El transmisor cuadrado es visible en plano si no añades un lavalier de cable"
+      ],
+      "analysis": "Cuando grabas videopodcast con micrófonos inalámbricos en lugar de brazos articulados, el peso de la pinza y la rigidez del cuello de la camisa determinan si el micro se cae hacia delante o roza con la tela al gesticular.",
+      "queryES": "DJI Mic 2 microfono inalambrico",
+      "queryUS": "DJI Mic 2 wireless microphone"
+    }
+  ],
+  "sections": [
+    {
+      "id": "que-es-efecto-moire",
+      "heading": "Qué es el efecto moiré y qué estampados lo disparan en 4K",
+      "level": 2,
+      "paragraphs": [
+        "El efecto moiré aparece cuando la trama repetitiva de una prenda —rayas finas, cuadros milimétricos, espigas o tejido piqué muy marcado— entra en conflicto con la rejilla de píxeles del sensor de la cámara. Al no coincidir exactamente ambas frecuencias espaciales, el procesador de imagen genera ondas falsas, parpadeos y franjas iridiscentes de color magenta o verde cada vez que te mueves un centímetro.",
+        "Aunque grabes en 4K, las cámaras sin filtro óptico paso bajo (OLPF) como muchas Sony Alpha, Fujifilm o webcams avanzadas son especialmente propensas al moiré. El problema empeora al exportar el episodio en 1080p o al comprimirlo para YouTube y TikTok, donde el códec interpreta esas falsas texturas como ruido en movimiento y consume bitrate valioso."
+      ],
+      "bullets": [
+        "Descarta camisas de rayas diplomáticas finas, microcuadros vichy y jerséis de punto calado.",
+        "Si te gustan los cuadros, elige tartán o cuadros grandes de al menos 3 a 4 centímetros de lado.",
+        "En caso de duda con un invitado, pídele una camiseta o camisa lisa de reserva."
+      ]
+    },
+    {
+      "id": "colores-exposicion-piel",
+      "heading": "Colores que favorecen en cámara y errores de exposición con blanco y negro",
+      "level": 2,
+      "paragraphs": [
+        "El color de tu ropa actúa como un reflector gigante bajo tu barbilla y determina cómo mide la exposición automática o manual de tu cámara. Una camiseta blanca pura refleja tanta luz que obliga al sensor a cerrar exposición si está en automático, dejando tu rostro subexpuesto y oscuro; si expones para la cara en manual, el blanco pierde toda textura y se quema por completo.",
+        "En el extremo opuesto, el negro absoluto absorbe casi toda la luz, aplasta los pliegues de la prenda en una mancha plana y resalta cualquier mota de polvo, caspa o pelo de mascota. Los mejores resultados en videopodcast se consiguen con tonos medios saturados o apagados: azul marino, verde bosque, burdeos, mostaza suave, gris antracita o beige arena."
+      ],
+      "callout": {
+        "label": "Regla de contraste con el fondo",
+        "text": "Separa siempre tu vestuario del color de la pared trasera. Si tu estudio tiene un fondo oscuro o paneles de nogal, evita vestir de negro o marrón muy oscuro sin una luz de contra (hair light) que recorte tus hombros."
+      }
+    },
+    {
+      "id": "vestuario-y-microfonos-lavalier",
+      "heading": "Tejidos silenciosos si grabas con micrófonos de solapa o cuello",
+      "level": 2,
+      "paragraphs": [
+        "Si tu formato de videopodcast prescinde del brazo articulado y utiliza transmisores inalámbricos o micrófonos lavalier sujetos a la ropa, la acústica del tejido importa tanto como su aspecto visual. Materiales como el poliéster rígido, el nailon de chaquetas técnicas, la seda o camisas muy almidonadas producen crujidos de alta frecuencia difíciles de limpiar en edición cada vez que respiras hondo o cruzas los brazos.",
+        "También conviene revisar la estructura del cuello o tapeta: una camiseta de algodón ligero se deforma hacia abajo con el peso de un transmisor tipo clip, apuntando la cápsula hacia el suelo. Las camisas con botones, polos de piqué grueso, americanas o sudaderas de algodón con cuello firme soportan el clip o el imán sin ceder."
+      ]
+    },
+    {
+      "id": "joyas-gafas-y-brillos",
+      "heading": "Relojes, collares, gafas y logotipos que distraen en edición",
+      "level": 2,
+      "paragraphs": [
+        "Más allá de la tela, ciertos accesorios arruinan tomas perfectas. Los collares largos o cadenas metálicas golpean con frecuencia el micrófono lavalier o brillan como destellos bajo la luz principal. Del mismo modo, las pulseras metálicas chocan contra la mesa cuando gesticulas, enviando golpes secos directos al pie de micrófono.",
+        "Respecto a las marcas comerciales, las camisetas con tipografías grandes o logotipos llamativos en el pecho envejecen mal si luego recortas el plano a formato vertical 9:16 para Reels o Shorts, porque el texto queda cortado a la mitad y distrae la lectura de los subtítulos."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo usar color verde si no utilizo pantalla croma?",
+      "answer": "Sí. Si tu estudio tiene un fondo real con estanterías, paneles acústicos o pared pintada, el verde oliva, musgo o botella funciona muy bien en cámara y favorece casi todos los tonos de piel."
+    },
+    {
+      "question": "¿Qué hago si un invitado llega al estudio con una camisa de rayas finas?",
+      "answer": "Si no tienes una prenda lisa de cortesía en el estudio, abre un poco el diafragma (f/1.8 o f/2.0) para suavizar la nitidez extrema del plano o pide al invitado que se ponga una chaqueta lisa abierta encima para reducir la superficie del patrón."
+    },
+    {
+      "question": "¿Es mejor vestir siempre igual o cambiar de ropa en cada episodio?",
+      "answer": "Depende de tu estrategia visual: cambiar de tonos neutros aporta naturalidad en programas de actualidad, mientras que mantener una paleta fija o un uniforme discreto ayuda a grabar varios episodios seguidos en un mismo día sin delatar el orden de grabación."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-kits-iluminacion-led-videopodcast",
+    "elgato-key-light",
+    "amaran-100x-s",
+    "amaran-60d-s-vs-godox-sl60iid",
+    "mejores-microfonos-podcast",
+    "mejores-microfonos-inalambricos-solapa-podcast"
+  ]
+}

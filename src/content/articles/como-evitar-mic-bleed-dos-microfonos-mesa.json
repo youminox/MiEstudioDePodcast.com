@@ -1,0 +1,198 @@
+{
+  "id": 126,
+  "slug": "como-evitar-mic-bleed-dos-microfonos-mesa",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "microfonos-podcast",
+  "title": "Cómo Evitar el Mic Bleed (Cruce de Voces) con 2 o 4 Micros",
+  "metaDescription": "Técnicas probadas de separación, ángulo a 180 grados, patrón hipercardioide y puertas de ruido para que un micro no capte al invitado de enfrente.",
+  "primaryKeyword": "como evitar cruce voces dos microfonos podcast",
+  "secondaryKeywords": [
+    "como evitar cruce voces dos microfonos podcast guia",
+    "como evitar cruce voces dos microfonos podcast estudio podcast",
+    "microfonos podcast"
+  ],
+  "searchIntentSummary": "Intención educativa y técnica paso a paso para resolver: como evitar cruce voces dos microfonos podcast.",
+  "amazonBrandsModels": [],
+  "gearSpecBadge": {
+    "category": "Control Acústico y Posicionamiento Multipersona",
+    "connectivity": "Aplicable a micrófonos dinámicos XLR y consolas multipista",
+    "gainOrResolution": "Regla 3:1 · Rechazo trasero 120°–180° según cápsula",
+    "idealRoom": "Mesas de 2 a 4 locutores en habitaciones o estudios sin cabina separada",
+    "keyAlert": "Nunca pongas un micrófono de condensador omnidireccional ni cruces dos voces a menos de 90 cm"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-28",
+  "publishedAt": "2027-01-28",
+  "updatedAt": "2027-01-28",
+  "readTime": "7 min de lectura",
+  "wordCount": 1420,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para evitar el mic bleed o cruce de voces al grabar con dos o cuatro micrófonos en la misma mesa debes combinar cuatro medidas físicas antes de tocar el software: usar micrófonos dinámicos cardioides o supercardioides, hablar a 8–10 cm de la cápsula, respetar la regla de distancia 3:1 separando a los locutores al menos 1,2 metros, y orientar el punto de máximo rechazo trasero directamente hacia la persona de enfrente. La puerta de ruido en edición solo remata lo que la acústica ya resolvió.",
+  "comparisonTable": {
+    "caption": "Eficacia real de cada técnica contra el cruce de voces (mic bleed)",
+    "headers": [
+      "Medida aplicada",
+      "Reducción estimada de bleed",
+      "Dónde actúa",
+      "Error habitual al aplicarla"
+    ],
+    "rows": [
+      [
+        "Hablar a 8–10 cm y bajar ganancia",
+        "Muy alta (6 a 10 dB)",
+        "Relación voz directa / ambiente",
+        "Alejar el micro por cámara y subir el previo al 80 %"
+      ],
+      [
+        "Ángulo de rechazo (180° cardioide / 120° supercardioide)",
+        "Alta (8 a 15 dB fuera de eje)",
+        "Captación directa de la boca opuesta",
+        "Apuntar la parte trasera hacia la pared y no hacia el invitado"
+      ],
+      [
+        "Separación de mesa (Regla 3:1)",
+        "Media-Alta (4 a 8 dB)",
+        "Distancia entre fuentes sonoras",
+        "Sentar a dos invitados hombro con hombro en mesa estrecha"
+      ],
+      [
+        "Absorción detrás de cada locutor",
+        "Media (3 a 6 dB en agudos)",
+        "Rebote de la pared trasera hacia el micro opuesto",
+        "Colocar espuma solo frente a la cámara y dejar la espalda desnuda"
+      ],
+      [
+        "Expansor / Automixer en DAW",
+        "Complementaria (limpia silencios)",
+        "Pistas grabadas en multipista",
+        "Usar umbral agresivo que corta sílabas suaves"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "sE Electronics V7",
+      "badge": "Máximo Rechazo Supercardioide",
+      "bestFor": "Mesas de tertulia con poco espacio donde dos o cuatro personas hablan muy cerca.",
+      "category": "Micrófono Dinámico Supercardioide",
+      "connectivity": "XLR balanceado (no requiere +48V)",
+      "keySpecHighlight": "Patrón supercardioide · Bobina de aluminio",
+      "priceRange": "95 € – 115 €",
+      "keySpecs": [
+        "Patrón polar supercardioide con rechazo muy marcado a 120° y 240°",
+        "Cápsula DMC7 con suspensión neumática interna que reduce golpes de mesa",
+        "Impedancia de 300 ohmios y sensibilidad de -54 dBV/Pa",
+        "Filtro antipop interno intercambiable y rejilla biselada antirrodadura"
+      ],
+      "pros": [
+        "Aísla mejor a los hablantes laterales en mesas redondas o de 4 personas",
+        "Sonido abierto en medios altos que mantiene claridad sin sonar nasal"
+      ],
+      "cons": [
+        "Por su patrón supercardioide tiene un pequeño lóbulo trasero a 180°: conviene girarlo ligeramente en ángulo"
+      ],
+      "analysis": "El sE Electronics V7 es uno de los secretos mejor guardados para mesas con varios invitados. Mientras un cardioide clásico rechaza mejor justo a 180°, el supercardioide logra una atenuación más estrecha en el frente y sitúa sus dos puntos nulos alrededor de 120° y 240°. En una mesa de cuatro locutores en cruz o en L, orientar esos ángulos nulos hacia los compañeros adyacentes reduce el sangrado lateral de forma espectacular.",
+      "queryES": "sE Electronics V7 microfono dinamico",
+      "queryUS": "sE Electronics V7 supercardioid dynamic microphone"
+    },
+    {
+      "name": "Røde PodMic",
+      "badge": "Estándar Broadcast Cardioide",
+      "bestFor": "Entrevistas de dos personas frente a frente con brazos articulados de perfil bajo.",
+      "category": "Micrófono Dinámico Cardioide",
+      "connectivity": "XLR balanceado",
+      "keySpecHighlight": "Patrón cardioide estricto · Rechazo a 180°",
+      "priceRange": "95 € – 110 €",
+      "keySpecs": [
+        "Cápsula dinámica cardioide optimizada para rango vocal de 20 Hz a 20 kHz",
+        "Construcción íntegra en latón con soporte giratorio integrado",
+        "Sensibilidad de -57 dBV/Pa que exige cercanía constante de la boca",
+        "Filtro antipop interno de doble capa y montaje elástico interno"
+      ],
+      "pros": [
+        "Rechaza con mucha limpieza a quien se sienta exactamente enfrente a 180°",
+        "Su estética compacta encaja en videopodcast sin tapar la cara del invitado"
+      ],
+      "cons": [
+        "Pide alrededor de 55 a 60 dB de ganancia limpia en la interfaz de audio"
+      ],
+      "analysis": "Cuando grabas cara a cara con dos micrófonos enfrentados, el patrón cardioide tradicional del Røde PodMic coloca su punto ciego acústico justo en la parte trasera de la cápsula (180°). Al combinarlo con su baja sensibilidad y una interfaz moderna con buenos previos, obliga a ambos locutores a hablar cerca del filtro frontal y mantiene la voz contraria muy por debajo del umbral de molestia.",
+      "queryES": "Rode PodMic microfono podcast xlr",
+      "queryUS": "Rode PodMic dynamic podcasting microphone"
+    }
+  ],
+  "sections": [
+    {
+      "id": "que-es-mic-bleed-y-filtro-peine",
+      "heading": "Qué es el mic bleed y por qué arruina la mezcla con efecto hueco",
+      "level": 2,
+      "paragraphs": [
+        "El mic bleed o diafonía acústica ocurre cuando la voz del locutor A entra en el micrófono del locutor B. Como la distancia entre la boca de A y el micrófono de B es mayor que hacia su propio micrófono, esa segunda señal llega con un retraso físico de entre 3 y 8 milisegundos.",
+        "Al sumar ambas pistas en estéreo o mono durante la edición, las ondas se cancelan parcialmente en ciertas frecuencias y se refuerzan en otras. El resultado es ese sonido metálico y cavernoso conocido como filtro de peine (comb filtering), imposible de limpiar por completo con un ecualizador convencional."
+      ]
+    },
+    {
+      "id": "regla-3-a-1-y-angulo-rechazo",
+      "heading": "La regla 3:1 y el ángulo exacto de rechazo según tu micrófono",
+      "level": 2,
+      "paragraphs": [
+        "En ingeniería de sonido directa se aplica la regla 3:1: la distancia entre un micrófono y cualquier otro micrófono abierto debe ser al menos tres veces mayor que la distancia entre la boca del hablante y su propio micrófono. Si hablas a 10 cm de tu cápsula, el micrófono del compañero debería estar como mínimo a 30 cm —y en podcast de mesa lo recomendable es superar los 110 a 140 cm entre cápsulas.",
+        "Además de la distancia, la orientación es determinante. Un micrófono cardioide (como el Shure SM7B o el Røde PodMic) tiene su zona de mayor silencio justo detrás, a 180°. Si dos personas se sientan frente a frente, los micrófonos deben apuntar en direcciones opuestas alineando la parte trasera hacia la boca contraria. Si usas un supercardioide o hipercardioide (como el sE V7 o el Telefunken M80), su punto nulo está a unos 120°–135°, así que conviene cruzar ligeramente los micrófonos en diagonal de 35° a 45° en lugar de enfrentarlos en línea recta."
+      ],
+      "callout": {
+        "label": "Ajuste rápido antes de grabar",
+        "text": "Si tu invitado se echa hacia atrás en la silla y habla desde 35 cm, tendrás que subir la ganancia +10 dB. Ese aumento de sensibilidad recogerá también tu voz y el rebote de toda la habitación."
+      }
+    },
+    {
+      "id": "mesa-y-absorcion-trasera",
+      "heading": "Rebotes de pared trasera y superficie de la mesa",
+      "level": 2,
+      "paragraphs": [
+        "Muchas veces el cruce de voces no entra por la parte trasera del micrófono, sino por delante: tu voz viaja hasta la pared situada detrás de tu invitado, rebota y entra directa por la rejilla frontal de su micrófono. Por eso colocar paneles absorbentes de lana de roca o espuma gruesa detrás de cada silla reduce más el bleed que ponerlos solo en los laterales.",
+        "También importa el mobiliario. Una mesa amplia de madera maciza con un tapete textil o alfombrilla de escritorio amortigua las reflexiones tempranas de las frecuencias medias, mientras que una mesa estrecha de cristal o melanina brillante lanza la voz hacia arriba directa a las cápsulas."
+      ],
+      "bullets": [
+        "Usa brazos articulados de escritorio en lugar de pies de sobremesa cortos para acercar la cápsula a 8–10 cm sin que el invitado tenga que encorvarse.",
+        "Coloca al menos un panel acústico o estantería con libros detrás de la espalda de cada locutor para frenar el rebote frontal.",
+        "Descarta micrófonos de condensador de diafragma grande en mesas compartidas: su alta sensibilidad amplifica el sangrado entre pistas."
+      ]
+    },
+    {
+      "id": "flujo-edicion-y-automixer",
+      "heading": "Puertas de ruido, expansores y Automixer en postproducción",
+      "level": 2,
+      "paragraphs": [
+        "Una vez que has grabado en pistas independientes (multipista), nunca apliques una puerta de ruido (Noise Gate) brusca que corte la pista a silencio absoluto, porque cada vez que el hablante respire o ría se oirá el cambio brusco del ruido de fondo entrando y saliendo.",
+        "En su lugar, utiliza un expansor suave con un rango de reducción de -10 a -14 dB, ataque rápido (2 ms) y liberación lenta (250–350 ms). Si editas en Reaper, Adobe Audition o DaVinci Resolve, o si grabas con una RødeCaster Pro II, puedes activar herramientas tipo Dugan Automixer o silenciar manualmente los tramos largos donde solo habla una persona. En episodios de dos voces, recortar las respiraciones y silencios de la pista inactiva sigue siendo la solución más limpia y natural."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué se escucha eco cuando dos personas hablan a la vez aunque grabemos en pistas separadas?",
+      "answer": "Porque la voz de quien habla entra ligeramente retrasada en el micrófono del otro locutor. Al mezclarse ambas pistas, ese retraso de unos milisegundos genera cancelación de fase y efecto hueco. Silenciar la pista de quien no está hablando elimina el problema de raíz."
+    },
+    {
+      "question": "¿Sirven las pantallas de aislamiento curvas que rodean el micrófono para evitar el bleed?",
+      "answer": "Ayudan ligeramente a frenar reflexiones traseras en grabaciones en solitario, pero en una mesa con dos personas frente a frente suelen tapar la vista y no detienen el sonido que entra por la parte frontal del micrófono desde la pared trasera del invitado."
+    },
+    {
+      "question": "¿Es mejor grabar en un sofá en ángulo de 90 grados o frente a frente en una mesa?",
+      "answer": "Sentarse en ángulo de 90 a 120 grados con micrófonos supercardioides o cardioides bien orientados suele generar menos cruce directo que estar cara a cara a menos de un metro en una mesa estrecha, siempre que ambos mantengan la boca a unos 10 cm de su cápsula."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-microfonos-podcast",
+    "shure-sm7b",
+    "shure-mv7-plus",
+    "rode-podmic-usb",
+    "mejores-microfonos-inalambricos-solapa-podcast",
+    "mejores-grabadoras-portatiles-podcast"
+  ]
+}

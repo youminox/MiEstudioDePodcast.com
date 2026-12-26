@@ -1,0 +1,189 @@
+{
+  "id": 286,
+  "slug": "multistreaming-podcast-youtube-twitch-tiktok",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "camaras-capturadoras-videopodcast",
+  "title": "Cómo Emitir tu Podcast en Vivo en YouTube, Twitch y TikTok",
+  "metaDescription": "Compara multistreaming local desde OBS con servicios en la nube (Restream, StreamYard) según tu ancho de banda de subida.",
+  "primaryKeyword": "como hacer multistreaming youtube twitch tiktok gratis",
+  "secondaryKeywords": [
+    "como hacer multistreaming youtube twitch tiktok gratis guia",
+    "como hacer multistreaming youtube twitch tiktok gratis estudio podcast",
+    "camaras capturadoras videopodcast"
+  ],
+  "searchIntentSummary": "Intención educativa y técnica paso a paso para resolver: como hacer multistreaming youtube twitch tiktok gratis.",
+  "amazonBrandsModels": [],
+  "gearSpecBadge": {
+    "category": "Producción de Videopodcast en Directo",
+    "connectivity": "OBS Studio · RTMP · Capturadora HDMI a USB",
+    "gainOrResolution": "1080p60 horizontal + 1080x1920 vertical simultáneo",
+    "idealRoom": "Conexión de fibra simétrica o Ethernet cableado",
+    "keyAlert": "Emitir a 3 plataformas desde OBS multiplica por 3 tu consumo de subida de internet"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-18",
+  "publishedAt": "2027-04-18",
+  "updatedAt": "2027-04-18",
+  "readTime": "6 min de lectura",
+  "wordCount": 1191,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para emitir tu videopodcast en vivo a la vez en YouTube, Twitch y TikTok de forma gratuita, la mejor vía técnica es usar OBS Studio con el plugin gratuito Multiple RTMP Outputs junto al plugin Aitum Vertical para el lienzo 9:16, siempre que dispongas de al menos 25–30 Mbps de subida estables por cable Ethernet. Si tu conexión es justa o tu ordenador sufre, conviene delegar la distribución en un servicio en la nube como Restream o StreamYard.",
+  "comparisonTable": {
+    "caption": "Multistreaming local en OBS vs servicios en la nube (Restream / StreamYard)",
+    "headers": [
+      "Criterio",
+      "OBS Local (Multiple RTMP + Aitum)",
+      "Nube (Restream / StreamYard)"
+    ],
+    "rows": [
+      [
+        "Coste mensual",
+        "Gratis (100 % open source)",
+        "Planes gratis limitados; multistream completo de pago"
+      ],
+      [
+        "Subida de internet necesaria",
+        "Alta: suma de todos los bitrates (25–30 Mbps mínimo)",
+        "Baja: una sola señal saliente (6–10 Mbps basta)"
+      ],
+      [
+        "Carga en PC (CPU / GPU)",
+        "Media-Alta si codificas formato vertical aparte",
+        "Mínima (el servidor en la nube replica la señal)"
+      ],
+      [
+        "Formato 16:9 y 9:16 a la vez",
+        "Sí, con lienzos independientes y reencuadre propio",
+        "Depende del plan; suele recortar el 16:9 automáticamente"
+      ],
+      [
+        "Estabilidad ante microcortes",
+        "Cualquier caída local afecta a los tres directos",
+        "Más estable y fácil de operar con invitados remotos"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Elgato Cam Link 4K",
+      "badge": "Capturadora de Referencia",
+      "bestFor": "Conectar una cámara mirrorless o DSLR al ordenador para emitir en OBS con calidad profesional sin retrasos.",
+      "category": "Capturadora HDMI a USB",
+      "connectivity": "Entrada HDMI · Salida USB 3.0",
+      "keySpecHighlight": "Hasta 4K30 / 1080p60 sin compresión excesiva",
+      "priceRange": "95 € – 120 €",
+      "keySpecs": [
+        "Convierte cualquier cámara con salida HDMI limpia en webcam de alta calidad",
+        "Latencia ultrabaja compatible de forma nativa con OBS Studio, StreamYard y Restream",
+        "Soporta resoluciones 1080p a 60 fps y 4K a 30 fps"
+      ],
+      "pros": [
+        "Calidad de imagen muy superior a cualquier webcam tradicional",
+        "No requiere drivers complejos en Windows ni en macOS"
+      ],
+      "cons": [
+        "Requiere un puerto USB 3.0 real y una cámara que entregue salida HDMI limpia"
+      ],
+      "analysis": "En un directo multiplataforma, la nitidez de la cámara marca la retención en los primeros segundos. La Elgato Cam Link 4K entrega la señal directa de tu cámara a OBS Studio para que puedas recortar tanto el plano horizontal de YouTube como el vertical de TikTok sin pixelación.",
+      "queryES": "Elgato Cam Link 4K capturadora",
+      "queryUS": "Elgato Cam Link 4K capture card"
+    },
+    {
+      "name": "Elgato Stream Deck MK.2",
+      "badge": "Control en Directo",
+      "bestFor": "Presentadores que manejan solos el cambio de cámaras, rótulos, mute y arranque simultáneo en tres plataformas.",
+      "category": "Controlador de Escenas USB",
+      "connectivity": "USB-C · 15 teclas LCD programables",
+      "keySpecHighlight": "15 teclas LCD · Integración total con OBS",
+      "priceRange": "135 € – 155 €",
+      "keySpecs": [
+        "Quince botones físicos con pantallas LCD personalizables por escena o acción",
+        "Permite iniciar emisión, cambiar encuadres y lanzar clips sin tocar el ratón",
+        "Soporte inclinado desmontable y cable USB-C intercambiable"
+      ],
+      "pros": [
+        "Evita errores al aire y clics audibles de ratón durante el episodio",
+        "Muestra confirmación visual de si el micrófono está silenciado o en directo"
+      ],
+      "cons": [
+        "Es un accesorio de comodidad; al principio puedes usar atajos de teclado"
+      ],
+      "analysis": "Cuando emites a tres sitios a la vez mientras moderas una charla, tener botones físicos dedicados para cambiar de plano, silenciar un micrófono o lanzar la cortinilla reduce drásticamente la carga mental.",
+      "queryES": "Elgato Stream Deck MK.2",
+      "queryUS": "Elgato Stream Deck MK.2"
+    }
+  ],
+  "sections": [
+    {
+      "id": "ancho-de-banda-y-calculo-real",
+      "heading": "Ancho de banda de subida: la cuenta que decide si emites local o en la nube",
+      "level": 2,
+      "paragraphs": [
+        "Antes de instalar plugins conviene hacer una multiplicación sencilla. Si emites en YouTube a 8 Mbps, en Twitch a 6 Mbps y en TikTok en vertical a 4 Mbps desde tu propio ordenador, tu router tiene que subir de forma sostenida 18 Mbps reales en cada segundo de emisión.",
+        "En redes domésticas nunca debes ir al límite de tu velocidad contratada: deja al menos un 35 % de margen de seguridad para picos de bitrate y tráfico de fondo. Con fibra simétrica por cable Ethernet (30 Mbps de subida reales o más) el multistreaming local funciona sin problemas. Si emites por Wi-Fi o con una conexión ADSL/4G justa, un servicio en la nube que reciba un único flujo de 6 Mbps evitará cortes y fotogramas perdidos."
+      ],
+      "callout": {
+        "label": "Prohibido emitir por Wi-Fi",
+        "text": "Aunque el test de velocidad marque 300 Mbps, la latencia variable del Wi-Fi provoca microcortes que desconectan primero el flujo secundario. Conecta siempre el ordenador al router por cable Ethernet."
+      }
+    },
+    {
+      "id": "como-configurar-obs-multistream-gratis",
+      "heading": "Cómo configurar multistreaming gratis en OBS con Multiple RTMP y Aitum Vertical",
+      "level": 2,
+      "paragraphs": [
+        "La combinación estándar gratuita en ordenador parte de OBS Studio junto con dos extensiones gratuitas: obs-multi-rtmp (para enviar la señal horizontal 16:9 a YouTube y Twitch a la vez) y Aitum Vertical (para crear un segundo lienzo 9:16 pensado para TikTok Live o YouTube Shorts).",
+        "Configura tu emisión principal en los ajustes nativos de OBS apuntando a Twitch o YouTube. Luego añade el segundo destino en el panel de Multiple RTMP: lo ideal es marcar la opción de compartir el mismo codificador de vídeo que la salida principal para que tu tarjeta gráfica no trabaje el doble. Por último, en el panel de Aitum Vertical, encuadra al locutor en el centro del formato 9:16 e introduce la clave de transmisión de TikTok Live Studio o RTMP si tu cuenta la tiene habilitada."
+      ]
+    },
+    {
+      "id": "cuando-elegir-restream-o-streamyard",
+      "heading": "Cuándo compensa pagar por Restream o StreamYard en la nube",
+      "level": 2,
+      "paragraphs": [
+        "Aunque existen opciones gratuitas locales, herramientas como StreamYard o Restream siguen siendo imbatibles cuando grabas un videopodcast con invitados a distancia sin conocimientos técnicos. El invitado solo abre un enlace en el navegador y el servidor gestiona el diseño de pantallas divididas, los rótulos y la distribución simultánea.",
+        "Además, si tu portátil no tiene tarjeta gráfica dedicada con codificador NVENC o Apple Silicon, codificar dos resoluciones distintas en local puede disparar los ventiladores del ordenador y colarse en el micrófono. Subir un único flujo limpio a la nube mantiene el estudio silencioso y reduce el riesgo de cuelgues."
+      ]
+    },
+    {
+      "id": "requisitos-de-tiktok-y-audio",
+      "heading": "Particularidades de TikTok Live, derechos musicales y pistas separadas",
+      "level": 2,
+      "paragraphs": [
+        "A diferencia de YouTube y Twitch, TikTok exige cumplir requisitos mínimos de seguidores para activar emisiones desde ordenador mediante clave RTMP o TikTok Live Studio. Comprueba antes si tu cuenta dispone de acceso RTMP directo o si necesitas usar la aplicación oficial de escritorio de TikTok capturando una cámara virtual de OBS.",
+        "Por último, aprovecha la función de grabación multipista de OBS mientras emites en directo: puedes guardar el vídeo limpio en local en formato MKV o MP4 fragmentado sin rótulos ni alertas de chat, listo para editar clips de alta calidad después del programa. Y recuerda usar únicamente música libre de derechos en directo para evitar silenciamientos automáticos en las tres plataformas."
+      ],
+      "bullets": [
+        "Graba siempre en formato MKV o MP4 híbrido en OBS para no perder el archivo si el programa se cierra.",
+        "Unifica los tres chats en pantalla usando herramientas como Restream Chat o widgets específicos dentro de OBS."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo emitir en TikTok desde OBS sin tener clave RTMP directa?",
+      "answer": "Sí, puedes activar la Cámara Virtual de OBS Studio (o la salida vertical de Aitum) y seleccionarla como fuente de vídeo dentro de la aplicación oficial TikTok Live Studio, llevando el audio desde un cable virtual o interfaz."
+    },
+    {
+      "question": "¿El multistreaming desde OBS consume el doble de tarjeta gráfica?",
+      "answer": "Si envías exactamente la misma resolución y bitrate a YouTube y Twitch usando la opción 'Obtener de OBS' en el plugin Multiple RTMP, el gasto extra de GPU es casi nulo. Solo aumenta si añades un segundo lienzo vertical con codificación independiente."
+    },
+    {
+      "question": "¿Qué bitrate es recomendable para un videopodcast hablado en directo?",
+      "answer": "Al haber poco movimiento rápido en pantalla comparado con un videojuego, 6.000 kbps a 1080p y 30 o 60 fps ofrecen una imagen muy nítida en YouTube y Twitch, y entre 3.500 y 4.500 kbps bastan para formato vertical en TikTok."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-camaras-videopodcast-4k",
+    "mejores-webcams-4k-podcast-streaming",
+    "mejores-capturadoras-video-hdmi-videopodcast",
+    "sony-zv-e10-ii",
+    "mejores-microfonos-podcast",
+    "mejores-microfonos-inalambricos-solapa-podcast"
+  ]
+}

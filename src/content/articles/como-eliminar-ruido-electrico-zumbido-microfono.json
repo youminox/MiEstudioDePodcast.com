@@ -1,0 +1,198 @@
+{
+  "id": 108,
+  "slug": "como-eliminar-ruido-electrico-zumbido-microfono",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "microfonos-podcast",
+  "title": "Cómo Eliminar el Zumbido Eléctrico y Ground Loop en tu Micro",
+  "metaDescription": "Guía paso a paso para diagnosticar y quitar zumbidos de 50/60 Hz, ruido USB de placa base y bucles de masa en micrófonos USB y XLR.",
+  "primaryKeyword": "como eliminar ruido electrico zumbido microfono",
+  "secondaryKeywords": [
+    "como eliminar ruido electrico zumbido microfono guia",
+    "como eliminar ruido electrico zumbido microfono estudio podcast",
+    "microfonos podcast"
+  ],
+  "searchIntentSummary": "Intención educativa y técnica paso a paso para resolver: como eliminar ruido electrico zumbido microfono.",
+  "amazonBrandsModels": [],
+  "gearSpecBadge": {
+    "category": "Diagnóstico Eléctrico de Estudio",
+    "connectivity": "USB-C / XLR · Toma de tierra · Cables balanceados",
+    "gainOrResolution": "Zumbido de red: 50 Hz (España) / 60 Hz (Latam/EE.UU.)",
+    "idealRoom": "Escritorios con PC, monitores, luces LED y regletas",
+    "keyAlert": "Nunca cortes ni anules la toma de tierra de seguridad de un enchufe"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-19",
+  "publishedAt": "2027-01-19",
+  "updatedAt": "2027-01-19",
+  "readTime": "6 min de lectura",
+  "wordCount": 1171,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para eliminar el zumbido eléctrico en un micrófono primero identifica su origen por sonido: un zumbido grave constante a 50 o 60 Hz suele ser un bucle de masa (ground loop) o cable mal apantallado; un pitido agudo que cambia al mover el ratón es ruido USB de placa base. Conecta todo el estudio a una misma regleta con toma de tierra, usa cables XLR balanceados y separa cables de audio de transformadores de corriente.",
+  "comparisonTable": {
+    "caption": "Diagnóstico rápido según el tipo de ruido eléctrico en tu grabación",
+    "headers": [
+      "Sonido del ruido",
+      "Frecuencia típica",
+      "Causa más habitual",
+      "Solución inmediata"
+    ],
+    "rows": [
+      [
+        "Zumbido grave continuo (\"hummm\")",
+        "50 Hz (Europa) / 60 Hz (América) + armónicos",
+        "Bucle de masa (ground loop) entre enchufes distintos",
+        "Conectar PC, interfaz y monitores a la misma regleta o usar aislador XLR/TRS"
+      ],
+      [
+        "Chirrido o pitido fino cambiante",
+        "1 kHz – 8 kHz (coil whine / USB)",
+        "Interferencia de fuente PC o hub USB sin alimentar",
+        "Cambiar a puerto USB trasero directo a placa base o usar cable con ferrita"
+      ],
+      [
+        "Zumbido que sube al acercar la mano o móvil",
+        "Variable / RF",
+        "Cable XLR sin blindaje o conexión TRS desbalanceada",
+        "Cambiar a cable XLR balanceado trenzado y alejar el smartphone 1 metro"
+      ],
+      [
+        "Interferencia rítmica o chisporroteo",
+        "Banda ancha",
+        "Regulador (dimmer) de luz LED o transformador pegado al cable",
+        "Separar cables de audio de fuentes de alimentación al menos 20 cm"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "iFi Audio iDefender+",
+      "badge": "Solución Ruido USB",
+      "bestFor": "Creadores con micrófonos USB o interfaces alimentadas por bus que sufren pitidos agudos desde el PC.",
+      "category": "Aislador de Masa USB",
+      "connectivity": "USB-C / USB-A",
+      "keySpecHighlight": "Rompe bucles de masa USB · Entrada 5V externa",
+      "priceRange": "55 € – 70 €",
+      "keySpecs": [
+        "Detecta y corta automáticamente el bucle de tierra en líneas USB",
+        "Permite inyectar alimentación limpia de 5V externa aislando la corriente sucia del ordenador",
+        "Compatible con transmisión de datos USB 3.0 de alta velocidad"
+      ],
+      "pros": [
+        "Elimina al instante el zumbido que cambia al mover el ratón o al arrancar la tarjeta gráfica",
+        "Instalación en segundos sin drivers ni software"
+      ],
+      "cons": [
+        "Para aislar la alimentación por completo requiere un cargador USB-C externo en su puerto lateral"
+      ],
+      "analysis": "Cuando grabas con una torre gaming o un portátil conectado a un monitor externo, el puerto USB transporta ruido eléctrico de alta frecuencia directo al micrófono. El iDefender+ corta esa ruta de masa manteniendo intacta la señal digital de audio.",
+      "queryES": "iFi Audio iDefender+ USB aislador",
+      "queryUS": "iFi iDefender+ USB ground loop eliminator"
+    },
+    {
+      "name": "Behringer MicroHD HD400",
+      "badge": "Aislador Analógico Económico",
+      "bestFor": "Estudios con interfaz XLR, mesa de mezclas o monitores que sufren zumbido de 50/60 Hz entre equipos.",
+      "category": "Eliminador de Zumbido Pasivo 2 Canales",
+      "connectivity": "2x Jack TRS 6,35 mm balanceados",
+      "keySpecHighlight": "Transformadores de aislamiento 1:1 · Sin pilas",
+      "priceRange": "25 € – 35 €",
+      "keySpecs": [
+        "Dos canales independientes con transformadores de aislamiento 1:1 que rompen bucles de masa",
+        "Convierte señal desbalanceada a balanceada automáticamente sin alimentación externa",
+        "Chasis metálico ultracompacto fácil de esconder detrás de la mesa"
+      ],
+      "pros": [
+        "Solución física definitiva y barata para zumbidos entre interfaz, monitores o grabadora",
+        "No requiere enchufes ni baterías"
+      ],
+      "cons": [
+        "Utiliza conectores Jack TRS de 6,35 mm, no XLR directos"
+      ],
+      "analysis": "Si el zumbido aparece al conectar la interfaz a unos altavoces de estudio o al enviar audio desde una consola hacia una cámara o segunda grabadora, el HD400 aísla galvánicamente ambos equipos por menos de 35 euros.",
+      "queryES": "Behringer HD400 eliminador zumbido",
+      "queryUS": "Behringer MicroHD HD400 hum destroyer"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencia-zumbido-tierra-y-usb",
+      "heading": "Cómo saber si el zumbido es bucle de masa o ruido USB",
+      "level": 2,
+      "paragraphs": [
+        "Antes de comprar accesorios o aplicar filtros agresivos que arruinen tu voz, dedica dos minutos a identificar qué tipo de corriente se está colando en la grabación. Si escuchas un tono grave y constante (como un transformador eléctrico, a 50 Hz en España o 60 Hz en gran parte de Latinoamérica), estás ante un bucle de masa o una interferencia electromagnética de red.",
+        "En cambio, si el ruido es un silbido fino o chisporroteo agudo que sube de tono cuando haces scroll con el ratón, abres un juego o conectas el cargador del portátil, el problema es ruido eléctrico viajando por el bus USB de la placa base."
+      ]
+    },
+    {
+      "id": "prueba-portatil-con-bateria",
+      "heading": "La prueba definitiva de los 10 segundos con un portátil",
+      "level": 2,
+      "paragraphs": [
+        "Si grabas con ordenador portátil, desconecta su cargador de la pared mientras monitorizas el micrófono con auriculares. Si el zumbido desaparece en el mismo instante en que el portátil funciona solo con batería, acabas de confirmar al 100 % un bucle de masa a través de la fuente de alimentación.",
+        "En ordenadores de sobremesa, realiza la prueba contraria: desconecta momentáneamente el cable HDMI/DisplayPort del monitor y los altavoces externos para comprobar si el zumbido entra desde otro periférico que comparte enchufe con el PC."
+      ],
+      "callout": {
+        "label": "Seguridad eléctrica",
+        "text": "Nunca tapes con cinta ni desconectes la patilla de toma de tierra de una regleta o fuente de alimentación para quitar un zumbido. Además de ser ilegal en instalaciones domésticas, deja el chasis metálico de tus equipos sin protección ante derivaciones."
+      }
+    },
+    {
+      "id": "regleta-unica-y-cables-balanceados",
+      "heading": "Estrella de masa en una sola regleta y cables XLR balanceados",
+      "level": 2,
+      "paragraphs": [
+        "La regla de oro en cualquier estudio es conectar el ordenador, la interfaz de audio, los monitores y los focos LED a una única regleta de buena calidad con toma de tierra, conectada a una sola toma de pared. Cuando enchufas el PC en una esquina del cuarto y los altavoces en otra, pequeñas diferencias de potencial entre enchufes generan corriente circulando por la malla de los cables de audio.",
+        "Además, evita cables XLR demasiado baratos o cables de jack mono (TS) en tiradas largas. Un cable XLR balanceado de tres conductores trenzados (como los de marcas Cordial, Mogami o Roland) cancela por inversión de fase cualquier interferencia captada en el trayecto."
+      ]
+    },
+    {
+      "id": "puertos-usb-y-separacion-de-cables",
+      "heading": "Puertos USB traseros, ferritas y separación física de fuentes",
+      "level": 2,
+      "paragraphs": [
+        "En micrófonos USB e interfaces alimentadas por bus, evita los puertos frontales de la torre del PC y los hubs sin alimentación externa: comparten pista con ventiladores y discos internos. Conecta el micrófono directamente a un puerto USB trasero soldado a la placa base.",
+        "Por último, ordena el cableado bajo la mesa: nunca ates con bridas el cable XLR del micrófono junto al cable de corriente del ordenador o del cargador del foco LED. Si deben cruzarse, hazlo en ángulo de 90 grados para minimizar la inducción electromagnética."
+      ]
+    },
+    {
+      "id": "filtros-en-postproduccion-cuando-no-queda-otra",
+      "heading": "Cómo limpiar un episodio ya grabado sin dañar la voz",
+      "level": 2,
+      "paragraphs": [
+        "Si ya terminaste una entrevista importante y descubres el zumbido de 50 o 60 Hz al editar, puedes rescatarlo sin destruir el timbre vocal siguiendo un orden conservador:"
+      ],
+      "bullets": [
+        "Aplica primero un filtro paso alto a 80 Hz para eliminar la fundamental más grave",
+        "Si persisten los armónicos en 100/150 Hz o 120/180 Hz, usa un filtro notch estrecho (Q alta de 10–15) o módulos específicos como De-hum en iZotope RX o Audition",
+        "Evita los reductores automáticos agresivos de inteligencia artificial sobre zumbidos puros: suelen deformar las eses y la respiración"
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué mi micrófono XLR hace ruido solo cuando no lo estoy tocando?",
+      "answer": "Si el zumbido cambia o baja cuando tocas el cuerpo metálico del micrófono o de la interfaz, indica falta de conexión a tierra en tu enchufe o un cable XLR con la malla de masa suelta."
+    },
+    {
+      "question": "¿Un filtro antipop o una espuma quitan el zumbido eléctrico?",
+      "answer": "No. Los filtros antipop solo frenan golpes de aire físicos al hablar. El zumbido eléctrico viaja por los cables o por inducción electromagnética."
+    },
+    {
+      "question": "¿Los brazos articulados metálicos pueden provocar interferencias?",
+      "answer": "No generan ruido por sí solos, pero si sujetan el cable XLR pegado a una regleta o transformador LED cercano, pueden actuar como antena si el cable tiene mal blindaje."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-microfonos-podcast",
+    "shure-sm7b",
+    "shure-mv7-plus",
+    "rode-podmic-usb",
+    "mejores-microfonos-inalambricos-solapa-podcast",
+    "mejores-grabadoras-portatiles-podcast"
+  ]
+}

@@ -1,0 +1,191 @@
+{
+  "id": 288,
+  "slug": "ruido-ventiladores-focos-led-dba-estudio",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "iluminacion-estudio-podcast",
+  "title": "Ruido de Ventiladores en Focos LED: Cómo Mantener el Silencio",
+  "metaDescription": "Límite en decibelios (dBA) tolerable cerca de un micrófono, modo silencioso y ventaja de sobredimensionar un foco de 100W al 35%.",
+  "primaryKeyword": "ruido ventilador focos led estudio microfono",
+  "secondaryKeywords": [
+    "ruido ventilador focos led estudio microfono guia",
+    "ruido ventilador focos led estudio microfono estudio podcast",
+    "iluminacion estudio podcast"
+  ],
+  "searchIntentSummary": "Intención educativa y técnica paso a paso para resolver: ruido ventilador focos led estudio microfono.",
+  "amazonBrandsModels": [],
+  "gearSpecBadge": {
+    "category": "Acústica e Iluminación de Estudio",
+    "connectivity": "Focos COB con ventilación activa vs paneles LED pasivos",
+    "gainOrResolution": "Umbral seguro: < 24 dBA a 1 m · Óptimo: < 20 dBA o pasivo",
+    "idealRoom": "Habitaciones pequeñas de 6–15 m² donde el foco está a 1–1,5 m del micro",
+    "keyAlert": "Un foco de 60W al 100 % suena mucho más que uno de 100W–150W regulado al 30 %"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-19",
+  "publishedAt": "2027-04-19",
+  "updatedAt": "2027-04-19",
+  "readTime": "7 min de lectura",
+  "wordCount": 1262,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para que el ventilador de un foco LED COB no se cuele en tu micrófono de podcast, el ruido del foco debe mantenerse por debajo de 22–24 dBA medidos a 1 metro. La estrategia más eficaz en habitaciones pequeñas es sobredimensionar la potencia: comprar un foco de 100W o 150W y usarlo al 25–35 % de brillo para que el ventilador gire al mínimo o permanezca apagado, en lugar de exprimir un foco de 60W al 100 %.",
+  "comparisonTable": {
+    "caption": "Umbrales de ruido en dBA y comportamiento típico frente al micrófono",
+    "headers": [
+      "Nivel de ruido (a 1 m)",
+      "Tipo de iluminación habitual",
+      "Impacto en micrófono dinámico",
+      "Impacto en condensador"
+    ],
+    "rows": [
+      [
+        "0 dBA (Sin ventilador)",
+        "Paneles LED finos (Elgato Key Light) o COB en modo Fan Off",
+        "Silencio absoluto",
+        "Silencio absoluto"
+      ],
+      [
+        "18 – 22 dBA",
+        "Focos COB de 100W+ trabajando al 20–35 % de potencia",
+        "Imperceptible en la mezcla",
+        "Inaudible a más de 1,2 m"
+      ],
+      [
+        "24 – 28 dBA",
+        "Focos COB modernos de 60W–100W al 70–100 %",
+        "Leve rumor si hay silencio total",
+        "Audible como zumbido constante"
+      ],
+      [
+        "30+ dBA",
+        "Focos COB antiguos o baratos a máxima potencia",
+        "Se filtra en pausas y compresión",
+        "Arruina la pista sin reducción de ruido"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Amaran 100x S",
+      "badge": "Foco COB Silencioso Bicolor",
+      "bestFor": "Creadores que buscan luz cinematográfica con softbox Bowens manteniendo el ventilador al mínimo gracias a su reserva de 100W.",
+      "category": "Foco LED COB 100W Bicolor",
+      "connectivity": "Montura Bowens · Control app Sidus Link",
+      "keySpecHighlight": "100W reales · Ventilación inteligente ultra silenciosa",
+      "priceRange": "240 € – 280 €",
+      "keySpecs": [
+        "100W de salida bicolor (2700K a 6500K) con altísima fidelidad cromática (SSI 89)",
+        "Sistema de disipación activa que apenas supera los 22–25 dBA incluso a cargas altas",
+        "Regulado al 30–40 % con softbox parabólico entrega luz sobrada casi sin emitir sonido"
+      ],
+      "pros": [
+        "Sobredimensionado perfecto para escritorios: trabaja fresco y silencioso por debajo del 50 %",
+        "Compatible con cualquier modificador Bowens estándar"
+      ],
+      "cons": [
+        "Requiere pie de estudio robusto y espacio para softbox"
+      ],
+      "analysis": "El Amaran 100x S demuestra en la práctica por qué conviene comprar potencia de sobra. En un estudio doméstico donde el foco está a un metro y medio de tu cara, rara vez pasarás del 35 % de intensidad con un softbox de 60 cm; a esa carga, su ventilador resulta prácticamente inaudible para un micrófono dinámico.",
+      "queryES": "Amaran 100x S foco led estudio",
+      "queryUS": "Amaran 100x S bi-color LED video light"
+    },
+    {
+      "name": "Elgato Key Light",
+      "badge": "Cero Ruido (Pasivo)",
+      "bestFor": "Escritorios muy pequeños o locutores con micrófonos de condensador hipersensibles que exigen 0 dBA.",
+      "category": "Panel LED de Escritorio",
+      "connectivity": "Wi-Fi · Soporte pinza de mesa incluido",
+      "keySpecHighlight": "0 dBA (refrigeración pasiva) · 2800 lúmenes",
+      "priceRange": "170 € – 200 €",
+      "keySpecs": [
+        "Disipación pasiva por chasis metálico sin ningún ventilador mecánico",
+        "2800 lúmenes regulables entre 2900K y 7000K desde el ordenador o Stream Deck",
+        "Difusor opalino integrado que suaviza la luz sin ocupar espacio extra"
+      ],
+      "pros": [
+        "Cero decibelios garantizados a cualquier porcentaje de brillo",
+        "Se ancla al borde de la mesa ahorrando espacio de trípodes"
+      ],
+      "cons": [
+        "No admite modificadores Bowens ni rejillas para controlar derrames en el fondo"
+      ],
+      "analysis": "Si grabas con un micrófono de condensador muy sensible en una cabina estrecha donde el foco queda a menos de un metro, un panel de refrigeración pasiva como el Elgato Key Light elimina la variable del ruido mecánico para siempre.",
+      "queryES": "Elgato Key Light panel led",
+      "queryUS": "Elgato Key Light studio panel"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-se-cuela-ventilador",
+      "heading": "Por qué el ruido de un foco LED acaba en tu pista de audio",
+      "level": 2,
+      "paragraphs": [
+        "Los focos LED COB concentran mucha potencia eléctrica en un chip diminuto de apenas unos centímetros cuadrados. Para evitar que el diodo se degrade por calor, la mayoría incorpora un disipador de aluminio y un ventilador activo que gira más rápido conforme subes el brillo.",
+        "Aunque 28 dBA parezcan poco cuando escuchas el cuarto a simple oído, un micrófono conectado a +60 dB de ganancia y procesado después con un compresor vocal levanta ese suelo de ruido continuo. El problema empeora porque el sonido de un ventilador suele concentrarse entre los 150 Hz y los 600 Hz, chocando justo con el cuerpo de la voz humana y volviéndose muy difícil de limpiar sin dejar artefactos metálicos."
+      ]
+    },
+    {
+      "id": "regla-sobredimensionar-100w",
+      "heading": "La regla de oro: comprar un foco de 100W o 150W para usarlo al 35%",
+      "level": 2,
+      "paragraphs": [
+        "Uno de los errores más habituales al montar un videopodcast en casa es comprar un foco económico de 60W pensando que es suficiente para una habitación pequeña. Con un softbox parabólico y doble tela difusora —que restan alrededor de 1,5 a 2 pasos de luz—, ese foco de 60W termina trabajando al 85 % o 100 % para exponer bien la cámara a ISO bajo.",
+        "A máxima carga, el ventilador de un foco pequeño gira a todas sus revoluciones y genera su pico máximo de ruido. En cambio, si colocas un foco de 100W o 150W en el mismo punto y lo regulas al 30–35 %, obtienes exactamente la misma iluminación en tu rostro pero generando menos de la mitad de calor residual, manteniendo el ventilador al mínimo o incluso detenido."
+      ],
+      "callout": {
+        "label": "Regla práctica de estudio",
+        "text": "Es preferible un foco de 100W–150W trabajando al 30 % que un foco de 60W trabajando al 90 %. Ganarás silencio mecánico y alargarás la vida útil del LED."
+      }
+    },
+    {
+      "id": "modo-silencioso-y-ubicacion",
+      "heading": "Modo silencioso (Silent Mode), distancia y patrón polar del micrófono",
+      "level": 2,
+      "paragraphs": [
+        "Muchos focos modernos de marcas como Aputure, Amaran, Godox o Nanlite incluyen un ajuste de ventilador en el menú llamado Silent Mode o Fan Off. Ten en cuenta que activar Fan Off suele limitar la salida máxima del foco al 20–30 % por seguridad térmica, lo cual encaja perfectamente si ya has sobredimensionado la potencia.",
+        "Además de regular la electrónica, aprovecha la física acústica a tu favor:",
+        "Coloca el foco siempre en el ángulo muerto trasero del patrón polar de tu micrófono. Si usas un dinámico cardioide apuntando hacia tu boca, el rechazo máximo está justo detrás de la cápsula (180°); un foco situado delante de ti mirando hacia tu cara cae en la zona de mayor rechazo del micro, mientras que una luz de contra situada detrás de tu nuca apunta directo al frente de la cápsula."
+      ],
+      "bullets": [
+        "Aleja el foco todo lo posible compensando con el brillo: cada vez que doblas la distancia entre foco y micro, el ruido mecánico cae unos 6 dB.",
+        "Evita colocar el foco pegado a una pared dura desnuda que rebote el zumbido del ventilador hacia el micrófono.",
+        "Si necesitas una luz de recorte (hair light) cerca de tu cabeza, usa un tubo LED o panel pasivo sin ventilador."
+      ]
+    },
+    {
+      "id": "limpieza-y-mantenimiento",
+      "heading": "Mantenimiento y cuándo elegir paneles pasivos frente a focos COB",
+      "level": 2,
+      "paragraphs": [
+        "Un foco que era silencioso el primer mes puede volverse ruidoso al año si acumula polvo en las aspas o en las rejillas del disipador. Pasar aire comprimido suave por las ranuras de ventilación cada tres o cuatro meses evita que el sensor térmico acelere el ventilador antes de tiempo.",
+        "Si grabas audiolibros, ASMR o podcasts con un micrófono de condensador en una habitación minúscula de menos de 8 metros cuadrados, ningún foco COB con ventilación activa igualará la tranquilidad de un panel LED de refrigeración pasiva. Reserva los focos COB para cuando necesites moldear la luz con un softbox grande y puedas mantener el cuerpo del foco a más de 1,3 metros del micrófono."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuántos decibelios (dBA) de ruido de ventilador son aceptables en un estudio?",
+      "answer": "Lo ideal es mantener el foco por debajo de 22 dBA a 1 metro de distancia si usas micrófonos dinámicos, y por debajo de 18 dBA (o 0 dBA pasivo) si grabas con micrófonos de condensador en salas silenciosas."
+    },
+    {
+      "question": "¿Se puede usar un filtro de reducción de ruido en postproducción para quitar el ventilador?",
+      "answer": "Plugins como Waves Clarity Vx o iZotope RX Voice De-noise pueden atenuar un zumbido leve, pero siempre degradan ligeramente las frecuencias medias de la voz. Es mucho más limpio evitar el ruido en origen bajando el brillo o alejando el foco."
+    },
+    {
+      "question": "¿Los focos LED económicos de menos de 80 € suelen hacer más ruido?",
+      "answer": "Por lo general sí. Suelen emplear ventiladores pequeños de velocidad fija (siempre al 100 % aunque bajes la luz al 10 %) en lugar de ventiladores PWM regulados por temperatura."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-kits-iluminacion-led-videopodcast",
+    "elgato-key-light",
+    "amaran-100x-s",
+    "amaran-60d-s-vs-godox-sl60iid",
+    "mejores-microfonos-podcast",
+    "mejores-microfonos-inalambricos-solapa-podcast"
+  ]
+}

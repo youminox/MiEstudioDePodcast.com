@@ -1,0 +1,204 @@
+{
+  "id": 122,
+  "slug": "cables-balanceados-vs-no-balanceados-xlr-trs",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "interfaces-mezcladoras-audio",
+  "title": "Cables Balanceados vs No Balanceados (XLR, TRS y TS)",
+  "metaDescription": "Entiende cómo la cancelación de fase de los cables balanceados protege tu señal de interferencias en tiradas largas dentro del estudio.",
+  "primaryKeyword": "cables balanceados vs no balanceados xlr trs ts",
+  "secondaryKeywords": [
+    "cables balanceados vs no balanceados xlr trs ts guia",
+    "cables balanceados vs no balanceados xlr trs ts estudio podcast",
+    "interfaces mezcladoras audio"
+  ],
+  "searchIntentSummary": "Intención educativa y técnica paso a paso para resolver: cables balanceados vs no balanceados xlr trs ts.",
+  "amazonBrandsModels": [],
+  "gearSpecBadge": {
+    "category": "Conectividad y Cableado de Estudio",
+    "connectivity": "XLR 3 pines · Jack TRS (balanceado) · Jack TS (no balanceado)",
+    "gainOrResolution": "Rechazo en modo común (CMRR) para tiradas de 3 a 50+ metros",
+    "idealRoom": "Estudios con regletas eléctricas, routers o luces LED cerca del audio",
+    "keyAlert": "Un cable TRS estéreo no siempre transmite señal balanceada si la salida no lo es"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-26",
+  "publishedAt": "2027-01-26",
+  "updatedAt": "2027-01-26",
+  "readTime": "6 min de lectura",
+  "wordCount": 1246,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Un cable balanceado (XLR de 3 pines o jack TRS de 3 contactos) utiliza dos conductores de señal con polaridad opuesta más una malla de tierra para cancelar zumbidos electromagnéticos mediante inversión de fase. En cambio, un cable no balanceado (jack TS o RCA) solo lleva un conductor y tierra, por lo que acumula ruido si supera los 3 metros.",
+  "comparisonTable": {
+    "caption": "Diferencias técnicas entre cables balanceados (XLR / TRS) y no balanceados (TS / RCA)",
+    "headers": [
+      "Tipo de cable / conector",
+      "Conductores internos",
+      "Tipo de señal habitual",
+      "Distancia segura sin ruido",
+      "Uso típico en estudio de podcast"
+    ],
+    "rows": [
+      [
+        "XLR (3 pines)",
+        "2 señal (+ / -) + 1 malla",
+        "Balanceada mono (+48V compatible)",
+        "Hasta 50–100 metros",
+        "Micrófonos dinámicos y condensadores hacia interfaz"
+      ],
+      [
+        "Jack TRS (Tip-Ring-Sleeve)",
+        "2 señal (+ / -) + 1 malla",
+        "Balanceada mono o Estéreo no balanceada",
+        "Hasta 30 metros (en modo balanceado)",
+        "Monitores de estudio, salidas de interfaz o parches"
+      ],
+      [
+        "Jack TS (Tip-Sleeve)",
+        "1 señal + 1 malla",
+        "No balanceada mono",
+        "Máximo 3 a 5 metros",
+        "Guitarras eléctricas, teclados antiguos y pedales"
+      ],
+      [
+        "RCA / Minijack TRRS",
+        "1 señal por canal + malla",
+        "No balanceada",
+        "Máximo 2 a 3 metros",
+        "Equipos domésticos, móviles y cámaras DSLR"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Cable XLR Balanceado Cordial CCM 3 FM (3 m)",
+      "badge": "Estándar de Estudio",
+      "bestFor": "Conectar cualquier micrófono de podcast a interfaces o mesas con conectores Neutrik/Rean fiables.",
+      "category": "Cable XLR Balanceado",
+      "connectivity": "XLR Macho a XLR Hembra (3 pines)",
+      "keySpecHighlight": "Conectores Rean by Neutrik · Blindaje espiral",
+      "priceRange": "12 € – 18 €",
+      "keySpecs": [
+        "Longitud de 3 metros ideal para brazos articulados de escritorio",
+        "Conectores metálicos Rean by Neutrik con alivio de tensión resistente",
+        "Doble conductor de cobre libre de oxígeno (OFC) con apantallamiento en espiral"
+      ],
+      "pros": [
+        "Elimina chasquidos y holguras en el puerto XLR del micrófono",
+        "Flexibilidad cómoda para pasar por dentro de brazos articulados"
+      ],
+      "cons": [
+        "Para tiradas por el suelo de más de 5 metros conviene elegir la versión de 6 o 10 m"
+      ],
+      "analysis": "Cambiar un cable genérico barato por un XLR balanceado bien apantallado como el Cordial CCM resuelve de inmediato gran parte de los zumbidos de 50 Hz y los crujidos al mover el brazo articulado durante la grabación.",
+      "queryES": "Cordial CCM 3 FM cable XLR microfono",
+      "queryUS": "Cordial XLR microphone cable 10ft balanced"
+    },
+    {
+      "name": "Cable Jack TRS Balanceado UGREEN / Cordial (2 m)",
+      "badge": "Para Monitores e Interfaz",
+      "bestFor": "Conectar las salidas traseras de una interfaz de audio a monitores activos sin zumbido de red.",
+      "category": "Cable TRS 6,35 mm Balanceado",
+      "connectivity": "Jack 6,35 mm TRS macho a TRS macho",
+      "keySpecHighlight": "3 contactos (Tip-Ring-Sleeve) · Aislamiento RF",
+      "priceRange": "10 € – 16 €",
+      "keySpecs": [
+        "Conectores TRS de 6,35 mm con dos anillos aislantes negros",
+        "Transmisión balanceada mono de nivel de línea (+4 dBu)",
+        "Cubierta trenzada o PVC grueso resistente a pisadas y dobleces"
+      ],
+      "pros": [
+        "Evita el zumbido de ordenador y tarjeta gráfica en altavoces autoamplificados",
+        "Encaje firme en salidas balanceadas de Focusrite, Røde o Audient"
+      ],
+      "cons": [
+        "No sirve para alimentación phantom +48V en micrófonos (usa siempre XLR para eso)"
+      ],
+      "analysis": "Muchos podcasters conectan sus monitores de estudio con cables de guitarra TS por error y escuchan un silbido cada vez que mueven el ratón. Usar un par de cables TRS balanceados corta ese ruido eléctrico de raíz.",
+      "queryES": "cable jack 6.35 TRS balanceado monitores estudio",
+      "queryUS": "balanced TRS 1/4 inch studio monitor cable"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-funciona-cancelacion-fase",
+      "heading": "Cómo funciona la cancelación de fase en un cable balanceado",
+      "level": 2,
+      "paragraphs": [
+        "Un cable de micrófono actúa como una antena involuntaria: si pasa cerca de una regleta eléctrica, un transformador de portátil o un foco LED regulable, capta interferencias electromagnéticas (EMI) y zumbidos de corriente alterna.",
+        "La magia del sistema balanceado reside en sus tres conductores: tierra (pin 1), señal positiva o caliente (pin 2) y señal negativa o fría (pin 3), que transporta exactamente el mismo audio invertido 180 grados. Al llegar al previo de tu interfaz, un circuito amplificador diferencial invierte de nuevo la señal negativa y la suma a la positiva. Como el ruido eléctrico entró igual en ambos cables sin invertir, al darle la vuelta a uno de ellos el ruido se anula matemáticamente mientras tu voz se duplica con claridad."
+      ],
+      "callout": {
+        "label": "Regla de oro del estudio",
+        "text": "Para que una conexión sea balanceada de verdad, los tres elementos deben serlo: la salida del dispositivo, el cable de 3 conductores y la entrada receptora. Si uno de los tres es no balanceado, toda la cadena pierde la cancelación de ruido."
+      }
+    },
+    {
+      "id": "diferencia-visual-trs-vs-ts",
+      "heading": "Cómo distinguir a simple vista un jack TRS de un TS",
+      "level": 2,
+      "paragraphs": [
+        "Aunque ambos tienen un diámetro de 6,35 mm (1/4 de pulgada) o 3,5 mm, basta mirar la punta metálica del conector para identificarlos. Un jack TS (Tip-Sleeve) tiene una sola banda negra aislante separando la punta del cuerpo: es un cable no balanceado de dos conductores, típico de guitarras eléctricas.",
+        "El jack TRS (Tip-Ring-Sleeve) muestra dos bandas negras aislantes que dividen el conector en tres segmentos metálicos: punta, anillo y cuerpo. Ese tercer contacto permite llevar una señal mono balanceada (como la salida izquierda de una interfaz hacia un altavoz) o una señal estéreo no balanceada (como la de tus auriculares)."
+      ]
+    },
+    {
+      "id": "xlr-vs-trs-en-podcast",
+      "heading": "XLR frente a TRS en un estudio de podcast: dónde usar cada uno",
+      "level": 2,
+      "paragraphs": [
+        "Aunque tanto el XLR como el TRS son conectores balanceados, nunca debes intercambiarlos sin criterio en entradas combo de consolas o interfaces. La entrada XLR está diseñada para nivel de micrófono (señal muy débil que pasa por el preamplificador y puede recibir +48V Phantom), mientras que la toma central TRS suele ir dirigida a nivel de línea, saltándose o atenuando el previo.",
+        "Si enchufas un micrófono dinámico con un cable XLR-a-TRS en una interfaz de audio, escucharás la voz bajísima o con ruido. Usa siempre cable XLR macho-hembra para micrófonos y reserva los cables TRS para conectar salidas de línea, compresores externos o monitores de escucha."
+      ]
+    },
+    {
+      "id": "cuando-importa-el-cable-corto",
+      "heading": "Cuándo puedes usar cables no balanceados sin problemas",
+      "level": 2,
+      "paragraphs": [
+        "No todo en el estudio exige cables balanceados. Si conectas un teclado sintetizador a menos de 2 metros de la interfaz, o envías audio desde una mesa de mezclas hacia una cámara DSLR mediante un cable minijack TRS estéreo de 1 metro, la señal no balanceada funciona perfectamente si la mantienes alejada de fuentes de alimentación.",
+        "El problema surge en cuanto superas los 3 o 4 metros o cruzas cables de audio en paralelo junto a enchufes de corriente. En ese escenario, el apantallamiento y el diseño balanceado marcan la diferencia entre una pista limpia y un episodio arruinado por un zumbido continuo."
+      ]
+    },
+    {
+      "id": "errores-comunes-y-mantenimiento",
+      "heading": "Errores frecuentes de cableado que arruinan la grabación",
+      "level": 2,
+      "paragraphs": [
+        "El fallo más habitual al organizar un escritorio de podcast es enrollar el sobrante del cable XLR y sujetarlo junto al cable de corriente del ordenador con la misma brida. Aunque el cable XLR sea balanceado, mantener ambos pegados durante varios metros induce ruido innecesario.",
+        "Otro error clásico es doblar en ángulo recto el conector XLR detrás del brazo articulado o usar cables TRRS de móvil en entradas TRS estándar. Si cruzas cables de audio y electricidad, hazlo siempre en ángulo de 90 grados y revisa que las clavijas hagan clic al encajar."
+      ],
+      "bullets": [
+        "Usa XLR a XLR para todos los micrófonos del estudio.",
+        "Usa TRS a TRS para conectar la interfaz a monitores autoamplificados.",
+        "Evita adaptadores baratos de TS a XLR si vas a activar alimentación +48V."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Un cable XLR caro hace que mi micrófono suene con más graves o agudos?",
+      "answer": "No cambia el timbre ni ecualiza tu voz. Un buen cable balanceado con conectores Neutrik o Rean garantiza mejor blindaje contra interferencias de radiofrecuencia, menos ruido mecánico al moverse y mayor durabilidad en los enganches."
+    },
+    {
+      "question": "¿Puedo usar un cable TRS estéreo para conectar un micrófono a la interfaz?",
+      "answer": "No es recomendable. Las entradas combo suelen enviar la toma TRS a nivel de línea con menor ganancia, y además podrías provocar un cortocircuito en la alimentación phantom +48V al insertar o sacar el jack."
+    },
+    {
+      "question": "¿Qué longitud máxima de cable XLR puedo usar en casa sin perder calidad?",
+      "answer": "Gracias al diseño balanceado, puedes usar tiradas de 10, 20 o incluso 30 metros sin pérdida audible de agudos ni zumbido. En un escritorio doméstico, 2 o 3 metros suelen ser la medida más cómoda."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-interfaces-audio-podcast",
+    "mejores-consolas-mezcladoras-podcast",
+    "rodecaster-pro-ii",
+    "focusrite-scarlett-2i2-4th-gen",
+    "mejores-microfonos-podcast",
+    "mejores-microfonos-inalambricos-solapa-podcast"
+  ]
+}

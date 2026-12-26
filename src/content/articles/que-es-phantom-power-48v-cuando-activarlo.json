@@ -1,0 +1,205 @@
+{
+  "id": 116,
+  "slug": "que-es-phantom-power-48v-cuando-activarlo",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "microfonos-podcast",
+  "title": "Qué Es el Phantom Power (+48V) y Qué Micros lo Necesitan",
+  "metaDescription": "Aprende cómo funciona la alimentación fantasma de 48 voltios en condensadores y activadores inline como Cloudlifter, y qué micros puede dañar.",
+  "primaryKeyword": "que es phantom power 48v cuando usarlo",
+  "secondaryKeywords": [
+    "que es phantom power 48v cuando usarlo guia",
+    "que es phantom power 48v cuando usarlo estudio podcast",
+    "microfonos podcast"
+  ],
+  "searchIntentSummary": "Intención educativa y técnica paso a paso para resolver: que es phantom power 48v cuando usarlo.",
+  "amazonBrandsModels": [],
+  "gearSpecBadge": {
+    "category": "Guía Técnica de Señal XLR",
+    "connectivity": "Cable XLR balanceado de 3 pines",
+    "gainOrResolution": "+48V DC en pines 2 y 3 respecto al pin 1",
+    "idealRoom": "Cualquier estudio con interfaz o grabadora XLR",
+    "keyAlert": "Nunca uses adaptadores TS desbalanceados con +48V ni conectes micros de cinta vintage"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-23",
+  "publishedAt": "2027-01-23",
+  "updatedAt": "2027-01-23",
+  "readTime": "6 min de lectura",
+  "wordCount": 1222,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El phantom power (+48V) es una corriente continua de 48 voltios que tu interfaz de audio envía por el cable XLR para alimentar micrófonos de condensador, cajas de inyección activas y activadores en línea como el Cloudlifter. Los micrófonos dinámicos modernos no la necesitan, pero tampoco se dañan si la dejas encendida con un cable balanceado correcto.",
+  "comparisonTable": {
+    "caption": "Qué ocurre al activar +48V según el tipo de micrófono o accesorio conectado",
+    "headers": [
+      "Dispositivo conectado por XLR",
+      "¿Necesita +48V?",
+      "¿Qué pasa si lo activas?",
+      "Precaución recomendada"
+    ],
+    "rows": [
+      [
+        "Micrófono de condensador XLR",
+        "Sí, obligatorio",
+        "Polariza la cápsula y alimenta su previo; sin +48V no suena",
+        "Silencia monitores antes de encender"
+      ],
+      [
+        "Activador inline (Cloudlifter, FetHead)",
+        "Sí, obligatorio",
+        "Da +20 a +28 dB limpios y bloquea los 48V al micro",
+        "Para dinámicos en interfaces modestas"
+      ],
+      [
+        "Micrófono dinámico (SM7B, PodMic)",
+        "No",
+        "Ignora la tensión en modo común y funciona normal",
+        "Usa cables XLR balanceados sanos"
+      ],
+      [
+        "Micrófono USB-C / USB-A",
+        "No aplica",
+        "Usa los 5V del puerto USB",
+        "En híbridos, activa +48V solo con activador"
+      ],
+      [
+        "Micrófono de cinta antiguo",
+        "No (prohibido)",
+        "Riesgo de quemar la cinta si hay fallo de cable",
+        "Apaga +48V antes de conectar"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Cloud Microphones Cloudlifter CL-1",
+      "badge": "Activador Inline +48V",
+      "bestFor": "Interfaces de audio con poca ganancia que necesitan mover un Shure SM7B o Røde PodMic sin ruido.",
+      "category": "Preamplificador en Línea",
+      "connectivity": "Entrada XLR hembra · Salida XLR macho",
+      "keySpecHighlight": "+25 dB de ganancia limpia usando +48V",
+      "priceRange": "155 € – 175 €",
+      "keySpecs": [
+        "Aporta hasta +25 dB de ganancia ultratransparente antes del previo de tu interfaz",
+        "Se alimenta únicamente mediante el phantom power +48V de la interfaz o mezcladora",
+        "Bloquea por diseño el paso de los 48V hacia el micrófono dinámico o de cinta conectado"
+      ],
+      "pros": [
+        "Permite bajar el potenciómetro de la interfaz del 95 % al 60 %, eliminando el siseo",
+        "Chasis de acero muy robusto sin necesidad de enchufes ni baterías"
+      ],
+      "cons": [
+        "No sirve para micrófonos de condensador porque no deja pasar el +48V hacia ellos"
+      ],
+      "analysis": "El Cloudlifter CL-1 vive del phantom power: consume los +48V de tu interfaz para amplificar la débil señal de un micrófono dinámico y lo mantiene totalmente aislado de esa corriente.",
+      "queryES": "Cloudlifter CL-1 preamplificador microfono",
+      "queryUS": "Cloudlifter CL-1 mic activator"
+    },
+    {
+      "name": "Audio-Technica AT2020 (XLR)",
+      "badge": "Referencia Condensador +48V",
+      "bestFor": "Locutores en habitaciones silenciosas y tratadas que buscan un condensador XLR fiable y económico.",
+      "category": "Micrófono de Condensador Cardioide",
+      "connectivity": "XLR de 3 pines (requiere +48V)",
+      "keySpecHighlight": "Sensibilidad -37 dB · Requiere +48V",
+      "priceRange": "95 € – 115 €",
+      "keySpecs": [
+        "Cápsula de condensador de diafragma medio con patrón polar cardioide",
+        "Exige alimentación phantom de 48V DC (2 mA de consumo típico) para funcionar",
+        "Soporta hasta 144 dB SPL, evitando saturación en voces potentes"
+      ],
+      "pros": [
+        "Sonido claro y detallado con apenas 30 dB de ganancia en la interfaz",
+        "Construcción metálica duradera a un precio muy accesible"
+      ],
+      "cons": [
+        "Sin tratamiento acústico en la sala recoge bastante eco de paredes y teclado"
+      ],
+      "analysis": "Si conectas un AT2020 XLR a tu interfaz y no escuchas absolutamente nada aunque subas la ganancia al máximo, el culpable es casi siempre el botón +48V apagado. Su circuito interno necesita esa tensión continua para polarizar la placa trasera y amplificar la señal de la cápsula.",
+      "queryES": "Audio-Technica AT2020 microfono condensador XLR",
+      "queryUS": "Audio-Technica AT2020 condenser microphone XLR"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-funciona-electricamente",
+      "heading": "Cómo funciona el phantom power de 48 voltios por dentro",
+      "level": 2,
+      "paragraphs": [
+        "Un cable XLR balanceado lleva tres conductores: el pin 1 es la masa o blindaje, el pin 2 transporta la señal positiva (hot) y el pin 3 lleva la misma señal con polaridad invertida (cold). Cuando pulsas el botón +48V en tu interfaz de audio, esta inyecta exactamente +48 voltios de corriente continua tanto en el pin 2 como en el pin 3 respecto al pin 1.",
+        "Se llama alimentación fantasma porque resulta invisible para cualquier micrófono que no la pida. Como ambos pines de señal reciben el mismo voltaje idéntico, la diferencia de potencial entre el pin 2 y el pin 3 es cero voltios. La bobina de un micrófono dinámico solo reacciona a diferencias de tensión entre esos dos pines, así que ignora la corriente continua sin alterarse."
+      ]
+    },
+    {
+      "id": "microfonos-y-equipos-que-lo-necesitan",
+      "heading": "Qué micrófonos y accesorios necesitan activar los +48V",
+      "level": 2,
+      "paragraphs": [
+        "Los micrófonos de condensador XLR son los usuarios principales del phantom power. A diferencia de un dinámico, su cápsula es un condensador eléctrico que requiere carga constante para convertir las vibraciones del aire en señal eléctrica, además de un pequeño circuito adaptador de impedancia integrado en el cuerpo del micrófono.",
+        "También es obligatorio activar los +48V cuando intercalas un activador en línea (inline preamp) entre tu micrófono dinámico y la interfaz, como un Cloudlifter CL-1, un Triton Audio FetHead o un sE Electronics DM1 Dynamite. Estos pequeños cilindros aprovechan los 48 voltios de la interfaz para dar entre +20 y +28 dB de empuje limpio, sin dejar pasar esa tensión hacia el micrófono."
+      ],
+      "bullets": [
+        "Micrófonos de condensador de estudio y de cañón (shotgun) conectados por XLR.",
+        "Activadores en línea para micrófonos dinámicos de baja sensibilidad.",
+        "Cajas de inyección directa activas (DI activas) y micrófonos de medición acústica."
+      ]
+    },
+    {
+      "id": "cuando-no-usarlo-y-riesgos",
+      "heading": "Cuándo NO debes activar el +48V y qué equipos corren riesgo",
+      "level": 2,
+      "paragraphs": [
+        "Un micrófono dinámico moderno (como el Shure SM58, SM7B o Røde PodMic) conectado con un cable XLR estándar no se rompe si dejas el +48V activado, pero tampoco gana volumen ni calidad; mantenerlo apagado ahorra energía si grabas con pilas en una grabadora portátil.",
+        "El peligro real aparece en tres escenarios concretos: micrófonos de cinta pasivos antiguos (cuya lámina metálica ultrafina puede quemarse ante un fallo de masa), cables defectuosos con pines cruzados y adaptadores de jack TS (mono desbalanceado) a XLR. Si conectas un teléfono o una salida de línea no balanceada a una entrada XLR con +48V encendido, puedes dañar la salida del dispositivo."
+      ],
+      "callout": {
+        "label": "Regla de oro con interfaces de un solo botón",
+        "text": "En interfaces como la Focusrite Scarlett 2i2 o la Vocaster Two, un único botón +48V activa la corriente en los dos canales XLR a la vez. Si tienes un condensador en el canal 1 y un dinámico moderno en el canal 2, puedes activarlo sin miedo siempre que uses cables XLR balanceados."
+      }
+    },
+    {
+      "id": "orden-correcto-encendido-apagado",
+      "heading": "Orden seguro para conectar, encender y apagar el phantom power",
+      "level": 2,
+      "paragraphs": [
+        "Aunque el equipo profesional soporta pequeñas descargas, conectar un micrófono con el +48V ya encendido genera un chasquido eléctrico fuerte que puede asustar por los auriculares o dañar los tweeters de tus monitores.",
+        "La secuencia segura dura cinco segundos: primero conecta los cables XLR con la ganancia al mínimo; segundo, enciende +48V y espera dos segundos a que se estabilice; por último, ajusta la ganancia. Al terminar, apaga +48V antes de desenchufar."
+      ]
+    },
+    {
+      "id": "diagnostico-rapido-problemas",
+      "heading": "Cómo saber si tu micrófono falla por falta de phantom power",
+      "level": 2,
+      "paragraphs": [
+        "Si un condensador no entrega nada de señal, comprueba que el LED +48V esté encendido y que uses un cable XLR a XLR. Las tomas combo XLR/TRS solo envían +48V por los tres orificios XLR, nunca por el jack central.",
+        "Si escuchas zumbidos o chasquidos con +48V activo, cambia el cable XLR para descartar un fallo de masa en el pin 1 y verifica que tu portátil alimente bien la interfaz sin pasar por un hub USB pasivo."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿El phantom power +48V da calambres o es peligroso tocar el cable?",
+      "answer": "No es peligroso para las personas. Aunque son 48 voltios en corriente continua, la corriente está limitada por resistencias internas de 6,8 kiloohmios a apenas unos pocos miliamperios, totalmente inofensivos al tacto."
+    },
+    {
+      "question": "¿Si activo +48V en un micrófono dinámico sonará más fuerte?",
+      "answer": "No. Un micrófono dinámico pasivo ignora los +48V y no cambia ni su volumen ni su tono. Solo sonará más fuerte si colocas entre medias un activador en línea como un Cloudlifter o FetHead."
+    },
+    {
+      "question": "¿Puedo conectar un micrófono inalámbrico al canal con +48V encendido?",
+      "answer": "La mayoría de receptores modernos traen condensadores de bloqueo en su salida XLR para protegerse, pero por seguridad conviene apagar los +48V cuando conectes un receptor inalámbrico o una mesa externa."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-microfonos-podcast",
+    "shure-sm7b",
+    "shure-mv7-plus",
+    "rode-podmic-usb",
+    "mejores-microfonos-inalambricos-solapa-podcast",
+    "mejores-grabadoras-portatiles-podcast"
+  ]
+}

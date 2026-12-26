@@ -1,0 +1,269 @@
+{
+  "id": 121,
+  "slug": "elgato-facecam-mk2",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "camaras-capturadoras-videopodcast",
+  "title": "Elgato Facecam MK.2: Análisis 1080p60 HDR y Camera Hub",
+  "metaDescription": "Analizamos la Elgato Facecam MK.2: sensor Sony STARVIS, vídeo sin compresión, obturador físico de privacidad y control manual estilo DSLR.",
+  "primaryKeyword": "elgato facecam mk2 analisis",
+  "secondaryKeywords": [
+    "elgato facecam mk2 analisis amazon",
+    "elgato facecam mk2 analisis espana",
+    "elgato facecam mk2 analisis precio",
+    "camaras capturadoras videopodcast"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product) orientada a comparar y elegir Elgato Facecam MK.2, Logitech MX Brio, Elgato Facecam Pro en Amazon.",
+  "amazonBrandsModels": [
+    "Elgato Facecam MK.2",
+    "Logitech MX Brio",
+    "Elgato Facecam Pro",
+    "Logitech StreamCam"
+  ],
+  "gearSpecBadge": {
+    "category": "Webcam Full HD para Videopodcast",
+    "connectivity": "USB-C a USB-A/C · USB 3.0 (5 Gbps)",
+    "gainOrResolution": "1080p60 sin compresión · HDR 1080p60 · Sony STARVIS",
+    "idealRoom": "Escritorios con iluminación controlada y encuadre fijo",
+    "keyAlert": "Sin micrófono integrado ni autoenfoque; diseñada para foco fijo nítido"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-26",
+  "publishedAt": "2027-01-26",
+  "updatedAt": "2027-01-26",
+  "readTime": "9 min de lectura",
+  "wordCount": 1761,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La Elgato Facecam MK.2 es una de las mejores webcams 1080p60 del mercado para videopodcast gracias a su sensor Sony STARVIS, su señal de vídeo sin compresión por USB 3.0 y el control manual completo desde Camera Hub. Suma HDR a 60 fps, obturador físico integrado y memoria interna, superando en fidelidad de color a webcams 4K más caras.",
+  "comparisonTable": {
+    "caption": "Elgato Facecam MK.2 frente a sus rivales directos en Amazon",
+    "headers": [
+      "Modelo",
+      "Resolución y FPS máximos",
+      "Sensor y enfoque",
+      "HDR / Obturador físico",
+      "Enfoque principal"
+    ],
+    "rows": [
+      [
+        "Elgato Facecam MK.2",
+        "1080p a 60 fps (sin compresión)",
+        "Sony STARVIS · Foco fijo (30–120 cm)",
+        "Sí (1080p60 HDR) / Sí integrado",
+        "Videopodcast y streaming con control manual DSLR"
+      ],
+      [
+        "Logitech MX Brio",
+        "4K a 30 fps / 1080p a 60 fps",
+        "Sony STARVIS 8,5 MP · Autoenfoque",
+        "Sí (HDR) / Sí giratorio",
+        "Oficina ejecutiva, reencuadre y versatilidad 4K"
+      ],
+      [
+        "Elgato Facecam Pro",
+        "4K a 60 fps (sin compresión)",
+        "Sony STARVIS 4K · Autoenfoque",
+        "No HDR / Sin obturador",
+        "Producción 4K60 profesional con recortes digitales"
+      ],
+      [
+        "Logitech StreamCam",
+        "1080p a 60 fps (comprimido)",
+        "CMOS estándar · Autoenfoque",
+        "No HDR / Sin obturador",
+        "Creadores principiantes y formato vertical 9:16"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Elgato Facecam MK.2",
+      "badge": "Producto Analizado",
+      "bestFor": "Podcasters y streamers que graban a 1080p60 con luz controlada y priorizan color natural y baja latencia.",
+      "category": "Webcam Profesional Full HD",
+      "connectivity": "USB-C desmontable (USB 3.0 requerido para vídeo sin compresión)",
+      "keySpecHighlight": "1080p60 HDR · Sony STARVIS · Memoria Flash",
+      "priceRange": "135 € – 155 €",
+      "keySpecs": [
+        "Sensor Sony STARVIS CMOS de 1/2,5 pulgadas con lente Elgato Prime de 24 mm f/2.4",
+        "Vídeo Full HD 1080p60 sin compresión (NV12/YUY2) y modo HDR activo hasta 60 fps",
+        "Obturador de privacidad deslizante integrado y soporte de perfil bajo con rosca 1/4\"",
+        "Memoria flash interna para guardar ISO, balance de blancos y exposición en cualquier PC"
+      ],
+      "pros": [
+        "Imagen más nítida y con menor artefacto de compresión que muchas webcams 4K económicas",
+        "Camera Hub permite bloquear exposición, obturación e ISO como una cámara mirrorless",
+        "El soporte de perfil bajo queda al ras del monitor y facilita el contacto visual con la lente"
+      ],
+      "cons": [
+        "No incorpora micrófono (coherente con estudios de podcast, pero exige micro dedicado)",
+        "Sin autoenfoque: si te acercas a menos de 30 cm para enseñar un objeto pequeño pierde nitidez"
+      ],
+      "analysis": "La Elgato Facecam MK.2 refina la primera generación corrigiendo sus dos carencias principales: añade un obturador físico deslizante y estrena un soporte bajo que acerca la lente al borde superior del monitor. Su mayor baza técnica sigue siendo el vídeo sin compresión por USB 3.0 junto al sensor Sony STARVIS. Al evitar la compresión MJPEG agresiva, los tonos de piel mantienen transiciones suaves y las sombras muestran menos ruido en bloque. Con un par de focos LED suaves, el modo HDR a 60 fps equilibra fondos iluminados sin quemar tu rostro.",
+      "queryES": "Elgato Facecam MK.2 webcam 1080p60",
+      "queryUS": "Elgato Facecam MK.2 1080p60 webcam"
+    },
+    {
+      "name": "Logitech MX Brio",
+      "badge": "Alternativa 4K Versátil",
+      "bestFor": "Quienes necesitan resolución 4K para recortes en edición o alternan videollamadas con podcast.",
+      "category": "Webcam 4K de Escritorio",
+      "connectivity": "USB-C a USB-C (cable incluido)",
+      "keySpecHighlight": "4K30 / 1080p60 · Autoenfoque rápido",
+      "priceRange": "190 € – 225 €",
+      "keySpecs": [
+        "Sensor Sony STARVIS de 8,5 megapíxeles con resolución 4K a 30 fps o 1080p a 60 fps",
+        "Autoenfoque continuo rápido y modo Show Mode al inclinar la cámara hacia la mesa",
+        "Doble micrófono con reducción de ruido por formación de haces",
+        "Obturador de privacidad mecánico giratorio integrado en el anillo frontal"
+      ],
+      "pros": [
+        "Resolución 4K real para reencuadrar planos en Premiere o DaVinci sin perder 1080p",
+        "Autoenfoque fiable si muestras productos o libros frente a la lente"
+      ],
+      "cons": [
+        "A 60 fps baja a 1080p con mayor compresión que la Elgato Facecam MK.2",
+        "El software Logi Options+ ofrece menos control granular en LUTs que Camera Hub"
+      ],
+      "analysis": "La Logitech MX Brio compite por espacio en escritorios híbridos de trabajo y creación. Su ventaja indiscutible es la resolución 4K a 30 fps y un autoenfoque veloz que responde bien si muestras productos a cámara. Sin embargo, para grabar videopodcast a 60 fps, la Facecam MK.2 entrega un color más limpio y control manual estable sin respiraciones de enfoque.",
+      "queryES": "Logitech MX Brio webcam 4K",
+      "queryUS": "Logitech MX Brio 4K webcam"
+    },
+    {
+      "name": "Elgato Facecam Pro",
+      "badge": "Alternativa 4K60 Pro",
+      "bestFor": "Estudios que exportan en 4K60 nativo o crean clips verticales 9:16 recortando desde plano general.",
+      "category": "Webcam 4K60 Sin Compresión",
+      "connectivity": "USB-C (USB 3.0 obligatorio)",
+      "keySpecHighlight": "4K a 60 fps · Sensor Sony STARVIS grande",
+      "priceRange": "295 € – 349 €",
+      "keySpecs": [
+        "Primera webcam del mercado capaz de capturar 4K a 60 fps reales por USB",
+        "Sensor Sony STARVIS de 1/1,8 pulgadas con lente equivalente a 21 mm f/2.0",
+        "Autoenfoque seleccionable o enfoque manual por pasos desde Camera Hub",
+        "Paneo, inclinación y zoom digitales sin pérdida al exportar en 1080p"
+      ],
+      "pros": [
+        "Detalle sobresaliente en 4K60 para hacer zoom en momentos clave del podcast",
+        "Mejor captación de luz en habitaciones poco iluminadas gracias al sensor 1/1,8\""
+      ],
+      "cons": [
+        "Cuesta más del doble que la MK.2 y ocupa un volumen considerable sobre el monitor",
+        "No incluye tapa física de privacidad ni compatibilidad con HDR a 60 fps"
+      ],
+      "analysis": "Si grabas un plano abierto en 4K para extraer planos medios y Reels verticales sin perder definición, la Facecam Pro justifica su precio. Para la mayoría de podcasters que publican en 1080p con encuadre fijo, la Facecam MK.2 ofrece un aspecto muy cercano a mitad de presupuesto.",
+      "queryES": "Elgato Facecam Pro 4K60",
+      "queryUS": "Elgato Facecam Pro 4K60 webcam"
+    },
+    {
+      "name": "Logitech StreamCam",
+      "badge": "Alternativa Económica",
+      "bestFor": "Presupuestos ajustados que necesitan rotación física a formato vertical 9:16.",
+      "category": "Webcam Full HD",
+      "connectivity": "Cable USB-C fijo (no desmontable)",
+      "keySpecHighlight": "1080p60 · Giro físico 9:16",
+      "priceRange": "95 € – 115 €",
+      "keySpecs": [
+        "Vídeo 1080p a 60 fps con compresión MJPEG estándar",
+        "Montura magnética que permite girar el cuerpo 90 grados para vídeo vertical",
+        "Autoenfoque con seguimiento facial automático",
+        "Cable USB-C integrado de 1,5 metros"
+      ],
+      "pros": [
+        "Precio más contenido y rotación vertical instantánea sin recortes",
+        "Fácil de configurar para creadores que empiezan"
+      ],
+      "cons": [
+        "El cable fijo no se puede sustituir si necesitas mayor longitud o se daña",
+        "Sensor más pequeño y ruidoso en interiores con luz moderada frente a la MK.2"
+      ],
+      "analysis": "La Logitech StreamCam fue un estándar hace unos años, pero frente a la Facecam MK.2 acusa el paso del tiempo en rango dinámico, limpieza en sombras y flexibilidad de cableado. Solo resulta recomendable si la encuentras muy rebajada y necesitas grabar vertical nativo con frecuencia.",
+      "queryES": "Logitech StreamCam 1080p60",
+      "queryUS": "Logitech StreamCam 1080p60"
+    }
+  ],
+  "sections": [
+    {
+      "id": "sensor-sony-starvis-sin-compresion",
+      "heading": "Sensor Sony STARVIS y vídeo sin compresión: por qué supera a webcams 4K baratas",
+      "level": 2,
+      "paragraphs": [
+        "Muchas webcams económicas presumen de resolución 4K en la caja, pero comprimen la señal agresivamente en formato MJPEG para que quepa por un puerto USB 2.0. El resultado en un podcast de 60 minutos son pieles cerosas, bandas de color en el fondo y retraso respecto al micrófono XLR.",
+        "La Elgato Facecam MK.2 trabaja al revés: prioriza un ancho de banda USB 3.0 limpio para enviar vídeo 1080p a 60 fps sin compresión sobre un sensor Sony STARVIS optimizado para interiores. Al conservar la información de luminancia y color sin macrobloques, la imagen soporta mejor la corrección de color en OBS o DaVinci Resolve y mantiene una nitidez constante en cabello, barba y texto del fondo."
+      ],
+      "callout": {
+        "label": "Requisito de puerto USB",
+        "text": "Conecta la Facecam MK.2 siempre a un puerto USB 3.0 o superior (azul, rojo o USB-C de datos). Si la conectas a un hub USB 2.0 antiguo, la cámara quedará limitada a resoluciones inferiores o perderá fluidez."
+      }
+    },
+    {
+      "id": "hdr-60fps-y-lente-fija",
+      "heading": "HDR a 60 fps y enfoque fijo: ventajas reales en un set de podcast",
+      "level": 2,
+      "paragraphs": [
+        "Una de las mejoras clave de la versión MK.2 respecto a la Facecam original es el soporte de HDR activo manteniendo los 60 cuadros por segundo. En habitaciones con una ventana lateral o luces LED traseras intensas, el HDR evita que el fondo quede reventado en blanco mientras mantiene tu rostro bien expuesto.",
+        "Además, Elgato mantiene la lente Elgato Prime de 24 mm f/2.4 con enfoque fijo calibrado entre 30 y 120 centímetros. En un videopodcast donde gesticulas con las manos o te inclinas hacia el micrófono, el enfoque fijo elimina por completo ese molesto bombeo de autoenfoque que busca continuamente tu mano y desenfoca tu cara."
+      ]
+    },
+    {
+      "id": "camera-hub-y-memoria-flash",
+      "heading": "Elgato Camera Hub y memoria flash: ajustes guardados dentro de la cámara",
+      "level": 2,
+      "paragraphs": [
+        "El software Camera Hub convierte la MK.2 en una pequeña cámara de estudio. Puedes fijar la velocidad de obturación en 1/60 o 1/120 para evitar parpadeos de luces LED baratas, bloquear el balance de blancos en Kelvin exactos (por ejemplo, 5000K acorde a tu foco principal) y limitar el ISO por debajo de 400 para que no aparezca grano.",
+        "Todo ese perfil se graba directamente en la memoria flash interna de la webcam. Si cambias de ordenador portátil a un Mac Studio, o si abres Zoom, Riverside o OBS sin ejecutar Camera Hub en segundo plano, la cámara conserva exactamente tu exposición y colorimetría."
+      ]
+    },
+    {
+      "id": "ergonomia-obturador-y-montura",
+      "heading": "Ergonomía mejorada: obturador físico y montura de perfil bajo",
+      "level": 2,
+      "paragraphs": [
+        "La primera Facecam incluía una tapa de plástico suelta que acababa perdida en un cajón. La MK.2 integra una pestaña deslizante superior que cubre la lente mecánicamente cuando terminas de grabar, algo muy práctico en despachos compartidos.",
+        "También se ha rediseñado el soporte de monitor para que el cuerpo de la cámara baje unos centímetros y quede prácticamente pegado al marco superior de la pantalla. Gracias a su rosca estándar de 1/4 de pulgada, puedes retirarlo en segundos y montarla en un brazo articulado Elgato Master Mount o en un trípode de escritorio para colocarla justo detrás del micrófono."
+      ]
+    },
+    {
+      "id": "para-quien-es-y-cuando-saltar-a-dslr",
+      "heading": "Cuándo basta la Facecam MK.2 y cuándo necesitas una cámara mirrorless",
+      "level": 2,
+      "paragraphs": [
+        "La Elgato Facecam MK.2 es la compra ideal si grabas sentado en tu escritorio, dispones de al menos un foco clave frontal y quieres encender el PC y grabar en diez segundos sin baterías, tarjetas SD ni capturadoras HDMI.",
+        "Solo conviene dar el salto a una Sony ZV-E10 o similar con capturadora Cam Link 4K si buscas desenfoque óptico real de fondo (bokeh) en planos muy abiertos o si grabas mesas presenciales con varios invitados a dos metros de distancia, donde una lente de 24 mm fija se queda algo angular."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Veredicto de compra: ¿merece la pena la Elgato Facecam MK.2?",
+    "paragraphs": [
+      "Por debajo de los 160 euros, la Elgato Facecam MK.2 ofrece el equilibrio más sólido entre calidad de imagen limpia, estabilidad de color y facilidad de uso para videopodcast individual en escritorio. Supera con claridad a webcams clásicas como la Logitech StreamCam y evita los problemas de compresión de modelos 4K económicos.",
+      "Si tu prioridad es grabar a 1080p60 para YouTube, Twitch o Spotify Video con un aspecto cuidado y sin complicarte con baterías ni objetivos intercambiables, es la recomendación directa. Solo plantéate la Logitech MX Brio o la Facecam Pro si necesitas recortar planos en 4K durante la edición."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿La Elgato Facecam MK.2 funciona bien con poca luz?",
+      "answer": "Sí, su sensor Sony STARVIS y la apertura f/2.4 rinden mejor que la media en habitaciones tenues. Aun así, para mantener el ISO bajo y evitar grano en 60 fps, conviene añadir al menos un panel LED suave frontal."
+    },
+    {
+      "question": "¿Es compatible con Mac, Apple Silicon y Linux además de Windows?",
+      "answer": "Sí. Funciona de forma nativa como dispositivo UVC estándar en Windows, macOS (incluidos chips M1, M2, M3 y M4) y Linux. La aplicación Camera Hub está disponible oficialmente para Windows y macOS."
+    },
+    {
+      "question": "¿Incluye micrófono integrado la Elgato Facecam MK.2?",
+      "answer": "No. Elgato eliminó el micrófono a propósito para centrar todo el chasis en la óptica y la disipación térmica del sensor, asumiendo que los creadores usan un micrófono USB o XLR dedicado."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-camaras-videopodcast-4k",
+    "mejores-webcams-4k-podcast-streaming",
+    "mejores-capturadoras-video-hdmi-videopodcast",
+    "como-configurar-obs-studio-videopodcast",
+    "mejores-microfonos-podcast",
+    "mejores-microfonos-inalambricos-solapa-podcast"
+  ]
+}

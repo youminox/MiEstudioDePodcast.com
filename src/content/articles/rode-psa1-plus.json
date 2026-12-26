@@ -1,0 +1,262 @@
+{
+  "id": 181,
+  "slug": "rode-psa1-plus",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "brazos-tripodes-accesorios",
+  "title": "Røde PSA1+: Análisis del Brazo Articulado Más Silencioso",
+  "metaDescription": "Analizamos el Røde PSA1+: muelles internos amortiguados con funda de neopreno, soporta Shure SM7B sin ceder y cero crujidos al moverlo.",
+  "primaryKeyword": "rode psa1 plus analisis opiniones",
+  "secondaryKeywords": [
+    "rode psa1 plus analisis opiniones amazon",
+    "rode psa1 plus analisis opiniones espana",
+    "rode psa1 plus analisis opiniones precio",
+    "brazos tripodes accesorios"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product) orientada a comparar y elegir Røde PSA1+, Elgato Wave Mic Arm LP, Elgato Wave Mic Arm en Amazon.",
+  "amazonBrandsModels": [
+    "Røde PSA1+",
+    "Elgato Wave Mic Arm LP",
+    "Elgato Wave Mic Arm",
+    "Shure SH-BROADCAST1"
+  ],
+  "gearSpecBadge": {
+    "category": "Brazo Articulado Broadcast de Paralelogramo",
+    "connectivity": "Rosca 3/8\" + adaptador 5/8\" · Pinza C-Clamp + inserto pasacables",
+    "gainOrResolution": "Carga 94 g – 1,2 kg · Alcance horizontal 94 cm / vertical 86 cm",
+    "idealRoom": "Estudios con micrófonos pesados (SM7B, PodMic) que exigen silencio absoluto",
+    "keyAlert": "Los micrófonos muy ligeros (< 150 g) sin shockmount pueden hacer que el brazo suba"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-25",
+  "publishedAt": "2027-02-25",
+  "updatedAt": "2027-02-25",
+  "readTime": "8 min de lectura",
+  "wordCount": 1620,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Røde PSA1+ es el brazo articulado de referencia cuando grabas con micrófonos pesados como el Shure SM7B o el Røde PodMic y quieres mover el micro en directo sin que se escuchen muelles metálicos. Su sistema de paralelogramo amortiguado, cubierto por una funda de neopreno antirruido, soporta hasta 1,2 kg sin ceder un milímetro y mantiene el ángulo del micrófono constante al subirlo o bajarlo.",
+  "comparisonTable": {
+    "caption": "Røde PSA1+ frente a los principales brazos articulados profesionales en Amazon",
+    "headers": [
+      "Modelo",
+      "Carga soportada",
+      "Tipo de brazo",
+      "Gestión de cables",
+      "Silencio al reajustar"
+    ],
+    "rows": [
+      [
+        "Røde PSA1+",
+        "94 g – 1,2 kg",
+        "Alto (paralelogramo con muelles amortiguados)",
+        "Clips integrados USB/XLR",
+        "Sobresaliente: cero resonancia de muelles"
+      ],
+      [
+        "Elgato Wave Mic Arm LP",
+        "Hasta 2 kg",
+        "Perfil bajo (pasa por debajo del monitor)",
+        "Canal magnético oculto",
+        "Muy bueno (fricción hidráulica/mecánica)"
+      ],
+      [
+        "Elgato Wave Mic Arm",
+        "250 g – 1 kg",
+        "Alto con elevador de 15 cm incluido",
+        "Canal magnético oculto",
+        "Muy bueno (requiere contrapeso con micros ligeros)"
+      ],
+      [
+        "Shure SH-BROADCAST1",
+        "Hasta 2 kg",
+        "Alto articulado sin muelles externos",
+        "Canal interno oculto",
+        "Bueno, aunque menos fluido en ajustes finos"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Røde PSA1+",
+      "badge": "Producto Analizado",
+      "bestFor": "Locutores con micrófonos dinámicos pesados que ajustan la posición durante la grabación y buscan suavidad total.",
+      "category": "Brazo Articulado de Estudio",
+      "connectivity": "Rosca 3/8\" y adaptador 5/8\", pinza escritorio (hasta 70 mm) + base empotrable",
+      "keySpecHighlight": "Soporta 1,2 kg · Neopreno antirruido · 94 cm alcance",
+      "priceRange": "115 € – 135 €",
+      "keySpecs": [
+        "Diseño de paralelogramo con muelles internos totalmente recubiertos de goma y funda de neopreno",
+        "Rango de carga oficial de 94 gramos a 1,2 kilogramos sin necesidad de apretar tornillos laterales",
+        "Alcance horizontal de 940 mm y vertical de 860 mm con giro libre de 360 grados",
+        "Incluye pinza C-Clamp acolchada y base de montaje perforado en mesa"
+      ],
+      "pros": [
+        "Absorbe por completo el sonido metálico de los muelles al mover el brazo con el micro abierto",
+        "Mantiene el Shure SM7B o el Røde PodMic clavados donde los dejas sin caerse con los meses",
+        "Pinza con apertura muy generosa (hasta 70 mm) y clips para cable grueso XLR"
+      ],
+      "cons": [
+        "No incluye canaleta magnética cerrada; los cables van sujetos por clips exteriores",
+        "Si el micrófono pesa menos de 150 g sin araña, puede tender a flotar ligeramente hacia arriba"
+      ],
+      "analysis": "El PSA1 original ya era el estándar de facto en estudios de radio y podcast, pero tenía dos pegas conocidas: sus muelles metálicos expuestos podían resonar como un 'boing' si los rozabas al hablar y el brazo cabeceaba con micrófonos muy ligeros. El Røde PSA1+ corrige ambos puntos desde el chasis. Al recubrir toda la estructura interna con amortiguación de goma y envolverla en neopreno negro, puedes recolocar un Shure SM7B en mitad de una entrevista en directo sin que la cápsula recoja crujidos mecánicos. Además, su cinemática de paralelogramo conserva la inclinación exacta de la cápsula respecto a tu boca cuando acercas o apartas el brazo.",
+      "queryES": "Rode PSA1+ brazo microfono",
+      "queryUS": "Rode PSA1+ boom arm"
+    },
+    {
+      "name": "Elgato Wave Mic Arm LP",
+      "badge": "Rey del Perfil Bajo",
+      "bestFor": "Videopodcasts y streaming donde no quieres que el brazo tape tu cara ni el monitor en cámara.",
+      "category": "Brazo Articulado Low Profile",
+      "connectivity": "Roscas 1/4\", 3/8\" y 5/8\" · Pinza hasta 60 mm",
+      "keySpecHighlight": "Perfil bajo · Canaleta magnética · Hasta 2 kg",
+      "priceRange": "90 € – 105 €",
+      "keySpecs": [
+        "Diseño horizontal de perfil bajo que discurre por debajo de la línea de los monitores",
+        "Canaleta superior magnética para esconder por completo el cable XLR o USB",
+        "Soporta hasta 2 kg con articulación de rótula esférica"
+      ],
+      "pros": [
+        "Deja el plano de cámara completamente limpio sin barras cruzando por delante del pecho",
+        "Cableado 100 % oculto con tapas imantadas"
+      ],
+      "cons": [
+        "Tiene menos alcance vertical si alguna vez quieres grabar de pie o por encima de pantallas altas"
+      ],
+      "analysis": "Si grabas vídeo frente a cámara y priorizas que el brazo desaparezca del encuadre pasando bajo el monitor, el Elgato Wave Mic Arm LP es la alternativa más estética. En cambio, si buscas entrar desde un lateral por encima de obstáculos o mover el micro con un dedo hacia arriba y abajo sin aflojar perillas, el Røde PSA1+ es mucho más fluido.",
+      "queryES": "Elgato Wave Mic Arm LP brazo",
+      "queryUS": "Elgato Wave Mic Arm LP"
+    },
+    {
+      "name": "Elgato Wave Mic Arm",
+      "badge": "Alternativa Alta con Canaleta",
+      "bestFor": "Setups con micrófono por encima de monitores que priorizan cables ocultos en canaleta magnética.",
+      "category": "Brazo Articulado Alto",
+      "connectivity": "Roscas 1/4\", 3/8\" y 5/8\" · Elevador de 15 cm incluido",
+      "keySpecHighlight": "Cables ocultos · Elevador 15 cm · Contrapeso",
+      "priceRange": "95 € – 115 €",
+      "keySpecs": [
+        "Incluye extensión vertical de 15 cm para librar monitores grandes",
+        "Canaleta magnética integrada en ambos tramos",
+        "Contrapeso desmontable incluido para equilibrar micrófonos ligeros"
+      ],
+      "pros": [
+        "Estética más limpia en cables que el PSA1+",
+        "Sube muy alto gracias al extensor incluido"
+      ],
+      "cons": [
+        "Soporta algo menos de peso máximo (1 kg) y la rotación es menos sedosa que en el Røde"
+      ],
+      "analysis": "El Elgato Wave Mic Arm alto compite cara a cara en precio con el PSA1+. Gana en ocultación de cables gracias a sus tapas magnéticas, pero el Røde PSA1+ sigue teniendo una sensación mecánica más sólida y silenciosa cuando cargas un micrófono pesado con shockmount.",
+      "queryES": "Elgato Wave Mic Arm brazo alto",
+      "queryUS": "Elgato Wave Mic Arm"
+    },
+    {
+      "name": "Shure SH-BROADCAST1",
+      "badge": "Alternativa Robusta Shure",
+      "bestFor": "Usuarios del ecosistema Shure SM7B / MV7+ que buscan un brazo clásico de tubo cerrado.",
+      "category": "Brazo Articulado Broadcast",
+      "connectivity": "Rosca 5/8\" estándar · Pinza hasta 55 mm",
+      "keySpecHighlight": "Hasta 2 kg · Canal interno oculto",
+      "priceRange": "110 € – 130 €",
+      "keySpecs": [
+        "Construcción metálica pesada con muelle interno oculto",
+        "Canaleta de goma integrada para cable XLR",
+        "Capacidad de carga de hasta 2 kilogramos"
+      ],
+      "pros": [
+        "Diseñado específicamente para aguantar el peso del Shure SM7B sin esfuerzo",
+        "Extensión generosa de 94 cm"
+      ],
+      "cons": [
+        "Menos suave en movimientos continuos en directo que el PSA1+"
+      ],
+      "analysis": "Es una opción sólida para dejar el micrófono fijo en una posición, aunque el Røde PSA1+ resulta más silencioso y agradable si apartas y acercas el brazo varias veces al día.",
+      "queryES": "Shure SH-BROADCAST1 brazo microfono",
+      "queryUS": "Shure SH-BROADCAST1 mic boom arm"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-importa-el-brazo",
+      "heading": "Por qué un brazo barato de 20 € arruina un buen micrófono",
+      "level": 2,
+      "paragraphs": [
+        "Es habitual ver en estudios caseros un micrófono de 300 euros colgado de un brazo de tijera de 20 euros que chirría cada vez que tocas la mesa. Esos brazos económicos tienen muelles metálicos expuestos que actúan literalmente como una cámara de reverberación mecánica: cualquier roce con el codo o vibración del teclado viaja directo hasta la cápsula del micrófono.",
+        "Además, en cuanto les cuelgas un dinámico pesado como el Røde PodMic (937 g) o el Shure SM7B (765 g), las bisagras ceden lentamente a mitad del episodio y acabas encorvado persiguiendo el micrófono hacia abajo."
+      ]
+    },
+    {
+      "id": "neopreno-y-paralelogramo",
+      "heading": "Funda de neopreno y muelles amortiguados: silencio real en directo",
+      "level": 2,
+      "paragraphs": [
+        "El Røde PSA1+ envuelve toda la estructura interna de paralelogramo en una funda de neopreno negra con tacto acolchado. Más allá de darle un aspecto profesional en cámara sin muelles brillantes a la vista, esa cubierta más las juntas de goma internas eliminan las resonancias metálicas.",
+        "Durante nuestras pruebas y en uso diario de estudio, puedes estirar el brazo, girarlo 90 grados para ceder el turno o subirlo tras terminar de grabar sin tener que aflojar ni apretar ninguna rueda de bloqueo. El micrófono mantiene exactamente la orientación vertical que hayas fijado en la rótula."
+      ],
+      "callout": {
+        "label": "Compatibilidad con cables XLR y USB",
+        "text": "Los clips integrados en los laterales del neopreno sujetan tanto cables XLR gruesos como cables USB-C finos sin aplastarlos y permiten dejar un bucle flexible en el codo superior."
+      }
+    },
+    {
+      "id": "rango-peso-y-pinza",
+      "heading": "Rango de carga (94 g a 1,2 kg) y fijación en mesas gruesas",
+      "level": 2,
+      "paragraphs": [
+        "A diferencia de brazos que solo funcionan bien a partir de medio kilo, el PSA1+ equilibra desde cápsulas ligeras de 94 gramos hasta pesos pesados de 1,2 kilogramos. Eso sí, si montas un condensador ultraligero sin araña antivibración ni filtro antipop, conviene añadir un pequeño peso o apretar ligeramente la fricción de la rótula para que no suba solo.",
+        "En la caja incluye dos sistemas de montaje: una pinza C-Clamp acolchada que abre hasta 70 milímetros (sirve incluso en escritorios de madera maciza gruesa) y un casquillo pasante por si prefieres taladrar un agujero en la mesa."
+      ],
+      "bullets": [
+        "Alcance horizontal de 94 cm: cruza cómodamente desde la parte trasera de un escritorio profundo hasta tu boca.",
+        "Incluye adaptador de rosca 3/8\" a 5/8\" para cualquier soporte Shure, Røde, Elgato o Audio-Technica."
+      ]
+    },
+    {
+      "id": "colocacion-en-camara-y-ajuste-rotula",
+      "heading": "Colocación óptima en videopodcast y ajuste de la rótula sin estorbar",
+      "level": 2,
+      "paragraphs": [
+        "Aunque el Røde PSA1+ es un brazo alto pensado para librar monitores, en videopodcast conviene anclar la pinza en un lateral del escritorio y entrar hacia la boca formando un ángulo de 45 grados por debajo de la línea de los ojos. De este modo, la cápsula queda a 10–15 cm de tu boca para lograr un sonido íntimo sin tapar tus ojos ni partir el encuadre frente a la cámara.",
+        "Al instalar el cable XLR o USB en los clips del neopreno, deja siempre una pequeña holgura en forma de «S» en la articulación superior antes de conectarlo al micrófono. Si dejas el cable tenso, tirará de la rótula cuando extiendas el brazo y transmitirá ruidos de roce cada vez que reajustes la altura; si usas una araña pesada como la Røde PSM1 o un Shure SM7B, aprieta la palomilla de la rótula lo justo para fijar la inclinación sin forzar la rosca."
+      ],
+      "bullets": [
+        "Evita apoyar el brazo sobre la parte trasera central del escritorio si grabas de frente con plano abierto.",
+        "Gira el soporte base 360° al terminar de grabar para apartar el micrófono hacia un lado sin desmontar nada."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Veredicto de compra: ¿Røde PSA1+ o Elgato Wave Mic Arm LP?",
+    "paragraphs": [
+      "Elige el Røde PSA1+ si quieres el brazo más suave, silencioso y duradero del mercado para mover el micrófono con una mano, si tienes que pasar por encima de una interfaz o teclado alto, o si usas micrófonos pesados como el Shure SM7B o el Røde PodMic.",
+      "Elige en cambio el Elgato Wave Mic Arm LP (perfil bajo) si grabas videopodcast con planos frontales y tu prioridad absoluta es que el brazo entre por debajo de la línea de los hombros sin cruzar por delante del pecho o del monitor."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El Røde PSA1+ aguanta sin problema un Shure SM7B o un SM7dB?",
+      "answer": "Sí. El Shure SM7B pesa unos 765 gramos (y el SM7dB unos 837 g), muy por debajo del límite máximo de 1,2 kg del PSA1+, por lo que lo sostiene firme sin cabeceos."
+    },
+    {
+      "question": "¿Se puede lavar o quitar la funda de neopreno del PSA1+?",
+      "answer": "La funda lleva cremallera y se puede retirar para limpiarla o acceder a los brazos metálicos, aunque no hace falta quitarla para instalar el cableado porque los clips van por fuera."
+    },
+    {
+      "question": "¿Sirve para el Røde PodMic o el Shure MV7+ sin adaptadores extra?",
+      "answer": "Sí. El PSA1+ trae rosca de 3/8\" y el adaptador de 5/8\" en la caja, cubriendo directamente tanto micrófonos europeos como americanos."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-brazos-articulados-microfono-podcast",
+    "mejores-tripodes-soportes-camara-podcast",
+    "mejores-teleprompters-camaras-podcast",
+    "como-colocar-brazo-microfono-sin-tapar-cara",
+    "mejores-microfonos-podcast",
+    "mejores-microfonos-inalambricos-solapa-podcast"
+  ]
+}

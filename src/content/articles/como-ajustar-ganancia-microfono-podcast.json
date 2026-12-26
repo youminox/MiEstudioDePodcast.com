@@ -1,0 +1,195 @@
+{
+  "id": 38,
+  "slug": "como-ajustar-ganancia-microfono-podcast",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "microfonos-podcast",
+  "title": "Cómo Ajustar la Ganancia del Micrófono para Podcast (-12 dB)",
+  "metaDescription": "Aprende la diferencia entre ganancia y volumen, el nivel exacto en dBFS al grabar voz hablada y cómo evitar saturación y soplido de fondo.",
+  "primaryKeyword": "como ajustar ganancia microfono podcast db",
+  "secondaryKeywords": [
+    "como ajustar ganancia microfono podcast db guia",
+    "como ajustar ganancia microfono podcast db estudio podcast",
+    "microfonos podcast"
+  ],
+  "searchIntentSummary": "Intención educativa y técnica paso a paso para resolver: como ajustar ganancia microfono podcast db.",
+  "amazonBrandsModels": [],
+  "gearSpecBadge": {
+    "category": "Calibración de Señal y Gain Staging",
+    "connectivity": "Aplicable a interfaces XLR y micrófonos USB",
+    "gainOrResolution": "Objetivo de grabación: -18 a -12 dBFS (picos máx. -6 dBFS)",
+    "idealRoom": "Cualquier estudio doméstico antes de aplicar compresión",
+    "keyAlert": "Grabar a 0 dBFS provoca recorte digital irreversible; siempre deja margen de seguridad"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-26",
+  "publishedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "readTime": "6 min de lectura",
+  "wordCount": 1160,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para grabar un podcast con sonido limpio y margen ante risas repentinas, ajusta la ganancia de tu interfaz o micrófono USB para que tu voz hablada normal oscile entre -18 dBFS y -12 dBFS en el medidor del DAW, sin que los picos fuertes superen los -6 dBFS. Nunca intentes alcanzar los 0 dBFS durante la grabación.",
+  "comparisonTable": {
+    "caption": "Tabla práctica de niveles en dBFS para grabar y editar un podcast",
+    "headers": [
+      "Zona del medidor (dBFS)",
+      "Qué significa en tu grabación",
+      "Acción recomendada"
+    ],
+    "rows": [
+      [
+        "Por debajo de -24 dBFS",
+        "Señal demasiado baja",
+        "Sube la ganancia del previo o acércate a 8–12 cm del micro"
+      ],
+      [
+        "-18 dBFS a -12 dBFS",
+        "Zona óptima de voz hablada",
+        "Mantén aquí tu conversación normal; relación señal-ruido limpia"
+      ],
+      [
+        "-10 dBFS a -6 dBFS",
+        "Margen de seguridad (headroom)",
+        "Aceptable solo en risas, énfasis o palabras más fuertes"
+      ],
+      [
+        "-3 dBFS a 0 dBFS",
+        "Peligro de saturación / clipping",
+        "Baja la ganancia de inmediato; riesgo de distorsión digital"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Focusrite Scarlett 2i2 (4.ª Generación)",
+      "badge": "Referencia Ganancia Limpia",
+      "bestFor": "Locutores con micrófonos dinámicos exigentes que necesitan hasta 69 dB sin ruido de piso.",
+      "category": "Interfaz de Audio USB-C",
+      "connectivity": "2x XLR · USB-C",
+      "keySpecHighlight": "69 dB de ganancia · Auto Gain + Clip Safe",
+      "priceRange": "175 € – 195 €",
+      "keySpecs": [
+        "Previos de micrófono con 69 dB de rango de ganancia utilizable",
+        "Función Auto Gain que calibra el nivel de entrada en 10 segundos",
+        "Modo Clip Safe que reduce la ganancia automáticamente si detecta riesgo de saturación"
+      ],
+      "pros": [
+        "Mueve micrófonos como el Shure SM7B o Røde PodMic sin necesidad de activador externo",
+        "Aros Halo LED alrededor de la rueda para ver el nivel sin mirar la pantalla"
+      ],
+      "cons": [
+        "Precio superior a interfaces básicas de 50 dB de ganancia"
+      ],
+      "analysis": "Un ejemplo práctico de cómo el hardware moderno facilita la calibración: sus 69 dB permiten alcanzar los -12 dBFS en micrófonos dinámicos duros sin llevar el potenciómetro a zona de silbido, y Clip Safe protege contra picos inesperados.",
+      "queryES": "Focusrite Scarlett 2i2 4th Gen interfaz audio",
+      "queryUS": "Focusrite Scarlett 2i2 4th Gen audio interface"
+    },
+    {
+      "name": "Triton Audio FetHead",
+      "badge": "Solución para Interfaces Básicas",
+      "bestFor": "Quienes ya tienen una interfaz de 50 dB y escuchan soplido al subir la ganancia.",
+      "category": "Preamplificador en Línea",
+      "connectivity": "XLR Macho-Hembra (usa +48V)",
+      "keySpecHighlight": "+27 dB de ganancia limpia · Ultra bajo ruido",
+      "priceRange": "69 € – 79 €",
+      "keySpecs": [
+        "Aporta +27 dB de amplificación limpia antes del previo de la interfaz",
+        "Se alimenta con los +48V Phantom sin dejar pasar tensión al micrófono dinámico",
+        "Conexión directa al conector XLR del micrófono sin cables adicionales"
+      ],
+      "pros": [
+        "Permite bajar la rueda de ganancia de tu interfaz al 50–60 % eliminando el silbido térmico",
+        "Más compacto y económico que un Cloudlifter CL-1"
+      ],
+      "cons": [
+        "No sirve para micrófonos de condensador porque bloquea los +48V hacia la cápsula"
+      ],
+      "analysis": "Si al calibrar tu micrófono dinámico hasta -12 dBFS notas que debes girar la rueda al máximo y aparece un siseo constante, el FetHead inyecta 27 dB limpios para que tu interfaz trabaje descansada.",
+      "queryES": "Triton Audio FetHead preamplificador microfono",
+      "queryUS": "Triton Audio FetHead in-line microphone preamp"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencia-ganancia-y-volumen",
+      "heading": "Diferencia real entre ganancia (Gain) y volumen de escucha",
+      "level": 2,
+      "paragraphs": [
+        "Confundir la ganancia con el volumen es el motivo número uno de las grabaciones distorsionadas o llenas de ruido. La ganancia controla la sensibilidad de entrada del preamplificador antes de convertir tu voz en datos digitales: determina cuánta señal entra al archivo grabado.",
+        "El volumen (de auriculares o monitores) solo regula la potencia con la que tú escuchas esa señal ya capturada. Si te oyes bajo en los cascos, sube primero la rueda de auriculares, nunca la ganancia del micrófono más allá de su nivel óptimo en el medidor."
+      ]
+    },
+    {
+      "id": "por-que-menos-12-dbfs",
+      "heading": "Por qué -12 dBFS es el estándar de oro al grabar voz hablada",
+      "level": 2,
+      "paragraphs": [
+        "En audio digital, 0 dBFS representa el techo absoluto antes de que la onda se corte en cuadrado (clipping), generando un crujido áspero imposible de reparar en edición. A diferencia de la cinta analógica, lo digital no perdona pasarse del límite.",
+        "Grabar a 24 bits con tu voz normal entre -18 y -12 dBFS deja un margen de seguridad de 12 decibelios para absorber risas o golpes de entusiasmo sin saturar, manteniendo el ruido de fondo decenas de decibelios por debajo. Después, en posproducción, el compresor y el limitador subirán la sonoridad final hasta los -16 LUFS que piden Spotify y Apple Podcasts."
+      ]
+    },
+    {
+      "id": "paso-a-paso-calibrar-ganancia",
+      "heading": "Método paso a paso para ajustar la ganancia en 60 segundos",
+      "level": 2,
+      "paragraphs": [
+        "Antes de grabar un episodio, realiza siempre esta prueba rápida con la posición exacta en la que vas a hablar durante el programa, manteniendo entre 8 y 12 centímetros respecto a la rejilla del micrófono.",
+        "Si el potenciómetro de tu interfaz supera el 85 % de su recorrido para llegar a -12 dBFS y escuchas un silbido blanco constante en silencio, estás forzando el previo: acércate más al micrófono o valora añadir un preamplificador en línea."
+      ],
+      "bullets": [
+        "1. Pon la rueda de ganancia al mínimo y habla leyendo un párrafo real de tu guion con tu tono natural.",
+        "2. Sube el mando poco a poco mirando el medidor del DAW (Audacity, Reaper, Riverside o GarageBand) hasta que el cuerpo de la voz ronde -15 a -12 dBFS.",
+        "3. Suelta una risa fuerte o una frase enfática: comprueba que el pico máximo se quede en -6 dBFS o por debajo.",
+        "4. Quédate en silencio cinco segundos y verifica que el ruido de fondo del cuarto caiga por debajo de -50 dBFS."
+      ]
+    },
+    {
+      "id": "errores-frecuentes-windows-macos",
+      "heading": "El ajuste oculto en Windows y macOS que arruina tu ganancia",
+      "level": 2,
+      "paragraphs": [
+        "Si utilizas un micrófono USB (o algunas interfaces conectadas por USB-C), el sistema operativo dispone de un deslizador propio de volumen de entrada que actúa sobre la ganancia digital o analógica del dispositivo.",
+        "En Windows, entra en Configuración de sonido y desactiva la casilla que permite a aplicaciones como Zoom, Discord o Teams tomar el control exclusivo y ajustar automáticamente el micrófono. Si la dejas activa, una videollamada puede subir tu ganancia al 100 % sin avisar."
+      ],
+      "callout": {
+        "label": "Consejo para grabaciones remotas",
+        "text": "Desactiva siempre el ajuste automático de volumen de micrófono dentro de Zoom, Riverside o Discord cuando ya hayas calibrado tu interfaz a -12 dBFS."
+      }
+    },
+    {
+      "id": "que-hacer-si-ya-grabaste-bajo-o-saturado",
+      "heading": "Qué hacer si ya grabaste demasiado bajo o con saturación",
+      "level": 2,
+      "paragraphs": [
+        "Si tu pista quedó grabada a -25 dBFS en formato 24 bits, no entres en pánico: aplica una ganancia digital limpia (Clip Gain o Normalizar a -12 dBFS) antes de comprimir y comprueba cuánto ruido de piso sube junto con la voz.",
+        "Por el contrario, si la onda tocó los 0 dBFS y suena rota en los picos, ningún plugin hace milagros completos, aunque herramientas de reparación espectral como iZotope RX De-clip pueden suavizar las crestas recortadas para hacer el episodio escuchable."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué mi podcast suena mucho más bajo que Spotify si lo grabé a -12 dBFS?",
+      "answer": "Porque -12 dBFS es el nivel de captura crudo para proteger la grabación. Al finalizar la edición debes aplicar compresión y un limitador para llevar el volumen percibido integrado a -16 LUFS (estéreo) o -19 LUFS (mono)."
+    },
+    {
+      "question": "¿Puedo grabar a -12 dBFS si mi interfaz es de 16 bits?",
+      "answer": "Sí, aunque a 16 bits conviene apuntar más cerca de -12 a -9 dBFS para alejar la voz del ruido de cuantización. Siempre que tu equipo lo permita, selecciona 24 bits y 48 kHz en la configuración del proyecto."
+    },
+    {
+      "question": "¿Subir el micrófono en Audacity o Premiere es lo mismo que subir la ganancia?",
+      "answer": "No. Subir el volumen en el programa amplifica tanto tu voz como el ruido electrónico ya grabado; ajustar bien la ganancia analógica al principio maximiza la señal limpia frente al ruido."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-microfonos-podcast",
+    "shure-sm7b",
+    "shure-mv7-plus",
+    "rode-podmic-usb",
+    "mejores-microfonos-inalambricos-solapa-podcast",
+    "mejores-grabadoras-portatiles-podcast"
+  ]
+}

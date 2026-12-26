@@ -1,0 +1,191 @@
+{
+  "id": 230,
+  "slug": "cesion-derechos-imagen-voz-invitados-podcast",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "microfonos-inalambricos-grabadoras",
+  "title": "Autorización de Derechos de Imagen y Voz para Invitados",
+  "metaDescription": "Qué cláusulas básicas conviene acordar por escrito o audio antes de publicar entrevistas y clips promocionales en España y Latinoamérica.",
+  "primaryKeyword": "autorizacion derechos imagen voz invitado podcast",
+  "secondaryKeywords": [
+    "autorizacion derechos imagen voz invitado podcast guia",
+    "autorizacion derechos imagen voz invitado podcast estudio podcast",
+    "microfonos inalambricos grabadoras"
+  ],
+  "searchIntentSummary": "Intención educativa y técnica paso a paso para resolver: autorizacion derechos imagen voz invitado podcast.",
+  "amazonBrandsModels": [],
+  "gearSpecBadge": {
+    "category": "Gestión Legal y Producción de Entrevistas",
+    "connectivity": "Aplicable a grabaciones presenciales y remotas (Riverside / Zoom)",
+    "gainOrResolution": "Registro en PDF firmado o consentimiento grabado en WAV/MP4",
+    "idealRoom": "Cualquier estudio de entrevistas de audio o videopodcast",
+    "keyAlert": "Artículo informativo: consulta con un abogado local para contratos de alto alcance"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-21",
+  "publishedAt": "2027-03-21",
+  "updatedAt": "2027-03-21",
+  "readTime": "6 min de lectura",
+  "wordCount": 1118,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Antes de publicar una entrevista de podcast o extraer clips verticales para redes sociales, conviene contar con una autorización expresa de cesión de derechos de imagen y voz del invitado. Aunque la participación voluntaria implica cierto consentimiento tácito, un acuerdo breve por escrito (correo electrónico o documento de una página) o una declaración grabada al inicio de la sesión evita reclamaciones si el programa monetiza con patrocinadores, edita fragmentos o reutiliza el contenido en campañas promocionales.",
+  "comparisonTable": {
+    "caption": "Formas habituales de documentar el consentimiento del invitado",
+    "headers": [
+      "Método de autorización",
+      "Validez práctica",
+      "Fricción para el invitado",
+      "Cuándo usarlo"
+    ],
+    "rows": [
+      [
+        "Documento PDF / firma digital (DocuSign, PandaDoc)",
+        "Muy alta y clara ante terceros",
+        "Media (requiere firma previa)",
+        "Invitados corporativos, marcas o videopodcast monetizado"
+      ],
+      [
+        "Confirmación por correo electrónico",
+        "Alta si detalla usos y plataformas",
+        "Baja (responder un email)",
+        "Podcasts independientes y entrevistas ágiles"
+      ],
+      [
+        "Consentimiento grabado al inicio (audio/vídeo)",
+        "Útil como respaldo complementario",
+        "Muy baja (15 segundos antes de empezar)",
+        "Grabaciones callejeras, ferias o charlas improvisadas"
+      ],
+      [
+        "Sin acuerdo previo (solo invitación verbal)",
+        "Baja ante conflictos de edición o anuncios",
+        "Nula, pero alto riesgo",
+        "No recomendable en programas públicos"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Røde Wireless PRO",
+      "badge": "Grabación Segura en Exteriores",
+      "bestFor": "Grabar entrevistas rápidas en eventos y registrar la autorización verbal del invitado en 32-bit float.",
+      "category": "Sistema Inalámbrico Doble",
+      "connectivity": "USB-C, TRS 3,5 mm, Timecode",
+      "keySpecHighlight": "32-bit float interno · Código de tiempo",
+      "priceRange": "360 € – 410 €",
+      "keySpecs": [
+        "Más de 40 horas de grabación interna de respaldo directamente en los transmisores",
+        "Sincronización por código de tiempo para entrevistas multicámara fuera del estudio",
+        "Incluye dos micrófonos lavalier profesionales y estuche de carga"
+      ],
+      "pros": [
+        "Permite grabar entrevistas en ferias con audio de respaldo sin riesgo de cortes",
+        "Fácil de guardar la toma inicial de consentimiento junto al archivo maestro"
+      ],
+      "cons": [
+        "Precio elevado si solo grabas en estudio fijo"
+      ],
+      "analysis": "Cuando haces entrevistas itinerantes en congresos o eventos presenciales con un sistema como el Røde Wireless PRO, grabar 15 segundos iniciales con el nombre del invitado y su conformidad de emisión te da un respaldo inmediato asociado al propio archivo maestro.",
+      "queryES": "Rode Wireless PRO microfono inalambrico",
+      "queryUS": "Rode Wireless PRO wireless microphone"
+    },
+    {
+      "name": "Zoom PodTrak P4",
+      "badge": "Archivo Multipista Portátil",
+      "bestFor": "Guardar pistas WAV independientes de cada interlocutor en tarjeta SD como registro íntegro.",
+      "category": "Grabadora Multipista de 4 Canales",
+      "connectivity": "4x XLR, TRRS, USB, SD",
+      "keySpecHighlight": "4 pistas independientes + mezcla estéreo",
+      "priceRange": "155 € – 190 €",
+      "keySpecs": [
+        "Graba cada micrófono en un archivo WAV separado dentro de la tarjeta SD",
+        "Permite conservar la grabación íntegra sin editar como prueba de contexto ante dudas",
+        "Funciona con pilas AA o batería USB externa en cualquier ubicación"
+      ],
+      "pros": [
+        "Mantiene la sesión completa intacta aunque luego publiques solo un extracto editado",
+        "Cuatro salidas de auriculares independientes para el equipo"
+      ],
+      "cons": [
+        "Grabación limitada a 16-bit / 44,1 kHz"
+      ],
+      "analysis": "Conservar el archivo bruto sin cortes de una entrevista junto al correo o documento de autorización protege al productor frente a malentendidos sobre citas sacadas de contexto.",
+      "queryES": "Zoom PodTrak P4 grabadora podcast",
+      "queryUS": "Zoom PodTrak P4 podcast recorder"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-pedir-autorizacion",
+      "heading": "Por qué no basta con que el invitado acepte sentarse frente al micrófono",
+      "level": 2,
+      "paragraphs": [
+        "Muchas personas asumen que si un invitado entra en una videollamada de Riverside o se sienta en el estudio, ya puedes hacer cualquier cosa con su imagen y su voz. En la práctica, la ley distingue entre participar en una entrevista y ceder derechos de explotación comercial, edición en fragmentos cortos o uso en anuncios patrocinados.",
+        "Sin un acuerdo mínimo, un invitado puede arrepentirse semanas después al ver un clip viral con comentarios polémicos y exigir la retirada inmediata del episodio completo, o cuestionar que su rostro aparezca junto a la marca de un patrocinador del programa. Tener las reglas claras desde el principio protege tanto al creador como al propio invitado."
+      ]
+    },
+    {
+      "id": "clausulas-esenciales-cesion",
+      "heading": "Las 5 cláusulas básicas que debe incluir tu autorización",
+      "level": 2,
+      "paragraphs": [
+        "No necesitas un contrato de diez páginas que asuste a los invitados antes de grabar. Un texto claro de media página (o un correo de confirmación bien redactado) debe cubrir cinco puntos concretos para evitar lagunas en España y Latinoamérica:"
+      ],
+      "bullets": [
+        "Alcance de plataformas y clips: permiso expreso para publicar el episodio completo en audio y vídeo (Spotify, Apple Podcasts, YouTube) y extraer fragmentos cortos para redes sociales o boletines.",
+        "Edición y montaje: facultad del programa para cortar silencios, corregir errores técnicos o editar el orden por motivos de duración sin alterar el sentido de las declaraciones.",
+        "Monetización y patrocinios: aclaración de que la participación no es remunerada (si es el caso) y que el episodio puede incluir publicidad o menciones comerciales del podcast.",
+        "Duración y ámbito territorial: cesión mundial y por tiempo indefinido (o salvo revocación justificada pactada) de los derechos de reproducción y comunicación pública.",
+        "Protección de datos y derecho de retirada: información básica sobre quién es el responsable de la grabación y cómo solicitar correcciones si hubo un dato confidencial dicho por error."
+      ]
+    },
+    {
+      "id": "flujo-sin-friccion-invitados",
+      "heading": "Cómo pedir la autorización sin incomodar a invitados de alto nivel",
+      "level": 2,
+      "paragraphs": [
+        "Enviar un contrato denso con lenguaje judicial cinco minutos antes de grabar suele generar desconfianza innecesaria, especialmente con directivos o perfiles que vienen a aportar valor gratis. La forma más elegante de integrarlo es automatizarlo en el formulario de reserva (Calendly o Notion) junto a la fecha y las instrucciones de audio.",
+        "Una casilla sencilla con el resumen de uso —explicando que el episodio se publicará íntegro y en clips promocionales, y que pueden pedir la revisión de cualquier dato sensible dicho por descuido— resuelve el 95 % de los casos con total naturalidad."
+      ],
+      "callout": {
+        "label": "Aviso legal importante",
+        "text": "Esta guía tiene carácter orientativo para producción de contenidos y no constituye asesoramiento jurídico formal. Si tu podcast trata temas médicos, financieros, de menores de edad o incluye patrocinios de alto presupuesto, valida tu plantilla con un abogado."
+      }
+    },
+    {
+      "id": "archivo-y-revision-previa",
+      "heading": "Qué hacer si un invitado pide revisar el episodio antes de publicar",
+      "level": 2,
+      "paragraphs": [
+        "Es habitual que portavoces de empresas o autores pidan revisar el montaje final antes del estreno. Conviene fijar límites sanos desde el inicio: aceptar correcciones por datos erróneos o información confidencial que se escapó en directo es razonable, pero ceder el control editorial completo para reescribir opiniones resta autenticidad al programa.",
+        "Guarda siempre las autorizaciones firmadas o los correos de aceptación en la misma carpeta en la nube donde almacenas las pistas brutas y el guion de cada episodio para localizarlos al instante si alguna plataforma solicita verificación."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Sirve un mensaje de WhatsApp o correo electrónico como autorización?",
+      "answer": "Sí, aporta una prueba escrita válida de consentimiento siempre que en el mensaje previo hayas especificado claramente el nombre del podcast, que se grabará en audio y vídeo, y que se difundirá en plataformas y redes sociales."
+    },
+    {
+      "question": "¿Qué hago si el invitado es menor de edad?",
+      "answer": "En grabaciones con menores de edad (por ejemplo, proyectos educativos o deportivos), la autorización debe ir firmada obligatoriamente por el padre, madre o tutor legal antes de publicar cualquier imagen o voz."
+    },
+    {
+      "question": "¿Puedo usar fragmentos de la entrevista para anunciar un curso o producto propio?",
+      "answer": "Si vas a utilizar la imagen o la voz de un invitado como reclamo publicitario directo de un producto de pago (por ejemplo, en anuncios pagados de Meta Ads o YouTube Ads), debes incluirlo explícitamente en la cesión; no se sobreentiende dentro de la difusión normal del episodio."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-microfonos-inalambricos-solapa-podcast",
+    "mejores-grabadoras-portatiles-podcast",
+    "dji-mic-2",
+    "rode-wireless-pro",
+    "mejores-microfonos-podcast",
+    "mejores-interfaces-audio-podcast"
+  ]
+}

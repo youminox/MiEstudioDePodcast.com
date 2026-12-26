@@ -1,0 +1,198 @@
+{
+  "id": 264,
+  "slug": "que-es-timecode-multicamara-videopodcast",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "microfonos-inalambricos-grabadoras",
+  "title": "Cómo Usar Código de Tiempo (Timecode) en Videopodcast",
+  "metaDescription": "Ahorra horas de sincronización manual conectando generadores Timecode o Røde Wireless PRO con varias cámaras y grabadoras.",
+  "primaryKeyword": "que es timecode sincronizar multicamara podcast",
+  "secondaryKeywords": [
+    "que es timecode sincronizar multicamara podcast guia",
+    "que es timecode sincronizar multicamara podcast estudio podcast",
+    "microfonos inalambricos grabadoras"
+  ],
+  "searchIntentSummary": "Intención educativa y técnica paso a paso para resolver: que es timecode sincronizar multicamara podcast.",
+  "amazonBrandsModels": [],
+  "gearSpecBadge": {
+    "category": "Sincronización Multicámara SMPTE",
+    "connectivity": "3,5 mm TRS (LTC Audio) · BNC · USB-C",
+    "gainOrResolution": "Precisión de cuadro (±0,5 fps en 24 h)",
+    "idealRoom": "Videopodcasts con 2–4 cámaras y grabadora externa",
+    "keyAlert": "Todas las cámaras y grabadoras deben compartir exactamente la misma tasa de fotogramas (24, 25 o 30 fps)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-07",
+  "publishedAt": "2027-04-07",
+  "updatedAt": "2027-04-07",
+  "readTime": "7 min de lectura",
+  "wordCount": 1352,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El código de tiempo (timecode) es un reloj digital de precisión que etiqueta cada fotograma de vídeo y muestra de audio con una marca exacta (HH:MM:SS:FF). En un videopodcast multicámara permite alinear en segundos varias cámaras y grabadoras externas en DaVinci Resolve o Premiere Pro con un solo clic, evitando desfases progresivos (audio drift) en episodios de más de una hora.",
+  "comparisonTable": {
+    "caption": "Métodos para sincronizar un videopodcast multicámara frente al timecode",
+    "headers": [
+      "Método de sincronización",
+      "Precisión en 60+ min",
+      "Requiere audio guía en cámara",
+      "Coste aproximado",
+      "Flujo en edición"
+    ],
+    "rows": [
+      [
+        "Claqueta / palmada manual",
+        "Media (puede sufrir drift entre relojes)",
+        "Sí, obligatorio",
+        "0 €",
+        "Lento: alinear picos a mano pista por pista"
+      ],
+      [
+        "Sincronización por forma de onda",
+        "Buena si hay micrófono cerca, falla con eco",
+        "Sí, con calidad decente",
+        "0 € (incluido en NLE)",
+        "Automático pero propenso a fallos si una cámara está lejos"
+      ],
+      [
+        "LTC por pista de audio (Wireless PRO / Deity TC-1)",
+        "Exacta al fotograma (<1 frame en 24 h)",
+        "Usa 1 canal estéreo como pista de reloj",
+        "200 € – 430 €",
+        "Instantáneo mediante 'Update Timecode from Audio Track'"
+      ],
+      [
+        "Timecode nativo BNC / Genlock",
+        "Exacta al fotograma en rodajes largos",
+        "No",
+        "500 €+ (cámaras cine)",
+        "Nativo al importar clips al timeline multicámara"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Røde Wireless PRO",
+      "badge": "Solución Todo en Uno",
+      "bestFor": "Creadores que necesitan dos micrófonos inalámbricos de 32 bits y generador de timecode integrado sin comprar cajas aparte.",
+      "category": "Sistema Inalámbrico + Timecode",
+      "connectivity": "2,4 GHz · USB-C · Salida 3,5 mm TRS (Audio/Timecode)",
+      "keySpecHighlight": "Timecode SMPTE integrado · 32-bit float",
+      "priceRange": "390 € – 440 €",
+      "keySpecs": [
+        "Generador de timecode interno configurable desde Røde Central",
+        "Permite enviar señal LTC por el canal derecho o salida dedicada de 3,5 mm",
+        "Grabación interna de 32 bits flotantes en ambos transmisores",
+        "Incluye dos micrófonos lavalier Lavalier II y estuche cargador"
+      ],
+      "pros": [
+        "Elimina la necesidad de comprar generadores de timecode dedicados para cada cámara",
+        "Sincroniza perfectamente las grabaciones internas de los transmisores con la cámara"
+      ],
+      "cons": [
+        "Para varias cámaras a la vez exige desconectar y conectar el receptor para jam-sync o usar adaptadores"
+      ],
+      "analysis": "El Røde Wireless PRO democratizó el timecode para videopodcasts pequeños: además de capturar dos voces en 32 bits flotantes, el receptor genera una señal SMPTE compatible con DaVinci Resolve y Premiere Pro. Si grabas con una cámara principal y grabadora externa, te ahorra comprar un generador independiente.",
+      "queryES": "Rode Wireless PRO microfono timecode",
+      "queryUS": "Rode Wireless PRO wireless microphone timecode"
+    },
+    {
+      "name": "Deity TC-1",
+      "badge": "Generador Dedicado",
+      "bestFor": "Estudios multicámara con 2 o 3 cámaras mirrorless que necesitan dejar una caja fija en cada cuerpo.",
+      "category": "Generador de Timecode Inalámbrico",
+      "connectivity": "Bluetooth (Sidus Audio) · 3,5 mm TRS con bloqueo · USB-C",
+      "keySpecHighlight": "0,5 ppm de deriva · Sincronización por app móvil",
+      "priceRange": "210 € – 240 € (unidad) / 590 € (kit de 3)",
+      "keySpecs": [
+        "Oscilador TCXO de alta precisión con deriva inferior a 1 fotograma cada 24 horas",
+        "Sincronización inalámbrica entre varias unidades desde la app Sidus Audio",
+        "Micrófono de referencia integrado para no perder audio guía en cámara",
+        "Batería interna con hasta 28 horas de autonomía continua"
+      ],
+      "pros": [
+        "Sincronizas tres cámaras desde el teléfono en diez segundos sin cables entre ellas",
+        "Pantalla OLED frontal muy legible para comprobar fps y batería antes de grabar"
+      ],
+      "cons": [
+        "Necesitas una unidad por cada cámara o grabadora sin entrada de reloj compartida"
+      ],
+      "analysis": "Cuando pasas de una cámara a tres planos distintos en un videopodcast, los generadores Deity TC-1 son el estándar más cómodo en relación calidad-precio. Se fijan a la zapata de cada cámara, inyectan la señal LTC en la entrada de micrófono y mantienen el reloj sincronizado durante jornadas enteras.",
+      "queryES": "Deity TC-1 generador timecode",
+      "queryUS": "Deity TC-1 wireless timecode generator"
+    }
+  ],
+  "sections": [
+    {
+      "id": "que-es-timecode-y-audio-drift",
+      "heading": "Qué es el código de tiempo y por qué el audio se desfasa en episodios largos",
+      "level": 2,
+      "paragraphs": [
+        "Cada cámara mirrorless y cada grabadora de audio tiene un reloj interno basado en un cristal de cuarzo económico. En un vídeo corto de cinco minutos esa pequeña tolerancia pasa inadvertida, pero en un videopodcast de noventa minutos dos cámaras de distinta marca —o una cámara Sony y una grabadora Zoom— pueden acumular un desfase de cuatro a diez fotogramas respecto al audio principal.",
+        "Ese fenómeno, conocido como audio drift, obliga al editor a cortar y reajustar las pistas cada veinte minutos si no hay una referencia común. El timecode SMPTE resuelve el problema asignando a cada fotograma un código horario idéntico (horas, minutos, segundos y fotogramas) generado desde un único reloj maestro de alta precisión."
+      ]
+    },
+    {
+      "id": "ltc-vs-timecode-nativo",
+      "heading": "Audio Timecode (LTC) frente a Timecode nativo por BNC",
+      "level": 2,
+      "paragraphs": [
+        "Las cámaras de cine profesional incluyen un puerto BNC dedicado que escribe el código de tiempo directamente en los metadatos del archivo de vídeo. Sin embargo, las cámaras híbridas habituales en videopodcast —como la Sony ZV-E10 II, la Canon EOS R8 o la Panasonic Lumix S5 II— carecen de entrada BNC.",
+        "Para ellas se utiliza LTC (Linear Timecode): el generador convierte el reloj digital en un sonido agudo modulable (suena parecido a un módem antiguo) y lo envía por un cable minijack de 3,5 mm a la entrada de micrófono de la cámara. Al grabar, la cámara registra ese pitido en una de las pistas de audio estéreo sin afectar a la imagen, y el programa de edición lo traduce después a metadatos reales."
+      ],
+      "callout": {
+        "label": "Regla de oro de niveles",
+        "text": "Configura la salida del generador en nivel 'Mic' y ajusta la ganancia de la cámara manualmente hasta que la barra de audio marque entre -18 dB y -12 dB. Si activas el control automático de ganancia (AGC) en la cámara, el LTC puede saturar y volverse ilegible."
+      }
+    },
+    {
+      "id": "configuracion-paso-a-paso",
+      "heading": "Cómo configurar tu flujo multicámara paso a paso antes de grabar",
+      "level": 2,
+      "paragraphs": [
+        "El error más frecuente al estrenar timecode no es de cables, sino de frecuencia de cuadro. Si tu cámara principal graba a 25 fps (estándar PAL en Europa) y la cámara secundaria o la grabadora está configurada a 23,976 fps o 29,97 fps, el reloj perderá la correspondencia desde el primer minuto.",
+        "Sigue esta secuencia fija antes de cada episodio:"
+      ],
+      "bullets": [
+        "Fija la misma tasa de fotogramas (por ejemplo 25,00 fps o 24,00 fps reales) en todas las cámaras, la grabadora y la app del generador.",
+        "Sincroniza todos los generadores entre sí (modo Jam Sync o vía Bluetooth desde Sidus Audio / Røde Central) usando la hora del día (Time of Day).",
+        "Conecta un generador en la entrada de micrófono de cada cámara y en la entrada auxiliar o BNC de tu grabadora multipista.",
+        "Graba sin miedo a parar y volver a arrancar una cámara: aunque una cámara se apague por cambio de batería, al volver a grabar seguirá heredando el reloj maestro exacto."
+      ]
+    },
+    {
+      "id": "sincronizar-en-davinci-y-premiere",
+      "heading": "Cómo convertir la pista LTC en secuencia multicámara en DaVinci Resolve y Premiere",
+      "level": 2,
+      "paragraphs": [
+        "Al abrir tus archivos en el ordenador notarás que la pista de audio de las cámaras contiene el pitido del LTC. No intentes escucharlo con los altavoces a volumen alto; en su lugar, selecciona todos los clips en la carpeta del proyecto (Media Pool) dentro de DaVinci Resolve, haz clic derecho y elige 'Update Timecode from Audio-LTC'. En menos de dos segundos el programa lee la pista sonora y sobrescribe el metadato de tiempo de cada archivo.",
+        "Una vez actualizado el metadato, selecciona los clips de las cámaras y el audio limpio de tu grabadora o interfaz, haz clic derecho y pulsa 'Create New Multicam Clip Using Selected Clips' marcando la opción 'Timecode'. Premiere Pro ofrece exactamente el mismo flujo mediante el comando 'Create Multi-Camera Source Sequence' sincronizando por Timecode (requiere Premiere 24+ o un conversor gratuito previo como Tentacle Sync Studio / LTC Convert si usas versiones antiguas)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Necesito un generador de timecode por cada cámara o basta con uno?",
+      "answer": "Lo ideal para no depender de cables largos es colocar una unidad pequeña en cada cámara y otra en la grabadora de audio. No obstante, si haces 'jam sync' en cámaras que mantengan el reloj interno durante unas horas (como algunas Blackmagic o Sony FX30), puedes sincronizarlas y retirar la caja, aunque dejarla conectada por LTC garantiza cero deriva."
+    },
+    {
+      "question": "¿El Røde Wireless PRO puede sincronizar dos cámaras distintas a la vez?",
+      "answer": "De serie trae una sola salida de 3,5 mm en el receptor. Puedes usar un divisor pasivo de 3,5 mm si las cámaras están juntas, o conectar el receptor a la cámara principal y sincronizar la grabadora por USB-C, aunque para tres cámaras separadas resulta mucho más limpio usar cajas dedicadas como las Deity TC-1."
+    },
+    {
+      "question": "¿Sirve el timecode si grabo directamente en OBS o ATEM Mini Pro?",
+      "answer": "Si grabas todo ya mezclado en un único archivo dentro de OBS o en el disco de un ATEM Mini Pro, las cámaras ya llegan sincronizadas por cable HDMI. El timecode es imprescindible cuando grabas tarjetas SD independientes dentro de cada cámara (ISO recording) para montar después en 4K."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-microfonos-inalambricos-solapa-podcast",
+    "mejores-grabadoras-portatiles-podcast",
+    "dji-mic-2",
+    "rode-wireless-pro",
+    "mejores-microfonos-podcast",
+    "mejores-interfaces-audio-podcast"
+  ]
+}

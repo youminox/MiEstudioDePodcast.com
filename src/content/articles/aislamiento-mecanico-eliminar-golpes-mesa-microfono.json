@@ -1,0 +1,195 @@
+{
+  "id": 226,
+  "slug": "aislamiento-mecanico-eliminar-golpes-mesa-microfono",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "brazos-tripodes-accesorios",
+  "title": "Cómo Eliminar Golpes de Mesa y Vibraciones en el Micrófono",
+  "metaDescription": "Combinación de araña antivibración (shock mount), filtro paso alto a 80 Hz y desacoplamiento de la pinza del brazo respecto al teclado.",
+  "primaryKeyword": "quitar golpes mesa vibraciones teclado microfono",
+  "secondaryKeywords": [
+    "quitar golpes mesa vibraciones teclado microfono guia",
+    "quitar golpes mesa vibraciones teclado microfono estudio podcast",
+    "brazos tripodes accesorios"
+  ],
+  "searchIntentSummary": "Intención educativa y técnica paso a paso para resolver: quitar golpes mesa vibraciones teclado microfono.",
+  "amazonBrandsModels": [],
+  "gearSpecBadge": {
+    "category": "Aislamiento Mecánico y Filtrado Subgraves",
+    "connectivity": "Compatible con roscas 3/8\" y 5/8\" en brazos y pies",
+    "gainOrResolution": "Filtro paso alto (HPF) a 80–100 Hz · Atenuación 12–24 dB/oct",
+    "idealRoom": "Escritorios de madera hueca, mesas con PC encima o grabaciones con teclado",
+    "keyAlert": "Un pie de mesa corto transmite cada golpe directo al diafragma aunque uses EQ"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-19",
+  "publishedAt": "2027-03-19",
+  "updatedAt": "2027-03-19",
+  "readTime": "6 min de lectura",
+  "wordCount": 1153,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para eliminar los golpes de mesa, pisadas y vibraciones de teclado en tu micrófono, necesitas atacar tres frentes a la vez: desacoplar físicamente el micrófono de la superficie usando un brazo articulado con araña antivibración (shock mount), mover la pinza del brazo lejos del teclado o a una mesa auxiliar, y activar un filtro paso alto (HPF) entre 80 Hz y 100 Hz para cortar la energía subgrave donde viajan los impactos mecánicos.",
+  "comparisonTable": {
+    "caption": "Eficacia de cada medida frente a vibraciones y golpes de mesa",
+    "headers": [
+      "Solución aplicada",
+      "Frecuencia / origen que frena",
+      "Reducción real en pista",
+      "Coste aproximado"
+    ],
+    "rows": [
+      [
+        "Pie de sobremesa rígido sin gomas",
+        "Ninguna (transmite el 100 %)",
+        "Nula: amplifica golpes y clics",
+        "Incluido en micros básicos"
+      ],
+      [
+        "Araña antivibración (Shock Mount)",
+        "Vibraciones mecánicas de 15–120 Hz",
+        "Alta (10 a 20 dB menos)",
+        "20 € – 55 €"
+      ],
+      [
+        "Brazo articulado + pinza con goma",
+        "Desacopla de teclado y ratón",
+        "Muy alta en escritura",
+        "45 € – 120 €"
+      ],
+      [
+        "Filtro paso alto (80–100 Hz)",
+        "Retumbo subgrave bajo la voz",
+        "Limpia el ruido sordo residual",
+        "Gratis (en interfaz o DAW)"
+      ],
+      [
+        "Soporte de suelo independiente",
+        "Aísla por completo la mesa",
+        "Total frente a golpes de escritorio",
+        "35 € – 80 €"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Røde PSM1",
+      "badge": "Araña de Referencia",
+      "bestFor": "Aislar micrófonos dinámicos pesados tipo Røde PodMic, Procaster o similares.",
+      "category": "Araña Antivibración (Shock Mount)",
+      "connectivity": "Rosca estándar 3/8\" y 5/8\"",
+      "keySpecHighlight": "Suspensión elástica doble · Soporta micros pesados",
+      "priceRange": "40 € – 55 €",
+      "keySpecs": [
+        "Sistema de bandas elásticas de alta tensión que suspenden el cuerpo del micrófono en el aire",
+        "Compatible con brazos articulados PSA1, PSA1+ y soportes de perfil bajo",
+        "Aislamiento eficaz frente a vibraciones transmitidas por mesa y suelo"
+      ],
+      "pros": [
+        "Absorbe impactos secos en el escritorio sin ceder por el peso del micrófono",
+        "Construcción muy duradera frente a arañas genéricas de plástico blando"
+      ],
+      "cons": [
+        "Comprueba el diámetro de rosca o cuerpo de tu micrófono antes de comprar"
+      ],
+      "analysis": "Una araña antivibración como la Røde PSM1 suspende el micrófono sobre gomas elásticas de modo que la energía cinética de un golpe en la mesa se disipa en el elástico antes de llegar a la cápsula.",
+      "queryES": "Rode PSM1 arana antivibracion microfono",
+      "queryUS": "Rode PSM1 shock mount"
+    },
+    {
+      "name": "Elgato Wave Mic Arm LP",
+      "badge": "Brazo Desacoplado",
+      "bestFor": "Fijar el micrófono en el lateral o parte trasera de la mesa lejos del teclado.",
+      "category": "Brazo Articulado Perfil Bajo",
+      "connectivity": "Pinza acolchada + roscas 1/4\", 3/8\", 5/8\"",
+      "keySpecHighlight": "Pinza con goma de 60 mm · Canales de cable ocultos",
+      "priceRange": "85 € – 105 €",
+      "keySpecs": [
+        "Pinza con doble almohadilla de goma que amortigua las vibraciones del tablero",
+        "Alcance horizontal de 740 mm para anclar el brazo en una esquina alejada del teclado",
+        "Articulaciones metálicas estables que no crujen al reajustar el micrófono"
+      ],
+      "pros": [
+        "Permite separar el punto de anclaje de la zona donde apoyas las muñecas",
+        "No invade el plano de la cámara ni vibra como los brazos de muelles externos"
+      ],
+      "cons": [
+        "No incluye araña antivibración; conviene añadir una si tu mesa es muy resonante"
+      ],
+      "analysis": "Cambiar un soporte corto de sobremesa por un brazo articulado largo permite colocar la pinza en el extremo opuesto del escritorio, reduciendo drásticamente la energía de vibración que llega al micrófono.",
+      "queryES": "Elgato Wave Mic Arm LP brazo microfono",
+      "queryUS": "Elgato Wave Mic Arm LP low profile"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-suenan-tan-fuertes-los-golpes",
+      "heading": "Por qué un golpe pequeño en la mesa suena como un trueno en la grabación",
+      "level": 2,
+      "paragraphs": [
+        "Cuando apoyas un codo, tecleas o mueves una taza sobre el escritorio, la madera o el tablero hueco actúan como la caja de resonancia de una guitarra. Esa vibración mecánica no viaja por el aire, sino por vía sólida directamente a través de la base del pie de micrófono hasta el interior de la cápsula.",
+        "Como la membrana del micrófono está diseñada para detectar variaciones microscópicas de presión, una sacudida física de todo el chasis genera un pico enorme de frecuencias subgraves (entre 20 Hz y 80 Hz) que incluso puede saturar el previo aunque tu voz suene a volumen normal."
+      ]
+    },
+    {
+      "id": "arana-antivibracion-shock-mount",
+      "heading": "La araña antivibración (shock mount): cómo funciona y cuándo es obligatoria",
+      "level": 2,
+      "paragraphs": [
+        "El shock mount o soporte de araña intercala un sistema de suspensión elástica (gomas de neopreno o bandas textiles) entre la rosca del brazo y el cuerpo del micrófono. Cuando la mesa vibra, el anillo exterior se mueve con el brazo mientras el micrófono permanece prácticamente inmóvil por inercia.",
+        "Algunos micrófonos modernos como el Shure SM7B o el Røde PodMic ya integran un aislamiento interno aceptable dentro de su propio yugo, pero los micrófonos USB ligeros y casi todos los de condensador sufren muchísimo si van atornillados de forma rígida sin araña."
+      ],
+      "bullets": [
+        "Comprueba si tu micrófono usa suspensión por rosca inferior (como el Røde PSM1) o pinza por diámetro de cuerpo.",
+        "No tenses el cable XLR o USB tirante hasta la araña: deja una pequeña curva holgada para que la vibración no puentee la suspensión a través del cable."
+      ]
+    },
+    {
+      "id": "donde-colocar-pinza-y-teclado",
+      "heading": "Desacoplar la pinza del brazo, la alfombrilla y la torre del PC",
+      "level": 2,
+      "paragraphs": [
+        "La ubicación de la pinza del brazo cambia por completo el resultado. Si sujetas el brazo justo frente a ti, a diez centímetros del teclado mecánico, cada pulsación viajará directa hacia arriba. Aprovecha el alcance del brazo para anclar la pinza en el lateral trasero de la mesa o en una pata estructural más rígida.",
+        "Si grabas entrevistas presenciales con un invitado que gesticula y golpea la mesa con frecuencia, el recurso definitivo es sacar los micrófonos de la mesa por completo utilizando pies de micrófono de suelo con base redonda pesada y goma inferior. Así podrá apoyar vasos o carpetas sin arruinar una sola sílaba."
+      ],
+      "callout": {
+        "label": "Truco económico de escritorio",
+        "text": "Colocar una alfombrilla gruesa de neopreno o fieltro (4–5 mm) bajo el teclado y añadir dos tacos de goma entre la pinza del brazo y el tablero de la mesa reduce de inmediato las resonancias agudas de los clics."
+      }
+    },
+    {
+      "id": "filtro-paso-alto-80hz",
+      "heading": "El filtro paso alto (HPF) a 80–100 Hz: tu red de seguridad en hardware y DAW",
+      "level": 2,
+      "paragraphs": [
+        "La voz humana hablada apenas contiene información útil por debajo de 80 Hz (incluso en voces masculinas muy graves, la fundamental rara vez baja de 85–90 Hz). Sin embargo, el aire acondicionado, el tráfico exterior, las pisadas y los golpes de mesa concentran casi toda su energía destructiva entre 20 Hz y 75 Hz.",
+        "Activar un filtro paso alto (High-Pass Filter o Low Cut) a 80 Hz con una pendiente de 12 o 18 dB por octava —ya sea mediante el interruptor físico del propio micrófono, en el DSP de consolas como la RødeCaster o en tu DAW— limpia ese retumbo sordo sin adelgazar el cuerpo natural de la voz."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿El filtro paso alto elimina también los golpes fuertes si no tengo araña?",
+      "answer": "Elimina el retumbo subgrave por debajo de 80 Hz, pero un golpe seco directo en el escritorio también tiene energía en frecuencias medias (120–300 Hz) que sí se escuchará. Por eso el filtro complementa al shock mount, pero no lo sustituye."
+    },
+    {
+      "question": "¿Sirve un brazo articulado barato de muelles para quitar vibraciones?",
+      "answer": "Ayuda a separar el micrófono de la mesa, pero los brazos muy económicos con muelles metálicos expuestos a veces resuenan como un timbre metálico cuando los rozas o cuando golpeas el escritorio."
+    },
+    {
+      "question": "¿Qué hago si el ruido del teclado entra por el aire y no por la mesa?",
+      "answer": "Si el clic entra por vía aérea, acerca el micrófono a 10 cm de tu boca, baja la ganancia, orienta la parte trasera del micrófono dinámico hacia el teclado (punto nulo del patrón cardioide) y usa interruptores silenciosos o una alfombrilla gruesa."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-brazos-articulados-microfono-podcast",
+    "mejores-tripodes-soportes-camara-podcast",
+    "mejores-teleprompters-camaras-podcast",
+    "elgato-stream-deck-plus",
+    "mejores-microfonos-podcast",
+    "mejores-microfonos-inalambricos-solapa-podcast"
+  ]
+}

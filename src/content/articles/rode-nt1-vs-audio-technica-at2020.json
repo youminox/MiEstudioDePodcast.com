@@ -1,0 +1,212 @@
+{
+  "id": 241,
+  "slug": "rode-nt1-vs-audio-technica-at2020",
+  "type": "transactional",
+  "transactionalSubtype": "vs-comparison",
+  "cluster": "microfonos-podcast",
+  "title": "Røde NT1 5ª Gen vs Audio-Technica AT2020: Comparativa",
+  "metaDescription": "Enfrentamos los dos condensadores de estudio más populares: ruido propio (4 dBA vs 20 dBA), salida USB 32-bit float y detalle vocal.",
+  "primaryKeyword": "rode nt1 vs audio technica at2020",
+  "secondaryKeywords": [
+    "rode nt1 vs audio technica at2020 amazon",
+    "rode nt1 vs audio technica at2020 espana",
+    "rode nt1 vs audio technica at2020 precio",
+    "microfonos podcast"
+  ],
+  "searchIntentSummary": "Intención comercial (vs-comparison) orientada a comparar y elegir Røde NT1 5th Generation, Audio-Technica AT2020 en Amazon.",
+  "amazonBrandsModels": [
+    "Røde NT1 5th Generation",
+    "Audio-Technica AT2020"
+  ],
+  "gearSpecBadge": {
+    "category": "Comparativa Condensadores de Estudio",
+    "connectivity": "NT1 5th Gen: XLR + USB-C (32-bit float) · AT2020: XLR (+48V)",
+    "gainOrResolution": "Ruido propio: 4 dBA (NT1) frente a 20 dBA (AT2020)",
+    "idealRoom": "Habitaciones silenciosas o cabinas con tratamiento acústico básico",
+    "keyAlert": "El AT2020 exige interfaz con +48V y suele venderse sin araña ni antipop"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-27",
+  "publishedAt": "2027-03-27",
+  "updatedAt": "2027-03-27",
+  "readTime": "8 min de lectura",
+  "wordCount": 1566,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Røde NT1 5ª Generación es técnicamente superior al Audio-Technica AT2020 en casi todos los apartados críticos para podcast y locución: genera cinco veces menos ruido propio (4 dBA frente a 20 dBA), ofrece doble salida XLR y USB-C con grabación en 32 bits flotantes imposible de saturar, e incluye araña amortiguadora y filtro antipop metálico en la caja. El Audio-Technica AT2020 solo compensa si tienes un presupuesto ajustado en torno a 100 euros y ya dispones de interfaz de audio con +48V.",
+  "comparisonTable": {
+    "caption": "Røde NT1 5ª Generación frente a Audio-Technica AT2020: especificaciones reales",
+    "headers": [
+      "Especificación",
+      "Røde NT1 5ª Generación",
+      "Audio-Technica AT2020"
+    ],
+    "rows": [
+      [
+        "Tipo de cápsula",
+        "Condensador verdadero 1\" (HF6)",
+        "Condensador electret 16 mm (diafragma medio)"
+      ],
+      [
+        "Ruido propio (Self-Noise)",
+        "4 dBA (ultrabajo)",
+        "20 dBA (perceptible en voces suaves)"
+      ],
+      [
+        "Conectividad",
+        "Dual XLR (+48V) + USB-C 32-bit float",
+        "Solo XLR (+48V) (existe versión AT2020USB-X aparte)"
+      ],
+      [
+        "SPL máximo",
+        "142 dB SPL",
+        "144 dB SPL"
+      ],
+      [
+        "Accesorios incluidos",
+        "Araña SM6, antipop metálico, cable XLR y USB-C",
+        "Pinza rígida sencilla y funda blanda"
+      ],
+      [
+        "Precio aproximado",
+        "235 € – 270 €",
+        "95 € – 115 €"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Røde NT1 5th Generation",
+      "badge": "Ganador en Calidad y Versatilidad",
+      "bestFor": "Locutores de podcast, audiolibros y narradores que buscan silencio absoluto de fondo y conexión dual XLR + USB-C.",
+      "category": "Micrófono Condensador Dual",
+      "connectivity": "XLR (+48V) y USB-C (hasta 192 kHz / 32-bit float)",
+      "keySpecHighlight": "4 dBA ruido propio · 32-bit float por USB · Kit completo",
+      "priceRange": "235 € – 270 €",
+      "keySpecs": [
+        "Cápsula de condensador de diafragma grande HF6 de 1 pulgada con respuesta de 20 Hz a 20 kHz",
+        "Ruido propio líder en su categoría de solo 4 dBA",
+        "Salida patentada Dual Connect: XLR tradicional o USB-C directo al ordenador",
+        "Procesador DSP integrado por USB (compresor, puerta de ruido, filtro paso alto y APHEX)",
+        "Incluye suspensión elástica SM6 con antipop desmontable, cable XLR de 6 m y cable USB-C"
+      ],
+      "pros": [
+        "Grabación USB en 32 bits flotantes: imposible distorsionar aunque grites de repente",
+        "Silencio electrónico absoluto al subir la ganancia en voces íntimas o susurradas",
+        "El paquete trae araña y antipop de calidad profesional sin gastos extra"
+      ],
+      "cons": [
+        "Cuesta más del doble que el AT2020 básico",
+        "Su alta sensibilidad exige una habitación razonablemente silenciosa"
+      ],
+      "analysis": "El Røde NT1 de quinta generación eleva el estándar de los condensadores de estudio doméstico al combinar la cápsula HF6 de 1 pulgada —con unos medios suaves y graves cálidos sin estridencias— con una electrónica prácticamente muda de 4 dBA. Su gran baza frente al AT2020 es la salida Dual Connect: puedes empezar grabando directamente por USB-C a 32 bits flotantes con procesamiento APHEX integrado, y el día que compres una interfaz multipista para dos personas conectarlo por XLR con el cable que ya viene en la caja. Si sumas el coste de una araña decente y un antipop para el AT2020, la diferencia real de precio se estrecha bastante.",
+      "queryES": "Rode NT1 5th Gen microfono condensador",
+      "queryUS": "Rode NT1 5th Gen condenser microphone"
+    },
+    {
+      "name": "Audio-Technica AT2020",
+      "badge": "Mejor Opción Económica XLR",
+      "bestFor": "Creadores con presupuesto ajustado que ya tienen interfaz XLR y necesitan un condensador fiable por unos 100 euros.",
+      "category": "Micrófono Condensador XLR",
+      "connectivity": "XLR balanceado (requiere +48V Phantom)",
+      "keySpecHighlight": "Diafragma 16 mm · Construcción metálica · ~100 €",
+      "priceRange": "95 € – 115 €",
+      "keySpecs": [
+        "Transductor electret trasero de masa reducida con diafragma de 16 mm",
+        "Patrón polar cardioide con buen rechazo lateral para su rango de precio",
+        "Soporta hasta 144 dB SPL para voces potentes o instrumentos acústicos",
+        "Chasis metálico muy resistente con pinza roscada incluida"
+      ],
+      "pros": [
+        "Precio muy accesible para entrar en el ecosistema XLR con sonido limpio",
+        "Sonido brillante y definido que atraviesa bien mezclas con música de fondo"
+      ],
+      "cons": [
+        "Ruido propio de 20 dBA: si grabas narración muy suave y normalizas mucho, aparece siseo",
+        "Solo incluye pinza rígida sin araña ni filtro antipop ni cable XLR"
+      ],
+      "analysis": "El Audio-Technica AT2020 lleva años siendo la puerta de entrada favorita al sonido de condensador en estudios caseros gracias a su fiabilidad mecánica y a una respuesta en agudos que aporta claridad inmediata a voces graves o apagadas. Sin embargo, técnicamente no es un condensador de diafragma grande de 1 pulgada, sino un electret de 16 mm con 20 dBA de ruido propio. En podcasts conversacionales a volumen normal cumple con nota, pero si grabas lecturas pausadas, ASMR o voces con mucho rango dinámico, ese piso de ruido extra y la ausencia de araña de serie obligan a invertir aparte en accesorios.",
+      "queryES": "Audio-Technica AT2020 microfono condensador XLR",
+      "queryUS": "Audio-Technica AT2020 cardioid condenser microphone"
+    }
+  ],
+  "sections": [
+    {
+      "id": "ruido-propio-y-calidad-de-capsula",
+      "heading": "Ruido propio (4 dBA vs 20 dBA) y tamaño real de la cápsula",
+      "level": 2,
+      "paragraphs": [
+        "La diferencia técnica más determinante entre ambos modelos no se ve en las fotos, pero se escucha en cuanto subes el volumen de tus auriculares. El Røde NT1 5ª Generación monta una cápsula verdadera de condensador polarizado externamente de 1 pulgada (25,4 mm) con un ruido propio de solo 4 dBA. Esto significa que la electrónica interna del micrófono apenas añade siseo eléctrico a tu grabación.",
+        "El Audio-Technica AT2020 emplea una cápsula electret de 16 mm —más pequeña que un diafragma grande clásico— y declara un ruido propio de 20 dBA. Aunque 16 dBA parecen poco sobre el papel, en audio logarítmico supone una diferencia enorme: cuando aplicas compresión y normalizas tu episodio a -16 LUFS, el siseo base del AT2020 se hace audible en los silencios entre frases, mientras que el NT1 permanece completamente negro y limpio."
+      ],
+      "callout": {
+        "label": "Cuándo importa el ruido propio",
+        "text": "Si grabas voz en off, audiolibros o tienes una voz tranquila, los 4 dBA del NT1 marcan un antes y un después. Para charlas enérgicas con música de fondo, los 20 dBA del AT2020 pasan prácticamente desapercibidos."
+      }
+    },
+    {
+      "id": "perfil-sonoro-graves-y-sibilancias",
+      "heading": "Perfil sonoro en voz hablada: calidez del NT1 frente al brillo del AT2020",
+      "level": 2,
+      "paragraphs": [
+        "Frente al micrófono, el Røde NT1 5ª Generación ofrece una respuesta más equilibrada en medios-graves y unos agudos sedosos que no exageran las eses (sibilancias) ni los chasquidos de saliva. Su curva sonora recuerda a condensadores de estudio mucho más caros, favoreciendo a voces agudas o nasales que necesitan algo más de cuerpo sin sonar artificiales.",
+        "El Audio-Technica AT2020 presenta un ligero realce en la zona de presencia y agudos (entre 5 kHz y 12 kHz) acompañado de graves algo más contenidos debido a su diafragma de 16 mm. Esa firma sonora ayuda a que voces graves o profundas ganen inteligibilidad al instante sin tocar el ecualizador, aunque en locutores con sibilancia marcada puede requerir un de-esser en edición y un filtro antipop obligatorio."
+      ]
+    },
+    {
+      "id": "conectividad-32-bit-float-y-accesorios",
+      "heading": "Conectividad USB 32-bit float y coste real con accesorios incluidos",
+      "level": 2,
+      "paragraphs": [
+        "Al comparar precios en Amazon es fácil caer en la trampa de mirar únicamente la etiqueta inicial: unos 250 euros para el NT1 frente a unos 105 euros para el AT2020. Sin embargo, el Audio-Technica AT2020 llega únicamente con una pinza rígida de plástico que transmite cualquier golpe en la mesa directamente a la grabación. Para usarlo en un estudio serio necesitas añadir una araña compatible (~25–35 €), un filtro antipop (~15 €), un cable XLR (~15 €) y una interfaz de audio con +48V (~100–150 €).",
+        "El Røde NT1 5ª Generación incluye de serie la suspensión elástica SM6 con filtro antipop metálico integrado, cable XLR de 6 metros y cable USB-C. Además, si grabas en solitario puedes conectarlo directamente al ordenador por USB-C sin comprar interfaz y aprovechar la grabación en 32 bits flotantes: incluso si un invitado grita o ríe fuerte y la onda parece saturar, puedes bajar la ganancia en posproducción recuperando el audio intacto sin distorsión."
+      ],
+      "bullets": [
+        "El Røde NT1 5th Gen funciona en Windows, Mac y móviles USB-C sin drivers complejos gracias a Røde Central.",
+        "El AT2020 XLR depende al 100 % de la calidad de los previos de tu interfaz de audio.",
+        "Ambos comparten un patrón cardioide similar y requieren tratamiento acústico básico para evitar eco."
+      ]
+    },
+    {
+      "id": "comportamiento-en-habitaciones-sin-tratar",
+      "heading": "Cuidado con el eco de tu habitación: ambos son condensadores sensibles",
+      "level": 2,
+      "paragraphs": [
+        "Antes de comprar cualquiera de los dos, recuerda que tanto el Røde NT1 5th Gen como el Audio-Technica AT2020 son micrófonos de condensador de alta sensibilidad. Ninguno de los dos rechaza el ruido ambiental ni la reverberación como un dinámico tipo Shure SM7B o PodMic. Si grabas en un despacho vacío con paredes lisas y sin alfombra, ambos captarán el eco de la sala con claridad.",
+        "Para sacar partido a cualquiera de estos dos modelos, colócalos en un brazo articulado a unos 12–15 cm de tu boca, usa siempre el antipop y sitúa al menos una cortina gruesa o paneles absorbentes detrás de ti y en la pared frontal."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Guía de compra: cuál elegir según tu presupuesto y flujo de trabajo",
+    "paragraphs": [
+      "Elige el Røde NT1 5ª Generación si quieres una compra definitiva para años: su silencio de 4 dBA, la comodidad de tener USB-C de 32 bits flotantes y XLR en el mismo cuerpo, y el kit completo con araña SM6 y antipop justifican de sobra la diferencia de precio para podcasters en solitario, actores de doblaje y creadores que graban en casa sin interfaz previa.",
+      "Elige el Audio-Technica AT2020 si tu presupuesto total es muy ajustado, ya cuentas con una interfaz XLR con alimentación phantom +48V (como una Focusrite Scarlett o Vocaster) y quieres equipar una mesa con dos micrófonos de condensador gastando poco más de 200 euros en la pareja."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo conectar el Røde NT1 5ª Gen por USB y XLR al mismo tiempo?",
+      "answer": "No es recomendable usar ambas salidas simultáneamente para alimentar dos destinos distintos; está pensado para elegir USB-C directo al ordenador o XLR hacia una interfaz o grabadora según la sesión."
+    },
+    {
+      "question": "¿El Audio-Technica AT2020 necesita alimentación Phantom +48V?",
+      "answer": "Sí, es obligatorio activar el botón +48V en tu interfaz o mezcladora para que el AT2020 funcione. Sin alimentación phantom no emitirá ninguna señal."
+    },
+    {
+      "question": "¿Cuál es mejor para empezar un podcast en una habitación sin paneles acústicos?",
+      "answer": "Si la habitación tiene mucho eco, ninguno de los dos es ideal: te conviene un micrófono dinámico como el Røde PodMic USB o el Shure MV7+. Si la sala es silenciosa y tiene cortinas o estanterías, el NT1 5th Gen ofrece mayor calidad."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-microfonos-podcast",
+    "microfono-dinamico-vs-condensador-podcast",
+    "como-ajustar-ganancia-microfono-podcast",
+    "usb-vs-xlr-microfono-podcast",
+    "mejores-microfonos-inalambricos-solapa-podcast",
+    "mejores-grabadoras-portatiles-podcast"
+  ]
+}

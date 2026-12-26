@@ -1,0 +1,205 @@
+{
+  "id": 86,
+  "slug": "evitar-sobrecalentamiento-camara-videopodcast-largo",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "camaras-capturadoras-videopodcast",
+  "title": "Cómo Evitar el Sobrecalentamiento en Grabaciones de +1 Hora",
+  "metaDescription": "Ajustes internos (Temp. Apagado Alta, pantalla separada, Dummy Battery externa y disipadores) para grabar episodios largos sin cortes.",
+  "primaryKeyword": "evitar sobrecalentamiento camara sony canon grabacion",
+  "secondaryKeywords": [
+    "evitar sobrecalentamiento camara sony canon grabacion guia",
+    "evitar sobrecalentamiento camara sony canon grabacion estudio podcast",
+    "camaras capturadoras videopodcast"
+  ],
+  "searchIntentSummary": "Intención educativa y técnica paso a paso para resolver: evitar sobrecalentamiento camara sony canon grabacion.",
+  "amazonBrandsModels": [],
+  "gearSpecBadge": {
+    "category": "Guía Térmica para Videopodcast",
+    "connectivity": "HDMI limpio · USB-C PD · Dummy Battery DC",
+    "gainOrResolution": "4K 24/25/30p continuo (60–180 min)",
+    "idealRoom": "Estudios de vídeo sin ventilación activa o climas cálidos",
+    "keyAlert": "Grabar 4K 60p en tarjeta SD con batería interna dispara el apagado térmico"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-08",
+  "publishedAt": "2027-01-08",
+  "updatedAt": "2027-01-08",
+  "readTime": "6 min de lectura",
+  "wordCount": 1219,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para evitar que una cámara Sony o Canon se apague por calor en podcasts de más de una hora, sube el límite de temperatura de apagado automático a Alta en el menú, separa la pantalla abatible del cuerpo, alimenta la cámara con una batería falsa (Dummy Battery) externa y graba en 4K 24/25/30p o directamente por HDMI hacia una capturadora.",
+  "comparisonTable": {
+    "caption": "Impacto real de cada medida térmica en grabaciones 4K continuas",
+    "headers": [
+      "Medida aplicada",
+      "Reducción térmica estimada",
+      "Coste",
+      "Efecto en grabación de +1 hora"
+    ],
+    "rows": [
+      [
+        "Temp. Apagado Automático: Alta",
+        "Amplía umbral +5 a +8 °C",
+        "0 € (ajuste menú)",
+        "Duplica el tiempo antes del primer aviso en Sony/Canon"
+      ],
+      [
+        "Pantalla abatible abierta + tapa SD",
+        "Baja 2 a 4 °C en placa",
+        "0 €",
+        "Libera la trasera del cuerpo para disipar calor pasivo"
+      ],
+      [
+        "Dummy Battery externa (AC/USB-C PD)",
+        "Baja 4 a 7 °C internos",
+        "25 € – 45 €",
+        "Saca fuera el calor de la descarga química de la batería"
+      ],
+      [
+        "Ventilador externo trasero (Peltier/aire)",
+        "Baja 6 a 12 °C",
+        "35 € – 65 €",
+        "Permite 4K continuo indefinido incluso en verano"
+      ],
+      [
+        "Capturadora HDMI sin grabar en SD",
+        "Máxima reducción de carga",
+        "85 € – 130 €",
+        "Descarga al procesador y evita el calor de escritura en tarjeta"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Ulanzi Camera Cooling Fan CA25",
+      "badge": "Disipación Activa Económica",
+      "bestFor": "Cámaras Sony ZV-E10, Alpha y Canon EOS R que se calientan al grabar en tarjeta SD en verano.",
+      "category": "Ventilador Refrigerador de Cámara",
+      "connectivity": "USB-C + Batería interna integrada",
+      "keySpecHighlight": "Montaje con ventosa/clip · Silencioso en modo bajo",
+      "priceRange": "35 € – 50 €",
+      "keySpecs": [
+        "Disipador trasero con ventilador silencioso en dos velocidades",
+        "Compatible con huecos de pantalla abatible de Sony, Canon y Fujifilm",
+        "Batería interna recargable por USB-C para funcionar sin cables extra"
+      ],
+      "pros": [
+        "Permite grabar 4K continuo durante horas en habitaciones cálidas",
+        "Instalación reversible sin pegamentos permanentes ni jaulas pesadas"
+      ],
+      "cons": [
+        "A máxima velocidad puede colarse un leve zumbido si el micrófono está muy cerca"
+      ],
+      "analysis": "Colocar un flujo de aire directo sobre la chapa trasera donde va la pantalla abatible elimina el punto caliente principal de las mirrorless híbridas, alargando la grabación sin cortes a un coste mínimo.",
+      "queryES": "Ulanzi ventilador refrigeracion camara Sony Canon",
+      "queryUS": "Ulanzi camera cooling fan Sony Canon"
+    },
+    {
+      "name": "Elgato Cam Link 4K",
+      "badge": "Solución Sin Escritura en SD",
+      "bestFor": "Estudios fijos que graban directamente en ordenador con OBS, Riverside o DaVinci.",
+      "category": "Capturadora HDMI a USB",
+      "connectivity": "Entrada HDMI · Salida USB 3.0",
+      "keySpecHighlight": "Hasta 4K 30p · Elimina calor de tarjeta SD",
+      "priceRange": "95 € – 125 €",
+      "keySpecs": [
+        "Captura señal HDMI limpia sin comprimir hasta 4K a 30 fps o 1080p60",
+        "Latencia ultrabaja compatible con OBS Studio, Zoom y software de edición",
+        "Elimina la escritura continua en tarjetas SD/CFexpress dentro de la cámara"
+      ],
+      "pros": [
+        "Reduce drásticamente el calentamiento al no usar el códec ni la ranura SD",
+        "Ahorra tiempo de volcado de archivos tras terminar el episodio"
+      ],
+      "cons": [
+        "Depende de que el ordenador sea estable y de configurar salida HDMI limpia"
+      ],
+      "analysis": "Cuando una cámara solo envía señal limpia por HDMI y no graba internamente en tarjeta SD, su consumo eléctrico y temperatura caen en picado, resolviendo de raíz los apagados térmicos en charlas largas.",
+      "queryES": "Elgato Cam Link 4K capturadora HDMI",
+      "queryUS": "Elgato Cam Link 4K capture card"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-se-calientan-camaras",
+      "heading": "Por qué se apagan las cámaras mirrorless tras 30–45 minutos",
+      "level": 2,
+      "paragraphs": [
+        "Las cámaras híbridas compactas como la Sony ZV-E10, Alpha 6700, Canon EOS R50 o R7 no están diseñadas originalmente como cámaras de cine con ventilador interno. Al grabar 4K de forma ininterrumpida, el sensor realiza un sobremuestreo desde 6K u 8K que exige un esfuerzo constante al procesador de imagen.",
+        "A ese calor del procesador se suman dos focos adicionales dentro de un chasis muy pequeño: la batería interna descargándose rápido y la escritura continua a alta velocidad sobre la tarjeta SD. En cuanto la temperatura interna supera el umbral de seguridad del fabricante, aparece el icono de termómetro y la grabación se detiene de golpe."
+      ]
+    },
+    {
+      "id": "ajustes-internos-sony-canon",
+      "heading": "Ajustes internos obligatorios en menús de Sony y Canon",
+      "level": 2,
+      "paragraphs": [
+        "Antes de comprar ningún accesorio, cambia la configuración térmica de fábrica. En Sony, entra en Menú > Configuración > Opción de energía > Temp. Apagado Autom. y cámbiala de Estándar a Alta. En Canon, busca la opción Temp. Apagado Auto y selecciona Alta (esto permite que el cuerpo alcance unos grados extra de forma segura cuando está en trípode y no en la mano).",
+        "Desactiva también la alimentación por USB si estás usando batería interna, baja la resolución de 4K 60p a 4K 24p o 25p (la mitad de carga de procesamiento para una charla sentada) y reduce el brillo de la pantalla al mínimo o apaga la conexión Wi-Fi/Bluetooth en estudio."
+      ],
+      "bullets": [
+        "Usa 4K 24p/25p/30p en lugar de 4K 50p/60p para entrevistas estáticas.",
+        "Desactiva el Wi-Fi, el Bluetooth y la estabilización activa si grabas en trípode fijo.",
+        "Si el episodio va a durar dos horas en verano, considera bajar a 1080p HQ si tu cámara no tiene ventilador."
+      ]
+    },
+    {
+      "id": "pantalla-abatible-y-flujo-aire",
+      "heading": "Separar la pantalla y favorecer la disipación pasiva",
+      "level": 2,
+      "paragraphs": [
+        "En la mayoría de cámaras sin espejo, la placa base y el procesador evacúan gran parte del calor a través de la pared trasera, justo donde descansa la pantalla LCD cuando está plegada. Si grabas con la pantalla cerrada contra el cuerpo, estás creando una manta térmica sobre el punto más caliente.",
+        "Abre siempre la pantalla abatible hacia un lateral en ángulo de 90 o 180 grados antes de pulsar grabar. Muchos técnicos dejan también abierta la compuerta de la tarjeta SD si están capturando por HDMI, y evitan colocar focos LED calientes justo detrás de la cámara."
+      ]
+    },
+    {
+      "id": "dummy-battery-y-capturadora-hdmi",
+      "heading": "Dummy Battery externa y grabación por capturadora HDMI",
+      "level": 2,
+      "paragraphs": [
+        "Una batería de litio genera calor al suministrar corriente continua durante una hora. Sustituirla por una Dummy Battery (acoplador de corriente continua conectado a la pared o a una toma USB-C Power Delivery) saca el transformador fuera del compartimento interno, reduciendo varios grados la temperatura del chasis y evitando que te quedes sin batería a mitad de frase.",
+        "El paso definitivo para estudios fijos es dejar de grabar en la tarjeta SD y enviar la señal por HDMI limpio hacia una capturadora como la Elgato Cam Link 4K o un mezclador Blackmagic ATEM Mini. Al no comprimir ni escribir vídeo internamente, la cámara trabaja mucho más fría."
+      ],
+      "callout": {
+        "label": "Precaución con Dummy Batteries",
+        "text": "Usa siempre acopladores regulados de marcas fiables o alimentados por USB-C PD con voltaje verificado; un adaptador barato sin regulación puede dañar la placa de la cámara."
+      }
+    },
+    {
+      "id": "disipadores-activos-y-protocolo-emergencia",
+      "heading": "Ventiladores externos y protocolo si salta el aviso en directo",
+      "level": 2,
+      "paragraphs": [
+        "Si necesitas grabar internamente en tarjeta SD en 4K durante 90 minutos seguidos en una habitación sin aire acondicionado, acopla un pequeño ventilador trasero específico para cámara (como los modelos de Ulanzi o SmallRig) en el hueco que deja la pantalla abierta. Conviene usar la velocidad baja para que no se cuele zumbido en el micrófono.",
+        "Si pese a todo aparece el icono de advertencia térmica en mitad de una entrevista importante, no apagues la cámara sin más: aprovecha una pausa natural de dos minutos para detener la grabación, abrir la tapa de batería y abanicar la trasera, o ten configurada una segunda cámara en plano general como respaldo continuo."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Es peligroso poner la Temperatura de Apagado Automático en Alta?",
+      "answer": "No para la cámara en trípode. Ese ajuste simplemente eleva el margen térmico porque el cuerpo puede resultar incómodo al tacto si lo sujetas con la mano, pero los componentes internos operan dentro de su tolerancia."
+    },
+    {
+      "question": "¿Grabar por HDMI con Cam Link 4K evita el sobrecalentamiento al 100 %?",
+      "answer": "En la gran mayoría de cámaras Sony y Canon recientes sí, siempre que configures el modo de vídeo sin grabación simultánea en tarjeta SD y abras la pantalla abatible."
+    },
+    {
+      "question": "¿Qué tarjetas SD generan menos calor al grabar 4K?",
+      "answer": "Las tarjetas V60 o V90 de marcas reconocidas con buena disipación trabajan más holgadas y consumen menos energía en picos de escritura continua que tarjetas lentas forzadas al límite."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-camaras-videopodcast-4k",
+    "mejores-webcams-4k-podcast-streaming",
+    "mejores-capturadoras-video-hdmi-videopodcast",
+    "sony-zv-e10-ii",
+    "mejores-microfonos-podcast",
+    "mejores-microfonos-inalambricos-solapa-podcast"
+  ]
+}

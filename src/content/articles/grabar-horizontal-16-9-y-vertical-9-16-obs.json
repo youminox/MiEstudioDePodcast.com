@@ -1,0 +1,203 @@
+{
+  "id": 102,
+  "slug": "grabar-horizontal-16-9-y-vertical-9-16-obs",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "camaras-capturadoras-videopodcast",
+  "title": "Cómo Grabar Horizontal (16:9) y Vertical (9:16) a la Vez en OBS",
+  "metaDescription": "Configura un lienzo doble en OBS Studio para publicar el episodio en YouTube y tener clips verticales listos para TikTok, Reels y Shorts.",
+  "primaryKeyword": "grabar horizontal y vertical a la vez obs",
+  "secondaryKeywords": [
+    "grabar horizontal y vertical a la vez obs guia",
+    "grabar horizontal y vertical a la vez obs estudio podcast",
+    "camaras capturadoras videopodcast"
+  ],
+  "searchIntentSummary": "Intención educativa y técnica paso a paso para resolver: grabar horizontal y vertical a la vez obs.",
+  "amazonBrandsModels": [],
+  "gearSpecBadge": {
+    "category": "Flujo Técnico de Videopodcast",
+    "connectivity": "OBS Studio 30+ · Plugin Aitum Vertical · NVENC / VideoToolbox",
+    "gainOrResolution": "1920x1080 (16:9) + 1080x1920 (9:16) simultáneos",
+    "idealRoom": "Creadores que publican episodio largo en YouTube y clips diarios en Reels/TikTok",
+    "keyAlert": "Activa dos codificadores solo si tienes GPU dedicada (NVIDIA NVENC) o Apple Silicon"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-16",
+  "publishedAt": "2027-01-16",
+  "updatedAt": "2027-01-16",
+  "readTime": "6 min de lectura",
+  "wordCount": 1187,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para grabar en formato horizontal (16:9) y vertical (9:16) al mismo tiempo en OBS Studio sin abrir dos programas, instala el plugin gratuito Aitum Vertical. Añade un segundo lienzo de 1080x1920 junto al lienzo principal de 1920x1080, reutiliza la misma cámara con encuadres independientes y graba ambos archivos MP4/MKV en paralelo usando codificación por hardware.",
+  "comparisonTable": {
+    "caption": "Métodos para obtener vídeo 16:9 y 9:16 en un videopodcast",
+    "headers": [
+      "Método en flujo de trabajo",
+      "Carga en GPU/CPU",
+      "Encuadre independiente",
+      "Trabajo en edición",
+      "Recomendado para"
+    ],
+    "rows": [
+      [
+        "Plugin Aitum Vertical en OBS",
+        "Media (2 renders en 1 OBS)",
+        "Sí (escenas 9:16 propias)",
+        "Mínimo (clips casi listos)",
+        "YouTube + TikTok/Reels/Shorts rápidos"
+      ],
+      [
+        "Grabar 4K 16:9 y recortar después",
+        "Baja durante la grabación",
+        "Total (reencuadre en posproducción)",
+        "Alto (render y reencuadre manual)",
+        "Equipos con PC modesto o edición cuidada"
+      ],
+      [
+        "Dos instancias de OBS abiertas",
+        "Alta (duplica captura y audio)",
+        "Sí",
+        "Medio",
+        "Casos específicos sin soporte de plugins"
+      ],
+      [
+        "Lienzo 3840x2160 dividido en 1 OBS",
+        "Media-Alta",
+        "Limitado por mitad de pantalla",
+        "Requiere recortar el archivo",
+        "Sistemas antiguos sin Aitum Vertical"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Elgato Cam Link 4K",
+      "badge": "Captura Limpia en OBS",
+      "bestFor": "Conectar tu cámara mirrorless o DSLR al ordenador para alimentar ambos lienzos de OBS sin latencia.",
+      "category": "Capturadora HDMI a USB",
+      "connectivity": "Entrada HDMI · Salida USB 3.0",
+      "keySpecHighlight": "4K 30 fps o 1080p 60 fps sin compresión",
+      "priceRange": "95 € – 120 €",
+      "keySpecs": [
+        "Captura de señal HDMI limpia hasta 3840x2160 a 30 fps o 1080p a 60 fps",
+        "Latencia ultrabaja para sincronizar labios y micrófono en OBS Studio",
+        "Reconocimiento nativo como webcam UVC en Windows y macOS sin drivers complejos"
+      ],
+      "pros": [
+        "Permite reencuadrar en vertical desde una fuente 1080p o 4K nítida sin pixelado",
+        "Muy estable en grabaciones largas de más de una hora"
+      ],
+      "cons": [
+        "No incluye salida HDMI passthrough para monitor externo"
+      ],
+      "analysis": "Si alimentas dos lienzos en OBS desde una webcam barata de 720p, el recorte vertical perderá nitidez enseguida; entrar por HDMI con una cámara y la Elgato Cam Link 4K asegura detalle sobrado tanto en 16:9 como en 9:16.",
+      "queryES": "Elgato Cam Link 4K capturadora HDMI",
+      "queryUS": "Elgato Cam Link 4K capture card"
+    },
+    {
+      "name": "Elgato Stream Deck MK.2",
+      "badge": "Clips con Backtrack",
+      "bestFor": "Guardar al instante los últimos 60 segundos en formato vertical mientras grabas el episodio completo.",
+      "category": "Controlador de Estudio USB",
+      "connectivity": "USB-C a USB-A",
+      "keySpecHighlight": "Integración directa con Backtrack de Aitum Vertical",
+      "priceRange": "135 € – 160 €",
+      "keySpecs": [
+        "15 teclas LCD programables con perfil nativo para OBS y Aitum Vertical",
+        "Botón dedicado para disparar Backtrack (búfer de repetición vertical)",
+        "Control visual de estado de grabación simultánea en ambos lienzos"
+      ],
+      "pros": [
+        "Evita revisar horas de vídeo: pulsas una tecla tras una buena frase y el clip queda guardado",
+        "Permite cambiar escenas horizontales y verticales a la vez con un toque"
+      ],
+      "cons": [
+        "Opcional si prefieres usar atajos de teclado en OBS"
+      ],
+      "analysis": "Combinado con la función Backtrack de Aitum Vertical, un botón del Stream Deck guarda automáticamente el último minuto en formato 9:16 listo para subir a Reels o Shorts.",
+      "queryES": "Elgato Stream Deck MK.2",
+      "queryUS": "Elgato Stream Deck MK.2"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-aitum-vertical-en-obs",
+      "heading": "Por qué Aitum Vertical es la solución estándar en OBS Studio",
+      "level": 2,
+      "paragraphs": [
+        "Hasta hace poco, grabar un videopodcast para YouTube (16:9) y para TikTok o Reels (9:16) obligaba a abrir dos instancias de OBS —con el consiguiente riesgo de conflictos de cámara— o a grabar en 4K horizontal y pasar horas reencuadrando en Premiere o DaVinci Resolve.",
+        "El plugin gratuito Aitum Vertical resuelve esto añadiendo un segundo panel acoplable dentro del propio OBS Studio. Te permite diseñar escenas independientes de 1080x1920 píxeles, colocar tu cámara más ampliada o apilar dos cámaras (anfitrión arriba e invitado abajo) y grabar ambos formatos a la vez con un solo clic."
+      ]
+    },
+    {
+      "id": "instalacion-y-configuracion-doble-lienzo",
+      "heading": "Configuración paso a paso del lienzo horizontal y vertical",
+      "level": 2,
+      "paragraphs": [
+        "Descarga Aitum Vertical desde el foro oficial de OBS Project, instálalo con OBS cerrado y al abrir el programa verás los nuevos paneles «Vertical Scenes», «Vertical Sources» y el lienzo vertical en el lateral derecho.",
+        "En Ajustes de OBS mantén tu lienzo principal en 1920x1080 (o 3840x2160 si tu equipo es potente) a 30 o 60 fps. Después pulsa el icono de engranaje del panel Vertical y fija la resolución en 1080x1920 con los mismos fotogramas por segundo y el mismo formato de archivo (recomendamos MKV o MP4 híbrido para no perder la grabación si se va la luz)."
+      ],
+      "callout": {
+        "label": "Evita duplicar la cámara física",
+        "text": "Al añadir tu cámara en Vertical Sources, selecciona «Añadir existente» en lugar de crear un dispositivo de captura nuevo. Así Windows o macOS no bloquean el acceso ni duplican el consumo USB."
+      }
+    },
+    {
+      "id": "composicion-de-escenas-para-dos-personas",
+      "heading": "Cómo componer escenas 9:16 si grabas solo o con invitado",
+      "level": 2,
+      "paragraphs": [
+        "Si grabas en solitario, basta con centrar tu fuente de cámara existente dentro del lienzo de 1080x1920 y ampliar ligeramente la escala hasta llenar la altura vertical, dejando margen superior e inferior para los subtítulos quemados que suelen añadirse en CapCut o Premiere.",
+        "Si grabas con un invitado usando dos cámaras (o una cámara ancha en 4K), crea una escena vertical de pantalla dividida: duplica la fuente existente en Vertical Sources, recorta la mitad izquierda manteniendo pulsada la tecla Alt (Option en Mac) y colócala en la mitad superior del 9:16, y coloca al invitado en la mitad inferior. Incluso puedes vincular escenas para que al cambiar de plano en horizontal cambie automáticamente la escena vertical."
+      ]
+    },
+    {
+      "id": "codificador-bitrate-y-rendimiento",
+      "heading": "Codificador, bitrate y carga de GPU para no perder fotogramas",
+      "level": 2,
+      "paragraphs": [
+        "Grabar dos flujos de vídeo a la vez significa que tu tarjeta gráfica o procesador debe codificar dos archivos en tiempo real. En PC con gráfica NVIDIA RTX o GTX moderna, selecciona NVIDIA NVENC H.264 (o HEVC) en ambos lienzos; el chip dedicado de vídeo soporta varias sesiones simultáneas casi sin afectar al rendimiento.",
+        "En Mac con procesadores M1, M2, M3 o M4, utiliza Apple VT H.264 Hardware Encoder. Ajusta el control de tasa en CQP (entre 16 y 18 para calidad de edición limpia) o CBR entre 12.000 y 18.000 kbps para el 1080p horizontal y 10.000 a 14.000 kbps para el vertical, guardando ambos archivos en una unidad SSD rápida."
+      ],
+      "bullets": [
+        "Usa MKV o MP4 fragmentado/híbrido para proteger grabaciones de más de 45 minutos.",
+        "Desactiva la vista previa del lienzo vertical si notas tirones en portátiles antiguos."
+      ]
+    },
+    {
+      "id": "bucle-backtrack-y-pistas-audio",
+      "heading": "Truco del modo Backtrack y pistas de audio separadas",
+      "level": 2,
+      "paragraphs": [
+        "Además de grabar el episodio vertical entero, Aitum Vertical incluye una función llamada Backtrack (equivalente al Replay Buffer de OBS, pero solo para el lienzo 9:16). Si la activas con una duración de 60 o 90 segundos y asignas un atajo de teclado o botón de Stream Deck, cada vez que ocurra una frase brillante podrás guardar ese clip corto al instante sin tener que buscarlo luego en un archivo de dos horas.",
+        "Por último, asegúrate de que en las opciones de grabación vertical esté marcada la misma pista de audio que en tu mezcla principal (o selecciona pistas separadas para micrófono e invitado si luego quieres nivelar volúmenes en posproducción)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿El plugin Aitum Vertical funciona en Mac (Apple Silicon) además de Windows?",
+      "answer": "Sí. Aitum Vertical tiene instalador nativo para Windows, macOS (tanto Intel como Apple Silicon M1/M2/M3/M4) y Linux desde OBS Studio 29 y 30."
+    },
+    {
+      "question": "¿Puedo grabar el archivo horizontal y el vertical en carpetas diferentes?",
+      "answer": "Sí. En la configuración del panel Vertical puedes elegir una ruta de carpeta y un prefijo propio para los vídeos 9:16 y para los clips de Backtrack, evitando mezclarlos con el episodio largo."
+    },
+    {
+      "question": "¿Qué hago si mi ordenador se traba al grabar 16:9 y 9:16 a la vez?",
+      "answer": "Graba únicamente el lienzo horizontal a la máxima resolución que soporte tu cámara (4K si es posible) con un encuadre algo más abierto y recorta los clips verticales después en CapCut, Premiere o DaVinci Resolve."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-camaras-videopodcast-4k",
+    "mejores-webcams-4k-podcast-streaming",
+    "mejores-capturadoras-video-hdmi-videopodcast",
+    "sony-zv-e10-ii",
+    "mejores-microfonos-podcast",
+    "mejores-microfonos-inalambricos-solapa-podcast"
+  ]
+}

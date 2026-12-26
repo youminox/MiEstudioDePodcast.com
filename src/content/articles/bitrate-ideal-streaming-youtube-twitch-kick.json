@@ -1,0 +1,206 @@
+{
+  "id": 174,
+  "slug": "bitrate-ideal-streaming-youtube-twitch-kick",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "camaras-capturadoras-videopodcast",
+  "title": "Bitrate Ideal para Streaming en YouTube Live, Twitch y Kick",
+  "metaDescription": "Tabla exacta de bitrate en Kbps, keyframe interval (2s) y códecs H.264/HEVC/AV1 según tu velocidad de subida a Internet.",
+  "primaryKeyword": "bitrate ideal streaming 1080p 60fps youtube twitch",
+  "secondaryKeywords": [
+    "bitrate ideal streaming 1080p 60fps youtube twitch guia",
+    "bitrate ideal streaming 1080p 60fps youtube twitch estudio podcast",
+    "camaras capturadoras videopodcast"
+  ],
+  "searchIntentSummary": "Intención educativa y técnica paso a paso para resolver: bitrate ideal streaming 1080p 60fps youtube twitch.",
+  "amazonBrandsModels": [],
+  "gearSpecBadge": {
+    "category": "Configuración Técnica de OBS Studio y Codificadores",
+    "connectivity": "Fibra o Ethernet RJ45 (evitar Wi-Fi en directos largos)",
+    "gainOrResolution": "1080p 60fps: 6.000–8.000 Kbps (Twitch/Kick) · 9.000–12.000 Kbps (YouTube)",
+    "idealRoom": "Emisiones en directo de videopodcast, charlas y gaming",
+    "keyAlert": "Nunca consumas más del 75 % de tu velocidad real de subida o perderás fotogramas"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-21",
+  "publishedAt": "2027-02-21",
+  "updatedAt": "2027-02-21",
+  "readTime": "7 min de lectura",
+  "wordCount": 1283,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para emitir en 1080p a 60 fps con buena nitidez, el bitrate ideal es de 6.000 a 8.000 Kbps en Twitch y Kick (en códec H.264) y de 9.000 a 12.000 Kbps en YouTube Live (pudiendo usar H.264, HEVC o AV1). En todas las plataformas debes configurar el control de frecuencia en CBR, el intervalo de fotogramas clave (Keyframe Interval) en 2 segundos exactos y el audio en 160–320 Kbps a 48 kHz.",
+  "comparisonTable": {
+    "caption": "Bitrate recomendado en OBS Studio por plataforma, resolución y códec",
+    "headers": [
+      "Plataforma",
+      "Resolución y FPS",
+      "Bitrate vídeo (CBR)",
+      "Códec recomendado",
+      "Intervalo Keyframe"
+    ],
+    "rows": [
+      [
+        "Twitch",
+        "1080p 60fps (o 936p 60fps)",
+        "6.000 – 8.000 Kbps (límite práctico ~8.000)",
+        "H.264 (NVENC / x264) o Enhanced Broadcasting",
+        "2 segundos"
+      ],
+      [
+        "Kick",
+        "1080p 60fps",
+        "6.000 – 8.000 Kbps (máximo 8.000 Kbps)",
+        "H.264 (NVENC / QuickSync)",
+        "2 segundos"
+      ],
+      [
+        "YouTube Live",
+        "1080p 60fps",
+        "9.000 – 12.000 Kbps",
+        "H.264, HEVC (H.265) o AV1",
+        "2 segundos"
+      ],
+      [
+        "YouTube Live 4K",
+        "2160p (4K) 60fps",
+        "20.000 – 35.000 Kbps",
+        "HEVC o AV1 (HLS/RTMPS)",
+        "2 segundos"
+      ],
+      [
+        "Videopodcast estático",
+        "1080p 30fps",
+        "4.500 – 6.000 Kbps (Twitch) / 6.000–8.000 (YT)",
+        "H.264 / HEVC",
+        "2 segundos"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Elgato Cam Link 4K",
+      "badge": "Captura HDMI Sin Compresión",
+      "bestFor": "Creadores que conectan su cámara mirrorless o DSLR a OBS Studio para emitir videopodcast en 1080p60 o 4K30.",
+      "category": "Capturadora HDMI a USB 3.0",
+      "connectivity": "Entrada HDMI · Salida USB 3.0 Tipo A",
+      "keySpecHighlight": "1080p 60fps / 4K 30fps · Latencia ultrabaja",
+      "priceRange": "100 € – 125 €",
+      "keySpecs": [
+        "Captura señal HDMI limpia hasta 3840x2160 a 30 fps o 1920x1080 a 60 fps",
+        "Conexión directa USB 3.0 plug-and-play reconocida nativamente por OBS Studio en Windows y macOS",
+        "Latencia mínima para sincronizar cámara y micrófono sin desfases en directo"
+      ],
+      "pros": [
+        "Aprovecha el sensor y la óptica de tu cámara en directo con nitidez muy superior a una webcam",
+        "Estabilidad probada en emisiones largas de varias horas sin caídas de fotogramas"
+      ],
+      "cons": [
+        "No incluye passthrough HDMI para monitor externo ni cable HDMI en la caja"
+      ],
+      "analysis": "Antes de que el codificador NVENC o AV1 comprima tu directo al bitrate elegido, la calidad final depende de la señal que entra en OBS. El Elgato Cam Link 4K entrega un flujo HDMI sin compresión pesada ni artefactos de webcam, permitiendo que 6.000 o 9.000 Kbps en Twitch o YouTube rindan con piel limpia y buen contraste.",
+      "queryES": "Elgato Cam Link 4K capturadora HDMI",
+      "queryUS": "Elgato Cam Link 4K capture card"
+    },
+    {
+      "name": "Elgato Stream Deck MK.2",
+      "badge": "Control de Directo en OBS",
+      "bestFor": "Streamers y podcasters en directo que cambian escenas, silencian micros o lanzan grabaciones MKV sin minimizar ventanas.",
+      "category": "Controlador de Estudio con 15 Teclas LCD",
+      "connectivity": "USB-C desmontable · Integración nativa OBS Studio",
+      "keySpecHighlight": "15 teclas LCD personalizables · Soporte 45°",
+      "priceRange": "140 € – 165 €",
+      "keySpecs": [
+        "15 teclas LCD programables con iconos dinámicos y carpetas multinivel",
+        "Integración directa con OBS Studio, Twitch, YouTube Live y mezcladores de audio",
+        "Cable USB-C desmontable y base inclinada antideslizante"
+      ],
+      "pros": [
+        "Evita errores en directo como emitir con el micrófono muteado o sin cambiar de escena",
+        "Permite iniciar grabación local MKV y emisión simultánea con una sola pulsación"
+      ],
+      "cons": [
+        "Requiere dedicar unos minutos iniciales a configurar perfiles y acciones"
+      ],
+      "analysis": "Cuando controlas el bitrate, las escenas y los invitados al mismo tiempo, depender de atajos de teclado en OBS provoca fallos evitables. El Stream Deck MK.2 centraliza el cambio de planos, el muteo de pistas y el estado de la emisión en botones físicos visibles de un vistazo.",
+      "queryES": "Elgato Stream Deck MK.2",
+      "queryUS": "Elgato Stream Deck MK.2"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-youtube-pide-mas-bitrate-que-twitch",
+      "heading": "Por qué YouTube Live pide más bitrate que Twitch y Kick",
+      "level": 2,
+      "paragraphs": [
+        "Aunque emitas exactamente la misma escena de videopodcast a 1080p 60fps, Twitch y YouTube tratan tu señal de forma distinta. En Twitch, si emites a 6.000 Kbps (su estándar histórico, aunque hoy tolera hasta unos 8.000 Kbps con audio incluido), los espectadores que eligen 'Fuente (1080p60)' reciben exactamente el flujo de vídeo que sale de tu ordenador sin recomprimir.",
+        "YouTube Live, en cambio, recodifica absolutamente todas las emisiones en sus servidores para generar al instante copias en 144p, 360p, 720p y 1080p. Si envías solo 4.500 o 6.000 Kbps a YouTube, esa doble compresión deja la imagen blanda y pixelada. Por eso conviene subir a 9.000–12.000 Kbps en 1080p60 (o aprovechar el escalado a 1440p con 16.000 Kbps para forzar el códec VP9 en YouTube)."
+      ]
+    },
+    {
+      "id": "ajustes-obligatorios-obs-cbr-keyframe",
+      "heading": "Ajustes obligatorios en OBS Studio: CBR, Keyframe 2s y audio",
+      "level": 2,
+      "paragraphs": [
+        "Más allá del número en Kbps, hay dos parámetros que provocan cortes o rechazo del servidor si se dejan en automático. El primero es el Control de Frecuencia: selecciona siempre CBR (Bitrate Constante) para streaming en directo; el modo VBR sirve para grabar en disco duro, pero sus picos bruscos saturan la conexión en directo.",
+        "El segundo parámetro crítico es el Intervalo de Fotogramas Clave (Keyframe Interval). Tanto Twitch como YouTube Live y Kick exigen fijarlo en 2 segundos (0 o automático puede dispararlo a 8–10 segundos y hacer que la calidad en móvil tarde en cargar o pierda sincronía). En la pestaña de audio de OBS, fija 48 kHz y un bitrate de 160 Kbps (o 320 Kbps si emites música o podcast con mucho rango dinámico)."
+      ],
+      "callout": {
+        "label": "Regla del 75 % de subida",
+        "text": "Haz un test de velocidad antes de emitir. Si tu línea tiene 10 Mbps (10.000 Kbps) de subida reales, no fijes el bitrate en 8.000 Kbps: deja al menos un 25–30 % de margen libre para el audio, el chat, invitados por Discord y fluctuaciones del operador."
+      }
+    },
+    {
+      "id": "codecs-h264-hevc-av1",
+      "heading": "H.264 vs HEVC (H.265) vs AV1: cuál elegir según tu tarjeta gráfica",
+      "level": 2,
+      "paragraphs": [
+        "El códec H.264 (NVENC H.264 en gráficas NVIDIA, AMF en AMD o QuickSync en Intel) sigue siendo el estándar universal compatible con Twitch, Kick y cualquier navegador antiguo. Si emites en Twitch o Kick, mantente en H.264 salvo que actives Twitch Enhanced Broadcasting.",
+        "En YouTube Live, si tienes una tarjeta NVIDIA RTX serie 40 (o Intel Arc / AMD RX 7000) puedes emitir por RTMPS o HLS usando AV1 o HEVC (H.265). Ambos ofrecen un ahorro de ancho de banda cercano al 30–40 % frente a H.264: un directo en AV1 a 7.000 Kbps se ve tan nítido como un H.264 a 11.000 Kbps, ideal si tu fibra tiene poca subida o grabas videopodcast desde un hotel."
+      ],
+      "bullets": [
+        "NVIDIA GTX 1650 Super / RTX 2000 / 3000: usa NVENC H.264 (o HEVC en YouTube).",
+        "NVIDIA RTX 4000 / 5000: aprovecha NVENC AV1 en YouTube Live.",
+        "Sin gráfica dedicada (Mac Apple Silicon): usa Apple VT H.264 / HEVC Hardware Encoder."
+      ]
+    },
+    {
+      "id": "videopodcast-30fps-vs-60fps",
+      "heading": "Videopodcast en directo: por qué 30 fps suele verse mejor que 60 fps",
+      "level": 2,
+      "paragraphs": [
+        "En videojuegos rápidos los 60 fps son obligatorios, pero en un videopodcast donde dos personas conversan sentadas frente a cámara, emitir a 1080p 30fps con el mismo bitrate de 6.000 Kbps duplica la cantidad de datos asignados a cada fotograma individual.",
+        "El resultado práctico es una piel más limpia, menos artefactos en el fondo desenfocado y menor carga térmica para tu ordenador o portátil durante programas de dos horas. Además, la mayoría de cámaras mirrorless y webcams en interiores capturan mucha más luz al poder trabajar con velocidades de obturación de 1/60s en lugar de 1/120s."
+      ],
+      "bullets": [
+        "Usa conexión por cable Ethernet RJ45 siempre que sea posible; las microcaídas de Wi-Fi provocan fotogramas perdidos aunque tengas fibra simétrica.",
+        "Activa la grabación local en OBS en formato MKV (no MP4 directo) para no perder el archivo si el directo se corta o falla la luz."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Qué pasa si pongo 10.000 Kbps de bitrate en Twitch o Kick?",
+      "answer": "Kick limita las emisiones estándar a 8.000 Kbps y Twitch suele cortar o provocar buffering constante en los espectadores si superas los 8.000–8.500 Kbps totales (vídeo + audio). Quédate entre 6.000 y 7.500 Kbps para máxima estabilidad."
+    },
+    {
+      "question": "¿Es mejor emitir a 936p 60fps o 1080p 60fps en Twitch con 6.000 Kbps?",
+      "answer": "Si haces streams con mucho movimiento rápido en pantalla (shooters, conducción) y estás limitado a 6.000 Kbps, bajar a 1664x936 (936p) reduce el pixelado notablemente. Para un videopodcast estático, 1080p (30 o 60 fps) se ve más nítido en textos y rostros."
+    },
+    {
+      "question": "¿Puedo emitir en Twitch, YouTube y Kick a la vez con distinto bitrate?",
+      "answer": "Sí, usando el plugin gratuito Multiple RTMP Outputs en OBS Studio o la función integrada de Twitch Enhanced Broadcasting, siempre que tu conexión de subida sume con holgura el bitrate de todas las plataformas activas."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-camaras-videopodcast-4k",
+    "mejores-webcams-4k-podcast-streaming",
+    "mejores-capturadoras-video-hdmi-videopodcast",
+    "sony-zv-e10-ii",
+    "mejores-microfonos-podcast",
+    "mejores-microfonos-inalambricos-solapa-podcast"
+  ]
+}

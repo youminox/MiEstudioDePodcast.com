@@ -1,0 +1,217 @@
+{
+  "id": 231,
+  "slug": "rodecaster-pro-ii-vs-rodecaster-duo",
+  "type": "transactional",
+  "transactionalSubtype": "vs-comparison",
+  "cluster": "interfaces-mezcladoras-audio",
+  "title": "RødeCaster Pro II vs RødeCaster Duo: ¿4 o 2 Canales?",
+  "metaDescription": "Todas las diferencias en entradas XLR, pads, faders y espacio en escritorio entre ambas consolas Røde con los mismos previos de 76 dB.",
+  "primaryKeyword": "rodecaster pro ii vs rodecaster duo",
+  "secondaryKeywords": [
+    "rodecaster pro ii vs rodecaster duo amazon",
+    "rodecaster pro ii vs rodecaster duo espana",
+    "rodecaster pro ii vs rodecaster duo precio",
+    "interfaces mezcladoras audio"
+  ],
+  "searchIntentSummary": "Intención comercial (vs-comparison) orientada a comparar y elegir RødeCaster Pro II, RødeCaster Duo en Amazon.",
+  "amazonBrandsModels": [
+    "RødeCaster Pro II",
+    "RødeCaster Duo"
+  ],
+  "gearSpecBadge": {
+    "category": "Comparativa Consolas Todo en Uno",
+    "connectivity": "Dual USB-C · Combo XLR/TRS · Bluetooth · microSD",
+    "gainOrResolution": "Previos Revolution de 76 dB · 24-bit / 48 kHz",
+    "idealRoom": "Pro II para mesas de 3–4 personas · Duo para 1–2 locutores",
+    "keyAlert": "Ambas comparten exactamente la misma calidad de previos y motor APHEX"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-22",
+  "publishedAt": "2027-03-22",
+  "updatedAt": "2027-03-22",
+  "readTime": "7 min de lectura",
+  "wordCount": 1409,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La RødeCaster Pro II y la RødeCaster Duo comparten exactamente los mismos previos Revolution de 76 dB de ganancia, el mismo motor de procesamiento APHEX y la misma grabación multipista en microSD. La decisión se reduce al número de micrófonos XLR y el tamaño en tu mesa: la Pro II ofrece 4 entradas XLR, 4 salidas de auriculares, 6 faders físicos y 8 pads SMART; la Duo reduce la huella a la mitad con 2 entradas XLR, 2 auriculares, 4 faders y 6 pads, pero añade una toma frontal TRRS para auriculares y receptor inalámbrico Series IV integrado.",
+  "comparisonTable": {
+    "caption": "RødeCaster Pro II frente a RødeCaster Duo: diferencias clave de hardware",
+    "headers": [
+      "Especificación",
+      "RødeCaster Pro II",
+      "RødeCaster Duo"
+    ],
+    "rows": [
+      [
+        "Entradas combo XLR / TRS",
+        "4 entradas Neutrik",
+        "2 entradas Neutrik"
+      ],
+      [
+        "Previos y ganancia máxima",
+        "Revolution Preamp · 76 dB (-131,5 dBV EIN)",
+        "Revolution Preamp · 76 dB (-131,5 dBV EIN)"
+      ],
+      [
+        "Salidas de auriculares",
+        "4 traseras (6,35 mm)",
+        "2 traseras (6,35 mm) + 1 frontal TRRS (3,5 mm)"
+      ],
+      [
+        "Faders físicos asignables",
+        "6 faders + 3 canales virtuales",
+        "4 faders + 3 canales virtuales"
+      ],
+      [
+        "Pads SMART programables",
+        "8 pads físicos (hasta 64 en bancos)",
+        "6 pads físicos (hasta 48 en bancos)"
+      ],
+      [
+        "Receptor inalámbrico integrado",
+        "No",
+        "Sí (compatible con Røde Series IV: Wireless PRO / GO II / ME)"
+      ],
+      [
+        "Dimensiones aproximadas",
+        "305 x 270 x 60 mm (1,96 kg)",
+        "235 x 225 x 76 mm (1,13 kg)"
+      ],
+      [
+        "Precio habitual en Amazon",
+        "640 € – 720 €",
+        "480 € – 540 €"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "RødeCaster Pro II",
+      "badge": "Estudio Completo 4 Voces",
+      "bestFor": "Mesas de tertulia con 3 o 4 locutores presenciales, músicos con instrumentos estéreo o estudios fijos amplios.",
+      "category": "Consola de Producción 4 Canales",
+      "connectivity": "4x XLR/TRS, 2x USB-C, Bluetooth, microSD, Wi-Fi/Ethernet",
+      "keySpecHighlight": "4 XLR (76 dB) · 6 faders · 8 pads SMART",
+      "priceRange": "640 € – 720 €",
+      "keySpecs": [
+        "Cuatro entradas combo Neutrik XLR/TRS con previos Revolution de 76 dB y +48V independiente",
+        "Cuatro salidas de auriculares de alta potencia en el panel trasero",
+        "Seis faders físicos de recorrido completo y ocho pads SMART con ocho bancos",
+        "Grabación multipista directa en tarjeta microSD o SSD USB-C sin ordenador"
+      ],
+      "pros": [
+        "Permite grabar a cuatro personas presenciales con pistas independientes y procesamiento APHEX",
+        "Sus 6 faders físicos evitan tener que cambiar de capa para controlar música, Bluetooth y USB",
+        "Más pads disponibles a la vista para programas con muchos efectos o sintonías"
+      ],
+      "cons": [
+        "Ocupa bastante espacio en un escritorio doméstico pequeño",
+        "No incluye receptor inalámbrico integrado (aunque puedes emparejar transmisores por USB)"
+      ],
+      "analysis": "La RødeCaster Pro II es el centro de mando definitivo cuando tu estudio acoge mesas redondas de tres o cuatro personas o cuando conectas, además de dos micrófonos, un teclado o guitarra en estéreo. Tener seis faders físicos te permite mantener siempre a mano los cuatro micrófonos junto al canal USB del ordenador y el canal Bluetooth o de pads sin depender de canales virtuales. Su único inconveniente frente a la Duo es el tamaño y el peso si piensas moverla en una mochila cada semana.",
+      "queryES": "RodeCaster Pro II consola podcast",
+      "queryUS": "RodeCaster Pro II audio production studio"
+    },
+    {
+      "name": "RødeCaster Duo",
+      "badge": "Mejor para 1–2 Locutores",
+      "bestFor": "Creadores en solitario, parejas de copresentadores, streamers y estudios con escritorio compacto.",
+      "category": "Consola de Producción 2 Canales",
+      "connectivity": "2x XLR/TRS, 2x USB-C, Bluetooth, microSD, Series IV Wireless",
+      "keySpecHighlight": "2 XLR (76 dB) · Receptor Series IV · 4 faders",
+      "priceRange": "480 € – 540 €",
+      "keySpecs": [
+        "Dos entradas combo Neutrik XLR/TRS con los mismos previos de 76 dB que la Pro II",
+        "Receptor inalámbrico Røde Series IV integrado para conectar dos transmisores sin cables",
+        "Toma frontal TRRS de 3,5 mm para conectar unos auriculares de diadema o gaming al instante",
+        "Cuatro faders físicos, tres canales virtuales y seis pads SMART programables"
+      ],
+      "pros": [
+        "Misma calidad sonora y potencia DSP que la Pro II en un tamaño un 40 % más compacto",
+        "El receptor inalámbrico integrado permite sumar un invitado extra sin usar puertos XLR",
+        "Ahorras entre 150 € y 200 € respecto a la Pro II"
+      ],
+      "cons": [
+        "Solo dos entradas físicas XLR: si un día grabas a cuatro personas por cable se queda corta",
+        "Solo tiene 4 faders físicos (si usas 2 micros, USB y Bluetooth, los pads van a capa virtual)"
+      ],
+      "analysis": "La RødeCaster Duo no es una versión recortada en calidad, sino una adaptación inteligente para el 80 % de los podcasters y streamers que graban solos o en pareja. Conserva exactamente la misma pantalla táctil de 5,5 pulgadas, la doble interfaz USB-C y los previos silenciosos de 76 dB capaces de mover un Shure SM7B sin activadores externos. Además, incorpora dos extras que la Pro II no tiene: una toma frontal de 3,5 mm muy práctica para enchufar auriculares ligeros sin adaptador y un receptor inalámbrico Series IV que te permite emparejar hasta dos transmisores Røde Wireless PRO, GO II o ME directamente a la consola.",
+      "queryES": "RodeCaster Duo consola podcast",
+      "queryUS": "RodeCaster Duo audio production studio"
+    }
+  ],
+  "sections": [
+    {
+      "id": "mismo-corazon-sonoro",
+      "heading": "Mismo corazón sonoro: previos de 76 dB y procesamiento APHEX idénticos",
+      "level": 2,
+      "paragraphs": [
+        "Una duda muy común antes de comprar es si la RødeCaster Pro II suena mejor que la RødeCaster Duo. La respuesta es no: ambas utilizan los mismos previos Revolution de ultra bajo ruido (-131,5 dBV EIN) con 76 dB de ganancia limpia y el mismo procesador DSP cuádruple encargado de los efectos APHEX (Aural Exciter, Big Bottom, compresor, puerta de ruido y de-esser).",
+        "También comparten la doble conexión USB-C para gestionar dos ordenadores a la vez —o un ordenador más un iPad/móvil—, el Bluetooth bidireccional con Mix-Minus automático y la grabación multipista completa en tarjeta microSD o SSD externo."
+      ]
+    },
+    {
+      "id": "capacidad-canales-y-truco-inalambrico",
+      "heading": "Entradas XLR y el as bajo la manga inalámbrico de la Duo",
+      "level": 2,
+      "paragraphs": [
+        "La diferencia evidente está en el panel trasero: cuatro tomas XLR/TRS en la Pro II frente a dos en la Duo. Si sabes que tu programa tendrá tertulias presenciales de tres o cuatro personas con micrófonos de brazo, la Pro II es insustituible.",
+        "Sin embargo, la RødeCaster Duo esconde una ventaja importante: su receptor inalámbrico Series IV integrado. Puedes conectar dos micrófonos XLR principales para los presentadores fijos y emparejar dos transmisores Røde Wireless PRO o GO II de forma inalámbrica como canales 3 y 4 ocasionales cuando recibas invitados puntuales."
+      ],
+      "callout": {
+        "label": "Nota sobre canales simultáneos",
+        "text": "En la RødeCaster Duo, el receptor inalámbrico interno comparte asignación con las rutas del mezclador, permitiéndote gestionar hasta cuatro fuentes vocales (2 XLR + 2 Wireless) dentro de una consola de tamaño compacto."
+      }
+    },
+    {
+      "id": "faders-y-pads-en-directo",
+      "heading": "4 faders vs 6 faders y gestión de pads en programas en vivo",
+      "level": 2,
+      "paragraphs": [
+        "En la práctica diaria, tener seis faders físicos frente a cuatro se nota sobre todo si haces directos en Twitch o YouTube donde disparas música, sintonías, llamadas y audio de juego a la vez. En la Pro II puedes dejar fijos los canales 1–4 para micrófonos, el fader 5 para el audio del PC y el fader 6 para los pads de sonido.",
+        "En la Duo, con cuatro faders físicos, si usas dos micrófonos (faders 1 y 2), el audio del PC (fader 3) y Bluetooth/llamadas (fader 4), el volumen de los pads o de la música secundaria queda en los canales virtuales accesibles desde la pantalla táctil."
+      ]
+    },
+    {
+      "id": "tamano-escritorio-y-portabilidad",
+      "heading": "Espacio en escritorio, toma frontal TRRS y portabilidad real",
+      "level": 2,
+      "paragraphs": [
+        "Quien trabaja en un escritorio doméstico junto a un monitor, teclado y brazo articulado nota enseguida los 30,5 cm de ancho de la Pro II. La Duo reduce el ancho a 23,5 cm y el peso a poco más de un kilo, cabiendo fácilmente junto a un portátil en una mochila de estudio si grabas entrevistas fuera.",
+        "Además, la toma frontal TRRS de 3,5 mm de la Duo permite conectar auriculares con micrófono integrado (tipo headset de gaming o comunicación) sin tener que rodear la consola por detrás con adaptadores de 6,35 mm."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cuál comprar según tu formato de podcast",
+    "paragraphs": [
+      "Compra la RødeCaster Duo si grabas en solitario, con un copresentador o recibes a un invitado cada vez en tu estudio. Obtendrás exactamente el mismo sonido, los mismos previos de 76 dB y la misma grabación multipista en microSD ahorrando cerca de 180 euros, ganando espacio en la mesa y sumando receptor inalámbrico Series IV integrado.",
+      "Compra la RødeCaster Pro II si tu mesa fija es de tres o cuatro micrófonos XLR simultáneos, si grabas sesiones musicales con instrumentos estéreo junto a las voces, o si diriges un programa en directo muy complejo donde necesitas seis faders físicos y ocho pads visibles en todo momento sin tocar la pantalla."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Ambas consolas mueven un Shure SM7B sin Cloudlifter?",
+      "answer": "Sí. Tanto la RødeCaster Pro II como la RødeCaster Duo ofrecen 76 dB de ganancia limpia con un suelo de ruido ultrabajo, más que suficiente para cualquier micrófono dinámico exigente."
+    },
+    {
+      "question": "¿Puedo ampliar las entradas XLR de la RødeCaster Duo en el futuro?",
+      "answer": "No mediante cables XLR adicionales directos, aunque sí puedes sumar hasta dos micrófonos inalámbricos Røde Series IV mediante su receptor interno o conectar una segunda fuente por USB-C."
+    },
+    {
+      "question": "¿Se pueden usar con Mac, Windows e iPad por USB-C?",
+      "answer": "Sí. Ambas son compatibles con macOS, Windows y dispositivos iOS/iPadOS USB-C sin necesidad de drivers complejos para grabación estéreo o multipista."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-interfaces-audio-podcast",
+    "mejores-consolas-mezcladoras-podcast",
+    "que-es-funcion-loopback-interfaz-audio",
+    "grabacion-multipista-vs-estereo-podcast",
+    "mejores-microfonos-podcast",
+    "mejores-microfonos-inalambricos-solapa-podcast"
+  ]
+}

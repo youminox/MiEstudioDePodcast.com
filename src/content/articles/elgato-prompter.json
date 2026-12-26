@@ -1,0 +1,255 @@
+{
+  "id": 195,
+  "slug": "elgato-prompter",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "brazos-tripodes-accesorios",
+  "title": "Elgato Prompter: Análisis Teleprompter con Pantalla USB-C",
+  "metaDescription": "Analizamos el Elgato Prompter: pantalla de 9 pulgadas integrada sin necesidad de tablet, compatible con cámaras, webcams y videollamadas con contacto visual.",
+  "primaryKeyword": "elgato prompter analisis opiniones",
+  "secondaryKeywords": [
+    "elgato prompter analisis opiniones amazon",
+    "elgato prompter analisis opiniones espana",
+    "elgato prompter analisis opiniones precio",
+    "brazos tripodes accesorios"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product) orientada a comparar y elegir Elgato Prompter, Neewer X12, Desview T3 en Amazon.",
+  "amazonBrandsModels": [
+    "Elgato Prompter",
+    "Neewer X12",
+    "Desview T3",
+    "Elgato Facecam MK.2"
+  ],
+  "gearSpecBadge": {
+    "category": "Teleprompter con Monitor Integrado de 9\"",
+    "connectivity": "USB-C único (DisplayLink vídeo + datos)",
+    "gainOrResolution": "Pantalla IPS 9\" · 1024 x 600 px · 400 nits",
+    "idealRoom": "Escritorios de videopodcast, entrevistas remotas y streaming",
+    "keyAlert": "Requiere instalar el driver DisplayLink y software Camera Hub en PC/Mac"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-04",
+  "publishedAt": "2027-03-04",
+  "updatedAt": "2027-03-04",
+  "readTime": "8 min de lectura",
+  "wordCount": 1555,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Elgato Prompter destaca frente a cualquier teleprompter tradicional porque integra su propia pantalla de 9 pulgadas conectada por un único cable USB-C al ordenador, eliminando la necesidad de colocar un móvil o iPad. Funciona como un segundo monitor real donde puedes leer guiones con Camera Hub o arrastrar la ventana de Zoom, Riverside o Discord para entrevistar mirando directamente a la lente.",
+  "comparisonTable": {
+    "caption": "Elgato Prompter frente a teleprompters tradicionales en Amazon",
+    "headers": [
+      "Modelo",
+      "Pantalla integrada",
+      "Uso como monitor PC/Mac",
+      "Compatibilidad cámara",
+      "Peso aprox."
+    ],
+    "rows": [
+      [
+        "Elgato Prompter",
+        "Sí (9\" IPS USB-C)",
+        "Sí (cualquier ventana o app)",
+        "DSLR/Mirrorless, Webcams y móvil",
+        "690 g (sin anillos)"
+      ],
+      [
+        "Neewer X12",
+        "No (requiere tablet hasta 12,9\")",
+        "No (solo app de texto en tablet)",
+        "DSLR/Mirrorless y videocámaras",
+        "1,5 kg (sin tablet)"
+      ],
+      [
+        "Desview T3",
+        "No (requiere móvil/tablet hasta 11\")",
+        "No (solo app de texto con mando)",
+        "DSLR/Mirrorless y smartphone",
+        "440 g (sin tablet)"
+      ],
+      [
+        "Elgato Facecam MK.2 + Prompter",
+        "Pack modular webcam + monitor",
+        "Sí (integración directa Camera Hub)",
+        "Webcam Full HD 60 fps nativa",
+        "~825 g conjunto"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Elgato Prompter",
+      "badge": "Producto Analizado",
+      "bestFor": "Podcasters que graban entrevistas remotas en vídeo o guiones en solitario y quieren contacto visual real sin usar tablets.",
+      "category": "Teleprompter USB-C",
+      "connectivity": "USB-C a USB-A/USB-C (DisplayLink)",
+      "keySpecHighlight": "Pantalla 9\" integrada · Monitor secundario real",
+      "priceRange": "280 € – 310 €",
+      "keySpecs": [
+        "Monitor LCD integrado de 9 pulgadas (1024 x 600 px) con 400 nits de brillo",
+        "Funciona mediante un solo cable USB-C con alimentación y vídeo simultáneos",
+        "Incluye 9 anillos adaptadores (49 a 82 mm), placa trasera para webcams, cubierta universal y soporte para smartphone",
+        "Control nativo de texto, velocidad y tamaño desde Elgato Camera Hub y Stream Deck"
+      ],
+      "pros": [
+        "Puedes arrastrar la ventana de Riverside, Zoom o OBS al cristal y mirar al invitado a los ojos",
+        "Cero tiempos de preparación: enciendes el PC y ya está listo sin cargar baterías de iPad",
+        "Incluye adaptadores para casi cualquier lente mirrorless, webcam o teléfono"
+      ],
+      "cons": [
+        "No es compatible con objetivos ultra angulares (por debajo de ~20 mm se ven los bordes)",
+        "Exige ordenador con driver DisplayLink; no funciona autónomo con tarjetas SD sin PC"
+      ],
+      "analysis": "Quien ha usado un teleprompter clásico con tablet conoce la fricción diaria: encender el iPad, comprobar que tiene batería, abrir la app de lectura, emparejar el mando Bluetooth y darte cuenta de que no puedes ver la cara de tu invitado remoto mientras grabas. El Elgato Prompter resuelve todo eso integrando un monitor USB-C directamente tras el cristal divisor de haz (beamsplitter). En entrevistas remotas por Riverside o Zoom es transformador: colocas la ventana del invitado sobre el espejo del Prompter y mantienes contacto visual natural con la cámara durante todo el episodio. Además, con 690 gramos no fuerza la rosca frontal de la mayoría de objetivos medianos, aunque para lentes pesadas siempre conviene apoyarlo en una barra o pie robusto.",
+      "queryES": "Elgato Prompter teleprompter pantalla",
+      "queryUS": "Elgato Prompter integrated screen"
+    },
+    {
+      "name": "Neewer X12",
+      "badge": "Alternativa Clásica para Tablet",
+      "bestFor": "Rodajes fuera del estudio sin ordenador o lecturas de guion largo con iPad de 12,9 pulgadas.",
+      "category": "Teleprompter para Tablet",
+      "connectivity": "Mando Bluetooth + App iOS/Android",
+      "keySpecHighlight": "Cristal grande 12\" · Estructura metálica",
+      "priceRange": "135 € – 165 €",
+      "keySpecs": [
+        "Espejo divisor de haz de 12 pulgadas con transmisión de luz del 71 %",
+        "Soporte extensible para tablets grandes hasta 12,9 pulgadas",
+        "Incluye maletín de aluminio y mando Bluetooth para velocidad de texto"
+      ],
+      "pros": [
+        "Cristal más grande si lees desde lejos (2 a 3 metros de la cámara)",
+        "No depende de ningún ordenador ni drivers para funcionar"
+      ],
+      "cons": [
+        "Mucho más pesado y voluminoso; exige trípode de vídeo robusto",
+        "No sirve para mostrar ventanas de videollamada del PC sin adaptadores extra"
+      ],
+      "analysis": "El Neewer X12 cuesta la mitad si ya tienes un iPad y es mejor si grabas de pie a dos metros y medio de la cámara. Pero en un escritorio de videopodcast conectado al ordenador, el Elgato Prompter es infinitamente más ágil y versátil.",
+      "queryES": "Neewer X12 teleprompter aluminio",
+      "queryUS": "Neewer X12 aluminum teleprompter"
+    },
+    {
+      "name": "Desview T3",
+      "badge": "Alternativa Económica Portátil",
+      "bestFor": "Creadores que graban guiones ocasionales y ya tienen una tablet pequeña o móvil secundario.",
+      "category": "Teleprompter Compacto",
+      "connectivity": "Mando Bluetooth + App Desview",
+      "keySpecHighlight": "440 g · Hasta tablets de 11 pulgadas",
+      "priceRange": "95 € – 120 €",
+      "keySpecs": [
+        "Cuerpo ligero de plástico ABS compatible con lentes mediante anillos de 49 a 82 mm",
+        "Soporte superior para smartphones o tablets hasta 11 pulgadas",
+        "Incluye mando a distancia Bluetooth y dos zapatas frías superiores"
+      ],
+      "pros": [
+        "Precio muy contenido para probar si te sientes cómodo leyendo teleprompter",
+        "Ligero para montar directamente en objetivos mirrorless estándar"
+      ],
+      "cons": [
+        "Calidad de construcción más básica y limitada a texto desde app móvil"
+      ],
+      "analysis": "El Desview T3 es la puerta de entrada lógica si solo quieres leer un guion puntual gastando menos de 120 euros. Pierdes la función de monitor secundario para videollamadas y chat que hace único al Elgato Prompter.",
+      "queryES": "Desview T3 teleprompter",
+      "queryUS": "Desview T3 teleprompter"
+    },
+    {
+      "name": "Elgato Facecam MK.2",
+      "badge": "Compañera Webcam Ideal",
+      "bestFor": "Quienes buscan un montaje compacto sin cámara DSLR usando la placa trasera incluida del Prompter.",
+      "category": "Webcam Full HD 60 fps",
+      "connectivity": "USB-C",
+      "keySpecHighlight": "Sensor Sony STARVIS · 1080p60 sin compresión",
+      "priceRange": "140 € – 160 €",
+      "keySpecs": [
+        "Sensor Sony STARVIS con perfil HDR y obturador de privacidad integrado",
+        "Encaja directamente en la placa Facecam/Universal incluida en el Elgato Prompter",
+        "Control completo de exposición, ISO y balance de blancos desde Camera Hub"
+      ],
+      "pros": [
+        "Montaje ultraligero que funciona perfecto sobre un brazo de escritorio",
+        "Sin problemas de sobrecalentamiento ni tarjetas capturadoras HDMI"
+      ],
+      "cons": [
+        "No alcanza la profundidad de campo óptica de una cámara mirrorless con lente f/1.4"
+      ],
+      "analysis": "Aunque el Prompter brilla con cámaras mirrorless, combinarlo con una Elgato Facecam MK.2 permite montar todo el sistema en un solo brazo de escritorio sin cables HDMI ni baterías falsas, ideal para grabaciones diarias rápidas.",
+      "queryES": "Elgato Facecam MK.2 webcam",
+      "queryUS": "Elgato Facecam MK.2 webcam"
+    }
+  ],
+  "sections": [
+    {
+      "id": "pantalla-integrada-displaylink",
+      "heading": "La diferencia clave: un monitor USB-C real en lugar de un soporte para iPad",
+      "level": 2,
+      "paragraphs": [
+        "El Elgato Prompter cambia la categoría porque no es una simple carcasa vacía con un cristal inclinado: debajo del espejo lleva integrada una pantalla IPS de 9 pulgadas con resolución de 1024 x 600 píxeles y 400 nits de brillo. Se conecta al PC o Mac mediante un único cable USB-C que transporta tanto la corriente como la señal de vídeo a través de tecnología DisplayLink.",
+        "Para el sistema operativo actúa como un monitor secundario más. Esto abre dos modos de uso muy valiosos en podcasting: el modo texto tradicional mediante Elgato Camera Hub y el modo ventana libre, donde arrastras Zoom, Google Meet, Riverside, guiones en Notion o incluso el chat de un directo justo delante del objetivo."
+      ],
+      "callout": {
+        "label": "Dato técnico de compatibilidad",
+        "text": "Al usar DisplayLink, funciona incluso en MacBooks con chip Apple Silicon base (M1/M2/M3) aunque ya tengas ocupados sus puertos de pantalla externos nativos, siempre que instales el driver oficial."
+      }
+    },
+    {
+      "id": "montaje-camaras-webcams-angulares",
+      "heading": "Compatibilidad con cámaras mirrorless, webcams y límites focales",
+      "level": 2,
+      "paragraphs": [
+        "En la caja encontrarás cuatro placas traseras intercambiables: anillos roscados de 49 a 82 mm para objetivos DSLR/mirrorless, una cubierta universal de tela para cámaras con lentes retráctiles o de cine, una placa específica para Elgato Facecam Pro y soporte para smartphone.",
+        "El punto crítico que debes vigilar antes de comprar es la distancia focal de tu objetivo. En sensores Full Frame, los objetivos por debajo de 20 mm empiezan a mostrar las esquinas del túnel del Prompter (viñeteo mecánico). Con un 24 mm, 35 mm o 50 mm —los habituales en videopodcast— la imagen sale completamente limpia y apenas resta alrededor de un tercio de paso de luz."
+      ]
+    },
+    {
+      "id": "camera-hub-y-stream-deck",
+      "heading": "Software Camera Hub, desplazamiento por voz y control con Stream Deck",
+      "level": 2,
+      "paragraphs": [
+        "El software gratuito Elgato Camera Hub gestiona los guiones en capítulos, permite ajustar el tamaño de fuente, los márgenes y la opacidad para leer con comodidad sin que tus ojos hagan barridos horizontales evidentes. Además, incluye una función de seguimiento por voz (Voice Sync) que avanza el texto automáticamente al ritmo al que hablas.",
+        "Si ya tienes un Elgato Stream Deck o Stream Deck + en la mesa, puedes asignar diales físicos para acelerar o frenar el scroll, saltar entre capítulos del episodio o cambiar de escena sin tocar el ratón ni hacer ruido de clic cerca del micrófono."
+      ]
+    },
+    {
+      "id": "ergonomia-escritorio-y-soporte",
+      "heading": "Peso, sujeción en escritorio y postura de lectura",
+      "level": 2,
+      "paragraphs": [
+        "Con 690 gramos más el peso de tu cámara, conviene no colgar el conjunto de un trípode de plástico barato. Si montas una cámara mirrorless mediana, coloca el pie o el brazo de escritorio en la rosca inferior del propio Prompter o en una zapata sólida debajo del cuerpo de la cámara para no cargar todo el par de fuerza sobre la rosca de filtros del objetivo.",
+        "Por su tamaño de 9 pulgadas, la distancia ideal de lectura en un estudio de podcast está entre 70 cm y 1,4 metros. A esa distancia los ojos prácticamente no se desplazan de izquierda a derecha y la audiencia percibe un contacto visual directo y natural."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Veredicto de compra: ¿merece la pena frente a un teleprompter de 100 €?",
+    "paragraphs": [
+      "Si grabas episodios en solitario leyendo un guion una vez al mes y ya tienes una tablet en casa, un modelo tradicional como el Desview T3 o el Neewer X12 cumple su función por mucho menos dinero.",
+      "En cambio, si haces videopodcasts semanales con invitados remotos, entrevistas por Zoom/Riverside o directos donde necesitas mirar notas y a la otra persona sin desviar la vista hacia un monitor lateral, el Elgato Prompter amortiza su precio en comodidad desde la primera semana. Es uno de los accesorios que más eleva la sensación profesional frente a cámara."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El Elgato Prompter funciona sin ordenador conectado?",
+      "answer": "No de forma nativa. Su pantalla USB-C requiere señal de vídeo DisplayLink desde un PC o Mac (o ciertos dispositivos compatibles con salida de vídeo y driver) para mostrar imagen."
+    },
+    {
+      "question": "¿Se nota en la grabación que estoy leyendo o mirando una pantalla?",
+      "answer": "Si colocas el Prompter a unos 90–120 cm de distancia y reduces los márgenes laterales del texto en Camera Hub para que las líneas sean cortas, el movimiento ocular es imperceptible."
+    },
+    {
+      "question": "¿Puedo usarlo con una webcam normal como la Logitech Brio o StreamCam?",
+      "answer": "Sí. Incluye una cubierta universal trasera con apertura elástica que se adapta a prácticamente cualquier webcam del mercado, además de la rosca estándar 1/4-20 para sujetarla."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-brazos-articulados-microfono-podcast",
+    "mejores-tripodes-soportes-camara-podcast",
+    "mejores-teleprompters-camaras-podcast",
+    "como-colocar-brazo-microfono-sin-tapar-cara",
+    "mejores-microfonos-podcast",
+    "mejores-microfonos-inalambricos-solapa-podcast"
+  ]
+}

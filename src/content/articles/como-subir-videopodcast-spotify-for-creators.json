@@ -1,0 +1,200 @@
+{
+  "id": 78,
+  "slug": "como-subir-videopodcast-spotify-for-creators",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "acustica-kits-produccion",
+  "title": "Cómo Subir un Videopodcast a Spotify for Creators Paso a Paso",
+  "metaDescription": "Requisitos técnicos actualizados (MP4/MOV 1080p H.264, audio AAC 192+ kbps), sustitución de episodios RSS y monetización en Spotify.",
+  "primaryKeyword": "como subir videopodcast a spotify paso a paso",
+  "secondaryKeywords": [
+    "como subir videopodcast a spotify paso a paso guia",
+    "como subir videopodcast a spotify paso a paso estudio podcast",
+    "acustica kits produccion"
+  ],
+  "searchIntentSummary": "Intención educativa y técnica paso a paso para resolver: como subir videopodcast a spotify paso a paso.",
+  "amazonBrandsModels": [],
+  "gearSpecBadge": {
+    "category": "Guía de Publicación de Videopodcast",
+    "connectivity": "Panel web Spotify for Creators (creators.spotify.com)",
+    "gainOrResolution": "MP4 / MOV · 1080p 16:9 H.264 · Audio AAC 192+ kbps",
+    "idealRoom": "Creadores con hosting en Spotify o feed RSS externo",
+    "keyAlert": "Si usas RSS externo, sube el vídeo sustituyendo el audio sin duplicar episodios"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-04",
+  "publishedAt": "2027-01-04",
+  "updatedAt": "2027-01-04",
+  "readTime": "6 min de lectura",
+  "wordCount": 1222,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para subir un videopodcast a Spotify for Creators, exporta tu episodio en formato MP4 o MOV (H.264, resolución 1080p en 16:9 y audio AAC a 192 kbps o superior), entra en creators.spotify.com y sube el archivo al crear un episodio nuevo. Si distribuyes tu audio desde un hosting RSS externo, selecciona el episodio ya importado y reemplaza su pista de audio por el vídeo.",
+  "comparisonTable": {
+    "caption": "Requisitos técnicos recomendados para publicar vídeo en Spotify for Creators",
+    "headers": [
+      "Parámetro técnico",
+      "Especificación recomendada",
+      "Notas y límites clave"
+    ],
+    "rows": [
+      [
+        "Contenedor y códec de vídeo",
+        "MP4 o MOV · H.264 (High Profile)",
+        "Evita códecs experimentales o ProRes sin comprimir"
+      ],
+      [
+        "Resolución y proporción",
+        "1920 x 1080 px (16:9 horizontal)",
+        "Mínimo 720p; Spotify prioriza formato apaisado 16:9"
+      ],
+      [
+        "Tasa de bits de vídeo (Bitrate)",
+        "8 – 15 Mbps (CBR o VBR 2 pases)",
+        "Máximo habitual 25 Mbps para evitar archivos gigantes"
+      ],
+      [
+        "Fotogramas por segundo (FPS)",
+        "24, 25 o 30 fps constantes (CFR)",
+        "Evita framerate variable (VFR) de móviles para no desfasar"
+      ],
+      [
+        "Audio integrado",
+        "AAC-LC · 44,1 o 48 kHz · 192–320 kbps",
+        "Normalizado a -16 LUFS estéreo con picos a -1 dBTP"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Sony ZV-E10",
+      "badge": "Cámara Videopodcast",
+      "bestFor": "Grabar episodios largos en 1080p o 4K sin límite de tiempo de 30 minutos y con enfoque facial rápido.",
+      "category": "Cámara Mirrorless APS-C",
+      "connectivity": "Micro-HDMI, USB-C, Entrada Micrófono 3,5 mm",
+      "keySpecHighlight": "Sin límite de grabación · Sensor APS-C 4K",
+      "priceRange": "590 € – 690 €",
+      "keySpecs": [
+        "Sensor CMOS Exmor APS-C de 24,2 MP con grabación 4K sin recorte a 24p/25p",
+        "Sin límite artificial de 29 minutos por clip continuo (cuidado con temperatura en 4K largo)",
+        "Pantalla abatible lateralmente y enfoque automático al ojo en tiempo real",
+        "Salida HDMI limpia y entrada de micrófono TRS para audio de referencia"
+      ],
+      "pros": [
+        "Calidad de imagen profesional con desenfoque de fondo muy superior a cualquier webcam",
+        "Ideal para grabar episodios de 60 minutos en 1080p sin cortes"
+      ],
+      "cons": [
+        "En 4K dentro de habitaciones calurosas conviene activar el ajuste de temperatura alta"
+      ],
+      "analysis": "Para que tu videopodcast destaque en la app de Spotify frente a la competencia, la nitidez de una cámara APS-C como la Sony ZV-E10 marca una diferencia inmediata. Al no tener corte a los 29 minutos, permite grabar entrevistas enteras de una hora de corrido.",
+      "queryES": "Sony ZV-E10 camara video",
+      "queryUS": "Sony ZV-E10 mirrorless vlog camera"
+    },
+    {
+      "name": "Elgato Cam Link 4K",
+      "badge": "Captura Directa PC",
+      "bestFor": "Enviar la señal HDMI limpia de tu cámara directa a OBS, Riverside o DaVinci sin llenar tarjetas SD.",
+      "category": "Capturadora HDMI a USB",
+      "connectivity": "Entrada HDMI, Salida USB 3.0",
+      "keySpecHighlight": "Hasta 4K 30fps / 1080p 60fps sin compresión",
+      "priceRange": "95 € – 115 €",
+      "keySpecs": [
+        "Captura HDMI sin latencia apreciable hasta 3840x2160 a 30 fps o 1080p a 60 fps",
+        "Reconocimiento nativo como webcam de alta calidad en Windows y macOS",
+        "Compatible con OBS Studio, Riverside.fm, Zoom y QuickTime",
+        "Diseño compacto tipo pendrive con cable extensor USB 3.0 incluido"
+      ],
+      "pros": [
+        "Graba vídeo y audio ya sincronizados directamente en el disco duro del ordenador",
+        "Ahorra tiempo al evitar volcar gigabytes de tarjetas SD tras cada episodio"
+      ],
+      "cons": [
+        "Requiere que tu cámara ofrezca salida HDMI limpia sin iconos en pantalla"
+      ],
+      "analysis": "Si grabas tu videopodcast en el ordenador, la Elgato Cam Link 4K conecta tu cámara mirrorless directamente a OBS o Riverside para capturar el archivo MP4 con el audio de tu micrófono ya integrado en la misma pista, listo para subir a Spotify.",
+      "queryES": "Elgato Cam Link 4K capturadora",
+      "queryUS": "Elgato Cam Link 4K capture card"
+    }
+  ],
+  "sections": [
+    {
+      "id": "requisitos-tecnicos-video-y-audio",
+      "heading": "1. Requisitos técnicos exactos para exportar sin errores de procesado",
+      "level": 2,
+      "paragraphs": [
+        "Antes de subir nada a Spotify for Creators (el nombre actual de la antigua plataforma Spotify for Podcasters), asegúrate de exportar el archivo en contenedor MP4 o MOV con códec H.264 High Profile y proporción horizontal 16:9 a 1920x1080 píxeles.",
+        "Un fallo muy habitual al grabar con teléfonos o cámaras de acción es usar tasa de fotogramas variable (VFR), lo que provoca desfase progresivo entre labios y voz tras la transcodificación de Spotify. Configura tu editor (Premiere, DaVinci Resolve o CapCut) en 24, 25 o 30 fps constantes (CFR) y exporta el audio en AAC-LC a 192–320 kbps normalizado a -16 LUFS."
+      ]
+    },
+    {
+      "id": "subir-episodio-nuevo-desde-cero",
+      "heading": "2. Cómo subir un videopodcast nuevo si tu hosting es Spotify",
+      "level": 2,
+      "paragraphs": [
+        "Si alojas tu programa directamente en Spotify for Creators, el proceso es lineal. Inicia sesión en creators.spotify.com, pulsa en Nuevo episodio y arrastra directamente tu archivo MP4 o MOV en la zona de carga multimedia.",
+        "Mientras el servidor procesa y genera las distintas calidades adaptativas para móvil y televisor, rellena el título, la descripción con marcas de tiempo (capítulos), la carátula específica del episodio si la usas y selecciona si deseas publicarlo al instante o programarlo. No cierres la pestaña hasta que la barra de subida alcance el 100 %."
+      ]
+    },
+    {
+      "id": "reemplazar-audio-rss-por-video",
+      "heading": "3. Cómo subir vídeo si tu podcast viene de un hosting RSS externo",
+      "level": 2,
+      "paragraphs": [
+        "Muchos creadores alojan su feed RSS en plataformas externas como Ivoox, Buzzsprout, Captivate, Transistor o Spreaker para mantener su analítica independiente y distribuir a Apple Podcasts. En ese caso, nunca crees un segundo programa en Spotify ni subas un episodio duplicado.",
+        "Publica primero el episodio de audio normalmente en tu hosting RSS y espera unos minutos a que aparezca en tu panel de Spotify for Creators. Entra en ese episodio importado, haz clic en los tres puntos de opciones y elige 'Reemplazar audio con vídeo' (Replace audio with video). Así los oyentes en Spotify verán el vídeo mientras Apple Podcasts sigue sirviendo el MP3 del RSS sin perder reproducciones."
+      ],
+      "callout": {
+        "label": "Regla de oro con RSS externo",
+        "text": "El vídeo que subas a Spotify debe durar exactamente lo mismo y llevar la misma mezcla de audio que el MP3 de tu RSS para evitar cortes en reproducciones guardadas."
+      }
+    },
+    {
+      "id": "sincronizacion-y-cortes-de-camara",
+      "heading": "4. Detalles de edición para que funcione igual en vídeo y en solo-audio",
+      "level": 2,
+      "paragraphs": [
+        "Recuerda que más de la mitad de la audiencia en Spotify sigue escuchando con la pantalla bloqueada en el coche o caminando. Evita apoyarte en gráficos en pantalla sin explicar verbalmente lo que estás mostrando ('mira esta tabla' sin leer los datos clave).",
+        "Al exportar, genera primero el vídeo maestro completo y extrae de esa misma línea de tiempo el MP3 destinado a tu feed RSS. De ese modo garantizas que las sintonías, los silencios y las marcas de tiempo coinciden al segundo en ambos formatos."
+      ],
+      "bullets": [
+        "Añade marcas de tiempo (00:00 Introducción, 04:15 Tema principal) en la descripción para activar capítulos navegables.",
+        "Revisa los primeros 30 segundos en la app móvil de Spotify tras el procesado para verificar la sincronización labial."
+      ]
+    },
+    {
+      "id": "monetizacion-capitulos-y-clips-en-spotify",
+      "heading": "5. Clips promocionales, encuestas y monetización en Spotify for Creators",
+      "level": 2,
+      "paragraphs": [
+        "Una vez publicado el videopodcast, Spotify for Creators permite subir un clip vertical corto promocional que aparece en el feed de descubrimiento de la app móvil, además de activar encuestas y cajitas de preguntas debajo del reproductor para fomentar comentarios.",
+        "En los mercados elegibles para el Programa de Partners de Spotify, publicar vídeo permite generar ingresos por tiempo de visualización de suscriptores Premium además de anuncios dinámicos, convirtiendo la versión en vídeo en una palanca real de alcance y monetización."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuánto pesa como máximo un vídeo para subir a Spotify for Creators?",
+      "answer": "Spotify recomienda archivos MP4 o MOV H.264 con bitrate de vídeo entre 8 y 15 Mbps. Episodios de hasta 60–90 minutos en 1080p suelen pesar entre 4 y 9 GB y se suben sin problemas desde navegador de escritorio estable."
+    },
+    {
+      "question": "¿Si reemplazo un episodio de RSS externo por vídeo en Spotify, se ve en Apple Podcasts?",
+      "answer": "No. El archivo de vídeo subido en Spotify for Creators se reproduce únicamente dentro de Spotify; Apple Podcasts y el resto de apps siguen descargando el archivo de audio MP3 de tu proveedor RSS original."
+    },
+    {
+      "question": "¿Puedo subir un videopodcast en formato vertical 9:16?",
+      "answer": "Aunque técnicamente la plataforma puede aceptar otras relaciones, Spotify recomienda encarecidamente grabar y exportar en horizontal 16:9 (1920x1080) para que se vea correctamente en ordenadores, televisores y pantallas divididas sin barras negras gigantes."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-kits-completos-estudio-podcast",
+    "mejores-paneles-acusticos-estudio-podcast",
+    "trampas-graves-paneles-madera-acusticos",
+    "kits-podcast-2-personas-amazon",
+    "mejores-microfonos-podcast",
+    "mejores-microfonos-inalambricos-solapa-podcast"
+  ]
+}

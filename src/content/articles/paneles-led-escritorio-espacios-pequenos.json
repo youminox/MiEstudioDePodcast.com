@@ -1,0 +1,267 @@
+{
+  "id": 249,
+  "slug": "paneles-led-escritorio-espacios-pequenos",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "iluminacion-estudio-podcast",
+  "title": "Mejores Paneles LED Planos para Escritorios Pequeños",
+  "metaDescription": "Iluminación sin patas de trípode que ahorra espacio y no deslumbra: Elgato Key Light Air, Key Light Neo, Logitech Litra Beam LX y Neewer GL1 Pro.",
+  "primaryKeyword": "mejores paneles led escritorio streaming",
+  "secondaryKeywords": [
+    "mejores paneles led escritorio streaming amazon",
+    "mejores paneles led escritorio streaming espana",
+    "mejores paneles led escritorio streaming precio",
+    "iluminacion estudio podcast"
+  ],
+  "searchIntentSummary": "Intención comercial (product-type) orientada a comparar y elegir Elgato Key Light Air, Elgato Key Light Neo, Logitech Litra Beam LX en Amazon.",
+  "amazonBrandsModels": [
+    "Elgato Key Light Air",
+    "Elgato Key Light Neo",
+    "Logitech Litra Beam LX",
+    "Neewer GL1 Pro"
+  ],
+  "gearSpecBadge": {
+    "category": "Paneles LED Compactos de Escritorio",
+    "connectivity": "Wi-Fi / USB-C / Bluetooth según modelo",
+    "gainOrResolution": "CRI 95+ · 2.700K – 7.000K · Edge-Lit sin deslumbramiento",
+    "idealRoom": "Escritorios estrechos, dormitorios y setups pegados a la pared",
+    "keyAlert": "Evita paneles directos sin difusor si grabas con gafas o a menos de 70 cm"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-31",
+  "publishedAt": "2027-03-31",
+  "updatedAt": "2027-03-31",
+  "readTime": "9 min de lectura",
+  "wordCount": 1845,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para iluminar un videopodcast o streaming en un escritorio pequeño sin invadir la habitación con trípodes ni softboxes gigantes, el Neewer GL1 Pro destaca por su potencia (2800 lúmenes) con pinza de mesa y control Wi-Fi/2.4G, mientras que el Elgato Key Light Air ofrece el flujo más pulido por Wi-Fi con base compacta. Si tienes el monitor pegado a la pared, el Elgato Key Light Neo se acopla encima de la pantalla sin ocupar un centímetro de mesa, y el Logitech Litra Beam LX añade barra trasera RGB para separar el fondo.",
+  "comparisonTable": {
+    "caption": "Comparativa de paneles LED planos para escritorios reducidos",
+    "headers": [
+      "Modelo",
+      "Anclaje principal",
+      "Brillo máximo",
+      "Temperatura y CRI",
+      "Control remoto"
+    ],
+    "rows": [
+      [
+        "Elgato Key Light Air",
+        "Base plana pesada sobremesa",
+        "1.400 lúmenes",
+        "2.900K – 7.000K · CRI >92",
+        "Wi-Fi (App PC/Mac/Móvil + Stream Deck)"
+      ],
+      [
+        "Elgato Key Light Neo",
+        "Pinza superior de monitor + rosca 1/4\"",
+        "1.000 lúmenes (USB-C PD)",
+        "2.900K – 7.000K · CRI >94",
+        "Botones físicos frontales + Wi-Fi"
+      ],
+      [
+        "Logitech Litra Beam LX",
+        "Pinza de escritorio incluida",
+        "400 lúmenes (frontal)",
+        "2.700K – 6.500K · CRI 93",
+        "Botones físicos + Bluetooth / G HUB"
+      ],
+      [
+        "Neewer GL1 Pro",
+        "Pinza C de escritorio",
+        "2.800 lúmenes",
+        "2.900K – 7.000K · CRI 97+",
+        "Wi-Fi (App Neewer), 2.4G y Stream Deck"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Elgato Key Light Air",
+      "badge": "Más Equilibrado",
+      "bestFor": "Escritorios pegados a la pared donde no cabe una pinza trasera pero hay un hueco para base plana.",
+      "category": "Panel LED Edge-Lit Wi-Fi",
+      "connectivity": "Wi-Fi 2,4 GHz · Alimentación DC",
+      "keySpecHighlight": "1.400 lúmenes · Difusión Edge-Lit",
+      "priceRange": "115 € – 135 €",
+      "keySpecs": [
+        "Arquitectura Edge-Lit con múltiples capas de difusión que suavizan la luz sin softbox",
+        "Flujo luminoso de hasta 1.400 lúmenes regulable del 1 % al 100 %",
+        "Base metálica de perfil bajo con mástil telescópico de 60 a 88 cm",
+        "Integración nativa con Elgato Control Center y botones de Stream Deck"
+      ],
+      "pros": [
+        "Luz muy agradable que no cansa la vista tras dos horas grabando",
+        "No necesita sujetarse al borde de la mesa; cabe detrás del monitor",
+        "Ecosistema Wi-Fi muy fiable para encender y ajustar desde el ordenador"
+      ],
+      "cons": [
+        "1.400 lúmenes quedan algo justos si la habitación tiene mucha luz solar directa",
+        "No incluye botones físicos de regulación directa en el panel"
+      ],
+      "analysis": "El Elgato Key Light Air resuelve el problema clásico de los escritorios con tablero grueso o pegados a la pared donde una pinza no entra. Su tecnología Edge-Lit apunta los diodos LED hacia los bordes internos del marco y rebota la luz hacia un difusor multicapa, logrando una iluminación homogénea que favorece la piel y reduce brillos duros. Con 1.400 lúmenes a 60–80 cm de distancia resulta más que suficiente para webcams 4K y cámaras mirrorless con objetivos f/1.8 o f/2.8.",
+      "queryES": "Elgato Key Light Air panel led",
+      "queryUS": "Elgato Key Light Air LED panel"
+    },
+    {
+      "name": "Elgato Key Light Neo",
+      "badge": "Cero Espacio en Mesa",
+      "bestFor": "Portátiles, escritorios diminutos y setups minimalistas con luz sobre el monitor.",
+      "category": "Panel LED USB-C de Monitor",
+      "connectivity": "USB-C + Wi-Fi",
+      "keySpecHighlight": "1.000 lúmenes por USB-C PD · Controles frontales",
+      "priceRange": "80 € – 95 €",
+      "keySpecs": [
+        "Montaje integrado sobre el borde superior del monitor o rosca estándar de 1/4\"",
+        "Hasta 1.000 lúmenes si se alimenta con cargador USB-C externo de 5V/3A (400 lm en USB-A)",
+        "Dial físico y botones predefinidos integrados en la propia carcasa",
+        "Compatible con Control Center por Wi-Fi y Elgato Stream Deck"
+      ],
+      "pros": [
+        "Ocupa literalmente cero centímetros sobre la superficie del escritorio",
+        "Controles físicos inmediatos sin depender de abrir una app",
+        "Excelente relación calidad-precio para videollamadas y videopodcasts en solitario"
+      ],
+      "cons": [
+        "Necesita un adaptador de corriente USB-C para desbloquear los 1.000 lúmenes máximos",
+        "Al ir justo encima del monitor puede generar reflejos en gafas si no lo inclinas ligeramente"
+      ],
+      "analysis": "El Elgato Key Light Neo es la solución más limpia cuando no tienes ni diez centímetros libres detrás de la pantalla. Se apoya sobre el marco del monitor como una barra de luz y entrega un haz suave Edge-Lit con fidelidad de color superior a CRI 94. El detalle clave al instalarlo es conectarlo a un cargador de pared USB-C de al menos 15W (3A) en lugar de un puerto USB antiguo del PC: así pasas de 400 a 1.000 lúmenes reales.",
+      "queryES": "Elgato Key Light Neo panel led",
+      "queryUS": "Elgato Key Light Neo LED light"
+    },
+    {
+      "name": "Logitech Litra Beam LX",
+      "badge": "Doble Cara (Frontal + RGB)",
+      "bestFor": "Creadores que quieren luz principal cálida/fría y un toque de color ambiental en la pared trasera.",
+      "category": "Barra LED Dual Desktop",
+      "connectivity": "Bluetooth · USB · Alimentación DC",
+      "keySpecHighlight": "Tecnología TrueSoft · Luz trasera LIGHTSYNC RGB",
+      "priceRange": "135 € – 160 €",
+      "keySpecs": [
+        "Doble emisión: panel frontal TrueSoft bicolor (2.700K–6.500K) y barra trasera RGB",
+        "Certificación de seguridad ocular UL para sesiones prolongadas frente a cámara",
+        "Brazo articulado con pinza de escritorio y tres puntos de giro",
+        "Control por botones traseros, Bluetooth móvil o software Logitech G HUB"
+      ],
+      "pros": [
+        "Ahorra comprar una luz de relleno trasera independiente para teñir la pared",
+        "Brazo muy versátil para colocarla en horizontal sobre el monitor o en vertical a un lado",
+        "Difusión TrueSoft extremadamente suave y agradable a corta distancia"
+      ],
+      "cons": [
+        "Sus 400 lúmenes frontales exigen trabajar cerca del rostro y subir algo el ISO en cámaras oscuras",
+        "Precio elevado frente a su potencia lumínica bruta"
+      ],
+      "analysis": "La Logitech Litra Beam LX apuesta por un formato alargado tipo barra que resulta facilísimo de encajar entre dos monitores o en el lateral de un escritorio estrecho. Aunque su potencia frontal de 400 lúmenes es inferior a la de los paneles cuadrados de Elgato o Neewer, su difusor TrueSoft está calibrado para distancias cortas (50–70 cm) y su cara posterior RGB permite bañar la pared de atrás con un color de acento sin añadir otro cable ni otro soporte.",
+      "queryES": "Logitech Litra Beam LX luz streaming",
+      "queryUS": "Logitech Litra Beam LX streaming light"
+    },
+    {
+      "name": "Neewer GL1 Pro",
+      "badge": "Mejor Potencia / Precio",
+      "bestFor": "Estudios con cámara mirrorless que necesitan máxima potencia (2.800 lm) y alto CRI sin pagar sobreprecio.",
+      "category": "Panel LED Edge-Lit Profesional",
+      "connectivity": "Wi-Fi · 2,4 GHz USB Dongle · Stream Deck",
+      "keySpecHighlight": "2.800 lúmenes · CRI 97+ · Pinza C metálica",
+      "priceRange": "105 € – 130 €",
+      "keySpecs": [
+        "Potencia de 45W con 2.800 lúmenes reales y 3.400 lux a 0,5 metros",
+        "Índice de reproducción cromática CRI 97+ y TLCI 98+ para tonos de piel exactos",
+        "Diseño ultraplano sin ventiladores (refrigeración pasiva totalmente silenciosa)",
+        "Incluye pinza de escritorio robusta, mástil telescópico y adaptador 2.4G para PC/Stream Deck"
+      ],
+      "pros": [
+        "Duplica la potencia del Key Light Air por un precio similar o inferior",
+        "Totalmente silencioso: cero ruido de ventilador cerca de micrófonos sensibles",
+        "Fidelidad de color profesional (CRI 97+) ideal para cámaras Sony o Canon"
+      ],
+      "cons": [
+        "El panel es más ancho (34 cm), por lo que requiere algo más de margen visual detrás de la mesa",
+        "La aplicación móvil de Neewer es menos pulida que el Control Center de Elgato"
+      ],
+      "analysis": "El Neewer GL1 Pro es el tapado de esta categoría. Ofrece 2.800 lúmenes con difusión lateral Edge-Lit y una pinza metálica en C que se sujeta al borde del escritorio sin robar espacio útil. Esa reserva extra de potencia te permite bajar la intensidad al 40–50 % en el día a día —alargando la vida del LED y evitando deslumbrarte— o subirla al 100 % si grabas de día junto a una ventana y quieres cerrar el diafragma o mantener el ISO bajo en tu cámara.",
+      "queryES": "Neewer GL1 Pro panel led streaming",
+      "queryUS": "Neewer GL1 Pro streaming key light"
+    }
+  ],
+  "sections": [
+    {
+      "id": "edge-lit-vs-paneles-convencionales",
+      "heading": "Por qué los paneles Edge-Lit son clave cuando grabas a 60 cm de la luz",
+      "level": 2,
+      "paragraphs": [
+        "Un panel LED barato de fotografía tradicional proyecta la luz de cientos de diodos directamente hacia delante a través de una lámina fina de plástico. Cuando lo colocas a dos metros en un plató funciona bien, pero sobre un escritorio pequeño a menos de un metro de tu cara resulta agresivo, provoca fatiga ocular y genera sombras duras bajo la nariz y la barbilla.",
+        "Los paneles pensados para escritorio —como los Elgato Key Light, el Logitech Litra o el Neewer GL1 Pro— emplean iluminación lateral (Edge-Lit). Los LED apuntan hacia el interior de una guía acrílica reflectante que rebota la luz hacia un difusor grueso. El resultado es una fuente más amplia y envolvente que no te obliga a entrecerrar los ojos ni ocupa el volumen de un softbox octogonal."
+      ]
+    },
+    {
+      "id": "tipos-de-sujecion-sin-tripode",
+      "heading": "Pinza C, base plana o soporte de monitor: cómo ganar espacio útil",
+      "level": 2,
+      "paragraphs": [
+        "Antes de elegir panel, mide los cinco centímetros traseros de tu escritorio. Si la mesa está separada unos centímetros de la pared y tiene un borde plano de entre 1 y 6 cm de grosor, una pinza en C como la del Neewer GL1 Pro o el Litra Beam LX deja la superficie totalmente libre debajo del panel.",
+        "Si tu escritorio está encajado contra la pared sin hueco para apretar una mordaza, necesitas una base plana pesada como la del Elgato Key Light Air (que puedes deslizar detrás de la peana del monitor) o directamente una montura superior de pantalla como la del Elgato Key Light Neo."
+      ],
+      "callout": {
+        "label": "Evita reflejos en gafas",
+        "text": "Coloca el panel desplazado unos 35–45 grados hacia un lateral y ligeramente por encima de la línea de tus ojos, nunca justo detrás de la lente de la cámara."
+      }
+    },
+    {
+      "id": "lumenes-cri-y-temperatura",
+      "heading": "Cuántos lúmenes y qué CRI necesitas según tu cámara",
+      "level": 2,
+      "paragraphs": [
+        "Si grabas con una webcam 4K o una cámara con objetivo poco luminoso (f/3.5 o f/4), necesitarás más caudal de luz para que el sensor no dispare el ruido digital. En esos casos, paneles de 1.400 a 2.800 lúmenes como el Key Light Air o el Neewer GL1 Pro te dan margen de sobra.",
+        "En cuanto al color, exige siempre un CRI superior a 92 (idealmente 95+) y rango bicolor regulable entre 2.900K y 6.500K. Ajustar el panel entre 4.500K y 5.200K suele equilibrar muy bien el tono de piel frente a la luz ambiental de la mayoría de habitaciones."
+      ],
+      "bullets": [
+        "Apaga o atenúa al mínimo las lámparas de techo amarillas (2.700K) para no mezclar temperaturas de color en el rostro.",
+        "Comprueba que el panel tenga refrigeración pasiva sin ventiladores para que tu micrófono no capte zumbidos."
+      ]
+    },
+    {
+      "id": "control-por-software-y-automatizacion",
+      "heading": "Control Wi-Fi y atajos físicos para no levantarte en mitad del directo",
+      "level": 2,
+      "paragraphs": [
+        "En un escritorio pequeño, estirar el brazo por detrás del monitor para girar una rueda trasera suele mover el encuadre o golpear el brazo del micrófono. Poder regular brillo y temperatura desde una app en el ordenador o desde un botón en tu Stream Deck agiliza muchísimo la preparación previa.",
+        "Si trabajas con Mac o PC corporativos con redes Wi-Fi restringidas o VPN activas, agradece tener controles físicos en el frontal (como el Key Light Neo) o un receptor USB independiente de 2,4 GHz (como el del Neewer GL1 Pro) que no dependa del router de la oficina."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Guía de compra rápida: qué panel LED elegir según tu escritorio",
+    "paragraphs": [
+      "Si tienes presupuesto ajustado o un escritorio diminuto sin hueco atrás, elige el Elgato Key Light Neo junto a un cargador USB-C de 15W o más: se apoya en el monitor y ofrece luz muy limpia por menos de 100 euros. Si quieres máxima potencia bruta, silencio total y pinza metálica para acompañar a una cámara mirrorless, el Neewer GL1 Pro es la compra más rentable.",
+      "Reserva el Elgato Key Light Air si tu mesa está pegada a la pared y necesitas una base plana de sobremesa con control Wi-Fi impecable, o apuesta por el Logitech Litra Beam LX si prefieres un formato barra estrecho que además ilumine la pared del fondo con luz RGB."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Un solo panel LED es suficiente para un videopodcast en escritorio pequeño?",
+      "answer": "Sí, colocando un único panel a 45 grados lateralmente (luz principal) y aprovechando el rebote claro de la pared opuesta o el brillo suave del monitor como relleno natural."
+    },
+    {
+      "question": "¿Cuánta potencia de cargador necesita el Elgato Key Light Neo para dar 1.000 lúmenes?",
+      "answer": "Necesita un adaptador de corriente USB-C capaz de entregar al menos 5V/3A (15W) o 9V/1.67A mediante Power Delivery; conectado a un USB-A estándar del PC se limita a 400 lúmenes."
+    },
+    {
+      "question": "¿Los paneles planos de escritorio se calientan mucho?",
+      "answer": "Los modelos Edge-Lit modernos con chasis de aluminio disipan el calor de forma pasiva y apenas se templan al tacto, sin emitir calor incómodo hacia tu cara ni ruido de ventilador."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-kits-iluminacion-led-videopodcast",
+    "esquema-iluminacion-3-puntos-videopodcast",
+    "como-iluminar-videopodcast-sin-reflejos-gafas",
+    "como-disenar-decorar-fondo-estudio-podcast",
+    "mejores-microfonos-podcast",
+    "mejores-microfonos-inalambricos-solapa-podcast"
+  ]
+}

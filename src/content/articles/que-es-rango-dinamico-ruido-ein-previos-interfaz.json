@@ -1,0 +1,189 @@
+{
+  "id": 234,
+  "slug": "que-es-rango-dinamico-ruido-ein-previos-interfaz",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "interfaces-mezcladoras-audio",
+  "title": "Qué Es el Ruido EIN (-128 dBu) y el Rango Dinámico en Previos",
+  "metaDescription": "Aprende a leer la hoja de especificaciones real de una interfaz para distinguir marketing de un previo silencioso de verdad.",
+  "primaryKeyword": "que es ein ruido equivalente entrada interfaz",
+  "secondaryKeywords": [
+    "que es ein ruido equivalente entrada interfaz guia",
+    "que es ein ruido equivalente entrada interfaz estudio podcast",
+    "interfaces mezcladoras audio"
+  ],
+  "searchIntentSummary": "Intención educativa y técnica paso a paso para resolver: que es ein ruido equivalente entrada interfaz.",
+  "amazonBrandsModels": [],
+  "gearSpecBadge": {
+    "category": "Ingeniería de Preamplificadores",
+    "connectivity": "Aplicable a interfaces XLR y grabadoras",
+    "gainOrResolution": "EIN óptimo: -127 a -130 dBu (150 Ω, A-weighted)",
+    "idealRoom": "Cualquier estudio que use micrófonos dinámicos de baja sensibilidad",
+    "keyAlert": "Una cifra EIN sin indicar resistencia de carga (150 Ω) ni ponderación no es comparable"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-23",
+  "publishedAt": "2027-03-23",
+  "updatedAt": "2027-03-23",
+  "readTime": "6 min de lectura",
+  "wordCount": 1203,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El EIN (Equivalent Input Noise o Ruido Equivalente de Entrada) mide el silbido electrónico propio que genera el preamplificador de una interfaz antes de amplificar la señal del micrófono. Cuanto más negativo es el número (por ejemplo, -129 dBu frente a -120 dBu), más silencioso es el previo al subir la ganancia al máximo con micrófonos dinámicos exigentes como el Shure SM7B.",
+  "comparisonTable": {
+    "caption": "Interpretación práctica de los valores EIN en interfaces de podcast",
+    "headers": [
+      "Rango EIN (150 Ω, A-weighted)",
+      "Nivel de silencio del previo",
+      "Comportamiento con Shure SM7B (sin Cloudlifter)",
+      "Ejemplos típicos"
+    ],
+    "rows": [
+      [
+        "-129 dBu o inferior",
+        "Referencia profesional",
+        "Silbido prácticamente imperceptible incluso a +60 dB",
+        "Audient iD4 MKII, Motu M2, RødeCaster Duo"
+      ],
+      [
+        "-127 a -128 dBu",
+        "Muy bueno / Limpio",
+        "Apto para voz hablada directa sin activadores externos",
+        "Focusrite Scarlett 2i2 4th Gen, SSL 2 MKII"
+      ],
+      [
+        "-122 a -125 dBu",
+        "Correcto / Estándar",
+        "Aceptable, pero asoma ligero hiss si hablas lejos",
+        "Interfaces básicas de generaciones anteriores"
+      ],
+      [
+        "-118 dBu o peor",
+        "Ruidoso a alta ganancia",
+        "Exige micrófono de condensador o activador en línea",
+        "Mezcladoras muy económicas o entradas de cámara"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Audient iD4 MKII",
+      "badge": "Referencia en Ruido Ultrabajo",
+      "bestFor": "Locutores en solitario que buscan un previo de consola de estudio real con EIN de -129 dBu por menos de 160 €.",
+      "category": "Interfaz USB-C 2 Entradas",
+      "connectivity": "USB-C, 1x XLR/TRS, 1x JFET Instrumento, 2x Auriculares",
+      "keySpecHighlight": "EIN -129 dBu · Rango dinámico 121 dB · 58 dB ganancia",
+      "priceRange": "135 € – 160 €",
+      "keySpecs": [
+        "Previo discreto Clase A heredado de las consolas Audient ASP8024-HE",
+        "EIN verificado de -129 dBu (ponderado A) y 58 dB de rango de ganancia",
+        "Doble salida de auriculares (6,35 mm y 3,5 mm) con amplificador potente"
+      ],
+      "pros": [
+        "Piso de ruido sumamente limpio incluso al empujar micrófonos dinámicos",
+        "Chasis metálico sólido y dial grande con función ScrollControl"
+      ],
+      "cons": [
+        "Sus 58 dB máximos piden hablar cerca si usas un dinámico muy duro como el SM7B"
+      ],
+      "analysis": "La Audient iD4 MKII demuestra en la práctica lo que significa un buen EIN: aunque su ganancia máxima se queda en 58 dB, el ruido electrónico propio es tan bajo que puedes subir el nivel en edición sin arrastrar silbido de fondo.",
+      "queryES": "Audient iD4 MKII interfaz audio",
+      "queryUS": "Audient iD4 MKII audio interface"
+    },
+    {
+      "name": "MOTU M2",
+      "badge": "Mejor Rango Dinámico y Medición",
+      "bestFor": "Podcasters técnicos que quieren previos de -129 dBu, conversores ESS Sabre32 y vúmetros LCD exactos.",
+      "category": "Interfaz USB-C 2 Canales",
+      "connectivity": "USB-C, 2x XLR/TRS, MIDI, Salidas RCA y TRS",
+      "keySpecHighlight": "EIN -129 dBu · 120 dB rango dinámico · Pantalla LCD",
+      "priceRange": "195 € – 225 €",
+      "keySpecs": [
+        "Previos con -129 dBu EIN y 60 dB de ganancia limpia en ambos canales",
+        "Conversión ESS Sabre32 Ultra DAC con 120 dB de rango dinámico en salidas",
+        "Medidores LCD a todo color de alta precisión para vigilar entrada y salida"
+      ],
+      "pros": [
+        "Latencia bajísima y Drivers muy estables tanto en macOS como en Windows",
+        "Los vúmetros frontales permiten clavar los -12 dBFS sin mirar el monitor"
+      ],
+      "cons": [
+        "Solo tiene una salida de auriculares física en el frontal"
+      ],
+      "analysis": "La MOTU M2 combina un EIN de -129 dBu con conversores de gama alta y medidores reales en pantalla. Es un ejemplo perfecto de transparencia en hoja técnica: especifica exactamente su carga de 150 ohmios y ponderación A.",
+      "queryES": "MOTU M2 interfaz audio USB-C",
+      "queryUS": "MOTU M2 2x2 USB-C audio interface"
+    }
+  ],
+  "sections": [
+    {
+      "id": "que-es-el-ein-explicado-facil",
+      "heading": "Qué es exactamente el EIN y por qué el número es negativo",
+      "level": 2,
+      "paragraphs": [
+        "Todo componente electrónico activo —resistencias, transistores y amplificadores operacionales— genera un zumbido térmico microscópico por el simple hecho de estar encendido. En una interfaz de audio, ese ruido propio se mide a la salida con la ganancia al máximo y luego se divide por la ganancia del previo para calcular cuánto ruido habría en la entrada si el previo fuera perfecto. Eso es el EIN (Equivalent Input Noise).",
+        "Se expresa en dBu respecto a un nivel de referencia de 0,775 voltios. Como el ruido es muchísimo más pequeño que esa referencia, la cifra siempre es negativa: -129 dBu representa un ruido diez veces menor en potencia que -119 dBu. En acústica y física existe un límite teórico cercano a -131 dBu para una resistencia de 150 ohmios a temperatura ambiente, así que ninguna interfaz física puede bajar mágicamente de ahí sin trucos de medición."
+      ]
+    },
+    {
+      "id": "como-leer-la-letra-pequena-del-ein",
+      "heading": "Cómo detectar trampas de marketing en las hojas técnicas",
+      "level": 2,
+      "paragraphs": [
+        "Dos fabricantes pueden anunciar -129 dBu de EIN y sonar completamente distintos en tu escritorio. Para que la cifra sea comparable debe cumplir tres condiciones de laboratorio: medirse con una resistencia de carga de 150 ohmios conectada (simulando un micrófono real), con la ganancia al máximo (o a un valor declarado) y especificando si el filtro es ponderado A (A-weighted) o plano (20 Hz–20 kHz).",
+        "Algunos folletos omiten la resistencia y miden el previo en cortocircuito (0 ohmios), lo cual regala falsamente entre 2 y 3 dB mejores en el papel porque eliminan el ruido térmico de la propia impedancia del micrófono. Otros miden con el potenciómetro a media vuelta en lugar de al máximo. Si una marca no publica las condiciones de medida junto al número, desconfía."
+      ],
+      "callout": {
+        "label": "Fíjate en esto antes de comprar",
+        "text": "Busca siempre la frase completa: '-128 dBu (150 Ω source, A-weighted, max gain)'. Sin esos tres datos entre paréntesis, el número sirve de poco."
+      }
+    },
+    {
+      "id": "rango-dinamico-vs-ein",
+      "heading": "Rango dinámico y relación señal-ruido: en qué se diferencian del EIN",
+      "level": 2,
+      "paragraphs": [
+        "Mientras el EIN evalúa el silencio del preamplificador analógico de entrada, el rango dinámico (Dynamic Range) mide la distancia en decibelios entre el pico máximo que puede digitalizar el conversor antes de recortar (0 dBFS) y su propio suelo de ruido en ausencia de señal.",
+        "Hoy casi cualquier interfaz moderna de 24 bits supera los 110–120 dB de rango dinámico. En un podcast grabado en una habitación normal —donde el ruido de fondo acústico del cuarto ronda los 30 a 40 dBA— ese margen del conversor sobra por todos lados. Lo que realmente oirás al grabar con un micrófono dinámico a baja señal es el EIN del previo, no el rango dinámico del chip ADC."
+      ]
+    },
+    {
+      "id": "cuando-importa-de-verdad-el-ein",
+      "heading": "Cuándo importa de verdad el EIN en tu estudio de podcast",
+      "level": 2,
+      "paragraphs": [
+        "Si utilizas un micrófono de condensador sensible (que entrega mucha tensión eléctrica y solo te pide 25 o 30 dB de ganancia en la rueda), la diferencia entre un previo de -122 dBu y otro de -129 dBu apenas será audible, porque el ruido de tu habitación tapará cualquier silbido electrónico.",
+        "En cambio, si conectas micrófonos dinámicos broadcast como el Shure SM7B, el Electro-Voice RE20 o el Røde PodMic —que exigen entre 55 y 65 dB de amplificación— el EIN pasa a ser el dato decisivo. Un previo con -128 dBu o mejor te ahorra comprar un activador en línea de 150 euros y mantiene tus pistas limpias cuando aplicas compresión en edición."
+      ],
+      "bullets": [
+        "Con micrófonos de condensador: el ruido de la sala manda sobre el EIN.",
+        "Con micrófonos dinámicos de baja salida: busca -127 dBu o inferior y al menos 60 dB de ganancia."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué ninguna interfaz real baja de -131 dBu de EIN?",
+      "answer": "Por el ruido térmico de Johnson-Nyquist: una resistencia estándar de 150 ohmios a temperatura ambiente (20 °C) genera por pura física unos -130,8 dBu de ruido en un ancho de banda de 20 kHz. Si ves -135 dBu en un anuncio, es un error o una medición trucada sin carga."
+    },
+    {
+      "question": "¿Un Cloudlifter o FetHead mejora el EIN de una interfaz ruidosa?",
+      "answer": "Sí, en parte. Un activador en línea limpio añade unos +25 dB de ganancia silenciosa antes de la interfaz, permitiéndote bajar la rueda de ganancia de tu interfaz barata lejos de su zona más ruidosa."
+    },
+    {
+      "question": "¿Sirve de algo grabar a 32 bits flotantes si el previo tiene mal EIN?",
+      "answer": "No para reducir el silbido. Los 32 bits flotantes evitan el recorte digital del conversor, pero no eliminan el ruido analógico que ya haya generado el previo antes de la conversión."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-interfaces-audio-podcast",
+    "mejores-consolas-mezcladoras-podcast",
+    "rodecaster-pro-ii",
+    "focusrite-scarlett-2i2-4th-gen",
+    "mejores-microfonos-podcast",
+    "mejores-microfonos-inalambricos-solapa-podcast"
+  ]
+}

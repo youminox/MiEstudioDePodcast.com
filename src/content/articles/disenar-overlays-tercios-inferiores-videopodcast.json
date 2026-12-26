@@ -1,0 +1,190 @@
+{
+  "id": 270,
+  "slug": "disenar-overlays-tercios-inferiores-videopodcast",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "camaras-capturadoras-videopodcast",
+  "title": "Cómo Diseñar Overlays y Tercios Inferiores Limpios para Vídeo",
+  "metaDescription": "Principios visuales de tipografía, zonas seguras para YouTube/Shorts y animaciones sutiles que elevan el valor percibido de tu podcast.",
+  "primaryKeyword": "como disenar overlays lower thirds videopodcast",
+  "secondaryKeywords": [
+    "como disenar overlays lower thirds videopodcast guia",
+    "como disenar overlays lower thirds videopodcast estudio podcast",
+    "camaras capturadoras videopodcast"
+  ],
+  "searchIntentSummary": "Intención educativa y técnica paso a paso para resolver: como disenar overlays lower thirds videopodcast.",
+  "amazonBrandsModels": [],
+  "gearSpecBadge": {
+    "category": "Diseño Gráfico y Composición en Videopodcast",
+    "connectivity": "OBS Studio · DaVinci Resolve · Premiere Pro · ATEM Mini",
+    "gainOrResolution": "Canvas 1920×1080 / 3840×2160 · PNG/MOV con canal Alpha",
+    "idealRoom": "Videopodcasts en YouTube, directos multicámara y clips verticales (9:16)",
+    "keyAlert": "Evita marcos recargados: en 16:9 deja mínimo 5 % de margen y en Shorts respeta el 35 % inferior"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-10",
+  "publishedAt": "2027-04-10",
+  "updatedAt": "2027-04-10",
+  "readTime": "6 min de lectura",
+  "wordCount": 1241,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Un buen diseño de overlays y tercios inferiores (lower thirds) en videopodcast pasa casi inadvertido: prioriza tipografía sans-serif de alto contraste, ocupa menos del 15 % del ancho de pantalla, desaparece tras 5–7 segundos y respeta las zonas seguras de los reproductores. En YouTube horizontal mantén un margen del 5–8 % respecto a los bordes; en clips verticales (Shorts/Reels) no pongas rótulos en el 35 % inferior ni en el 15 % derecho donde la interfaz tapa la imagen.",
+  "comparisonTable": {
+    "caption": "Zonas seguras y formatos recomendados según plataforma de vídeo",
+    "headers": [
+      "Formato de salida",
+      "Resolución base",
+      "Zona segura para tercios inferiores",
+      "Tamaño mínimo fuente",
+      "Formato de exportación con transparencia"
+    ],
+    "rows": [
+      [
+        "YouTube / Spotify (16:9)",
+        "1920×1080 o 3840×2160",
+        "Margen 5–8 % bordes · Evitar esquina inferior derecha (duración)",
+        "36–48 px (en 1080p)",
+        "PNG-24 (estático) / WebM VP9 o ProRes 4444 (animado)"
+      ],
+      [
+        "Shorts / Reels / TikTok (9:16)",
+        "1080×1920",
+        "Entre 20 % superior y 65 % vertical · Margen 15 % derecho",
+        "54–72 px (en 1080×1920)",
+        "MOV ProRes 4444 o secuencia PNG en edición"
+      ],
+      [
+        "Directo en OBS Studio",
+        "1920×1080 (60 fps)",
+        "Esquina inferior izquierda o barra superior discreta",
+        "40–52 px",
+        "WebM VP9 con Alpha (ligero en CPU) o Browser Source HTML"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Elgato Stream Deck MK.2",
+      "badge": "Control de Overlays en Directo",
+      "bestFor": "Lanzar tercios inferiores animados, cambiar escenas y mostrar titulares en OBS con un toque sin editar después.",
+      "category": "Controlador de Producción USB",
+      "connectivity": "USB-C · 15 teclas LCD programables",
+      "keySpecHighlight": "Dispara fuentes WebM/OBS al instante · Plugins nativos",
+      "priceRange": "135 € – 155 €",
+      "keySpecs": [
+        "15 teclas con pantalla LCD personalizable mediante iconos propios",
+        "Integración nativa con OBS Studio, vMix, Twitch y DaVinci Resolve",
+        "Permite crear carpetas por invitado o episodio para disparar sus tercios inferiores",
+        "Soporte de escritorio inclinado y placa frontal intercambiable"
+      ],
+      "pros": [
+        "Ahorra horas de postproducción si lanzas los rótulos de nombres en vivo mientras grabas",
+        "Evita errores al mostrar visualmente qué rótulo está activo en cada tecla"
+      ],
+      "cons": [
+        "Requiere configurar previamente las escenas y transiciones en OBS"
+      ],
+      "analysis": "Si grabas tu videopodcast en vivo o en una sola toma mediante OBS, un Stream Deck MK.2 convierte los tercios inferiores en algo dinámico: pulsas una tecla cuando presentas al invitado, el rótulo entra animado durante seis segundos y se oculta solo sin interrumpir la charla.",
+      "queryES": "Elgato Stream Deck MK.2",
+      "queryUS": "Elgato Stream Deck MK.2"
+    },
+    {
+      "name": "Blackmagic Design ATEM Mini Pro",
+      "badge": "Mezclador Multicámara con Gráficos",
+      "bestFor": "Estudios con 2 a 4 cámaras HDMI que quieren superponer logos y tercios inferiores por hardware sin cargar el ordenador.",
+      "category": "Mezclador de Vídeo HDMI",
+      "connectivity": "4x HDMI In · HDMI Out · USB-C (Webcam) · Ethernet",
+      "keySpecHighlight": "Downstream Keyer integrado · Media Pool para 20 PNG",
+      "priceRange": "295 € – 340 €",
+      "keySpecs": [
+        "Cuatro entradas HDMI con re-sincronización automática por canal",
+        "Almacenamiento interno (Media Pool) para 20 gráficos RGBA estáticos",
+        "Downstream Keyer para activar y desactivar tercios inferiores con fundido suave",
+        "Grabación directa en disco SSD externo por USB-C en H.264"
+      ],
+      "pros": [
+        "Cero carga de CPU en el portátil al gestionar gráficos y cambio de cámaras por hardware",
+        "Compatible con archivos PNG transparentes exportados desde Photoshop o Figma"
+      ],
+      "cons": [
+        "El Media Pool integrado solo admite gráficos estáticos (no vídeo animado con alpha sin hardware adicional)"
+      ],
+      "analysis": "Para quien prefiere grabar directamente en un SSD sin depender de OBS, el ATEM Mini Pro permite cargar hasta veinte tercios inferiores en formato PNG con fondo transparente y activarlos en directo con un botón mientras conmutas entre cámaras.",
+      "queryES": "Blackmagic ATEM Mini Pro mezclador",
+      "queryUS": "Blackmagic Design ATEM Mini Pro"
+    }
+  ],
+  "sections": [
+    {
+      "id": "principio-menos-es-mas",
+      "heading": "Por qué los marcos recargados restan profesionalidad a tu videopodcast",
+      "level": 2,
+      "paragraphs": [
+        "Un error habitual al empezar un videopodcast es copiar las plantillas de streaming de videojuegos: marcos gruesos alrededor de toda la cámara, contadores permanentes, barras de redes sociales parpadeando y logos enormes en las cuatro esquinas. Lejos de parecer un estudio profesional, ese ruido visual compite con las expresiones faciales de los ponentes y delata una producción amateur.",
+        "Fíjate en los podcasts y programas de entrevistas de referencia: el 95 % del tiempo la pantalla está completamente limpia. La imagen respira, la iluminación y el fondo del estudio construyen la identidad visual, y los gráficos aparecen únicamente cuando aportan contexto real (presentar a un invitado, mostrar un titular o citar una fuente)."
+      ]
+    },
+    {
+      "id": "anatomia-tercio-inferior-perfecto",
+      "heading": "Anatomía de un tercio inferior (lower third) legible y elegante",
+      "level": 2,
+      "paragraphs": [
+        "Un tercio inferior eficaz consta de dos líneas de texto y como mucho un elemento de acento (una línea vertical de tu color de marca o un fondo semitransparente con desenfoque). En la primera línea va el nombre en negrita (por ejemplo, 'Laura Gómez' en cuerpo 44–52 px sobre 1080p); en la segunda, su cargo o usuario en un peso más ligero y al 70–80 % del tamaño principal.",
+        "Utiliza tipografías sans-serif geométricas o neo-grotescas limpias (Inter, Montserrat, Plus Jakarta Sans o Roboto) con suficiente contraste sobre cualquier fondo. Si el estudio tiene zonas muy claras, añade una pastilla oscura detrás del texto con opacidad del 75–85 % o un sombreado muy sutil para garantizar lectura inmediata incluso en la pantalla de un teléfono móvil."
+      ],
+      "callout": {
+        "label": "Duración ideal en pantalla",
+        "text": "Muestra el tercio inferior al inicio del episodio y cada vez que cambie el tema o entre un invitado nuevo, pero retíralo a los 5–7 segundos. Dejar los nombres fijos durante una hora cansa la vista y arruina el recorte cuando luego sacas clips verticales."
+      }
+    },
+    {
+      "id": "zonas-seguras-youtube-y-shorts",
+      "heading": "Zonas seguras reales: qué tapan YouTube, Spotify y los Shorts",
+      "level": 2,
+      "paragraphs": [
+        "Antes de colocar un rótulo, piensa dónde superpone sus botones cada plataforma. En YouTube horizontal (16:9), la esquina inferior derecha queda cubierta por el sello de duración en las miniaturas y por los controles del reproductor al pasar el ratón; la esquina superior derecha aloja el botón de tarjetas sugeridas. Por eso la ubicación más segura para un tercio inferior es la zona inferior izquierda, dejando al menos un 5–8 % de margen libre desde los bordes.",
+        "Si además reutilizas el episodio para YouTube Shorts, Reels o TikTok (9:16), el riesgo es mayor: la interfaz móvil tapa el 30–35 % inferior (título, descripción, audio) y la columna derecha de botones (me gusta, comentarios, compartir). Mantén cualquier rótulo o subtítulo en el tercio central-inferior (entre el 55 % y el 68 % de la altura) y centrado horizontalmente."
+      ]
+    },
+    {
+      "id": "animaciones-y-formatos-exportacion",
+      "heading": "Animaciones sutiles y formatos con transparencia para OBS y DaVinci",
+      "level": 2,
+      "paragraphs": [
+        "Evita rebotes exagerados o efectos de explosión. Una animación profesional dura entre 0,35 y 0,5 segundos de entrada (deslizamiento corto de 20–30 píxeles con curva ease-out acompañado de un fundido de opacidad) y la misma salida limpia al revés.",
+        "Para llevar tus gráficos desde Figma, After Effects o Canva Pro a tu flujo de trabajo sin fondo negro:"
+      ],
+      "bullets": [
+        "Si es estático (para ATEM Mini o DaVinci): exporta en PNG-24 con fondo transparente a 1920×1080 o 3840×2160.",
+        "Si es animado para editar en DaVinci Resolve o Premiere Pro: exporta en QuickTime MOV con códec Apple ProRes 4444 (activando RGB + Alpha).",
+        "Si es animado para disparar en directo dentro de OBS Studio: convierte el vídeo a WebM (códec VP9 con canal Alpha) para que pese pocos megabytes y no ahogue la CPU durante el streaming."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Con qué programa gratuito puedo diseñar overlays y tercios inferiores profesionales?",
+      "answer": "Figma (gratuito en navegador) es excelente para diseñar tercios inferiores estáticos con precisión milimétrica y exportarlos en PNG transparente. Si los quieres animados gratis, la página Fusion dentro de DaVinci Resolve incluye plantillas de Title/Lower Third totalmente editables sin pagar licencias."
+    },
+    {
+      "question": "¿Es mejor grabar con los overlays ya incrustados en OBS o ponerlos en edición?",
+      "answer": "Si no haces emisión en directo, es mucho mejor grabar la señal de cámara limpia (clean feed) y añadir los tercios inferiores y titulares en edición. Así evitas que un rótulo tape parte de la imagen cuando luego recortes clips verticales 9:16 para Shorts o TikTok."
+    },
+    {
+      "question": "¿Dónde debo colocar el logotipo de mi podcast para que no moleste?",
+      "answer": "Si decides incluir una mosca o logotipo fijo, colócalo en la esquina superior izquierda con tamaño discreto y opacidad al 40–60 %. La esquina superior derecha suele chocar con tarjetas informativas de YouTube y marcas de agua de otras redes."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-camaras-videopodcast-4k",
+    "mejores-webcams-4k-podcast-streaming",
+    "mejores-capturadoras-video-hdmi-videopodcast",
+    "sony-zv-e10-ii",
+    "mejores-microfonos-podcast",
+    "mejores-microfonos-inalambricos-solapa-podcast"
+  ]
+}

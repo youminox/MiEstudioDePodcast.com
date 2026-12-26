@@ -1,0 +1,198 @@
+{
+  "id": 114,
+  "slug": "cuanto-paga-youtube-spotify-patrocinios-podcast",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "acustica-kits-produccion",
+  "title": "Cuánto Paga YouTube, Spotify y los Patrocinios por un Podcast",
+  "metaDescription": "Cifras realistas de RPM/CPM en español, tarifas por mención leída (host-read) y cuántas descargas necesitas para vender tu primer bloque.",
+  "primaryKeyword": "cuanto paga youtube spotify por podcast cpm",
+  "secondaryKeywords": [
+    "cuanto paga youtube spotify por podcast cpm guia",
+    "cuanto paga youtube spotify por podcast cpm estudio podcast",
+    "acustica kits produccion"
+  ],
+  "searchIntentSummary": "Intención educativa y técnica paso a paso para resolver: cuanto paga youtube spotify por podcast cpm.",
+  "amazonBrandsModels": [],
+  "gearSpecBadge": {
+    "category": "Economía y Monetización de Podcast",
+    "connectivity": "YouTube AdSense · Spotify Partner · Patrocinio Directo",
+    "gainOrResolution": "RPM YouTube: 1,5–5 € · Patrocinio host-read: 18–45 € CPM",
+    "idealRoom": "Creadores con 1.000–5.000 oyentes fieles por episodio",
+    "keyAlert": "No esperes vivir solo de anuncios automáticos con menos de 100k vistas mensuales"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-22",
+  "publishedAt": "2027-01-22",
+  "updatedAt": "2027-01-22",
+  "readTime": "6 min de lectura",
+  "wordCount": 1235,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "En español, YouTube paga entre 1,50 € y 5,00 € de RPM por cada 1.000 reproducciones de un videopodcast según país y nicho, mientras Spotify apenas genera ingresos automáticos en mercados hispanos. La vía más rentable desde el inicio son los patrocinios leídos por el presentador (host-read), pagados entre 18 € y 45 € por cada 1.000 descargas.",
+  "comparisonTable": {
+    "caption": "Ingresos estimados en español por cada 1.000 reproducciones o descargas (CPM / RPM)",
+    "headers": [
+      "Vía de monetización",
+      "Pago por cada 1.000 vistas/escuchas",
+      "Requisito mínimo habitual",
+      "Potencial en nichos B2B / Tech / Finanzas"
+    ],
+    "rows": [
+      [
+        "YouTube AdSense (RPM)",
+        "1,50 € – 5,00 € (hasta 8 € en finanzas)",
+        "1.000 suscriptores + 4.000 h de visualización",
+        "Alto en vídeos largos (>30 min) con buena retención"
+      ],
+      [
+        "Spotify Partner / Inserción dinámica",
+        "0,50 € – 3,00 € (según mercado y programa)",
+        "Umbrales de audiencia elegible por país",
+        "Moderado: mejor en EE. UU. que en España/Latam"
+      ],
+      [
+        "Patrocinio directo Host-Read",
+        "18 € – 45 € CPM por mención",
+        "Desde 1.000–2.500 descargas/episodio (30 días)",
+        "Muy alto: un programa de 3.000 escuchas cobra 75–135 €"
+      ],
+      [
+        "Membresías (Patreon / Apple / YouTube)",
+        "3 € – 8 € por suscriptor/mes",
+        "Comunidad fiel (1–3 % de conversión)",
+        "Muy estable: 100 mecenas a 5 € = 500 €/mes"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Røde PodMic USB",
+      "badge": "Inversión Amortizable Rápido",
+      "bestFor": "Creadores que buscan audio profesional en YouTube y Spotify para atraer sus primeros patrocinadores.",
+      "category": "Micrófono Dinámico USB-C / XLR",
+      "connectivity": "USB-C (con DSP APHEX) y XLR",
+      "keySpecHighlight": "Sonido broadcast directo · Listo para videopodcast",
+      "priceRange": "185 € – 220 €",
+      "keySpecs": [
+        "Cápsula dinámica cardioide con filtro antipop interno",
+        "Salida USB-C con procesamiento APHEX integrado y salida XLR analógica",
+        "Construcción metálica con soporte basculante robusto"
+      ],
+      "pros": [
+        "Proyecta imagen y sonido profesional desde el episodio 1 ante marcas",
+        "Se amortiza con dos o tres menciones patrocinadas pequeñas"
+      ],
+      "cons": [
+        "Su peso exige un brazo articulado firme"
+      ],
+      "analysis": "A la hora de negociar patrocinios, las marcas revisan los primeros tres minutos de tu último episodio. Invertir en un micrófono dinámico limpio como el Røde PodMic USB eleva de inmediato la percepción de autoridad del programa.",
+      "queryES": "Rode PodMic USB microfono podcast",
+      "queryUS": "Rode PodMic USB dynamic microphone"
+    },
+    {
+      "name": "Elgato Key Light",
+      "badge": "Retención en YouTube",
+      "bestFor": "Videopodcasters que monetizan en YouTube y necesitan mejorar su retención visual.",
+      "category": "Panel LED de Estudio Wi-Fi",
+      "connectivity": "Wi-Fi (control PC/Mac/Stream Deck)",
+      "keySpecHighlight": "2.800 lúmenes difusos · 2.900–7.000 K",
+      "priceRange": "175 € – 205 €",
+      "keySpecs": [
+        "Iluminación lateral suave sin deslumbrar gracias al difusor opalino",
+        "Ajuste de temperatura de color e intensidad desde el ordenador",
+        "Pinza telescópica de escritorio incluida que ahorra espacio"
+      ],
+      "pros": [
+        "Mejora drásticamente la calidad de imagen en cámara y la retención en YouTube",
+        "No ocupa trípodes en el suelo ni estorba al grabar"
+      ],
+      "cons": [
+        "Precio superior al de aros de luz básicos"
+      ],
+      "analysis": "En YouTube el RPM sube cuando el espectador se queda más minutos viendo el episodio. Una luz frontal suave y constante como la Elgato Key Light reduce la fatiga visual y multiplica el acabado profesional frente a cámaras web o móviles.",
+      "queryES": "Elgato Key Light panel led",
+      "queryUS": "Elgato Key Light studio led panel"
+    }
+  ],
+  "sections": [
+    {
+      "id": "cuanto-paga-youtube-por-videopodcast",
+      "heading": "Cuánto paga YouTube por un videopodcast en español (RPM real)",
+      "level": 2,
+      "paragraphs": [
+        "YouTube es la única plataforma que paga de forma predecible por reproducciones orgánicas una vez superas los requisitos del Programa de Socios (1.000 suscriptores y 4.000 horas de reproducción pública en los últimos 12 meses). Para un podcast en español, el RPM —lo que realmente llega a tu bolsillo tras el reparto del 45 % que retiene YouTube— suele moverse entre 1,50 € y 5,00 € por cada 1.000 visualizaciones.",
+        "La diferencia entre ganar 1,50 € o 5 € depende de dos factores: la geografía de tu audiencia y la temática. Las reproducciones desde España, Estados Unidos o México suelen pagar bastante más que otros países de Latinoamérica, y los podcasts sobre inversión, software, marketing o negocios duplican el RPM de programas de humor o tertulia generalista."
+      ],
+      "callout": {
+        "label": "Ventaja de los episodios largos",
+        "text": "Un episodio de 60 minutos con retención media de 25 minutos permite insertar varios anuncios mid-roll discretos, elevando el RPM frente a vídeos cortos de 8 minutos."
+      }
+    },
+    {
+      "id": "cuanto-paga-spotify-y-apple-podcasts",
+      "heading": "Por qué Spotify y Apple Podcasts no pagan por descarga directa",
+      "level": 2,
+      "paragraphs": [
+        "Uno de los malentendidos más frecuentes al empezar es creer que Spotify o Apple Podcasts pagan un fijo por cada escucha igual que YouTube con los vídeos o Spotify con las canciones musicales. No funciona así: subir tu feed RSS a Spotify o Apple Podcasts no genera ingresos automáticos por reproducción.",
+        "Spotify ha desplegado programas de monetización para creadores (Spotify Partner Program y SPAN) basados en inserción dinámica de anuncios y reproducciones de vídeo de usuarios Premium, pero su disponibilidad y tarifas varían enormemente por país y exigen requisitos de audiencia activa mensual. En el mercado hispano, la mayoría de podcasts independientes no ven ingresos relevantes de la plataforma de audio de forma automática."
+      ]
+    },
+    {
+      "id": "patrocinios-host-read-cpm-real",
+      "heading": "Patrocinios directos (Host-Read): la mina real de un podcast nicho",
+      "level": 2,
+      "paragraphs": [
+        "Donde realmente cambia la ecuación económica es en las menciones leídas por el propio presentador (host-read). Un anuncio leído con tu propia voz al inicio (pre-roll) o a mitad del episodio (mid-roll) genera mucha más confianza y conversión que un banner automático, por lo que las marcas pagan tarifas CPM muy superiores.",
+        "En español, un podcast bien segmentado cobra entre 18 € y 30 € de CPM por un pre-roll de 30 segundos y entre 25 € y 45 € de CPM por un mid-roll de 60 segundos. Eso significa que un programa técnico o de negocios con apenas 3.000 descargas sólidas por episodio (medidas en los primeros 30 días desde la publicación) puede facturar entre 75 € y 135 € por un solo bloque patrocinado, o cerrar paquetes mensuales de cuatro episodios por 350–500 €."
+      ]
+    },
+    {
+      "id": "descargas-necesarias-para-vender",
+      "heading": "Cuántas descargas necesitas para conseguir tu primer patrocinador",
+      "level": 2,
+      "paragraphs": [
+        "No necesitas 50.000 oyentes para vender tu primer patrocinio si tienes un nicho concreto. Si tu podcast habla a odontólogos, arquitectos, programadores o vendedores inmobiliarios, 1.000 a 1.500 descargas por episodio en 30 días ya resultan muy atractivas para herramientas SaaS, formaciones o marcas del sector.",
+        "En podcasts de entretenimiento generalista, cultura pop o entrevistas abiertas, las agencias suelen pedir un mínimo de 5.000 a 10.000 descargas mensuales combinadas antes de abrir presupuesto. Mientras llegas a esa cifra, puedes monetizar desde el episodio diez mediante enlaces de afiliados (como Amazon Afiliados para el equipo que usas) o vendiendo consultoría y productos propios."
+      ],
+      "bullets": [
+        "Prepara un Media Kit de una sola página en PDF con tus descargas a 30 días (IAB certificadas), perfil demográfico de la audiencia y tres paquetes de precios.",
+        "Ofrece siempre un código de descuento o enlace UTM rastreable al patrocinador para demostrar retorno real y conseguir renovaciones trimestrales."
+      ]
+    },
+    {
+      "id": "modelo-hibrido-sostenible",
+      "heading": "Cómo combinar YouTube, patrocinios y membresías para vivir del podcast",
+      "level": 2,
+      "paragraphs": [
+        "Los podcasts independientes más rentables combinan tres capas: utilizan YouTube y clips cortos como motor de descubrimiento e ingreso pasivo por AdSense, monetizan el 60 % mediante patrocinios directos trimestrales y ofrecen un club privado o episodios extra sin anuncios por 5 € al mes.",
+        "Con este enfoque híbrido, un creador con 5.000 oyentes fieles puede superar los 1.500–2.500 € mensuales combinados, cifra inalcanzable solo con anuncios automáticos."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuántas visitas necesito en YouTube para ganar 1.000 € al mes con un podcast?",
+      "answer": "Con un RPM medio de 2,50 € en español, necesitarías alrededor de 400.000 visualizaciones mensuales solo en YouTube para alcanzar 1.000 € únicamente con AdSense. Por eso los patrocinios directos son mucho más eficientes."
+    },
+    {
+      "question": "¿Cómo se miden las descargas reales para cobrar a un patrocinador?",
+      "answer": "Utiliza un alojamiento de podcast con certificación IAB v2 (como Spreaker, Buzzsprout, Captivate o Transistor), que filtra bots y descargas duplicadas y ofrece la métrica estándar de descargas a 7 y 30 días."
+    },
+    {
+      "question": "¿Es mejor cobrar por CPM o una tarifa fija por episodio?",
+      "answer": "Para podcasts de menos de 5.000 descargas suele funcionar mejor negociar una tarifa fija por paquete de cuatro episodios (por ejemplo, 300–450 € al mes), ya que garantiza un suelo rentable al creador y simplifica la factura a la marca."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-kits-completos-estudio-podcast",
+    "mejores-paneles-acusticos-estudio-podcast",
+    "trampas-graves-paneles-madera-acusticos",
+    "kits-podcast-2-personas-amazon",
+    "mejores-microfonos-podcast",
+    "mejores-microfonos-inalambricos-solapa-podcast"
+  ]
+}

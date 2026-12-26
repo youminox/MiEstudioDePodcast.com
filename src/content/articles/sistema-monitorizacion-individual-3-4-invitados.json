@@ -1,0 +1,188 @@
+{
+  "id": 188,
+  "slug": "sistema-monitorizacion-individual-3-4-invitados",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "auriculares-monitorizacion",
+  "title": "Cómo Conectar 3 o 4 Auriculares con Volumen Individual en Mesa",
+  "metaDescription": "Esquema completo usando distribuidores activos de 4 canales desde una sola salida estéreo sin perder potencia ni calidad.",
+  "primaryKeyword": "como conectar 4 auriculares interfaz podcast",
+  "secondaryKeywords": [
+    "como conectar 4 auriculares interfaz podcast guia",
+    "como conectar 4 auriculares interfaz podcast estudio podcast",
+    "auriculares monitorizacion"
+  ],
+  "searchIntentSummary": "Intención educativa y técnica paso a paso para resolver: como conectar 4 auriculares interfaz podcast.",
+  "amazonBrandsModels": [],
+  "gearSpecBadge": {
+    "category": "Monitorización Multipersona de Estudio",
+    "connectivity": "1x Jack 6,35 mm TRS Estéreo a 4x Salidas Amplificadas",
+    "gainOrResolution": "Control de volumen independiente por invitado (0 a +20 dB)",
+    "idealRoom": "Mesas de tertulia de 3 a 4 locutores con interfaz de 1 sola salida",
+    "keyAlert": "Nunca uses divisores pasivos en Y para 4 auriculares: pierden volumen y fuerzan la etapa"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-28",
+  "publishedAt": "2027-02-28",
+  "updatedAt": "2027-02-28",
+  "readTime": "6 min de lectura",
+  "wordCount": 1146,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para conectar 3 o 4 auriculares a una interfaz que solo tiene una salida de cascos necesitas un amplificador distribuidor activo de 4 canales (como el Mackie HM-4 o el Behringer HA400). Se conecta desde la toma de auriculares o las salidas de línea traseras de tu interfaz mediante un cable TRS estéreo, y cada canal incorpora su propio circuito amplificador y perilla de volumen independiente sin caídas de potencia ni distorsión.",
+  "comparisonTable": {
+    "caption": "Opciones para monitorizar 3 o 4 personas en una mesa de podcast",
+    "headers": [
+      "Solución",
+      "Volumen individual",
+      "Calidad y potencia",
+      "Precio aproximado",
+      "Cuándo elegirla"
+    ],
+    "rows": [
+      [
+        "Divisor pasivo en Y (adaptador)",
+        "No",
+        "Baja (cae el volumen al dividir impedancia)",
+        "6 € – 12 €",
+        "Emergencias de 2 auriculares idénticos, nunca para 4"
+      ],
+      [
+        "Amplificador activo 4 canales (Mackie HM-4 / HA400)",
+        "Sí (4 diales independientes)",
+        "Alta (amplificación dedicada por salida)",
+        "25 € – 45 €",
+        "Interfaces con 1 o 2 salidas (Scarlett, Vocaster, iD14)"
+      ],
+      [
+        "Consola / Grabadora con 4 salidas nativas (PodTrak P4 / RødeCaster Pro II)",
+        "Sí (integrado en consola)",
+        "Muy alta (cero cables extra)",
+        "160 € – 690 €",
+        "Estudios que renuevan consola para 4 micrófonos"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Mackie HM-4",
+      "badge": "Estándar Compacto y Silencioso",
+      "bestFor": "Mesas de hasta 4 invitados conectadas a una interfaz Scarlett, Vocaster o Audient.",
+      "category": "Amplificador de Auriculares 4 Canales",
+      "connectivity": "1x Entrada 6,35 mm TRS Estéreo · 4x Salidas 6,35 mm TRS",
+      "keySpecHighlight": "Chasis metálico Built-Like-A-Tank · 4 diales",
+      "priceRange": "35 € – 45 €",
+      "keySpecs": [
+        "Una entrada estéreo balanceada/desbalanceada de 6,35 mm con alimentación de 12V incluida",
+        "Cuatro salidas de auriculares de 6,35 mm con potenciómetro analógico dedicado",
+        "Circuitería analógica de bajo ruido con reserva de potencia para auriculares de 32 a 250 ohmios"
+      ],
+      "pros": [
+        "Construcción metálica pesada que no se mueve por la mesa cuando los invitados tiran del cable",
+        "Prácticamente cero ruido de fondo si se ajusta correctamente la salida de la interfaz"
+      ],
+      "cons": [
+        "No incluye cable de conexión entre la interfaz y el distribuidor; debes comprarlo aparte"
+      ],
+      "analysis": "El Mackie HM-4 es la pieza más fiable y económica para resolver el cuello de botella de las interfaces de dos salidas. Su peso metálico lo mantiene anclado en el centro de la mesa y sus cuatro diales permiten que un invitado con oído sensible baje su retorno sin afectar al resto del grupo.",
+      "queryES": "Mackie HM-4 amplificador auriculares",
+      "queryUS": "Mackie HM-4 4-channel headphone amplifier"
+    },
+    {
+      "name": "Behringer MicroAMP HA400",
+      "badge": "Opción Económica Funcional",
+      "bestFor": "Estudios con presupuesto ajustado que necesitan 4 salidas rápidas con auriculares de baja impedancia (32–47 Ω).",
+      "category": "Amplificador de Auriculares 4 Canales",
+      "connectivity": "1x Entrada 6,35 mm TRS Estéreo · 4x Salidas 6,35 mm TRS",
+      "keySpecHighlight": "Muy compacto · Menos de 30 €",
+      "priceRange": "22 € – 30 €",
+      "keySpecs": [
+        "Cuatro amplificadores operacionales independientes para controlar cuatro auriculares",
+        "Alimentador de corriente de 12V incluido en la caja",
+        "Tamaño ultracompacto fácil de esconder bajo un soporte de mesa"
+      ],
+      "pros": [
+        "Precio imbatible para equipar mesas de 3 o 4 locutores desde el primer día",
+        "Mueve sin esfuerzo auriculares de podcasting como los Audio-Technica ATH-M20x o M40x"
+      ],
+      "cons": [
+        "Chasis muy ligero que se desliza fácil si tiran del cable; conviene fijarlo con cinta de doble cara"
+      ],
+      "analysis": "Si usas auriculares cerrados de baja impedancia (como los ATH-M20x de 47 ohmios o Sony MDR-7506 de 63 ohmios), el Behringer HA400 cumple exactamente la misma función práctica por unos 25 euros, permitiendo ajustar cuatro volúmenes individuales sin perder pegada en graves.",
+      "queryES": "Behringer HA400 MicroAMP amplificador auriculares",
+      "queryUS": "Behringer MicroAMP HA400 headphone amplifier"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-fallan-divisores-pasivos",
+      "heading": "Por qué un cable divisor en Y arruina la monitorización en mesa",
+      "level": 2,
+      "paragraphs": [
+        "El primer instinto cuando llegan tres invitados al estudio es comprar un adaptador pasivo barato de 1 a 3 o 4 salidas de jack. El problema es eléctrico: al conectar varios auriculares en paralelo a la misma etapa amplificadora, la impedancia total cae en picado (cuatro cascos de 32 ohmios en paralelo caen a 8 ohmios).",
+        "El resultado inmediato es una pérdida drástica de volumen, distorsión en los graves cuando todos hablan a la vez y, lo más incómodo, la imposibilidad de regular el volumen por persona. Un invitado con audición más sensible sufrirá pitidos mientras otro apenas se escucha."
+      ]
+    },
+    {
+      "id": "esquema-conexion-paso-a-paso",
+      "heading": "Esquema de conexión paso a paso desde tu interfaz de audio",
+      "level": 2,
+      "paragraphs": [
+        "Conectar un distribuidor activo como el Mackie HM-4 o el Behringer HA400 lleva menos de dos minutos y funciona con cualquier interfaz o mezcladora del mercado, independientemente de que tenga 1, 2 o más salidas."
+      ],
+      "bullets": [
+        "Paso 1: Conecta un cable Jack 6,35 mm TRS (estéreo, con dos anillos negros en la punta) desde la salida de auriculares de tu interfaz hasta la entrada 'Input' del amplificador de 4 canales.",
+        "Paso 2: Si tu interfaz tiene salidas traseras de monitor (Main Out L/R) libres y prefieres dejar libre el jack frontal para ti, usa un cable dual 2x TS 6,35 mm a 1x TRS estéreo 6,35 mm hacia el distribuidor.",
+        "Paso 3: Enchufa el adaptador de corriente de 12V del distribuidor a la regleta.",
+        "Paso 4: Coloca los cuatro potenciómetros del distribuidor al 50 %, sube la salida de auriculares de tu interfaz al 70–75 % (sin llegar al rojo) y deja que cada invitado ajuste su propia perilla antes de pulsar grabar."
+      ],
+      "callout": {
+        "label": "Error clásico de cableado",
+        "text": "Si usas un cable de guitarra estándar (TS mono, con un solo anillo negro en la punta) entre la interfaz y el distribuidor, los invitados solo escucharán sonido por el oído izquierdo. Usa siempre cable TRS estéreo."
+      }
+    },
+    {
+      "id": "mezclar-impedancias-en-mesa",
+      "heading": "Qué pasa si conectas auriculares distintos en la misma mesa",
+      "level": 2,
+      "paragraphs": [
+        "En muchos estudios caseros el anfitrión lleva unos Beyerdynamic DT 770 Pro de 80 o 250 ohmios y los invitados usan modelos económicos de 32 o 47 ohmios como los ATH-M20x. Con un divisor pasivo esto sería un desastre porque los de 32 ohmios sonarían ensordecedores y los de 250 ohmios casi mudos.",
+        "Al usar un amplificador activo de 4 canales, cada salida lleva su propio circuito independiente. El presentador puede subir su dial al 80 % para alimentar sus 250 ohmios y los invitados dejar el suyo al 40 % sin interferirse entre sí."
+      ]
+    },
+    {
+      "id": "gestion-cables-y-orden-mesa",
+      "heading": "Trucos de ergonomía para que 4 cables no estorben en vídeo",
+      "level": 2,
+      "paragraphs": [
+        "Si grabas videopodcast, tener cuatro cables cruzando por encima de la mesa estropea el plano y genera golpes accidentales contra los micrófonos. Coloca el distribuidor fijado con velcro industrial bajo el borde inferior de la mesa, justo en el centro, o en una esquina fuera de cámara.",
+        "Lleva cada cable de auricular por debajo del tablero sujeto con clips adhesivos hasta el asiento de cada invitado, o utiliza extensores cortos de jack hembra fijados al lateral de cada puesto."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿El distribuidor de 4 canales introduce retardo (latencia) en la voz?",
+      "answer": "No. Los distribuidores analógicos como el Mackie HM-4 o el Behringer HA400 son circuitos 100 % analógicos con latencia cero. Si escuchas eco o retardo, proviene de la monitorización por software de tu DAW, no del distribuidor."
+    },
+    {
+      "question": "¿Puedo enviar mezclas distintas a cada invitado con un Mackie HM-4?",
+      "answer": "No. Un distribuidor de 4 canales estándar recibe una única mezcla estéreo y permite que cada persona regule su volumen general. Para mezclas personalizadas distintas por invitado necesitarías una interfaz con 4 salidas de línea independientes y un amplificador multientrada como el Behringer HA4700 o el Samson S-Amp."
+    },
+    {
+      "question": "¿Necesito adaptadores de 3,5 mm a 6,35 mm?",
+      "answer": "Los distribuidores de estudio utilizan tomas grandes de 6,35 mm (1/4 pulgada). Casi todos los auriculares de estudio incluyen el adaptador roscado de 6,35 mm en la caja; si usas auriculares de 3,5 mm, ten a mano un par de adaptadores metálicos."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-auriculares-estudio-podcast",
+    "audio-technica-ath-m50x",
+    "beyerdynamic-dt-770-pro",
+    "audio-technica-ath-m50x-vs-beyerdynamic-dt-770-pro",
+    "mejores-microfonos-podcast",
+    "mejores-microfonos-inalambricos-solapa-podcast"
+  ]
+}

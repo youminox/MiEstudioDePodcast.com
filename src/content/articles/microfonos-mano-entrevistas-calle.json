@@ -1,0 +1,291 @@
+{
+  "id": 223,
+  "slug": "microfonos-mano-entrevistas-calle",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "microfonos-inalambricos-grabadoras",
+  "title": "Mejores Micrófonos de Mano para Entrevistas en la Calle",
+  "metaDescription": "Opciones reales para entrevistas callejeras (vox pop) con viento y tráfico: adaptadores de mano para DJI/Røde, Røde Reporter y Sennheiser MD 46.",
+  "primaryKeyword": "mejores microfonos entrevistas calle vox pop",
+  "secondaryKeywords": [
+    "mejores microfonos entrevistas calle vox pop amazon",
+    "mejores microfonos entrevistas calle vox pop espana",
+    "mejores microfonos entrevistas calle vox pop precio",
+    "microfonos inalambricos grabadoras"
+  ],
+  "searchIntentSummary": "Intención comercial (product-type) orientada a comparar y elegir Røde Interview GO, DJI Mic 2 + Adaptador Mano, Røde Reporter en Amazon.",
+  "amazonBrandsModels": [
+    "Røde Interview GO",
+    "DJI Mic 2 + Adaptador Mano",
+    "Røde Reporter",
+    "Sennheiser MD 46",
+    "Shure SM58"
+  ],
+  "gearSpecBadge": {
+    "category": "Micrófonos de Mano y Adaptadores Vox Pop",
+    "connectivity": "Inalámbrico 2,4 GHz (adaptador) o XLR dinámico",
+    "gainOrResolution": "Omnidireccional (Reporter) vs Cardioide (MD 46 / SM58)",
+    "idealRoom": "Vía pública, plazas con viento, tráfico y eventos al aire libre",
+    "keyAlert": "Un transmisor de solapa con adaptador sigue siendo omnidireccional: en ruido extremo gana un XLR cardioide"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-18",
+  "publishedAt": "2027-03-18",
+  "updatedAt": "2027-03-18",
+  "readTime": "9 min de lectura",
+  "wordCount": 1768,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para entrevistas rápidas en la calle (vox pop) grabadas en vídeo con móvil o cámara, la solución más ágil es acoplar tu transmisor inalámbrico a un adaptador de mano como el Røde Interview GO o un mango compatible para DJI Mic 2. Si grabas en calles con tráfico intenso o mucho viento y buscas máximo aislamiento vocal, apuesta por un dinámico cardioide de mango largo como el Sennheiser MD 46.",
+  "comparisonTable": {
+    "caption": "Opciones de micrófono de mano para vox pop y reportaje callejero",
+    "headers": [
+      "Modelo / Solución",
+      "Tipo y patrón polar",
+      "Conexión",
+      "Aislamiento de viento/ruido",
+      "Escenario ideal"
+    ],
+    "rows": [
+      [
+        "Røde Interview GO",
+        "Adaptador de mano (usa cápsula del Wireless)",
+        "Zapata fría para Wireless GO II / PRO",
+        "Espuma alta densidad incluida",
+        "Reels, TikTok y vox pop ágil con Røde Wireless"
+      ],
+      [
+        "DJI Mic 2 + Adaptador Mano",
+        "Adaptador de mano + 32-bit float interno",
+        "Zapata fría para transmisor DJI Mic 2",
+        "Espuma antiviento + cancelación DSP opcional",
+        "Entrevistas callejeras con móvil o cámara DJI"
+      ],
+      [
+        "Røde Reporter",
+        "Dinámico omnidireccional XLR",
+        "XLR (a grabadora o transmisor XLR)",
+        "Cesta multicapa antiviento sin espuma",
+        "Reportajes clásicos con varias voces rápidas"
+      ],
+      [
+        "Sennheiser MD 46",
+        "Dinámico cardioide XLR",
+        "XLR (cable o plug-on inalámbrico)",
+        "Excelente rechazo de tráfico y manejo",
+        "Calles ruidosas, manifestaciones y ferias"
+      ],
+      [
+        "Shure SM58",
+        "Dinámico cardioide XLR",
+        "XLR estándar",
+        "Muy bueno (mejor con espuma extra)",
+        "Presupuesto ajustado + uso mixto en estudio"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Røde Interview GO",
+      "badge": "El Más Cómodo para Redes",
+      "bestFor": "Creadores que ya tienen un Røde Wireless GO II, Wireless PRO o Wireless ME y quieren formato entrevista de mano.",
+      "category": "Adaptador de Mano Inalámbrico",
+      "connectivity": "Zapata fría para transmisor Røde (sin cables)",
+      "keySpecHighlight": "Mango ligero + espuma antiviento · ~30 €",
+      "priceRange": "29 € – 35 €",
+      "keySpecs": [
+        "Soporte de mano ergonómico con acople de zapata fría para el transmisor",
+        "Incluye capuchón de espuma de alta densidad que oculta la pinza y frena el viento",
+        "Compatible con Wireless GO, Wireless GO II, Wireless ME y Wireless PRO"
+      ],
+      "pros": [
+        "Convierte tu sistema inalámbrico en un micrófono de mano en cinco segundos sin cables",
+        "Muy ligero para sostenerlo durante horas y fácil de personalizar con cubo de logo"
+      ],
+      "cons": [
+        "No incluye micrófono propio: necesitas tener el kit Røde Wireless",
+        "La cápsula integrada del transmisor es omnidireccional y capta algo más de tráfico"
+      ],
+      "analysis": "El Røde Interview GO es el accesorio responsable de que veas miles de entrevistas callejeras en vídeo vertical. Por unos 30 euros transformas el transmisor cuadrado de tu kit Røde en un micrófono de reportero equilibrado, evitando tener que ponerle una pinza de solapa a desconocidos por la calle. Si lo combinas con el Wireless PRO en 32 bits flotantes, además te aseguras de que ningún grito sature la grabación.",
+      "queryES": "Rode Interview GO adaptador mano",
+      "queryUS": "Rode Interview GO handheld adapter"
+    },
+    {
+      "name": "DJI Mic 2 + Adaptador Mano",
+      "badge": "Favorito en Vídeo Vertical",
+      "bestFor": "Entrevistadores callejeros que graban con iPhone, Android o cámara Sony/Osmo buscando 32-bit float.",
+      "category": "Sistema Inalámbrico + Mango",
+      "connectivity": "USB-C / Lightning / TRS 3,5 mm + Zapata en mango",
+      "keySpecHighlight": "Grabación interna 32-bit float + reducción de ruido",
+      "priceRange": "220 € – 350 € (kit) + 18 € adaptador",
+      "keySpecs": [
+        "Transmisor DJI Mic 2 con grabación interna de seguridad en 32 bits flotantes",
+        "Cancelación inteligente de ruido activable con un toque en el lateral",
+        "Adaptadores de mano dedicados (como los de Ulanzi, SmallRig o compatibles con espuma)"
+      ],
+      "pros": [
+        "El receptor se conecta directo por USB-C al móvil sin cables colgando",
+        "La grabación interna de 32 bits salva tomas si falla la señal inalámbrica"
+      ],
+      "cons": [
+        "El adaptador de mano oficial no siempre viene en el pack estándar y se compra aparte",
+        "El uso agresivo de la cancelación de ruido puede sonar algo metálico con viento fuerte"
+      ],
+      "analysis": "Combinar un transmisor DJI Mic 2 con un mango adaptador de mano con espuma es una de las configuraciones más versátiles para vox pop actual. La gran ventaja frente a soluciones cableadas es la rapidez: enciendes el receptor en el móvil, sacas el micro del bolsillo y estás grabando en menos de diez segundos con pista de respaldo interna.",
+      "queryES": "DJI Mic 2 adaptador mano entrevista",
+      "queryUS": "DJI Mic 2 handheld interview mic adapter"
+    },
+    {
+      "name": "Røde Reporter",
+      "badge": "Dinámico Clásico de Prensa",
+      "bestFor": "Reporteros y podcasters que graban con grabadora XLR y pasan el micro rápido entre varias personas.",
+      "category": "Micrófono Dinámico Omnidireccional",
+      "connectivity": "XLR",
+      "keySpecHighlight": "Mango largo 27 cm · Cesta multicapa antiviento",
+      "priceRange": "135 € – 160 €",
+      "keySpecs": [
+        "Cápsula dinámica omnidireccional diseñada específicamente para voz hablada",
+        "Cuerpo alargado de aluminio fundido con rejilla multicapa sin necesidad de espuma",
+        "Incluye bandera cuadrada extraíble para el logotipo de tu podcast"
+      ],
+      "pros": [
+        "Al ser omnidireccional, no pierde volumen aunque el entrevistado gire la cabeza",
+        "Rechaza eficazmente el viento ligero sin llevar esponja aparatosa encima"
+      ],
+      "cons": [
+        "En calles con tráfico muy denso o música alta deja pasar más ambiente que el MD 46",
+        "Requiere grabadora XLR o transmisor plug-on (como Røde Wireless PRO con cable VXLR o Zoom)"
+      ],
+      "analysis": "El Røde Reporter está pensado para facilitar el trabajo cuando entrevistas a gente que no sabe usar un micrófono. Su patrón omnidireccional perdona que el invitado hable de lado o baje la mano, y su mango largo de 27 cm evita que tengas que acercar demasiado tu brazo al rostro de la otra persona.",
+      "queryES": "Rode Reporter microfono entrevista XLR",
+      "queryUS": "Rode Reporter omnidirectional interview microphone"
+    },
+    {
+      "name": "Sennheiser MD 46",
+      "badge": "Máximo Aislamiento en Tráfico",
+      "bestFor": "Entrevistas profesionales en avenidas ruidosas, estadios, conciertos y eventos masivos.",
+      "category": "Micrófono Dinámico Cardioide",
+      "connectivity": "XLR",
+      "keySpecHighlight": "Patrón cardioide · Doble rechazo de ruido de mano",
+      "priceRange": "195 € – 230 €",
+      "keySpecs": [
+        "Cápsula dinámica cardioide centrada en la inteligibilidad vocal frontal",
+        "Suspensión elástica interna y cesta de doble capa contra viento y manejo",
+        "Mango equilibrado de 25 cm con mínima transferencia de ruidos de agarre"
+      ],
+      "pros": [
+        "Separa la voz del ruido de coches, sirenas y multitudes mejor que cualquier omnidireccional",
+        "Prácticamente inmune a los clics de dedos o anillos sobre el cuerpo metálico"
+      ],
+      "cons": [
+        "Exige que apuntes siempre la punta del micro hacia quien está hablando"
+      ],
+      "analysis": "Si grabas entrevistas en mitad de una avenida con autobuses o en la salida de un festival, un micrófono omnidireccional recogerá demasiado barullo. El Sennheiser MD 46 es el estándar de las unidades móviles de televisión precisamente porque combina la ergonomía de mango largo con un patrón cardioide que recorta el ruido trasero.",
+      "queryES": "Sennheiser MD 46 microfono entrevista",
+      "queryUS": "Sennheiser MD 46 interview microphone"
+    },
+    {
+      "name": "Shure SM58",
+      "badge": "Todoterreno Económico XLR",
+      "bestFor": "Presupuestos ajustados que quieren un micro indestructible válido para calle y para mesa de estudio.",
+      "category": "Micrófono Dinámico Cardioide",
+      "connectivity": "XLR",
+      "keySpecHighlight": "Leyenda indestructible · Realce vocal en medios",
+      "priceRange": "95 € – 115 €",
+      "keySpecs": [
+        "Cápsula dinámica cardioide con filtro antipop esférico integrado",
+        "Construcción metálica prácticamente irrompible ante caídas",
+        "Respuesta vocal con presencia en medios que atraviesa el ruido ambiente"
+      ],
+      "pros": [
+        "Cuesta casi la mitad que el MD 46 y luego puedes usarlo en tu escritorio",
+        "Muy fácil de encontrar en cualquier tienda o kit de alquiler"
+      ],
+      "cons": [
+        "Mango corto: obliga a acercar bastante tu mano a la boca del entrevistado",
+        "En exterior con brisa necesita obligatoriamente una espuma antiviento adicional"
+      ],
+      "analysis": "Aunque nació para escenarios musicales, el Shure SM58 sigue siendo una opción muy digna si empiezas con una grabadora XLR como la Zoom PodTrak P4 y no quieres gastar 200 euros en un micrófono específico de prensa. Añadiendo una espuma antiviento gruesa, aísla muy bien en la calle y luego rinde igual de bien en casa.",
+      "queryES": "Shure SM58 microfono dinamico",
+      "queryUS": "Shure SM58 dynamic vocal microphone"
+    }
+  ],
+  "sections": [
+    {
+      "id": "adaptador-inalambrico-vs-xlr",
+      "heading": "Adaptador inalámbrico de mano frente a micrófono XLR dedicado",
+      "level": 2,
+      "paragraphs": [
+        "La elección principal en entrevistas callejeras enfrenta dos filosofías: comodidad inalámbrica frente a aislamiento acústico puro. Un adaptador de mano como el Røde Interview GO o el mango para DJI Mic 2 convierte un sistema que ya usas para planos generales en un micrófono de mano en segundos, enviando el audio directo al móvil o la cámara sin cables.",
+        "Sin embargo, esos transmisores llevan cápsulas de condensador miniatura omnidireccionales. En una calle tranquila funcionan de maravilla, pero junto a una obra o una avenida con tráfico intenso recogen mucho ambiente. En esos escenarios hostiles, un dinámico XLR cardioide como el Sennheiser MD 46 conectado a una grabadora portátil (o a un transmisor XLR inalámbrico) entrega una voz mucho más limpia."
+      ],
+      "callout": {
+        "label": "Truco híbrido profesional",
+        "text": "Si quieres la limpieza del Sennheiser MD 46 sin cable hasta la cámara, puedes acoplarle un transmisor plug-on XLR como el Rode Wireless PRO con cable VXLR+ o el Sennheiser EW-DP."
+      }
+    },
+    {
+      "id": "omnidireccional-vs-cardioide-calle",
+      "heading": "Patrón omnidireccional o cardioide en vox pop",
+      "level": 2,
+      "paragraphs": [
+        "En entrevistas espontáneas por la calle, el entrevistado suele moverse, girar la cabeza hacia su acompañante o retroceder un paso por sorpresa. Un micrófono omnidireccional (como el Røde Reporter o la cápsula del DJI Mic 2) mantiene un volumen constante aunque no apuntes con precisión milimétrica.",
+        "Un cardioide (Sennheiser MD 46 o Shure SM58) exige disciplina por tu parte: debes mantenerlo a unos 5–10 cm de la barbilla de quien habla y pivotar la muñeca cuando preguntas tú. A cambio, rechaza todo el ruido lateral y trasero, evitando que el tráfico tape la respuesta."
+      ]
+    },
+    {
+      "id": "viento-y-ruido-de-manejo",
+      "heading": "Cómo vencer al viento y al ruido de dedos en el mango",
+      "level": 2,
+      "paragraphs": [
+        "El peor enemigo del audio en exteriores no es la gente hablando, sino la ráfaga de viento golpeando la membrana y generando chasquidos graves de baja frecuencia que saturan la pista. Nunca salgas a grabar vox pop sin una espuma gruesa de alta densidad o un peluche antiviento (deadcat) ajustado al diámetro del micro.",
+        "Igual de molesto resulta el ruido de manejo: si cambias el micrófono de mano o mueves los dedos mientras grabas con un modelo barato, el roce sube directo por el chasis hasta la cápsula. Agarra el mango con firmeza sin deslizar los dedos, usa guantes finos si hace frío y activa un filtro paso alto a 80 o 100 Hz en tu grabadora o receptor."
+      ],
+      "bullets": [
+        "Colócate de espaldas al viento cuando sea posible para proteger la cápsula con tu propio cuerpo.",
+        "Evita apoyar el cable XLR suelto golpeando el mango: da una vuelta de seguridad alrededor de tu muñeca."
+      ]
+    },
+    {
+      "id": "cubo-de-logo-y-estetica",
+      "heading": "Longitud del mango, espuma antiviento y cubo de marca",
+      "level": 2,
+      "paragraphs": [
+        "Si grabas videopodcast para YouTube, Reels o TikTok, la longitud del micrófono importa también en cámara. Un mango largo de 25 a 27 cm te permite mantener una distancia cómoda y respetuosa con desconocidos sin meter tu brazo entero en el encuadre.",
+        "Además, tanto los adaptadores de mano como el Røde Reporter y el MD 46 admiten cubos de espuma triangulares o cuadrados con el logotipo de tu programa. Coloca siempre el cubo por debajo de la espuma antiviento principal, nunca tapando las rendijas traseras de cancelación de un micrófono cardioide."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Veredicto de compra: qué micrófono llevar a tu próxima salida",
+    "paragraphs": [
+      "Si ya grabas vídeo con móvil o cámara sin espejo y buscas rapidez absoluta para hacer vox pop por la ciudad, elige el Røde Interview GO (si tienes Røde Wireless) o un mango adaptador compatible para tu DJI Mic 2. Son ligeros, discretos y te ahorran sincronizar audio aparte.",
+      "Si tu prioridad es la calidad radiofónica en calles ruidosas, ferias o eventos multitudinarios, invierte en un Sennheiser MD 46 junto a una grabadora portátil compacta como la Zoom H4essential en 32 bits flotantes, o elige el Shure SM58 si necesitas mantener el presupuesto bajo."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo usar un adaptador de mano sin comprar espuma antiviento aparte?",
+      "answer": "El Røde Interview GO incluye su propia espuma de alta densidad en la caja. En muchos adaptadores genéricos para DJI Mic 2 también viene incluida, pero conviene comprobarlo porque sin espuma el viento arruinará las tomas."
+    },
+    {
+      "question": "¿Por qué los micrófonos de reportero de televisión son tan largos?",
+      "answer": "El mango largo permite acercar la cápsula a la boca del entrevistado manteniendo el brazo del periodista fuera de plano y evitando invadir el espacio personal en la calle."
+    },
+    {
+      "question": "¿Hace falta alimentación Phantom +48V para el Sennheiser MD 46 o el Røde Reporter?",
+      "answer": "No. Ambos son micrófonos dinámicos pasivos: funcionan directamente en cualquier grabadora portátil o interfaz XLR sin activar los +48V."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-microfonos-inalambricos-solapa-podcast",
+    "mejores-grabadoras-portatiles-podcast",
+    "como-grabar-podcast-a-distancia-invitados-remotos",
+    "que-es-mix-minus-grabar-llamadas-podcast",
+    "mejores-microfonos-podcast",
+    "mejores-interfaces-audio-podcast"
+  ]
+}

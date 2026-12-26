@@ -1,0 +1,212 @@
+{
+  "id": 259,
+  "slug": "sony-zv-e10-vs-canon-eos-r50",
+  "type": "transactional",
+  "transactionalSubtype": "vs-comparison",
+  "cluster": "camaras-capturadoras-videopodcast",
+  "title": "Sony ZV-E10 vs Canon EOS R50: Mejor Mirrorless Económica",
+  "metaDescription": "Ecosistema de lentes E-mount y calor en grabación larga de Sony frente a los colores de piel directos y UVC USB-C de Canon.",
+  "primaryKeyword": "sony zv e10 vs canon eos r50",
+  "secondaryKeywords": [
+    "sony zv e10 vs canon eos r50 amazon",
+    "sony zv e10 vs canon eos r50 espana",
+    "sony zv e10 vs canon eos r50 precio",
+    "camaras capturadoras videopodcast"
+  ],
+  "searchIntentSummary": "Intención comercial (vs-comparison) orientada a comparar y elegir Sony ZV-E10, Canon EOS R50 en Amazon.",
+  "amazonBrandsModels": [
+    "Sony ZV-E10",
+    "Canon EOS R50"
+  ],
+  "gearSpecBadge": {
+    "category": "Comparativa Cámaras Mirrorless APS-C 4K",
+    "connectivity": "Micro-HDMI limpio · USB-C UVC · Entrada Mic 3,5 mm",
+    "gainOrResolution": "4K 30p (8-bit Sony vs 10-bit HDR PQ Canon) · Sensor APS-C",
+    "idealRoom": "Estudios de videopodcast fijos en escritorio con iluminación controlada",
+    "keyAlert": "Ambas pueden sobrecalentarse en 4K largo si no abres la pantalla y configuras temperatura alta"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-05",
+  "publishedAt": "2027-04-05",
+  "updatedAt": "2027-04-05",
+  "readTime": "8 min de lectura",
+  "wordCount": 1546,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La Sony ZV-E10 es mejor compra si planeas ampliar tu estudio con objetivos luminosos económicos (Sigma, Tamron, Viltrox) gracias a la enorme oferta de la montura Sony E. La Canon EOS R50 gana en experiencia directa nada más sacarla de la caja: ofrece mejores tonos de piel sin editar, 4K sobremuestreado de 6K sin recorte, visor electrónico, mejor autofocus en vídeo y webcam USB-C 1080p nativa sin instalar software.",
+  "comparisonTable": {
+    "caption": "Sony ZV-E10 frente a Canon EOS R50 en grabación de videopodcast",
+    "headers": [
+      "Característica clave",
+      "Sony ZV-E10 (Mark I)",
+      "Canon EOS R50"
+    ],
+    "rows": [
+      [
+        "Sensor y resolución 4K",
+        "APS-C 24,2 MP · 4K 30p (recorte 1,23x en 30p)",
+        "APS-C 24,2 MP · 4K 30p sobremuestreado de 6K (sin recorte)"
+      ],
+      [
+        "Montura y oferta de lentes",
+        "Sony E (catálogo inmenso y económico de terceros)",
+        "Canon RF-S (catálogo más limitado, aunque ya abre a Sigma)"
+      ],
+      [
+        "Webcam USB-C nativa (UVC)",
+        "Sí, pero limitada a 720p por USB directo",
+        "Sí, hasta 1080p 30p fluida sin drivers extra"
+      ],
+      [
+        "Colores de piel directos",
+        "Requiere ajustar perfil o corregir ligeramente en edición",
+        "Muy naturales directos de cámara (Canon Color Science)"
+      ],
+      [
+        "Visor electrónico (EVF)",
+        "No tiene",
+        "Sí (útil si también haces fotografía)"
+      ],
+      [
+        "Límite de grabación continua",
+        "Sin límite de 30 min (vigilar calor en 4K)",
+        "Hasta 1 hora continua por archivo (sin límite de 30 min)"
+      ],
+      [
+        "Salidas y audio",
+        "Micro-HDMI, Mic 3,5 mm + Auriculares",
+        "Micro-HDMI, Mic 3,5 mm (sin salida de auriculares)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Sony ZV-E10",
+      "badge": "Mejor Ecosistema de Lentes",
+      "bestFor": "Podcasters que quieren fondo muy desenfocado con lentes Sigma/Viltrox baratas y salida de auriculares en cámara.",
+      "category": "Cámara Mirrorless APS-C Vlogging",
+      "connectivity": "USB-C, Micro-HDMI limpio, Mic 3,5 mm, Auriculares 3,5 mm",
+      "keySpecHighlight": "Montura E · Toma de auriculares · Perfiles S-Log",
+      "priceRange": "620 € – 730 € (con 16-50 mm)",
+      "keySpecs": [
+        "Sensor APS-C Exmor CMOS de 24,2 MP con grabación 4K hasta 30p y Full HD 120p",
+        "Montura Sony E compatible con cientos de objetivos de Sigma, Tamron, Samyang y Viltrox",
+        "Incluye entrada de micrófono de 3,5 mm y salida dedicada de auriculares",
+        "Botón de desenfoque de fondo (Background Defocus) y modo Product Showcase"
+      ],
+      "pros": [
+        "Acceso a objetivos luminosos f/1.4 muy asequibles como el Sigma 16mm o Viltrox 23mm",
+        "Permite monitorizar el audio en cámara con auriculares si grabas en exteriores",
+        "Incluye perfiles planos (S-Log2/3 y HLG) si editas color en DaVinci Resolve o Premiere"
+      ],
+      "cons": [
+        "El streaming directo por USB-C sin capturadora se queda en 720p",
+        "Recorta ligeramente la imagen en 4K 30p (1,23x) respecto a 4K 24p"
+      ],
+      "analysis": "La Sony ZV-E10 se ha convertido en el estándar de facto en estudios de YouTube y videopodcast económicos por una razón práctica: su montura E. Aunque el objetivo de kit 16-50 mm cumple para empezar con buena luz, en cuanto quieras ese fondo cremoso y desenfocado tan característico tienes opciones como el Sigma 16mm f/1.4 o el Sigma 30mm f/1.4 a precios muy competitivos, además de un mercado de segunda mano enorme. En grabación de estudio fija conviene activar la opción de temperatura de apagado automático en 'Alta' y abrir la pantalla lateral para disipar calor durante episodios largos.",
+      "queryES": "Sony ZV-E10 camara mirrorless",
+      "queryUS": "Sony ZV-E10 mirrorless camera"
+    },
+    {
+      "name": "Canon EOS R50",
+      "badge": "Mejor Imagen Directa y Webcam USB-C",
+      "bestFor": "Creadores que buscan tonos de piel listos sin editar color, 4K sin recorte y conexión USB-C 1080p directa.",
+      "category": "Cámara Mirrorless APS-C Híbrida",
+      "connectivity": "USB-C (UVC 1080p), Micro-HDMI limpio, Mic 3,5 mm",
+      "keySpecHighlight": "4K sobremuestreado de 6K · Dual Pixel CMOS AF II",
+      "priceRange": "690 € – 790 € (con 18-45 mm)",
+      "keySpecs": [
+        "Sensor APS-C de 24,2 MP con 4K 30p sobremuestreado desde 6K sin recorte",
+        "Enfoque Dual Pixel CMOS AF II con seguimiento de ojos extremadamente fiable",
+        "Protocolo UVC/UAC nativo por USB-C a 1080p 30p sin necesidad de capturadora HDMI",
+        "Grabación de 10-bit en HDR PQ y visor electrónico OLED integrado"
+      ],
+      "pros": [
+        "Tonos de piel equilibrados directos de cámara que ahorran tiempo de corrección",
+        "Enfoque automático muy estable incluso si gesticulas mucho o acercas objetos",
+        "Webcam Full HD real por USB-C con un solo cable hacia el ordenador o OBS"
+      ],
+      "cons": [
+        "No tiene conector de auriculares para revisar el sonido directamente en el cuerpo",
+        "Menor variedad de objetivos f/1.4 baratos en montura RF-S (aunque Sigma ya fabrica algunos)"
+      ],
+      "analysis": "La Canon EOS R50 destaca cuando quieres encender la cámara, grabar o emitir en OBS y publicar sin pelearte con LUTs ni correcciones de color. Su 4K sobremuestreado de 6K ofrece un nivel de nitidez superior al de la ZV-E10 sin recortar el encuadre en 30p, y su sistema de enfoque Dual Pixel II prácticamente nunca titubea ni hace 'respiraciones' sobre tu rostro. Además, si todavía no tienes presupuesto para una capturadora HDMI tipo Cam Link 4K, puedes usarla directamente por USB-C en 1080p con una nitidez muy superior a cualquier webcam tradicional.",
+      "queryES": "Canon EOS R50 camara mirrorless",
+      "queryUS": "Canon EOS R50 mirrorless camera"
+    }
+  ],
+  "sections": [
+    {
+      "id": "calidad-video-y-color",
+      "heading": "Calidad de imagen 4K, recorte y tonos de piel",
+      "level": 2,
+      "paragraphs": [
+        "Ambas cámaras montan sensores APS-C de 24,2 megapíxeles, pero procesan el vídeo de forma distinta. La Canon EOS R50 captura todo el ancho del sensor (6K) y lo reduce a 4K 30p sin recorte alguno, lo que se traduce en una imagen muy nítida y fiel en texturas. La Sony ZV-E10 graba sin recorte en 4K 24p, pero aplica un recorte de 1,23x si seleccionas 4K 30p.",
+        "En colorimetría directa (sin etalonaje), Canon mantiene su ventaja histórica en tonos de piel: los matices neutros y cálidos salen agradables desde el primer clip. Sony ha mejorado mucho frente a generaciones pasadas, pero en ocasiones tiende ligeramente a tonos verdosos o amarillentos bajo luces LED baratas si no ajustas el balance de blancos manualmente."
+      ]
+    },
+    {
+      "id": "calentamiento-en-episodios-largos",
+      "heading": "Límites de grabación y calentamiento en episodios de 1 hora",
+      "level": 2,
+      "paragraphs": [
+        "Ninguna de las dos tiene el antiguo corte artificial de 29 minutos y 59 segundos. La Canon EOS R50 permite clips continuos de hasta 60 minutos, mientras que la Sony ZV-E10 graba hasta llenar la tarjeta o agotar la batería. Sin embargo, al ser cuerpos muy compactos sin ventilador interno, ambas sufren si grabas en 4K durante más de 40–50 minutos en habitaciones calurosas.",
+        "En ambos modelos es imprescindible desplegar la pantalla abatible lateral para separar su calor de la parte trasera del cuerpo, usar una batería falsa (dummy battery) conectada a la pared para que la batería interna no genere temperatura extra, y configurar el apagado térmico de Sony en modo Alto. Si grabas episodios de más de una hora en 4K seguido sin cortes, bajar a 1080p o sacar la señal por HDMI a una capturadora evita prácticamente cualquier apagado por temperatura."
+      ],
+      "callout": {
+        "label": "Truco térmico en estudio",
+        "text": "Si usas la cámara conectada por HDMI a una capturadora sin grabar en tarjeta SD interna, el procesador trabaja mucho más fresco y puedes hacer directos de 2 o 3 horas sin sobrecalentamiento."
+      }
+    },
+    {
+      "id": "ecosistema-lentes-y-streaming",
+      "heading": "Ecosistema de objetivos y uso por USB-C sin capturadora",
+      "level": 2,
+      "paragraphs": [
+        "Aquí está la mayor bifurcación estratégica entre ambas marcas. Si tu presupuesto inicial es ajustado pero sabes que en seis meses querrás un objetivo fijo luminoso f/1.4 o f/1.8 para lograr un desenfoque de fondo profesional en una habitación pequeña, Sony E te ofrece decenas de alternativas de Sigma, Viltrox, Tamron y Samyang desde unos 200–350 euros.",
+        "Canon protegió inicialmente la montura RF frente a terceros, aunque recientemente Sigma ha lanzado sus primeros fijos RF-S (como el 16mm y 30mm f/1.4). Aun así, el mercado de segunda mano y la variedad de precios siguen favoreciendo claramente a Sony. Por el contrario, si buscas simplicidad enchufando la cámara directa por USB-C al ordenador para entrevistas en Riverside o directos en OBS sin comprar capturadora HDMI, Canon entrega 1080p limpio nativo mientras que la ZV-E10 original se queda en 720p."
+      ]
+    },
+    {
+      "id": "audio-y-bateria",
+      "heading": "Audio de referencia y alimentación continua en estudio",
+      "level": 2,
+      "paragraphs": [
+        "En un videopodcast profesional el audio principal siempre debería entrar por tu interfaz XLR o grabadora multipista, dejando la pista de la cámara únicamente como guía para sincronizar. Ambos modelos cuentan con entrada minijack de 3,5 mm para conectar la salida de tu interfaz o un receptor inalámbrico.",
+        "La ventaja práctica de la Sony ZV-E10 es que también incorpora salida de auriculares para comprobar en la propia cámara que la señal llega limpia y sin distorsión antes de grabar. En cuanto a autonomía, tanto la batería NP-FW50 de Sony como la LP-E17 de Canon rondan los 60–75 minutos de grabación real, por lo que una batería falsa AC es casi obligatoria para un estudio fijo."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Veredicto de compra: Sony ZV-E10 o Canon EOS R50",
+    "paragraphs": [
+      "Compra la Canon EOS R50 si quieres sacar la cámara de la caja, enchufarla por USB-C a tu portátil o por HDMI a una capturadora, y obtener pieles naturales, enfoque infalible y 4K sin recorte sin perder horas editando color ni comprando accesorios extra.",
+      "Compra la Sony ZV-E10 si tienes mentalidad de estudio modular a medio plazo: quieres invertir en objetivos luminosos económicos de montura E, valoras tener salida de auriculares en cámara, grabas en perfiles S-Log para igualar varias cámaras o encuentras una buena oferta por debajo de los 650 euros."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuál necesita menos luz para verse bien en un escritorio?",
+      "answer": "Con los objetivos de kit incluidos (ambos poco luminosos), rinden de forma muy similar. La diferencia la marca el objetivo: si montas un f/1.4 en cualquiera de las dos, podrás bajar el ISO y obtener una imagen limpia con muy poca iluminación."
+    },
+    {
+      "question": "¿Necesito una capturadora HDMI para usarlas en OBS o Riverside?",
+      "answer": "Con la Canon EOS R50 puedes empezar sin capturadora gracias a su modo USB-C UVC a 1080p 30p. Con la Sony ZV-E10 es muy recomendable usar una capturadora HDMI (como Elgato Cam Link 4K) porque por USB directo solo transmite a 720p."
+    },
+    {
+      "question": "¿Merece la pena pagar más por la Sony ZV-E10 II frente a esta comparativa?",
+      "answer": "La ZV-E10 II añade grabación en 10-bit 4:2:2, batería grande NP-FZ100 y 4K 60p, pero su precio es bastante más alto. Si tu presupuesto está en la franja económica de 600–750 euros, la ZV-E10 original y la Canon R50 siguen siendo las dos mejores puertas de entrada."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-camaras-videopodcast-4k",
+    "mejores-webcams-4k-podcast-streaming",
+    "mejores-capturadoras-video-hdmi-videopodcast",
+    "como-configurar-obs-studio-videopodcast",
+    "mejores-microfonos-podcast",
+    "mejores-microfonos-inalambricos-solapa-podcast"
+  ]
+}

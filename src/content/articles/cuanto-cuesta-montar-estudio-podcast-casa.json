@@ -1,0 +1,204 @@
+{
+  "id": 60,
+  "slug": "cuanto-cuesta-montar-estudio-podcast-casa",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "acustica-kits-produccion",
+  "title": "Cuánto Cuesta Montar un Estudio de Podcast (Presupuesto Real)",
+  "metaDescription": "Desglose transparente en euros y dólares para 3 niveles (Iniciación 150–350, Prosumer 600–1.300 y Broadcast 4K) sin costes ocultos.",
+  "primaryKeyword": "cuanto cuesta montar un estudio de podcast",
+  "secondaryKeywords": [
+    "cuanto cuesta montar un estudio de podcast guia",
+    "cuanto cuesta montar un estudio de podcast estudio podcast",
+    "acustica kits produccion"
+  ],
+  "searchIntentSummary": "Intención educativa y técnica paso a paso para resolver: cuanto cuesta montar un estudio de podcast.",
+  "amazonBrandsModels": [],
+  "gearSpecBadge": {
+    "category": "Planificación y Presupuesto de Estudio",
+    "connectivity": "Audio USB-C · XLR 1–2 voces · Videopodcast 4K",
+    "gainOrResolution": "Iniciación: 150–350 € · Prosumer: 600–1.300 € · Broadcast: 2.500 €+",
+    "idealRoom": "Desde escritorio individual hasta estudio de 2–4 personas",
+    "keyAlert": "Reserva un 15 % del presupuesto para cables, soportes y acústica básica"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-26",
+  "publishedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "readTime": "6 min de lectura",
+  "wordCount": 1214,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Montar un estudio de podcast en casa cuesta entre 150 € y 350 € (160–380 USD) en un nivel de iniciación con micrófono dinámico USB-C y brazo articulado; entre 600 € y 1.300 € (650–1.400 USD) para un estudio prosumer XLR con interfaz, luz LED y acústica; y desde 2.500 € (2.700 USD+) para un set broadcast 4K multipersona.",
+  "comparisonTable": {
+    "caption": "Presupuesto real por niveles en euros (€) y dólares (USD)",
+    "headers": [
+      "Partida del estudio",
+      "Nivel Iniciación (150–350 €)",
+      "Nivel Prosumer (600–1.300 €)",
+      "Nivel Broadcast 4K (2.500–4.200 €)"
+    ],
+    "rows": [
+      [
+        "Micrófonos",
+        "1x Dinámico USB/XLR (80–130 €)",
+        "1–2x Dinámico XLR (110–300 €/ud)",
+        "2–4x Shure SM7B / MV7+ (300–400 €/ud)"
+      ],
+      [
+        "Interfaz / Consola",
+        "No necesaria (USB directo)",
+        "Interfaz 2 canales (150–250 €)",
+        "RØDECaster Pro II (650–700 €)"
+      ],
+      [
+        "Cámara y Óptica",
+        "Smartphone actual + soporte (25 €)",
+        "Webcam 4K o mirrorless usada (350–600 €)",
+        "1–2x Mirrorless 4K + lente (900–1.800 €)"
+      ],
+      [
+        "Iluminación y Acústica",
+        "Luz natural + alfombra/cortina (0–50 €)",
+        "Foco LED + softbox + paneles (180–280 €)",
+        "2x Focos bi-color + paneles madera (450–700 €)"
+      ],
+      [
+        "Accesorios ocultos",
+        "Brazo básico + auriculares (50–90 €)",
+        "Brazos LP, cables XLR, tarjetas SD (120–180 €)",
+        "Brazos estudio, capturadora, regletas (300–450 €)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Samson Q2U / Audio-Technica ATR2100x-USB",
+      "badge": "Mejor Arranque Económico",
+      "bestFor": "Empezar un podcast en casa con menos de 150 € sin renunciar a crecer en el futuro hacia una interfaz XLR.",
+      "category": "Micrófono Dinámico Dual USB/XLR",
+      "connectivity": "USB-C y XLR",
+      "keySpecHighlight": "Salida auriculares integrada · Cápsula cardioide",
+      "priceRange": "75 € – 95 €",
+      "keySpecs": [
+        "Conexión directa por USB al ordenador sin comprar interfaz de audio",
+        "Puerto XLR profesional para conectarlo a una mesa en el futuro",
+        "Incluye trípode de sobremesa básico y cables en la caja"
+      ],
+      "pros": [
+        "Cero inversión desperdiciada: sigue siendo útil cuando amplíes el estudio",
+        "Sonido dinámico cálido que perdona habitaciones sin tratar"
+      ],
+      "cons": [
+        "El trípode incluido es bajo; conviene añadir un brazo articulado de 35–45 €"
+      ],
+      "analysis": "Es la pieza clave del presupuesto de iniciación: por menos de 100 € obtienes un micrófono dinámico real que evita el eco del cuarto y no queda obsoleto al año siguiente.",
+      "queryES": "Samson Q2U microfono podcast USB XLR",
+      "queryUS": "Samson Q2U USB XLR dynamic microphone"
+    },
+    {
+      "name": "Focusrite Vocaster Two / Scarlett 2i2 (4th Gen)",
+      "badge": "Corazón del Nivel Prosumer",
+      "bestFor": "Estudios de 1 o 2 personas que dan el salto a XLR con ganancia limpia de sobra.",
+      "category": "Interfaz de Audio USB-C",
+      "connectivity": "2 entradas XLR + USB-C",
+      "keySpecHighlight": "69–70 dB de ganancia limpia · Loopback",
+      "priceRange": "175 € – 220 €",
+      "keySpecs": [
+        "Previos con hasta 69–70 dB de ganancia para mover micrófonos exigentes sin ruido",
+        "Función Loopback para grabar llamadas o música desde el ordenador",
+        "Dos salidas de auriculares independientes en modelos Duo/Vocaster Two"
+      ],
+      "pros": [
+        "Permite grabar a dos personas en pista separada con calidad de estudio",
+        "No requiere activadores externos tipo Cloudlifter gracias a sus previos modernos"
+      ],
+      "cons": [
+        "Exige sumar el coste de dos cables XLR y auriculares cerrados"
+      ],
+      "analysis": "En el salto al nivel Prosumer, invertir en una interfaz moderna con 69–70 dB de ganancia ahorra comprar preamplificadores adicionales y garantiza un suelo de ruido limpio.",
+      "queryES": "Focusrite Scarlett 2i2 4th Gen interfaz audio",
+      "queryUS": "Focusrite Scarlett 2i2 4th Gen audio interface"
+    }
+  ],
+  "sections": [
+    {
+      "id": "nivel-1-iniciacion-150-350",
+      "heading": "Nivel 1: Iniciación inteligente (150 € – 350 € / 160 – 380 USD)",
+      "level": 2,
+      "paragraphs": [
+        "No necesitas gastar mil euros para sonar profesional desde el primer episodio. Con un presupuesto de 150 a 350 euros puedes montar un puesto individual limpio si concentras el dinero en la cadena de voz y aprovechas lo que ya tienes para vídeo.",
+        "La receta exacta consiste en un micrófono dinámico dual USB/XLR (75–100 €), un brazo articulado estable (40–60 €), unos auriculares cerrados de estudio económicos para monitorizar sin que se cuele el sonido (40–60 €) y un soporte para usar la cámara trasera de tu teléfono actual frente a una ventana con luz difusa. Para el software de grabación y edición, herramientas gratuitas como Audacity, GarageBand o DaVinci Resolve cubren el 100 % de las necesidades iniciales."
+      ],
+      "callout": {
+        "label": "Regla de oro del primer presupuesto",
+        "text": "Es preferible gastar 100 € en un micrófono dinámico + brazo y grabar vídeo con tu móvil, que gastar 300 € en una cámara cara usando el micrófono integrado."
+      }
+    },
+    {
+      "id": "nivel-2-prosumer-600-1300",
+      "heading": "Nivel 2: Estudio Prosumer para 1–2 voces (600 € – 1.300 €)",
+      "level": 2,
+      "paragraphs": [
+        "Este es el punto dulce para proyectos que publican semanalmente en YouTube, Spotify Vídeo y redes verticales. El salto clave aquí es pasar a conexión XLR con una interfaz de 2 canales con buenos previos (180 €), uno o dos micrófonos dinámicos dedicados tipo Røde PodMic o Shure MV7+ (110–290 € cada uno) y brazos de perfil bajo.",
+        "En imagen y ambiente, reservas entre 200 y 350 € para un foco LED continuo de 60 W con softbox octogonal (unos 150–190 €), una luz práctica cálida para el fondo y un lote de paneles acústicos de 5 cm o una alfombra gruesa. Si ya tienes ordenador, puedes usar una webcam 4K de gama alta o una cámara mirrorless APS-C de segunda mano con lente luminosa."
+      ]
+    },
+    {
+      "id": "nivel-3-broadcast-4k-multipersona",
+      "heading": "Nivel 3: Estudio Broadcast 4K multipersona (2.500 € – 4.200 €+)",
+      "level": 2,
+      "paragraphs": [
+        "Pensado para productoras, podcasts de entrevistas presenciales con 2 a 4 invitados o marcas corporativas que buscan flujo rápido sin posproducción pesada. El centro neurálgico pasa a ser una consola todo en uno como la RØDECaster Pro II (650–700 €), que graba multipista directo en microSD y aplica compresión, puerta de ruido y ecualización en tiempo real.",
+        "A ello se suman micrófonos de referencia (300–400 € por puesto), brazos silenciosos de estudio, dos o tres cámaras sin espejo con salida HDMI limpia conectadas a un mezclador de vídeo tipo ATEM Mini Pro (300–350 €) para cambiar de plano en directo, iluminación principal de 100–150 W y revestimiento acústico decorativo en pared."
+      ]
+    },
+    {
+      "id": "costes-ocultos-que-nadie-cuenta",
+      "heading": "Los costes ocultos que suelen desbordar el presupuesto",
+      "level": 2,
+      "paragraphs": [
+        "Al sumar precios en el carrito es muy fácil olvidar los pequeños componentes sin los cuales el estudio no funciona el día del estreno. En grabaciones XLR de dos personas, por ejemplo, necesitas cables balanceados, adaptadores de rosca, regletas protegidas y auriculares cerrados adicionales.",
+        "Reserva siempre entre un 12 % y un 15 % del presupuesto total para accesorios y consumibles: tarjetas SD de alta velocidad (V30 o V60), cables HDMI largos, bridas de velcro, baterías dummy para que la cámara no se apague a los 35 minutos y adaptadores USB-C."
+      ],
+      "bullets": [
+        "Software y alojamiento RSS: plataformas de hosting de audio cuestan entre 0 € y 20 €/mes.",
+        "Grabación remota de invitados: servicios como Riverside o SquadCast rondan los 15–24 €/mes."
+      ]
+    },
+    {
+      "id": "orden-compra-por-fases",
+      "heading": "En qué orden comprar para no malgastar dinero",
+      "level": 2,
+      "paragraphs": [
+        "Si no quieres desembolsar todo de golpe, sigue estrictamente este orden de prioridades: primero el micrófono y su brazo articulado; segundo el acondicionamiento básico de la habitación (alfombra, cortinas y puntos de primera reflexión); tercero la iluminación principal con difusor; y en último lugar la cámara dedicada.",
+        "Una voz nítida bien iluminada con un móvil moderno retiene infinitamente más audiencia que una cámara de 2.000 euros grabando en un cuarto con eco y luz de techo fluorescente."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuánto cuesta mantener un podcast al mes una vez montado el estudio?",
+      "answer": "El coste fijo mínimo es prácticamente cero si alojas el audio en plataformas gratuitas como Spotify for Creators y editas en Audacity o DaVinci Resolve. Si usas hosting de pago y plataforma de grabación remota en 4K, calcula entre 25 € y 45 € al mes."
+    },
+    {
+      "question": "¿Es más barato comprar un kit de podcast todo en uno?",
+      "answer": "A veces ahorran entre un 10 % y un 15 %, pero muchos kits baratos incluyen brazos débiles y micrófonos de condensador poco adecuados para salas sin tratar. Es mejor verificar cada componente por separado."
+    },
+    {
+      "question": "¿Merece la pena comprar equipo de estudio de segunda mano?",
+      "answer": "Sí, especialmente en cámaras mirrorless, objetivos fijos luminosos, interfaces Focusrite o brazos Røde y Elgato, que apenas sufren desgaste. En cambio, conviene estrenar cables XLR, espumas antipop y auriculares por higiene y fiabilidad."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-kits-completos-estudio-podcast",
+    "mejores-paneles-acusticos-estudio-podcast",
+    "trampas-graves-paneles-madera-acusticos",
+    "kits-podcast-2-personas-amazon",
+    "mejores-microfonos-podcast",
+    "mejores-microfonos-inalambricos-solapa-podcast"
+  ]
+}

@@ -1,0 +1,184 @@
+{
+  "id": 208,
+  "slug": "cuantos-vatios-lumenes-led-necesita-estudio",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "iluminacion-estudio-podcast",
+  "title": "Cuántos Vatios (60W, 100W, 200W) Necesita tu Estudio de Vídeo",
+  "metaDescription": "Cálculo práctico según distancia del softbox, difusión doble, ISO nativo de tu cámara y tamaño de tu habitación.",
+  "primaryKeyword": "cuantos vatios foco led necesito estudio video",
+  "secondaryKeywords": [
+    "cuantos vatios foco led necesito estudio video guia",
+    "cuantos vatios foco led necesito estudio video estudio podcast",
+    "iluminacion estudio podcast"
+  ],
+  "searchIntentSummary": "Intención educativa y técnica paso a paso para resolver: cuantos vatios foco led necesito estudio video.",
+  "amazonBrandsModels": [],
+  "gearSpecBadge": {
+    "category": "Cálculo Fotométrico de Estudio",
+    "connectivity": "Montura Bowens · Control DMX / App",
+    "gainOrResolution": "60W (~18.000 lux @1m) · 100W (~30.000 lux @1m) · 200W (~55.000 lux @1m)",
+    "idealRoom": "60W escritorio 1–1,5 m · 100W mesa 2 personas · 200W set amplio con difusión doble",
+    "keyAlert": "Un softbox con doble tela difusora y grid reduce la salida real entre 1,5 y 2,5 pasos de luz (EV)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-10",
+  "publishedAt": "2027-03-10",
+  "updatedAt": "2027-03-10",
+  "readTime": "8 min de lectura",
+  "wordCount": 1473,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para un estudio de videopodcast en una habitación estándar (10 a 18 m²) con la cámara en ISO nativo (400–800), f/2.8 y 1/50 s, un foco LED COB de 60W basta si colocas el softbox a menos de 1,2 metros de tu cara. Si grabas a dos personas, usas un octabox de 85 cm con doble difusión y grid, o cierras el diafragma a f/4, necesitas al menos 100W; y para sets grandes con luz rebotada al techo, 200W.",
+  "comparisonTable": {
+    "caption": "Rendimiento real de focos LED COB según potencia, modificador y distancia",
+    "headers": [
+      "Potencia del foco",
+      "Lux aprox. a 1 m (reflector)",
+      "Lux con softbox 60 cm + doble difusión",
+      "Ventilador al 50% de potencia",
+      "Escenario ideal en videopodcast"
+    ],
+    "rows": [
+      [
+        "60W (ej. Amaran 60d S)",
+        "18.000 – 22.000 lux",
+        "1.800 – 2.400 lux",
+        "Prácticamente inaudible (< 24 dBA)",
+        "Escritorio individual con luz a 80–120 cm"
+      ],
+      [
+        "100W (ej. Amaran 100x S)",
+        "28.000 – 34.000 lux",
+        "3.200 – 4.200 lux",
+        "Muy silencioso (25–28 dBA)",
+        "Mesa de 2 locutores a 1,5–2 m con octabox"
+      ],
+      [
+        "200W (ej. Amaran 200x S)",
+        "50.000 – 60.000 lux",
+        "6.500 – 8.000 lux",
+        "Audible si está a < 1 m del micro",
+        "Set amplio de 3–4 personas o luz rebotada"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Amaran 60d S",
+      "badge": "Referencia 60W Silenciosa",
+      "bestFor": "Estudios de escritorio individuales donde el foco está cerca de la cara y del micrófono.",
+      "category": "Foco LED COB 65W Daylight",
+      "connectivity": "Montura Bowens, App Sidus Link, corriente AC o baterías NP-F",
+      "keySpecHighlight": "CRI 96+ · SSI 86 · Ultra compacto",
+      "priceRange": "175 € – 205 €",
+      "keySpecs": [
+        "Potencia de salida de 65W en temperatura fija 5600K con alta fidelidad cromática",
+        "Chasis diminuto de 695 g compatible con modificadores Bowens ligeros",
+        "Regulación continua del 0 al 100% sin parpadeo hasta 2000 fps"
+      ],
+      "pros": [
+        "No introduce ruido de ventilador apreciable en micrófonos dinámicos o de condensador",
+        "Puede alimentarse con dos baterías NP-F970 para grabaciones fuera del estudio"
+      ],
+      "cons": [
+        "Si montas un softbox de 90 cm con rejilla a 2 metros de distancia, se queda corto en f/4"
+      ],
+      "analysis": "El Amaran 60d S demuestra por qué los vatios por sí solos engañan: en un escritorio pequeño con un softbox de 45 o 60 cm situado a un metro del rostro, rara vez lo subirás del 45% de potencia, lo que mantiene el ventilador en silencio absoluto y entrega tonos de piel naturales.",
+      "queryES": "Amaran 60d S foco led estudio",
+      "queryUS": "Amaran 60d S COB LED video light"
+    },
+    {
+      "name": "Amaran 100x S",
+      "badge": "Punto Dulce 100W Bi-Color",
+      "bestFor": "Mesas de videopodcast de 2 personas con softbox grande (60–85 cm) y doble difusión.",
+      "category": "Foco LED COB 100W Bi-Color",
+      "connectivity": "Montura Bowens metálica, App Sidus Link, 2700K–6500K",
+      "keySpecHighlight": "100W · 30.500 lux @1m · Bi-Color",
+      "priceRange": "240 € – 280 €",
+      "keySpecs": [
+        "Rango variable de 2700K a 6500K para igualar lámparas cálidas de fondo o ventanas",
+        "Construcción robusta para soportar octaboxes de 85 cm con rejilla (grid)",
+        "Motor LED de espectro mejorado con TLCI 97+ para evitar tintes verdosos en piel"
+      ],
+      "pros": [
+        "Margen sobrado para trabajar al 30–50% de potencia con menos calor y ruido",
+        "La montura Bowens aguanta modificadores pesados sin ceder con el tiempo"
+      ],
+      "cons": [
+        "Al ser bi-color, rinde algo menos de lux máximos que su versión 100d S de luz día fija"
+      ],
+      "analysis": "Un foco de 100W como el Amaran 100x S es el estándar más versátil para videopodcast en habitaciones de 12 a 20 m². Te permite alejar el modificador fuera del plano de cámara y seguir exponiendo correctamente a ISO 800 sin forzar la ganancia digital.",
+      "queryES": "Amaran 100x S foco led bicolor",
+      "queryUS": "Amaran 100x S bi-color LED light"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-vatios-no-bastan",
+      "heading": "Por qué mirar solo los vatios (W) lleva a comprar mal",
+      "paragraphs": [
+        "El vatio mide el consumo eléctrico del foco, no la cantidad de luz útil que llega a tu rostro. Un foco COB moderno de 60W con óptica eficiente y un reflector hiperbólico puede entregar más lux en el centro que un panel barato de 100W con decenas de diodos dispersos. Además, los focos bi-color dividen sus LEDs entre cálidos y fríos, por lo que en 5600K suelen rendir entre un 15% y un 25% menos de intensidad que un modelo Daylight puro de los mismos vatios.",
+        "Lo que determina realmente cuánta potencia necesitas es la combinación de tres factores: la distancia entre el difusor y el sujeto, la pérdida de luz dentro del modificador (softbox) y los ajustes de exposición de tu cámara. Ignorar cualquiera de estos tres puntos provoca que compres un foco insuficiente que te obliga a subir el ISO con ruido, o un foco de 200W cuyo ventilador arruina la pista de voz."
+      ]
+    },
+    {
+      "id": "ley-cuadrado-inverso-y-difusion",
+      "heading": "Distancia y doble difusión: dónde se pierde el 80% de la luz",
+      "paragraphs": [
+        "La iluminación obedece la ley del cuadrado inverso: cuando duplicas la distancia entre el foco y tu cara (por ejemplo, de 1 metro a 2 metros), no recibes la mitad de luz, sino la cuarta parte. En un estudio pequeño donde la luz principal puede situarse a 90 cm fuera de cuadro, 60W sobran. En una mesa de entrevistas donde el octabox debe retroceder a 2 metros para no salir en el plano general, ese mismo foco pierde tres cuartas partes de su intensidad efectiva.",
+        "A esa caída por distancia hay que sumar la absorción del modificador. Una tela difusora interior más la tela frontal exterior de un softbox de 65 cm absorben en torno a 1,5 pasos de luz (más del 60% de los lúmenes brutos). Si además colocas una rejilla tipo nido de abeja (grid) para evitar que la luz manche la pared del fondo, pierdes otro medio paso adicional."
+      ],
+      "bullets": [
+        "Sin modificador (solo reflector): máxima intensidad, sombras duras e inutilizable para piel en primeros planos.",
+        "Softbox de 45–60 cm con una sola tela: pérdida moderada (~1 EV), ideal para escritorios de 1 persona.",
+        "Octabox de 85 cm con doble difusión y grid: pérdida alta (~2 EV), exige al menos 100W para mantener calidad suave a 1,5 metros."
+      ]
+    },
+    {
+      "id": "calculo-exposicion-camara-iso",
+      "heading": "Cálculo rápido según el ISO nativo y apertura de tu cámara",
+      "paragraphs": [
+        "En videopodcast grabando a 25 o 24 fps con regla de obturación de 180 grados (1/50 s), tu margen de exposición depende del objetivo y del ISO base de la cámara. Si usas un objetivo luminoso f/1.8 o f/2.0 en una cámara moderna con ISO base de 800 (como muchas Sony Alpha o Canon EOS R en perfil estándar/C-Log3), necesitas muy poca luz: alrededor de 400 a 600 lux en el rostro bastan para exponer bien la piel.",
+        "En cambio, si trabajas con un zoom de kit f/4 para tener a dos invitados enfocados a la vez, dejas pasar cuatro veces menos luz que a f/2.0. Esa diferencia de dos pasos completos exige pasar directamente de un foco de 60W a uno de 100W o 150W si no quieres subir el ISO a 3200 y llenar las sombras de grano digital."
+      ],
+      "callout": {
+        "label": "Regla práctica de estudio",
+        "text": "Es siempre mejor comprar un foco de 100W y usarlo al 40% de potencia que un foco de 60W trabajando al 100%. Al 40% el ventilador gira mucho más lento, el LED dura más años y conservas margen si algún día cambias a un objetivo f/4 o añades un difusor más grande."
+      }
+    },
+    {
+      "id": "cuando-60w-100w-200w",
+      "heading": "Cuándo elegir 60W, 100W o 200W en un set de podcast",
+      "paragraphs": [
+        "El rango de 60W es la elección lógica para cabinas de menos de 10 m², escritorios pegados a la pared o creadores que graban solos con una webcam o cámara mirrorless a f/2.0–f/2.8. También resulta ideal como luz de contra (rim light) para separar los hombros y el pelo del fondo, o como luz de relleno suave desde el lado opuesto al key light.",
+        "Los 100W representan el estándar de oro para videopodcasts de 1 a 3 personas en habitaciones de 12 a 25 m². Te dan potencia suficiente para iluminar con un octabox grande, usar rejilla para controlar el contraste y seguir teniendo una imagen limpia incluso si entra algo de luz de ventana que debas superar. Por encima, los 200W solo compensan en locales de más de 25 m², cuando rebotas el haz contra una pared blanca o un techo para crear luz envolvente, o cuando grabas con cámaras de cine en perfiles Log de ISO bajo."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuántos lúmenes equivalen a un foco LED de 60W o 100W?",
+      "answer": "Un LED COB eficiente de 60W genera entre 5.500 y 6.500 lúmenes brutos, mientras que uno de 100W ronda los 9.500 a 11.500 lúmenes. Sin embargo, para vídeo importa más la medida en lux a una distancia concreta (por ejemplo, 1 metro con softbox), ya que los lúmenes no tienen en cuenta cómo concentra el haz el modificador."
+    },
+    {
+      "question": "¿Hace mucho ruido el ventilador de un foco de 200W en un podcast?",
+      "answer": "Depende de la carga a la que trabaje. Un foco de 200W al 25% de potencia suele ser más silencioso que uno de 60W al 100%, pero al pasar del 60–70% su ventilador sí puede colarse en micrófonos de condensador situados a menos de un metro. Coloca siempre el foco detrás o al lado de la línea del micrófono y usa un patrón cardioide."
+    },
+    {
+      "question": "¿Puedo usar dos focos de 60W en lugar de uno de 100W o 120W?",
+      "answer": "Sí, pero cumplen funciones distintas. Dos focos de 60W te permiten crear un esquema de luz principal + contra o relleno, logrando más volumen en la imagen que con una sola fuente de 100W. No obstante, si buscas una única fuente principal muy suave y alejada para dos personas, un foco de 100W con un softbox grande ofrece mejor cobertura uniforme."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-kits-iluminacion-led-videopodcast",
+    "elgato-key-light",
+    "amaran-100x-s",
+    "amaran-60d-s-vs-godox-sl60iid",
+    "mejores-microfonos-podcast",
+    "mejores-microfonos-inalambricos-solapa-podcast"
+  ]
+}

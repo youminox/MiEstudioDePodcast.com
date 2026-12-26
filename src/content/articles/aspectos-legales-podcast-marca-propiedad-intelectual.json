@@ -1,0 +1,188 @@
+{
+  "id": 260,
+  "slug": "aspectos-legales-podcast-marca-propiedad-intelectual",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "acustica-kits-produccion",
+  "title": "Aspectos Legales de un Podcast: Marca, Música y Citas",
+  "metaDescription": "Cómo comprobar si el nombre de tu podcast está registrado, uso seguro de fragmentos ajenos y transparencia en menciones patrocinadas.",
+  "primaryKeyword": "aspectos legales crear podcast registro marca",
+  "secondaryKeywords": [
+    "aspectos legales crear podcast registro marca guia",
+    "aspectos legales crear podcast registro marca estudio podcast",
+    "acustica kits produccion"
+  ],
+  "searchIntentSummary": "Intención educativa y técnica paso a paso para resolver: aspectos legales crear podcast registro marca.",
+  "amazonBrandsModels": [],
+  "gearSpecBadge": {
+    "category": "Guía Legal y Propiedad Intelectual",
+    "connectivity": "OEPM / EUIPO / USPTO · Licencias Royalty-Free · Cesión de Derechos",
+    "gainOrResolution": "Clases Niza 41 (Entretenimiento) y 9 (Descargables) · Licencias CC / Comerciales",
+    "idealRoom": "Creadores independientes, productoras y podcasts de marca en España y Latam",
+    "keyAlert": "La regla de los 10 segundos de música comercial es un mito: sin licencia te pueden desmonetizar o demandar"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-05",
+  "publishedAt": "2027-04-05",
+  "updatedAt": "2027-04-05",
+  "readTime": "6 min de lectura",
+  "wordCount": 1123,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Antes de lanzar un podcast conviene comprobar que su nombre no esté registrado en la clase 41 de Niza (entretenimiento y podcasts) ante la OEPM, EUIPO o la oficina nacional de tu país, usar únicamente música con licencia comercial explícita o libre de derechos, y firmar una autorización sencilla de voz e imagen con tus invitados cuando el proyecto tiene fines comerciales.",
+  "comparisonTable": {
+    "caption": "Tipos de música y fragmentos de audio: riesgo real en plataformas de podcast y YouTube",
+    "headers": [
+      "Fuente de audio o música",
+      "Permiso para podcast comercial",
+      "Riesgo de Content ID / DMCA",
+      "Recomendación práctica"
+    ],
+    "rows": [
+      [
+        "Canción comercial (Spotify / Radio)",
+        "No (requiere sincronización + máster)",
+        "Muy alto (bloqueo y retirada)",
+        "Evitar salvo licencia expresa del sello"
+      ],
+      [
+        "Catálogos de suscripción (Epidemic, Artlist)",
+        "Sí (según plan contratado)",
+        "Bajo (incluyen whitelist de canal)",
+        "Guardar certificado de licencia por episodio"
+      ],
+      [
+        "Creative Commons CC BY / CC0",
+        "Sí (CC BY exige atribución)",
+        "Bajo",
+        "Verificar si excluye uso comercial (NC)"
+      ],
+      [
+        "Fragmento ajeno para crítica o reseña",
+        "Permitido bajo derecho de cita",
+        "Medio en automatismos de YouTube",
+        "Usar solo lo imprescindible y citar la fuente"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Artlist / Epidemic Sound (Suscripción Creador)",
+      "badge": "Licencia Musical Segura",
+      "bestFor": "Podcasters que publican semanalmente en Spotify y YouTube y necesitan sintonías y cortinillas sin reclamaciones.",
+      "category": "Banco de Música y Efectos con Licencia",
+      "connectivity": "Descarga WAV/MP3 + Vinculación de canal YouTube",
+      "keySpecHighlight": "Licencia comercial global · Whitelist automática",
+      "priceRange": "10 € – 18 € / mes",
+      "keySpecs": [
+        "Catálogo de música instrumental, sintonías broadcast y efectos de sonido (SFX)",
+        "Cobertura para canales de YouTube, feeds RSS de audio y redes sociales",
+        "Licencia perpetua para episodios publicados mientras la suscripción estuvo activa"
+      ],
+      "pros": [
+        "Elimina bloqueos automáticos por derechos de autor en YouTube y Spotify",
+        "Permite filtrar por tempo, duración, estado de ánimo e instrumentos"
+      ],
+      "cons": [
+        "Si cancelas la suscripción no puedes reutilizar las pistas en episodios nuevos"
+      ],
+      "analysis": "Para evitar sorpresas años después cuando tu podcast empieza a crecer o a incluir patrocinios, trabajar con un catálogo comercial con licencia clara es mucho más seguro que descargar pistas gratuitas de origen dudoso.",
+      "queryES": "Artlist Epidemic Sound musica sin copyright podcast",
+      "queryUS": "Epidemic Sound Artlist podcast music license"
+    },
+    {
+      "name": "Zoom PodTrak P4 / Grabadora Multipista (Respaldo)",
+      "badge": "Registro de Grabación Limpia",
+      "bestFor": "Conservar pistas separadas de cada locutor y guardar prueba íntegra de consentimiento al inicio de cada entrevista.",
+      "category": "Flujo de Respaldo Legal y Técnico",
+      "connectivity": "Grabación WAV multipista en tarjeta SD",
+      "keySpecHighlight": "Pistas independientes para editar citas y consentimientos",
+      "priceRange": "155 € – 190 €",
+      "keySpecs": [
+        "Graba cada micrófono en un archivo WAV independiente para edición limpia",
+        "Permite registrar el consentimiento verbal previo antes de empezar la charla"
+      ],
+      "pros": [
+        "Facilita cortar fragmentos concretos si un invitado pide retirar una declaración",
+        "Archivo sin comprimir listo para archivo documental del programa"
+      ],
+      "cons": [
+        "No sustituye a un contrato escrito en producciones con cesión de derechos exclusivos"
+      ],
+      "analysis": "Contar con grabación multipista separada no solo mejora el sonido: si un invitado solicita matizar o retirar una frase concreta antes de publicar, puedes editar su pista sin estropear la conversación.",
+      "queryES": "Zoom PodTrak P4 grabadora podcast",
+      "queryUS": "Zoom PodTrak P4 podcast recorder"
+    }
+  ],
+  "sections": [
+    {
+      "id": "registro-de-marca-y-nombre",
+      "heading": "Cómo comprobar si el nombre de tu podcast está libre y registrarlo",
+      "level": 2,
+      "paragraphs": [
+        "Buscar tu nombre en Spotify y Apple Podcasts es solo el primer filtro, pero no tiene validez legal. Que nadie haya subido un feed RSS con ese título no impide que una productora, emisora o empresa tenga registrada la marca comercial y pueda exigirte cambiar el nombre cuando lleves cincuenta episodios publicados.",
+        "Antes de diseñar el logotipo o comprar el dominio, consulta las bases públicas gratuitas de marcas: la OEPM en España, EUIPO para toda la Unión Europea, TMview a nivel internacional, o el IMPI/INDECOPI/USPTO según tu país. Fíjate especialmente en la Clasificación de Niza clase 41 (servicios de entretenimiento, producción audiovisual y programas de radio/podcast) y, si vendes merchandising o cursos, las clases 9, 25 o 35."
+      ],
+      "callout": {
+        "label": "Nota práctica (no asesoría jurídica)",
+        "text": "Esta guía es divulgativa. Si tu podcast nace ligado a una empresa o inversión relevante, valida el registro de marca con un agente de propiedad industrial antes del lanzamiento."
+      }
+    },
+    {
+      "id": "musica-sintonia-y-mito-10-segundos",
+      "heading": "Música de sintonía y el mito de los 10 segundos gratuitos",
+      "level": 2,
+      "paragraphs": [
+        "Uno de los errores más extendidos al empezar es pensar que usar diez o quince segundos de una canción famosa en la intro es legal por ser un fragmento breve. La ley de propiedad intelectual no establece ningún umbral gratuito de segundos: usar un compás reconocible de una grabación comercial sin licencia del titular de los derechos de autor y del máster constituye una infracción.",
+        "En YouTube los sistemas automatizados de Content ID detectan esos fragmentos al instante y desmonetizan o bloquean el vídeo; en plataformas de audio RSS los titulares también pueden enviar avisos de retirada (DMCA). Usa únicamente música compuesta a medida con cesión escrita, librerías comerciales con licencia para podcast o pistas bajo Creative Commons que permitan uso comercial (evita las etiquetas NC - NonCommercial si aceptas patrocinios)."
+      ]
+    },
+    {
+      "id": "derecho-de-cita-y-fragmentos-ajenos",
+      "heading": "Derecho de cita y análisis de fragmentos de vídeo o audio",
+      "level": 2,
+      "paragraphs": [
+        "Si tu podcast comenta noticias, analiza películas o reacciona a declaraciones públicas, tanto la legislación española y europea (derecho de cita, artículo 32 de la Ley de Propiedad Intelectual) como el Fair Use estadounidense contemplan la inclusión de fragmentos breves de obras ya divulgadas con fines de crítica, reseña o información.",
+        "Para mantenerte dentro de un uso seguro, limita el fragmento estrictamente a lo necesario para ilustrar tu comentario, aporta análisis propio que transforme o contextualice la pieza y cita claramente al autor y la obra original. Aun siendo legal en texto, ten presente que en YouTube los algoritmos automáticos pueden reclamar primero y obligarte a impugnar."
+      ]
+    },
+    {
+      "id": "invitados-y-patrocinios",
+      "heading": "Autorización de invitados y transparencia en patrocinios",
+      "level": 2,
+      "paragraphs": [
+        "Cuando invitas a alguien a tu estudio o a una entrevista remota, conviene tener constancia de que acepta la grabación y difusión de su voz e imagen, incluso en clips verticales promocionales. En podcasts independientes suele bastar con un correo de confirmación o un formulario breve de consentimiento previo; en formatos corporativos o con patrocinadores, utiliza una hoja sencilla de cesión de derechos.",
+        "Por último, si incluyes menciones pagadas, enlaces de afiliación o productos cedidos por marcas, indícalo de forma clara y visible tanto de palabra en el episodio como en las notas del programa y en la casilla correspondiente de YouTube o Spotify. La transparencia publicitaria evita sanciones por publicidad encubierta y refuerza la confianza de tu audiencia."
+      ],
+      "bullets": [
+        "Pide confirmación por escrito de que el invitado autoriza publicar audio, vídeo y extractos en redes.",
+        "Marca siempre las colaboraciones pagadas y enlaces afiliados al inicio de la descripción."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo usar una canción de Spotify como intro si doy créditos al artista en la descripción?",
+      "answer": "No. Dar créditos no sustituye a la licencia de sincronización y reproducción. Sin permiso expreso del titular o del sello discográfico, la canción no puede usarse en un podcast."
+    },
+    {
+      "question": "¿Es obligatorio registrar el nombre de mi podcast desde el episodio 1?",
+      "answer": "No es obligatorio para emitir, pero sí es muy recomendable comprobar antes que no exista una marca idéntica registrada en la clase 41 para no tener que cambiar de nombre cuando el proyecto crezca."
+    },
+    {
+      "question": "¿Qué licencia Creative Commons debo buscar para música de fondo?",
+      "answer": "Busca pistas bajo licencia CC0 (dominio público) o CC BY (atribución). Evita licencias con las siglas NC (No Comercial) si tienes patrocinios o monetización, y evita ND (Sin Obra Derivada) si vas a cortar o editar la música bajo tu voz."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-kits-completos-estudio-podcast",
+    "mejores-paneles-acusticos-estudio-podcast",
+    "trampas-graves-paneles-madera-acusticos",
+    "kits-podcast-2-personas-amazon",
+    "mejores-microfonos-podcast",
+    "mejores-microfonos-inalambricos-solapa-podcast"
+  ]
+}

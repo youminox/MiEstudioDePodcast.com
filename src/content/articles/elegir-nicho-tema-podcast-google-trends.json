@@ -1,0 +1,166 @@
+{
+  "id": 196,
+  "slug": "elegir-nicho-tema-podcast-google-trends",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "acustica-kits-produccion",
+  "title": "Cómo Elegir el Nicho de tu Podcast Usando Google Trends",
+  "metaDescription": "Metodología práctica para validar demanda recurrente en España y Latinoamérica, analizar competencia en Spotify y definir tu ángulo único.",
+  "primaryKeyword": "como elegir tema nicho podcast google trends",
+  "secondaryKeywords": [
+    "como elegir tema nicho podcast google trends guia",
+    "como elegir tema nicho podcast google trends estudio podcast",
+    "acustica kits produccion"
+  ],
+  "searchIntentSummary": "Intención educativa y técnica paso a paso para resolver: como elegir tema nicho podcast google trends.",
+  "amazonBrandsModels": [],
+  "gearSpecBadge": {
+    "category": "Estrategia Editorial y Validación de Audiencia",
+    "connectivity": "Google Trends · Spotify Charts · Apple Podcasts",
+    "gainOrResolution": "Horizonte de análisis: 5 años · España y Latam",
+    "idealRoom": "Creadores antes de grabar el episodio piloto",
+    "keyAlert": "Evita temas de moda pasajera con picos de un mes y caída a cero"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-04",
+  "publishedAt": "2027-03-04",
+  "updatedAt": "2027-03-04",
+  "readTime": "5 min de lectura",
+  "wordCount": 1012,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para elegir el nicho de tu podcast con Google Trends debes analizar la curva de interés a 5 años en España y Latinoamérica buscando una demanda estable o creciente (evitando picos pasajeros), comparar dos o tres subtemas concretos para detectar nichos desatendidos y cruzar esos datos con las búsquedas en Spotify y Apple Podcasts para confirmar si existen programas activos o un hueco editorial libre.",
+  "comparisonTable": {
+    "caption": "Interpretación de curvas en Google Trends para validar un tema de podcast",
+    "headers": [
+      "Patrón de gráfica (5 años)",
+      "Significado editorial",
+      "Ejemplo típico",
+      "Decisión recomendada"
+    ],
+    "rows": [
+      [
+        "Meseta estable con ligera subida",
+        "Demanda evergreen constante todo el año",
+        "Finanzas personales, sueño infantil, entrenamiento fuerza",
+        "Luz verde: ideal para construir catálogo de episodios"
+      ],
+      [
+        "Picos estacionales repetidos",
+        "Interés ligado a fechas concretas del calendario",
+        "Declaración de la renta, oposiciones, maratón",
+        "Viable si planificas temporadas o amplías el enfoque"
+      ],
+      [
+        "Un pico vertical y caída a cero",
+        "Moda viral efímera o noticia puntual",
+        "Un meme o producto concreto de temporada",
+        "Descartar como tema principal del programa"
+      ],
+      [
+        "Escalera ascendente continua",
+        "Tendencia emergente con audiencia nueva cada mes",
+        "Automatización con IA, longevidad, movilidad eléctrica",
+        "Oportunidad alta para posicionarte como referente temprano"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Kit de Inicio Podcast USB-C (Røde NT-USB+ o Shure MV7+)",
+      "badge": "Equipo Base para Piloto",
+      "bestFor": "Validar tus primeros 10 episodios con sonido profesional antes de invertir en mesa XLR.",
+      "category": "Micrófono USB-C Directo",
+      "connectivity": "USB-C directo a PC, Mac o móvil",
+      "keySpecHighlight": "Sin interfaz externa · Calidad de emisión",
+      "priceRange": "165 € – 285 €",
+      "keySpecs": [
+        "Conexión directa al ordenador para grabar los primeros episodios piloto sin curvas de aprendizaje",
+        "Monitorización de latencia cero para controlar tu ritmo y dicción desde el primer día",
+        "Compatible con cualquier plataforma de grabación remota como Riverside o Zencastr"
+      ],
+      "pros": [
+        "Te permite lanzar tu proyecto validado sin gastar en consola multipista",
+        "Fácil de guardar o revender si decides pivotar de formato"
+      ],
+      "cons": [
+        "Si el podcast crece a tertulia presencial de 3 personas necesitarás interfaz XLR"
+      ],
+      "analysis": "Una vez validado el nicho en Google Trends, el error habitual es gastar semanas comparando mesas de mezclas antes de publicar el episodio cero. Un micrófono USB-C sólido como el Røde NT-USB+ o el Shure MV7+ te permite salir al aire el mismo fin de semana.",
+      "queryES": "Rode NT-USB+ microfono podcast",
+      "queryUS": "Rode NT-USB+ USB condenser microphone"
+    }
+  ],
+  "sections": [
+    {
+      "id": "configuracion-google-trends-5-anos",
+      "heading": "Cómo configurar Google Trends paso a paso para no engañarte con los datos",
+      "level": 2,
+      "paragraphs": [
+        "El fallo más frecuente al abrir Google Trends es dejar el filtro predeterminado en los últimos 12 meses y en un solo país. Una ventana de un año puede hacer que una moda pasajera parezca un sector sólido, o que un tema estacional parezca muerto si lo consultas en verano.",
+        "Ajusta siempre tres parámetros antes de sacar conclusiones: cambia el intervalo temporal a «Últimos 5 años», selecciona primero tu país principal (por ejemplo España, México, Colombia o Argentina) y luego comprueba «Todo el mundo» en español, y cambia la búsqueda de «Término de búsqueda» a «Tema» cuando Google te lo sugiera para agrupar sinónimos y plurales."
+      ],
+      "callout": {
+        "label": "Regla de oro del idioma",
+        "text": "Un podcast en español rara vez vive solo de un país si es temático. Comparar el volumen relativo entre España, México, Colombia y Argentina te dice si tu lenguaje y ejemplos deben ser locales o neutros."
+      }
+    },
+    {
+      "id": "comparar-subtemas-y-consultas-relacionadas",
+      "heading": "Comparativa de subtemas y el tesoro oculto de las consultas en aumento",
+      "level": 2,
+      "paragraphs": [
+        "Google Trends no muestra cifras absolutas de búsquedas, sino un índice relativo de 0 a 100. Por eso su verdadera potencia está en el botón «+ Comparar». Introduce un tema amplio (por ejemplo, «marketing digital») frente a tres posibles subnichos («email marketing», «SEO local», «publicidad en TikTok») para ver qué proporción de interés real tiene cada rama.",
+        "Justo debajo de las gráficas, revisa el bloque de «Consultas relacionadas» cambiando el desplegable de «Principales» a «En aumento». Ahí aparecen las preguntas nuevas que la gente empieza a hacerse este año y que todavía no tienen veinte podcasts compitiendo por ellas."
+      ]
+    },
+    {
+      "id": "cruce-spotify-y-apple-podcasts",
+      "heading": "Cruzar la demanda de Google con la oferta real en Spotify y Apple Podcasts",
+      "level": 2,
+      "paragraphs": [
+        "Que un tema tenga muchas búsquedas en Google no garantiza que funcione en audio, y al revés: hay nichos pequeños en texto que tienen comunidades fidelísimas en podcast. El siguiente paso es abrir Spotify y Apple Podcasts y buscar tus tres palabras clave candidatas.",
+        "Fíjate en tres señales concretas dentro de las plataformas de audio:"
+      ],
+      "bullets": [
+        "Frecuencia de publicación de los 5 primeros resultados: si los podcasts líderes llevan más de 6 meses sin subir episodio, hay audiencia huérfana esperando una alternativa activa.",
+        "Duración y formato dominante: si todos los programas de tu nicho son tertulias de dos horas, tienes un ángulo claro ofreciendo episodios prácticos de 20 minutos al grano.",
+        "Reseñas y comentarios en Apple Podcasts o YouTube: lee qué agradecen o qué echan en falta los oyentes en los programas existentes para diseñar tu propia escaleta."
+      ]
+    },
+    {
+      "id": "definir-angulo-unico-y-test-30-episodios",
+      "heading": "La prueba de los 30 episodios: del nicho amplio al ángulo único",
+      "level": 2,
+      "paragraphs": [
+        "Un nicho demasiado genérico («emprendimiento» o «salud») compite contra medios gigantes y famosos con presupuesto ilimitado. Un nicho demasiado estrecho («reparación de cafeteras italianas de aluminio de los años 80») te dejará sin temas en el episodio cuatro.",
+        "El punto dulce combina un tema validado en Trends con un perfil de oyente y un enfoque propio: por ejemplo, pasar de «inversiones» a «inversión indexada para autónomos en España» o de «historia» a «historia económica contada en 15 minutos». Si eres capaz de escribir en diez minutos treinta títulos distintos de episodios que te ilusionaría grabar, tienes un nicho viable."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Es mejor elegir un nicho sin ningún podcast en Spotify?",
+      "answer": "No necesariamente. La ausencia total de programas puede indicar que no hay audiencia interesada en escuchar ese tema en formato audio. Suele ser mejor entrar en un nicho donde ya existen algunos podcasts con oyentes y diferenciarte por enfoque, ritmo o profundidad."
+    },
+    {
+      "question": "¿Cómo sé si un tema de Google Trends es demasiado pequeño para un podcast?",
+      "answer": "Compáralo en la misma gráfica con un tema de nicho conocido en tu idioma (por ejemplo, «podcast de historia» o «nutrición deportiva»). Si tu tema mantiene al menos un 10 %–20 % de ese interés de forma constante durante cinco años, tiene público suficiente."
+    },
+    {
+      "question": "¿Debo incluir las palabras clave del nicho en el título del podcast?",
+      "answer": "Sí. Tanto Spotify como Apple Podcasts indexan el título del programa y el nombre del autor. Combinar un nombre memorable con un subtítulo descriptivo claro mejora muchísimo el descubrimiento orgánico."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-kits-completos-estudio-podcast",
+    "mejores-paneles-acusticos-estudio-podcast",
+    "trampas-graves-paneles-madera-acusticos",
+    "kits-podcast-2-personas-amazon",
+    "mejores-microfonos-podcast",
+    "mejores-microfonos-inalambricos-solapa-podcast"
+  ]
+}

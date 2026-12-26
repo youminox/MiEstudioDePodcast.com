@@ -1,0 +1,246 @@
+{
+  "id": 215,
+  "slug": "mezcladores-video-multicamara-hdmi",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "camaras-capturadoras-videopodcast",
+  "title": "Mejores Mezcladores de Vídeo Multicámara HDMI (Switchers)",
+  "metaDescription": "Compara switchers físicos para videopodcast de 2 a 4 cámaras en tiempo real: Blackmagic ATEM Mini Pro, ATEM Mini Pro ISO, RødeCaster Video y Feelworld L2.",
+  "primaryKeyword": "mejores mezcladores video multicamara hdmi",
+  "secondaryKeywords": [
+    "mejores mezcladores video multicamara hdmi amazon",
+    "mejores mezcladores video multicamara hdmi espana",
+    "mejores mezcladores video multicamara hdmi precio",
+    "camaras capturadoras videopodcast"
+  ],
+  "searchIntentSummary": "Intención comercial (product-type) orientada a comparar y elegir Blackmagic ATEM Mini Pro, Blackmagic ATEM Mini Pro ISO, RødeCaster Video en Amazon.",
+  "amazonBrandsModels": [
+    "Blackmagic ATEM Mini Pro",
+    "Blackmagic ATEM Mini Pro ISO",
+    "RødeCaster Video",
+    "Feelworld LIVEPRO L1 V1"
+  ],
+  "gearSpecBadge": {
+    "category": "Switchers HDMI Multicámara 1080p60",
+    "connectivity": "4x HDMI In · Salida USB-C Webcam · Ethernet / SSD Recording",
+    "gainOrResolution": "1080p hasta 60 fps · Conmutación en tiempo real sin latencia",
+    "idealRoom": "Videopodcasts de 2–4 cámaras que quieren ahorrar horas de montaje",
+    "keyAlert": "Si quieres reeditar cortes de cámara en Premiere o Resolve después del directo, necesitas un modelo ISO (grabación de pistas independientes)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-14",
+  "publishedAt": "2027-03-14",
+  "updatedAt": "2027-03-14",
+  "readTime": "8 min de lectura",
+  "wordCount": 1566,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Los mejores mezcladores de vídeo multicámara HDMI para videopodcast son el Blackmagic ATEM Mini Pro ISO (el estándar de la industria porque graba cada cámara por separado en un SSD externo más un archivo de proyecto DaVinci Resolve listo para corregir cortes) y el RødeCaster Video (la opción más completa si quieres unificar vídeo HDMI y previos de audio XLR profesionales en un solo aparato). Si solo necesitas emitir en directo con presupuesto ajustado, el ATEM Mini Pro estándar o el Feelworld LIVEPRO L1 V1 cumplen sin grabación ISO.",
+  "comparisonTable": {
+    "caption": "Comparativa de mezcladores HDMI multicámara para videopodcast en Amazon",
+    "headers": [
+      "Modelo",
+      "Entradas HDMI",
+      "Grabación ISO multipista",
+      "Audio XLR integrado",
+      "Multiview / Pantalla"
+    ],
+    "rows": [
+      [
+        "Blackmagic ATEM Mini Pro ISO",
+        "4x HDMI 1080p60",
+        "Sí (5 pistas H.264 + proyecto .drp)",
+        "No (2x minijack 3,5 mm)",
+        "Salida HDMI Multiview externa"
+      ],
+      [
+        "RødeCaster Video",
+        "4x HDMI + 2x USB-C vídeo",
+        "Sí (grabación multipista USB/SSD)",
+        "Sí (2x Combo Neutrik + receptores Røde)",
+        "Pantalla táctil 2\" + Multiview HDMI"
+      ],
+      [
+        "Blackmagic ATEM Mini Pro",
+        "4x HDMI 1080p60",
+        "No (solo graba mezcla final)",
+        "No (2x minijack 3,5 mm)",
+        "Salida HDMI Multiview externa"
+      ],
+      [
+        "Feelworld LIVEPRO L1 V1",
+        "4x HDMI 1080p60",
+        "No (solo salida USB/HDMI)",
+        "No (1x minijack 3,5 mm)",
+        "Pantalla LCD 2\" integrada en chasis"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Blackmagic ATEM Mini Pro ISO",
+      "badge": "Estándar Profesional de Videopodcast",
+      "bestFor": "Estudios de 2 a 4 cámaras que graban el episodio realizado en vivo pero quieren libertad para corregir cortes luego.",
+      "category": "Switcher HDMI con Grabación ISO",
+      "connectivity": "4x HDMI In, 1x HDMI Out, USB-C (SSD + Webcam), Ethernet, 2x Mic 3,5 mm",
+      "keySpecHighlight": "Graba 4 cámaras + mezcla · Archivo DaVinci",
+      "priceRange": "515 € – 565 €",
+      "keySpecs": [
+        "Graba simultáneamente las 4 entradas HDMI independientes más la señal de programa en un SSD USB-C",
+        "Genera automáticamente un archivo de proyecto DaVinci Resolve con todos los cortes hechos en directo",
+        "Permite emitir directamente por Ethernet a YouTube/Twitch sin ordenador encendido"
+      ],
+      "pros": [
+        "Si un invitado interrumpe y cortaste tarde de cámara, mueves el punto de edición en segundos sin re-sincronizar",
+        "Reescala y sincroniza cámaras de distintas marcas automáticamente en sus entradas HDMI"
+      ],
+      "cons": [
+        "Solo incluye entradas de audio minijack de 3,5 mm (requiere interfaz o mesa externa para micros XLR)"
+      ],
+      "analysis": "El ATEM Mini Pro ISO es la máquina que más horas de edición ahorra en un videopodcast. En lugar de volcar cuatro tarjetas SD de 60 minutos, alinear ondas y cortar plano por plano, terminas de grabar y ya tienes el episodio montado con respaldo de todas las cámaras por si falló un cambio de plano.",
+      "queryES": "Blackmagic ATEM Mini Pro ISO",
+      "queryUS": "Blackmagic ATEM Mini Pro ISO"
+    },
+    {
+      "name": "RødeCaster Video",
+      "badge": "Todo en Uno Vídeo + Audio XLR",
+      "bestFor": "Estudios que quieren eliminar la mesa de audio aparte y controlar cámaras, micrófonos y cambio automático por voz.",
+      "category": "Consola Integrada de Vídeo y Audio",
+      "connectivity": "4x HDMI In, 2x USB-C vídeo, 2x Combo XLR, Ethernet, Wi-Fi",
+      "keySpecHighlight": "Previos Revolution XLR · Auto-Switching por voz",
+      "priceRange": "1.190 € – 1.290 €",
+      "keySpecs": [
+        "Combina 4 entradas HDMI más 2 entradas de webcam/UVC por USB-C",
+        "Dos previos XLR Revolution de ultra bajo ruido con procesamiento APHEX más receptores inalámbricos Røde integrados",
+        "Cambio inteligente automático de cámara según qué micrófono está hablando"
+      ],
+      "pros": [
+        "Unifica consola de audio y mezclador de vídeo en un único chasis, reduciendo cables y adaptadores",
+        "El cambio automático por voz funciona muy bien cuando no hay realizador operando los botones"
+      ],
+      "cons": [
+        "Inversión notable frente a un ATEM Mini combinado con una interfaz básica"
+      ],
+      "analysis": "El RødeCaster Video nace pensando específicamente en podcasters que graban solos o en pareja sin operador de cámara. Su conmutación automática inteligente detecta quién habla por los canales XLR o inalámbricos y cambia al plano correspondiente con retardos configurables para evitar cortes nerviosos.",
+      "queryES": "RodeCaster Video mezclador",
+      "queryUS": "RodeCaster Video console"
+    },
+    {
+      "name": "Blackmagic ATEM Mini Pro",
+      "badge": "Mejor Para Directos Sin Postproducción",
+      "bestFor": "Programas en directo en YouTube o Twitch que no necesitan re-editar cortes de cámara a posteriori.",
+      "category": "Switcher HDMI 4 Canales",
+      "connectivity": "4x HDMI In, 1x HDMI Out, USB-C, Ethernet, 2x Mic 3,5 mm",
+      "keySpecHighlight": "Multiview integrado · Streaming por hardware",
+      "priceRange": "305 € – 345 €",
+      "keySpecs": [
+        "Cuatro entradas HDMI con conversor de estándar automático y sincronizador de fotogramas",
+        "Salida HDMI Multiview para ver las 4 cámaras, niveles de audio y estado de grabación en un monitor",
+        "Grabación directa de la señal de programa en memoria USB-C o SSD"
+      ],
+      "pros": [
+        "Mucho más barato que el modelo ISO manteniendo exactamente los mismos botones físicos y calidad de imagen",
+        "Aparece como una webcam 1080p60 plug-and-play en OBS, Zoom o Riverside"
+      ],
+      "cons": [
+        "No graba las cámaras por separado: si te equivocaste de botón en directo, ese corte queda fijo"
+      ],
+      "analysis": "Si tu formato es emitir en vivo y subir el vídeo tal cual termina, o si usas OBS para grabar una sola pista final, el ATEM Mini Pro estándar te da toda la fiabilidad de Blackmagic por unos 200 euros menos que la versión ISO.",
+      "queryES": "Blackmagic ATEM Mini Pro",
+      "queryUS": "Blackmagic ATEM Mini Pro"
+    },
+    {
+      "name": "Feelworld LIVEPRO L1 V1",
+      "badge": "Opción Económica con Pantalla",
+      "bestFor": "Presupuestos ajustados que necesitan conmutar 4 cámaras hacia OBS y ver las vistas previas sin monitor extra.",
+      "category": "Switcher HDMI Compacto",
+      "connectivity": "4x HDMI In, 1x HDMI Out, USB 3.0 UVC, RJ45 control",
+      "keySpecHighlight": "Pantalla TFT 2\" integrada · T-Bar físico",
+      "priceRange": "195 € – 235 €",
+      "keySpecs": [
+        "Pequeña pantalla LCD de 2 pulgadas integrada en el frontal para ver las 4 fuentes",
+        "Palanca T-Bar física para transiciones manuales suaves y 14 efectos de transición",
+        "Salida USB 3.0 que entrega la mezcla en 1080p60 a OBS Studio o vMix"
+      ],
+      "pros": [
+        "Precio muy contenido para empezar un videopodcast multicámara",
+        "No exige comprar un monitor externo obligatorio gracias a su mini pantalla integrada"
+      ],
+      "cons": [
+        "No graba en SSD ni tiene previos de audio avanzados; depende siempre de un ordenador"
+      ],
+      "analysis": "El Feelworld LIVEPRO L1 V1 es la puerta de entrada más económica para conectar tres o cuatro cámaras HDMI a un portátil mediante un solo cable USB sin saturar los puertos ni la tarjeta gráfica.",
+      "queryES": "Feelworld LIVEPRO L1 V1 switcher",
+      "queryUS": "Feelworld LIVEPRO L1 V1 video switcher"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-switcher-vs-capturadoras",
+      "heading": "Switcher físico HDMI vs varias capturadoras USB en OBS",
+      "paragraphs": [
+        "Muchos creadores intentan montar un videopodcast de tres cámaras enchufando tres capturadoras HDMI-USB al mismo portátil. El resultado suele ser un cuello de botella en el controlador USB de la placa base: las cámaras se congelan, el audio pierde sincronía tras veinte minutos o el ventilador del portátil despega.",
+        "Un mezclador HDMI dedicado procesa todas las señales de vídeo en su propio chip interno, las sincroniza en tiempo real y entrega al ordenador una única señal USB ya mezclada (o graba directamente en un SSD sin encender el PC). Además, tener botones físicos iluminados permite cambiar de plano con un toque mientras conversas."
+      ]
+    },
+    {
+      "id": "importancia-grabacion-iso",
+      "heading": "Por qué la grabación ISO cambia el flujo de edición",
+      "paragraphs": [
+        "Si grabas una entrevista de una hora realizando los cambios de cámara en vivo con un switcher estándar, cualquier error humano —como tardar dos segundos en pinchar la cámara del invitado cuando empieza a responder— queda incrustado en el archivo final.",
+        "Los sistemas con grabación ISO (como el Blackmagic ATEM Mini Pro ISO o el RødeCaster Video) graban cada cámara limpia en su propio archivo MP4 y, además, guardan la línea de tiempo con tus cortes. Si quieres publicar rápido, usas el archivo de programa; si quieres pulir un corte o sacar un plano vertical para TikTok/Shorts de un invitado concreto, tienes su cámara intacta en alta calidad."
+      ],
+      "callout": {
+        "label": "Nota sobre cableado HDMI",
+        "text": "Todos estos mezcladores trabajan a 1080p60 máximo por entrada. Configura tus cámaras para sacar señal limpia (Clean HDMI, sin iconos de batería en pantalla) a 1080p25/30/50/60 y usa cables HDMI de menos de 5 metros (o HDMI de fibra óptica si superas los 7 metros)."
+      }
+    },
+    {
+      "id": "audio-en-switchers-hdmi",
+      "heading": "Cómo resolver el audio XLR y evitar desfase labial",
+      "paragraphs": [
+        "Excepto el RødeCaster Video (que integra previos XLR reales), la mayoría de switchers HDMI solo incluyen entradas de audio de línea por minijack de 3,5 mm. Eso significa que tus micrófonos XLR deben pasar primero por una interfaz o consola de audio (como una Scarlett, Vocaster o RødeCaster Pro II) y salir por línea hacia el switcher.",
+        "Además, el procesamiento de vídeo añade siempre entre 1 y 3 fotogramas de retardo respecto al audio analógico. Tanto los Blackmagic ATEM Mini (en su software ATEM Software Control) como el RødeCaster Video permiten añadir unos milisegundos de retardo (Audio Delay, normalmente entre 30 y 80 ms) para clavar la sincronía labial desde el primer segundo."
+      ]
+    },
+    {
+      "id": "limites-resolucion-4k",
+      "heading": "¿Hace falta un mezclador 4K para videopodcast?",
+      "paragraphs": [
+        "Para emitir en directo y subir podcasts largos a YouTube o Spotify Video, 1080p60 con buena iluminación y óptica nítida es más que suficiente y evita archivos gigantescos de cientos de gigabytes por episodio. Si necesitas reencuadrar en 4K para sacar planos verticales, la solución más económica sigue siendo usar un ATEM Mini Pro estándar para tu realización y activar la grabación interna en 4K dentro de las tarjetas SD de tus cámaras cuando haga falta."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué mezclador multicámara HDMI comprar según tu estudio",
+    "paragraphs": [
+      "Si ya tienes una interfaz o consola de audio XLR y grabas con 2 a 4 cámaras buscando la máxima agilidad en postproducción, el Blackmagic ATEM Mini Pro ISO es la compra más rentable del mercado: el archivo de proyecto para DaVinci Resolve se amortiza en el primer mes de trabajo.",
+      "Si estás montando el estudio desde cero sin operador de cámara y quieres un único equipo que gestione micrófonos XLR, micrófonos inalámbricos y cambio automático de cámaras según quién hable, el RødeCaster Video justifica su precio por la simplicidad de uso. Y si solo quieres emitir en directo hacia OBS con un presupuesto contenido, el ATEM Mini Pro estándar o el Feelworld LIVEPRO L1 V1 cumplen perfectamente."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo conectar cámaras 4K a un Blackmagic ATEM Mini Pro o RødeCaster Video?",
+      "answer": "La mayoría de cámaras 4K permiten configurar la salida HDMI en 1080p desde el menú de cámara (o aceptan bajada de escala automática en algunos modelos, aunque es más estable fijar la salida de la cámara en 1080p para evitar incompatibilidades)."
+    },
+    {
+      "question": "¿Necesito un ordenador potente para usar un ATEM Mini Pro ISO?",
+      "answer": "No para grabar. El ATEM Mini Pro ISO graba las 4 pistas y la mezcla directamente en un disco duro SSD conectado por USB-C sin usar la CPU del ordenador. Solo necesitarás un ordenador para editar después o si quieres abrir el panel de control avanzado."
+    },
+    {
+      "question": "¿Puedo sacar planos verticales (9:16) para Reels y Shorts desde un switcher HDMI?",
+      "answer": "Los switchers graban en horizontal 16:9, pero si grabas en modo ISO con cámaras individuales limpias puedes recortar cada plano en vertical en DaVinci Resolve o Premiere sin que aparezcan rótulos ni transiciones del directo."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-camaras-videopodcast-4k",
+    "mejores-webcams-4k-podcast-streaming",
+    "mejores-capturadoras-video-hdmi-videopodcast",
+    "como-configurar-obs-studio-videopodcast",
+    "mejores-microfonos-podcast",
+    "mejores-microfonos-inalambricos-solapa-podcast"
+  ]
+}

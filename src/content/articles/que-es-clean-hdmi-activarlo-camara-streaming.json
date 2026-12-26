@@ -1,0 +1,198 @@
+{
+  "id": 51,
+  "slug": "que-es-clean-hdmi-activarlo-camara-streaming",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "camaras-capturadoras-videopodcast",
+  "title": "Qué Es la Salida Clean HDMI y Cómo Activarla en tu Cámara",
+  "metaDescription": "Guía para quitar iconos, cuadros de enfoque y apagado automático en cámaras Sony, Canon y Panasonic al conectarlas a una capturadora.",
+  "primaryKeyword": "que es clean hdmi como activarlo camara",
+  "secondaryKeywords": [
+    "que es clean hdmi como activarlo camara guia",
+    "que es clean hdmi como activarlo camara estudio podcast",
+    "camaras capturadoras videopodcast"
+  ],
+  "searchIntentSummary": "Intención educativa y técnica paso a paso para resolver: que es clean hdmi como activarlo camara.",
+  "amazonBrandsModels": [],
+  "gearSpecBadge": {
+    "category": "Señal de Vídeo Sin Comprimir",
+    "connectivity": "HDMI / Micro HDMI / Mini HDMI hacia Capturadora USB",
+    "gainOrResolution": "1080p60 o 4K30 YUV 4:2:2 sin iconos OSD",
+    "idealRoom": "Setups con OBS Studio, ATEM Mini o grabadores externos",
+    "keyAlert": "Sin alimentación continua por Dummy Battery y ajuste térmico alto, la cámara se apagará a los 30 minutos"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-26",
+  "publishedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "readTime": "6 min de lectura",
+  "wordCount": 1166,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La salida Clean HDMI (HDMI limpio) es la capacidad de una cámara para enviar señal de vídeo en directo sin superponer iconos de batería, histogramas, parámetros ni cuadros de enfoque en la pantalla externa. Se activa deshabilitando la visualización de información HDMI en el menú de ajustes y conectando la cámara a una capturadora de vídeo.",
+  "comparisonTable": {
+    "caption": "Rutas exactas de menú para activar Clean HDMI y evitar apagados por marca",
+    "headers": [
+      "Marca de cámara",
+      "Ajuste Clean HDMI",
+      "Evitar cuadro de enfoque",
+      "Desactivar autoapagado"
+    ],
+    "rows": [
+      [
+        "Sony Alpha / ZV",
+        "Ajustes > Salida HDMI > Visualiz. Info. HDMI: Desactivar",
+        "Desactivar Pre-AF o usar modo Vídeo sin rastreo táctil visible",
+        "Temp. Apagado Auto: Alto + Ahorro energía: 30 min o Off"
+      ],
+      [
+        "Canon EOS R / M",
+        "Menú Disparo > Visualiz. info. HDMI: Limpio / Sin info",
+        "Desactivar Servo AF película si muestra marco en modo foto",
+        "Modo Eco: Desact. + Descon. auto: Desactivar"
+      ],
+      [
+        "Panasonic Lumix",
+        "Menú Vídeo > Salida Grab. HDMI > Visualiz. Info: OFF",
+        "Modo enfoque AF continuo limpio (en modo C-Movie)",
+        "Modo Económico > Reposo: OFF"
+      ],
+      [
+        "Fujifilm X",
+        "Config. > Config. Pantalla > Config. HDMI > Salida Info: OFF",
+        "Modo Película dedicado",
+        "Gest. Energía > Apagado Auto: OFF"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Elgato Cam Link 4K",
+      "badge": "Receptor Clean HDMI",
+      "bestFor": "Recibir la señal Clean HDMI de cualquier cámara sin espejo y convertirla en fuente de webcam 4K.",
+      "category": "Capturadora HDMI a USB",
+      "connectivity": "HDMI 2.0 entrada · USB 3.0 tipo A",
+      "keySpecHighlight": "4K30 / 1080p60 sin compresión · Plug & Play",
+      "priceRange": "110 € – 130 €",
+      "keySpecs": [
+        "Procesa señales 1080p60 y 4K30 limpias procedentes de Sony, Canon o Lumix",
+        "Sin límite de grabación por software ni marcas de agua",
+        "Compatible con OBS Studio, Zoom, Riverside y StreamYard"
+      ],
+      "pros": [
+        "No requiere configuración compleja ni tarjetas PCIe internas",
+        "Calidad muy superior a la conexión directa por cable USB-C de cámara"
+      ],
+      "cons": [
+        "Necesitas un cable adaptador de Micro o Mini HDMI según tu cámara"
+      ],
+      "analysis": "De nada sirve activar el Clean HDMI en tu cámara si no cuentas con una capturadora capaz de ingerir esa señal YUV sin comprimirla en exceso; este modelo es el estándar de compatibilidad para videopodcasts.",
+      "queryES": "Elgato Cam Link 4K capturadora",
+      "queryUS": "Elgato Cam Link 4K capture card"
+    },
+    {
+      "name": "UGREEN Cable Micro HDMI a HDMI 4K 60Hz",
+      "badge": "Cableado Fiable",
+      "bestFor": "Conectar cámaras compactas con puerto Micro HDMI (como Sony ZV-E10 o Alpha) a la capturadora sin cortes.",
+      "category": "Cable de Vídeo Blindado",
+      "connectivity": "Micro HDMI (Tipo D) a HDMI estándar (Tipo A)",
+      "keySpecHighlight": "Ancho de banda 18 Gbps · 4K@60Hz · Trenzado",
+      "priceRange": "11 € – 16 €",
+      "keySpecs": [
+        "Soporta resolución 4K a 60 Hz y 1080p sin pérdida de paquetes",
+        "Conectores chapados en oro y cubierta trenzada resistente a dobleces",
+        "Blindaje triple contra interferencias electromagnéticas de escritorio"
+      ],
+      "pros": [
+        "Evita pantallazos negros intermitentes comunes en adaptadores baratos",
+        "Longitud ideal de 2 metros para llegar del trípode al ordenador"
+      ],
+      "cons": [
+        "El conector Micro HDMI sigue siendo delicado si recibe tirones"
+      ],
+      "analysis": "La mayoría de fallos de señal en configuraciones Clean HDMI se deben a adaptadores rígidos cortos que fuerzan el puerto de la cámara. Usar un cable directo bien blindado y sujetarlo al trípode elimina desconexiones.",
+      "queryES": "UGREEN cable Micro HDMI a HDMI 4K",
+      "queryUS": "UGREEN Micro HDMI to HDMI cable 4K"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencia-clean-hdmi-vs-usb",
+      "heading": "Por qué usar Clean HDMI en lugar del modo webcam por USB-C",
+      "level": 2,
+      "paragraphs": [
+        "Casi todas las cámaras modernas permiten conectarse por USB-C para funcionar como webcam mediante software del fabricante o estándar UVC. Sin embargo, esa vía suele limitar la resolución a 720p o 1080p muy comprimido, recorta el sensor o genera retrasos en el enfoque cuando la CPU trabaja al máximo.",
+        "La salida Clean HDMI entrega la señal de vídeo directamente desde el procesador de imagen hacia una capturadora externa o mezclador (como un ATEM Mini). Obtienes 1080p60 o 4K nítido, latencia mínima, color completo y cero sobrecarga de procesamiento en el ordenador."
+      ]
+    },
+    {
+      "id": "sony-canon-panasonic-pasos",
+      "heading": "Cómo quitar iconos y cuadros de enfoque en Sony, Canon y Panasonic",
+      "level": 2,
+      "paragraphs": [
+        "El error más frecuente tras conectar el cable HDMI es ver el nivel de batería, el valor de ISO y el recuadro verde de enfoque flotando sobre tu cara en OBS. Para evitarlo, debes entrar en el menú de red o configuración de salida y desactivar la superposición de información (OSD).",
+        "En Sony, desactiva Visualización de Info. HDMI y asegúrate de girar el dial a modo Película para que la relación de aspecto sea 16:9 completa sin barras negras laterales. En Canon, cambia Visualiz. info. HDMI a Limpio y comprueba que no esté en modo Live View de fotografía, donde el recuadro blanco de enfoque suele quedarse fijo en algunas series antiguas."
+      ],
+      "callout": {
+        "label": "Truco en cámaras sin menú Clean HDMI",
+        "text": "En modelos antiguos de Canon o Nikon que no ofrecen Clean HDMI nativo en modo foto, a veces basta con pulsar el botón INFO varias veces hasta ocultar los iconos o cambiar el dial físicamente a modo Vídeo."
+      }
+    },
+    {
+      "id": "apagado-automatico-y-temperatura",
+      "heading": "Evitar el apagado automático a los 30 minutos y el sobrecalentamiento",
+      "level": 2,
+      "paragraphs": [
+        "Muchas cámaras vienen configuradas de fábrica para entrar en reposo tras 2 o 5 minutos si no pulsas el botón de grabación en la tarjeta SD. Durante un videopodcast donde solo capturas por HDMI, esto apagará tu cámara en mitad de la entrevista.",
+        "Busca el ajuste de Ahorro de energía o Desconexión automática y fíjalo en Desactivado (o el máximo disponible). Además, en cámaras Sony y Canon activa el límite térmico en Alto, abre la pantalla abatible lateralmente para disipar calor del cuerpo y no grabes internamente en la tarjeta SD si ya estás grabando en OBS."
+      ]
+    },
+    {
+      "id": "alimentacion-continua-dummy-battery",
+      "heading": "Alimentación continua: Dummy Battery frente a USB-C Power Delivery",
+      "level": 2,
+      "paragraphs": [
+        "Una batería estándar dura entre 45 y 75 minutos enviando señal HDMI continua. Si tus episodios superan la hora, necesitas alimentación externa ininterrumpida para no quedarte a oscuras en el clímax de la charla.",
+        "Tienes dos opciones: alimentar la cámara por USB-C PD (si tu modelo soporta carga en uso y entrega al menos 27W–30W constantes) o utilizar una batería falsa (Dummy Battery) conectada a la red eléctrica. La batería falsa mantiene la cámara más fresca porque no genera calor de carga interna dentro de la empuñadura."
+      ]
+    },
+    {
+      "id": "proteger-puerto-micro-hdmi",
+      "heading": "Protección física del puerto y verificación de espacio de color",
+      "level": 2,
+      "paragraphs": [
+        "Los puertos Micro HDMI son frágiles y un simple tirón accidental del cable puede arrancar las soldaduras de la placa base. Enrolla siempre un bucle de holgura del cable HDMI alrededor del cabezal del trípode o usa una jaula (cage) con abrazadera para que el peso nunca cuelgue del conector.",
+        "Por último, verifica en OBS Studio dentro de las propiedades de la capturadora que el Espacio de color coincida (habitualmente 709 y rango de color Parcial o Limitado) para que los negros no se vean lavados ni aplastados."
+      ],
+      "bullets": [
+        "Comprueba la resolución de salida HDMI en la cámara (1080p o 2160p) antes de abrir OBS.",
+        "Desactiva el envío de audio por HDMI si ya grabas tus micrófonos por interfaz USB."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo sacar Clean HDMI sin insertar una tarjeta SD en la cámara?",
+      "answer": "Sí. Para enviar señal limpia a una capturadora no necesitas tarjeta de memoria ni pulsar el botón REC de la cámara, lo que además reduce drásticamente el calentamiento del equipo."
+    },
+    {
+      "question": "¿Por qué veo barras negras a los lados de mi imagen Clean HDMI en OBS?",
+      "answer": "Ocurre cuando la cámara está en modo Fotografía (relación 3:2) en lugar de modo Vídeo (16:9). Gira el dial superior de la cámara al icono de cámara de cine para rellenar todo el lienzo."
+    },
+    {
+      "question": "¿El puerto HDMI de mi cámara lleva también audio?",
+      "answer": "La mayoría sí transmiten audio PCM por HDMI, pero en videopodcast es mejor silenciar esa pista en OBS y capturar la voz directamente desde tus micrófonos XLR o USB para evitar retrasos."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-camaras-videopodcast-4k",
+    "mejores-webcams-4k-podcast-streaming",
+    "mejores-capturadoras-video-hdmi-videopodcast",
+    "sony-zv-e10-ii",
+    "mejores-microfonos-podcast",
+    "mejores-microfonos-inalambricos-solapa-podcast"
+  ]
+}

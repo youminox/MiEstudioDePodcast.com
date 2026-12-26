@@ -1,0 +1,199 @@
+{
+  "id": 41,
+  "slug": "que-es-mix-minus-grabar-llamadas-podcast",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "microfonos-inalambricos-grabadoras",
+  "title": "Qué Es Mix-Minus y Cómo Grabar Llamadas sin Eco de Retorno",
+  "metaDescription": "Aprende a configurar Mix-Minus por hardware o software para entrevistar invitados por teléfono, WhatsApp o Zoom sin que escuchen su propia voz.",
+  "primaryKeyword": "que es mix minus grabar llamadas podcast",
+  "secondaryKeywords": [
+    "que es mix minus grabar llamadas podcast guia",
+    "que es mix minus grabar llamadas podcast estudio podcast",
+    "microfonos inalambricos grabadoras"
+  ],
+  "searchIntentSummary": "Intención educativa y técnica paso a paso para resolver: que es mix minus grabar llamadas podcast.",
+  "amazonBrandsModels": [],
+  "gearSpecBadge": {
+    "category": "Enrutamiento de Señal sin Retorno (N-1)",
+    "connectivity": "Bus AUX / USB-C Dual / Entrada TRRS / Bluetooth",
+    "gainOrResolution": "Retorno limpio a latencia cero · Cero eco de línea",
+    "idealRoom": "Estudios con llamadas en directo por teléfono, WhatsApp o Discord",
+    "keyAlert": "Si devuelves al invitado su propia voz por el bus de salida, escuchará un eco retardado que le impedirá hablar"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-26",
+  "publishedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "readTime": "6 min de lectura",
+  "wordCount": 1186,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Mix-Minus (o envío N-1) es una técnica de enrutamiento de audio que envía a un invitado remoto toda la mezcla del estudio —tu micrófono, copresentadores y efectos— excepto su propia voz. Así evitas que el invitado escuche su voz rebotada con 150–400 ms de retardo durante llamadas por teléfono, WhatsApp, Discord o Zoom.",
+  "comparisonTable": {
+    "caption": "Formas de implementar Mix-Minus según el equipo de tu estudio",
+    "headers": [
+      "Método",
+      "Equipo necesario",
+      "Dificultad de ajuste",
+      "Pistas separadas"
+    ],
+    "rows": [
+      [
+        "Consola de podcast dedicada",
+        "RØDECaster, Vocaster o PodTrak P4",
+        "Automático (Plug & Play)",
+        "Sí (multipista en SD o USB)"
+      ],
+      [
+        "Mesa analógica con AUX Send",
+        "Mezcladora con envío Aux + interfaz",
+        "Media (requiere cableado físico)",
+        "Limitada (mezcla estéreo o 2 pistas)"
+      ],
+      [
+        "Software virtual (PC/Mac)",
+        "VoiceMeeter Banana / Loopback Mac",
+        "Alta (enrutamiento por buses)",
+        "Sí (grabación en DAW)"
+      ],
+      [
+        "Interfaz básica sin AUX",
+        "Requiere truco de paneo L/R",
+        "Media-Alta (solo mono)",
+        "Sí (izquierda tú / derecha invitado)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Røde RØDECaster Duo",
+      "badge": "Mix-Minus Automático Integrado",
+      "bestFor": "Estudios de 1 o 2 locutores presenciales que integran llamadas telefónicas o de Discord sin cables extra.",
+      "category": "Consola de Producción Podcast",
+      "connectivity": "2x XLR + Dual USB-C + Bluetooth",
+      "keySpecHighlight": "Mix-Minus automático por USB y Bluetooth",
+      "priceRange": "480 € – 530 €",
+      "keySpecs": [
+        "Dos puertos USB-C independientes (uno para DAW y otro para llamadas/chat)",
+        "Bluetooth bidireccional de alta calidad con circuito Mix-Minus automático",
+        "Previos Revolution de 76 dB y grabación multipista en tarjeta microSD"
+      ],
+      "pros": [
+        "Cero configuración compleja: conectas el móvil o Zoom y el retorno ya viene limpio",
+        "Permite lanzar jingles de los pads y que el invitado los escuche en tiempo real"
+      ],
+      "cons": [
+        "Inversión elevada si solo necesitas grabar llamadas esporádicas"
+      ],
+      "analysis": "Resuelve en segundos uno de los mayores dolores de cabeza de la radio y el podcasting. Al asignar la llamada al canal USB Chat o Bluetooth, su DSP resta automáticamente ese canal del envío de vuelta.",
+      "queryES": "Rode Rodecaster Duo consola podcast",
+      "queryUS": "Rode Rodecaster Duo podcast console"
+    },
+    {
+      "name": "Focusrite Vocaster Two",
+      "badge": "Interfaz Compacta con Entrada Móvil",
+      "bestFor": "Creadores que entrevistan por teléfono o WhatsApp mediante cable y buscan sencillez total.",
+      "category": "Interfaz de Audio para Podcast",
+      "connectivity": "2x XLR + TRRS Teléfono + Bluetooth",
+      "keySpecHighlight": "Entrada TRRS dedicada con Mix-Minus",
+      "priceRange": "155 € – 195 €",
+      "keySpecs": [
+        "Dos previos XLR con 70 dB de ganancia limpia para micrófonos dinámicos",
+        "Puerto TRRS de 3,5 mm y receptor Bluetooth para enlazar smartphones",
+        "Función Loopback y Mix-Minus interno transparente para el usuario"
+      ],
+      "pros": [
+        "Tamaño portátil ideal para llevar en mochila junto al portátil",
+        "Graba la voz del invitado telefónico en un canal independiente del tuyo"
+      ],
+      "cons": [
+        "En teléfonos modernos sin jack 3,5 mm exige adaptador USB-C/Lightning oficial"
+      ],
+      "analysis": "Sustituye a toda una mesa de mezclas tradicional cuando tu objetivo es meter llamadas de teléfono o notas de voz en tu podcast sin configurar buses auxiliares.",
+      "queryES": "Focusrite Vocaster Two interfaz podcast",
+      "queryUS": "Focusrite Vocaster Two podcast interface"
+    }
+  ],
+  "sections": [
+    {
+      "id": "que-es-exactamente-mix-minus",
+      "heading": "Qué significa N-1 o Mix-Minus y por qué sin él es imposible entrevistar",
+      "level": 2,
+      "paragraphs": [
+        "En ingeniería de broadcast, una mezcla completa contiene N fuentes de sonido: tu micrófono, el de tu compañero, la música de cabecera y el audio del invitado que llama por teléfono. Si envías esa mezcla completa de vuelta a la línea telefónica, el invitado escucha su propia voz retrasada entre 150 y 400 milisegundos por el viaje de ida y vuelta en la red.",
+        "Escuchar tu propia voz con un retardo de un cuarto de segundo provoca un bloqueo cognitivo inmediato (efecto Lee): la persona empieza a tartamudear, baja el ritmo y acaba pidiendo parar la grabación. Mix-Minus significa literalmente «toda la mezcla menos una señal» (N-1): el invitado escucha todo lo que ocurre en tu estudio, menos a sí mismo."
+      ]
+    },
+    {
+      "id": "mix-minus-consola-analogica-aux",
+      "heading": "Cómo cablear un Mix-Minus en cualquier mesa de mezclas con salida AUX",
+      "level": 2,
+      "paragraphs": [
+        "Si utilizas una mesa analógica clásica (como una Mackie, Yamaha MG o Behringer Xenyx), no conectes el retorno del teléfono a la salida principal Main Out. Necesitas un bus auxiliar independiente marcado como AUX Send, FX Send o MON.",
+        "Conecta los micrófonos del estudio en los canales 1 y 2, y la salida de auriculares del teléfono o del segundo ordenador en el canal 3. En la mesa, gira hacia la derecha el potenciómetro AUX de los canales 1 y 2 (y de la música si hay), pero deja el potenciómetro AUX del canal 3 completamente cerrado a cero."
+      ],
+      "bullets": [
+        "Salida física AUX Send de la mesa -> Entrada de micrófono del teléfono (adaptador TRRS) o interfaz del ordenador de llamadas.",
+        "Salida Main Out de la mesa -> Grabadora o entrada principal de tu ordenador para capturar la conversación completa.",
+        "Resultado: tú escuchas todo por auriculares, pero al teléfono solo regresa el bus AUX sin su propio canal."
+      ]
+    },
+    {
+      "id": "mix-minus-consolas-podcast-modernas",
+      "heading": "Mix-Minus automático en consolas modernas de podcast",
+      "level": 2,
+      "paragraphs": [
+        "Las consolas diseñadas específicamente para podcasting eliminaron el cableado manual gracias a procesadores DSP internos. Equipos como la RØDECaster Pro II, RØDECaster Duo, Zoom PodTrak P4 o Focusrite Vocaster detectan cuando conectas un smartphone por TRRS, Bluetooth o el segundo puerto USB-C.",
+        "Internamente crean un bus N-1 dedicado para esa entrada: si lanzas un efecto de sonido o habla un segundo invitado presencial, la persona al otro lado del teléfono lo escucha al instante, mientras su propia señal queda aislada de su retorno y grabada en una pista independiente en la tarjeta SD."
+      ]
+    },
+    {
+      "id": "mix-minus-por-software-obs-voicemeeter",
+      "heading": "Cómo montar un Mix-Minus virtual por software sin mesa física",
+      "level": 2,
+      "paragraphs": [
+        "Si solo tienes una interfaz sencilla de 1 o 2 entradas y grabas llamadas desde el mismo ordenador (por Discord, WhatsApp Desktop o Telegram), puedes construir un Mix-Minus digital mediante enrutamiento virtual.",
+        "En Windows, VoiceMeeter Banana ofrece dos buses virtuales (B1 y B2). Envías tu micrófono físico a B1 y B2, pero la entrada del cable virtual donde suena Discord la envías únicamente a B1 (que va hacia tu grabador/OBS) y la desactivas en B2 (que es el micrófono seleccionado dentro de Discord). En macOS, la aplicación Loopback de Rogue Amoeba permite crear exactamente ese mismo puente visual en dos clics."
+      ],
+      "callout": {
+        "label": "Nota sobre Zoom y Discord",
+        "text": "Aunque las apps de videollamada integran cancelación de eco por software, esta suele recortar frecuencias cuando ambos habláis a la vez. Un Mix-Minus real suena mucho más natural y evita cortes."
+      }
+    },
+    {
+      "id": "errores-tipicos-enrutamiento",
+      "heading": "Los 3 errores clásicos al probar llamadas en directo",
+      "level": 2,
+      "paragraphs": [
+        "El error número uno es dejar abierto el envío auxiliar del canal de la llamada aunque sea un milímetro: genera un pitido agudo de retroalimentación (feedback loop) que puede dañar tus oídos si llevas auriculares altos.",
+        "El segundo error habitual es usar adaptadores de jack TRS normales (dos rayas negras) en lugar de TRRS (tres rayas negras) al conectar un móvil por cable: sin el cuarto anillo de micrófono, el teléfono no recibirá nada de tu mesa. Por último, recuerda activar el modo Pre-Fader si tu mesa lo permite, o no bajar el fader de tu micro mientras hablas con el invitado."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Zoom y Skype no hacen ya cancelación de eco automática sin Mix-Minus?",
+      "answer": "Sí aplican cancelación de eco cuando usas un micrófono USB directo, pero si metes una mesa de mezclas o interfaz con varias entradas enviando toda la mezcla por la misma salida, la cancelación de Zoom falla o mutila tu voz cada vez que el invitado respira."
+    },
+    {
+      "question": "¿Puedo hacer Mix-Minus con una interfaz básica como la Focusrite Scarlett 2i2?",
+      "answer": "Con la 2i2 de 3.ª o 4.ª generación no tienes bus AUX físico independiente, pero en macOS o Windows puedes lograrlo por software usando Loopback/VoiceMeeter y usando los auriculares de la interfaz solo para monitorización."
+    },
+    {
+      "question": "¿Es mejor conectar el teléfono por Bluetooth o por cable TRRS?",
+      "answer": "El cable TRRS (o conexión USB-C directa en ordenadores) ofrece mayor estabilidad y menos compresión que el perfil de llamadas Bluetooth HFP, aunque Bluetooth es comodísimo para llamadas rápidas improvisadas."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-microfonos-inalambricos-solapa-podcast",
+    "mejores-grabadoras-portatiles-podcast",
+    "dji-mic-2",
+    "rode-wireless-pro",
+    "mejores-microfonos-podcast",
+    "mejores-interfaces-audio-podcast"
+  ]
+}

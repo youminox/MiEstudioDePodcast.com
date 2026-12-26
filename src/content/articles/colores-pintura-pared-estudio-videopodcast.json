@@ -1,0 +1,197 @@
+{
+  "id": 272,
+  "slug": "colores-pintura-pared-estudio-videopodcast",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "iluminacion-estudio-podcast",
+  "title": "Mejores Colores de Pintura para un Estudio de Videopodcast",
+  "metaDescription": "Acabado ultra mate anti-brillos y paleta recomendada (carbón suave, gris cálido, verde salvia o arena) según el tono de tu programa.",
+  "primaryKeyword": "mejor color pintar pared estudio podcast video",
+  "secondaryKeywords": [
+    "mejor color pintar pared estudio podcast video guia",
+    "mejor color pintar pared estudio podcast video estudio podcast",
+    "iluminacion estudio podcast"
+  ],
+  "searchIntentSummary": "Intención educativa y técnica paso a paso para resolver: mejor color pintar pared estudio podcast video.",
+  "amazonBrandsModels": [],
+  "gearSpecBadge": {
+    "category": "Diseño Escenográfico e Iluminación",
+    "connectivity": "Compatible con esquemas LED bicolor y RGB",
+    "gainOrResolution": "Acabado ultra mate < 5 % de brillo especular (LRV 15–45)",
+    "idealRoom": "Habitaciones y despachos para grabación de videopodcast 4K",
+    "keyAlert": "Evita el blanco puro y las pinturas satinadas o plásticas brillantes"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-11",
+  "publishedAt": "2027-04-11",
+  "updatedAt": "2027-04-11",
+  "readTime": "6 min de lectura",
+  "wordCount": 1138,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El mejor color para pintar la pared de un estudio de videopodcast es un tono medio-oscuro con acabado ultra mate (menos del 5 % de brillo), como gris carbón suave, gris cálido (greige), verde salvia apagado o azul pizarra. Estos colores absorben el exceso de luz rebotada, evitan manchas especulares en cámara y hacen que tu rostro destaque con naturalidad sin contaminar el tono de piel.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica de colores y acabados de pared para cámara",
+    "headers": [
+      "Color / Tono",
+      "LRV aproximado",
+      "Efecto en cámara y piel",
+      "Tipo de programa ideal"
+    ],
+    "rows": [
+      [
+        "Gris carbón suave (Anthracite)",
+        "12 – 20",
+        "Máxima profundidad y contraste; absorbe luz parásita",
+        "Tecnología, entrevistas nocturnas, true crime"
+      ],
+      [
+        "Gris cálido / Topo (Greige)",
+        "32 – 42",
+        "Neutro equilibrado; no tiñe la piel ni el balance de blancos",
+        "Negocios, divulgación general, marca personal"
+      ],
+      [
+        "Verde salvia apagado",
+        "28 – 38",
+        "Orgánico y relajado; complementa bien tonos de piel cálidos",
+        "Bienestar, entrevistas largas, estilo de vida"
+      ],
+      [
+        "Azul petróleo / Pizarra",
+        "15 – 25",
+        "Elegante y corporativo; acepta acentos ámbar o cálidos",
+        "Finanzas, análisis político, actualidad"
+      ],
+      [
+        "Arena / Terracota suave",
+        "38 – 48",
+        "Cercano y luminoso sin llegar a quemar altas luces",
+        "Cultura, diseño, charlas creativas diurnas"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Bruguer Ultra Mate Pintura Plástica Paredes",
+      "badge": "Acabado Sin Reflejos",
+      "bestFor": "Paredes de fondo en estudios con focos LED frontales y tubos RGB cercanos.",
+      "category": "Pintura Interior Ultra Mate",
+      "connectivity": "Aplicación a rodillo de microfibra",
+      "keySpecHighlight": "Brillo especular < 3 % · Lavable",
+      "priceRange": "30 € – 55 €",
+      "keySpecs": [
+        "Acabado mate profundo que elimina los brillos directos de ventanas o softboxes",
+        "Excelente cubrición en dos manos sobre gotelé fino o pared lisa",
+        "Base al agua con bajo olor para aplicar en habitaciones cerradas"
+      ],
+      "pros": [
+        "Evita los puntos calientes de luz cuando colocas una lámpara práctica cerca de la pared",
+        "No altera el balance de blancos automático ni genera dominantes plásticas"
+      ],
+      "cons": [
+        "Los tonos muy oscuros marcan más los roces si apoyas trípodes o muebles"
+      ],
+      "analysis": "Más importante que el pigmento exacto es el grado de brillo de la pintura. Una pintura mate profunda reduce la reflexión especular frente a los focos LED del set, logrando que la cámara lea una textura uniforme y cinematográfica.",
+      "queryES": "pintura pared ultra mate gris oscuro interior",
+      "queryUS": "ultra flat matte interior wall paint charcoal gray"
+    },
+    {
+      "name": "X-Rite ColorChecker Passport Video",
+      "badge": "Control de Color",
+      "bestFor": "Creadores que pintan el estudio y quieren clavar los tonos de piel desde el primer día.",
+      "category": "Carta de Color y Balance",
+      "connectivity": "Uso físico frente a cámara antes de grabar",
+      "keySpecHighlight": "Parches de piel y escala de grises 18 %",
+      "priceRange": "115 € – 140 €",
+      "keySpecs": [
+        "Carta plegable resistente con parches específicos para vídeo Rec.709",
+        "Tarjeta de gris neutro al 18 % para ajustar la exposición y el balance de blancos",
+        "Compatible con perfiles de DaVinci Resolve y Premiere Pro"
+      ],
+      "pros": [
+        "Compensa al instante cualquier ligera dominante cálida o fría de la nueva pintura",
+        "Ahorra horas de corrección de color entre episodios y cámaras distintas"
+      ],
+      "cons": [
+        "Inversión enfocada a quien edita color manualmente en lugar de usar modo automático"
+      ],
+      "analysis": "Incluso con una pared neutra, la luz que rebota hacia el techo o las paredes laterales cambia la temperatura del set. Medir con una carta de gris neutro tras pintar garantiza que tu piel se vea fiel en cualquier monitor.",
+      "queryES": "Calibrite ColorChecker Passport Video",
+      "queryUS": "Calibrite ColorChecker Passport Video"
+    }
+  ],
+  "sections": [
+    {
+      "id": "acabado-ultra-mate-y-lrv",
+      "heading": "Por qué el acabado ultra mate importa más que el color exacto",
+      "level": 2,
+      "paragraphs": [
+        "Cuando colocas un foco clave de 60W o unos tubos LED cerca de la pared trasera, una pintura plástica satinada o semimate actúa como un espejo difuso. En la imagen de la cámara aparecen manchas brillantes que distraen al espectador y obligan al sensor a cerrar exposición, oscureciendo tu rostro.",
+        "La regla técnica para videopodcast es elegir siempre pintura con acabado ultra mate o extra mate (reflectancia especular por debajo del 5 %). Además, conviene revisar el valor LRV (Light Reflectance Value, del 0 al 100): para fondos de vídeo funciona mucho mejor un LRV entre 15 y 45 que un blanco estándar de LRV 85."
+      ],
+      "callout": {
+        "label": "Regla del LRV en cámara",
+        "text": "Una pared blanca refleja tanta luz hacia el fondo que aplana la escena y convierte tu rostro en una silueta oscura; bajar a un LRV de 20–35 crea separación tridimensional inmediata."
+      }
+    },
+    {
+      "id": "paleta-recomendada-videopodcast",
+      "heading": "Paleta recomendada: cuatro colores que funcionan siempre en 4K",
+      "level": 2,
+      "paragraphs": [
+        "El gris carbón suave (sin llegar al negro puro) es el comodín de los estudios modernos porque permite modelar el fondo con cualquier luz práctica cálida o RGB sin saturar el sensor. El negro absoluto suele empastar las sombras y generar ruido digital en compresiones de YouTube.",
+        "Si prefieres un ambiente más luminoso y editorial, el gris cálido (greige) o el verde salvia apagado ofrecen una base orgánica que armoniza con madera natural, estanterías con libros y plantas. Para formatos de análisis serio, el azul pizarra aporta sobriedad y combina de maravilla con un punto de luz ámbar a 2700K."
+      ],
+      "bullets": [
+        "Gris carbón suave: ideal si usas iluminación dramática o luces de acento RGB.",
+        "Gris cálido / Topo: el más seguro para mantener tonos de piel naturales.",
+        "Verde salvia apagado: reduce la fatiga visual y evita el aspecto de oficina fría.",
+        "Arena o terracota suave: recomendado en habitaciones pequeñas con poca altura de techo."
+      ]
+    },
+    {
+      "id": "colores-que-debes-evitar",
+      "heading": "Colores prohibidos en un estudio de grabación y por qué fallan",
+      "level": 2,
+      "paragraphs": [
+        "El blanco puro es el error más frecuente en despachos domésticos: rebota luz ambiental sin control hacia las paredes laterales y hace que los algoritmos de compresión de YouTube generen bandas de color (banding) en degradados suaves.",
+        "También conviene evitar rojos intensos, naranjas neón o verdes lima saturados en paredes grandes. Aunque no apuntes un foco directo, la luz clave rebota en la pared y tiñe el contorno de tu cara y tu pelo con una dominante imposible de limpiar limpiamente en postproducción. Si quieres color vivo, resérvalo para una lámpara LED regulable sobre una pared neutra."
+      ]
+    },
+    {
+      "id": "como-pintar-y-probar-iluminacion",
+      "heading": "Cómo probar muestras antes de pintar todo el cuarto",
+      "level": 2,
+      "paragraphs": [
+        "Nunca elijas el color definitivo mirando un catálogo de papel bajo la luz del pasillo. Compra botes de muestra de dos o tres tonos y pinta cartulinas grandes (al menos 60 x 60 cm) para pegarlas en la pared donde irá tu cámara.",
+        "Enciende tus focos reales del estudio a su temperatura habitual (por ejemplo 5600K en la luz clave y 3200K en la práctica del fondo), graba diez segundos de prueba con tu cara en primer plano y revisa el clip en el ordenador. Verás al instante qué tono separa mejor tus hombros y deja tu piel más limpia."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿De qué color conviene pintar el techo de un estudio de podcast?",
+      "answer": "Si el techo entra en el plano de un gran angular o es bajo (menos de 2,5 metros), pintarlo en un gris claro mate o igualarlo al tono medio de la pared reduce mucho los rebotes parásitos hacia arriba sin convertir la sala en una cueva."
+    },
+    {
+      "question": "¿Es mejor pintar la pared de gris oscuro o usar paneles acústicos oscuros?",
+      "answer": "Lo ideal es combinar ambas cosas: pintar la pared en un tono mate medio-oscuro como base uniforme y colocar encima paneles acústicos o listones de madera en las zonas de primeras reflexiones para controlar el eco."
+    },
+    {
+      "question": "¿Puedo usar pintura de pizarra negra en el estudio?",
+      "answer": "La pintura de pizarra suele tener un ligero acabado satinado para permitir borrar la tiza, lo que produce brillos molestos frente a focos LED. Es preferible una pintura plástica ultra mate en gris grafito."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-kits-iluminacion-led-videopodcast",
+    "elgato-key-light",
+    "amaran-100x-s",
+    "amaran-60d-s-vs-godox-sl60iid",
+    "mejores-microfonos-podcast",
+    "mejores-microfonos-inalambricos-solapa-podcast"
+  ]
+}

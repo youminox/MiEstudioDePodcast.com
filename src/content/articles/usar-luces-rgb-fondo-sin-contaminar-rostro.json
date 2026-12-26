@@ -1,0 +1,204 @@
+{
+  "id": 192,
+  "slug": "usar-luces-rgb-fondo-sin-contaminar-rostro",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "iluminacion-estudio-podcast",
+  "title": "Cómo Usar Luces RGB en el Fondo sin Teñir la Cara del Locutor",
+  "metaDescription": "Distancia mínima al fondo, armonías cromáticas (naranja/azul, cálido/ámbar) e intensidad baja para un look moderno y elegante.",
+  "primaryKeyword": "como usar luces rgb fondo estudio sin manchar cara",
+  "secondaryKeywords": [
+    "como usar luces rgb fondo estudio sin manchar cara guia",
+    "como usar luces rgb fondo estudio sin manchar cara estudio podcast",
+    "iluminacion estudio podcast"
+  ],
+  "searchIntentSummary": "Intención educativa y técnica paso a paso para resolver: como usar luces rgb fondo estudio sin manchar cara.",
+  "amazonBrandsModels": [],
+  "gearSpecBadge": {
+    "category": "Técnica de Iluminación para Videopodcast",
+    "connectivity": "Tubos LED RGBWW, paneles y focos con app",
+    "gainOrResolution": "Luz principal CRI ≥ 95 · RGB fondo al 10–25 %",
+    "idealRoom": "Habitaciones con al menos 1,2–1,8 m entre silla y pared",
+    "keyAlert": "Nunca coloques el RGB al 100 % si tu luz principal es débil o estás pegado a la pared"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-02",
+  "publishedAt": "2027-03-02",
+  "updatedAt": "2027-03-02",
+  "readTime": "6 min de lectura",
+  "wordCount": 1237,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para usar luces RGB en el fondo sin teñir la cara del locutor necesitas cumplir tres reglas físicas: separar la silla al menos 1,2 a 1,8 metros de la pared trasera, mantener una luz principal (key light) blanca neutra con CRI alto mucho más potente sobre el rostro que la luz de color, y bajar la intensidad del RGB al 10 %–25 % dirigiendo su haz hacia la pared y nunca hacia la cámara.",
+  "comparisonTable": {
+    "caption": "Parámetros recomendados para separar la iluminación del rostro y el fondo RGB",
+    "headers": [
+      "Variable del estudio",
+      "Configuración problemática",
+      "Configuración recomendada",
+      "Efecto en cámara"
+    ],
+    "rows": [
+      [
+        "Distancia silla-pared",
+        "Menos de 60 cm",
+        "1,2 m a 1,8 m",
+        "Evita que el rebote magenta o azul alcance cuello y mejillas"
+      ],
+      [
+        "Intensidad del RGB",
+        "60 % – 100 %",
+        "10 % – 25 %",
+        "Mantiene saturación limpia sin quemar el sensor ni invadir la piel"
+      ],
+      [
+        "Ratio Key Light / Fondo",
+        "1:1 o inferior",
+        "3:1 o 4:1 a favor del rostro",
+        "El rostro manda en exposición y el fondo queda en segundo plano"
+      ],
+      [
+        "Balance de blancos (WB)",
+        "Automático (AWB)",
+        "Fijo manual (5000K – 5600K)",
+        "Impide que la cámara compense el RGB tiñendo la piel de verde o naranja"
+      ],
+      [
+        "Ángulo del tubo o foco RGB",
+        "Apuntando hacia adelante",
+        "Rasante a la pared (45° o paralelo)",
+        "Crea degradado suave sobre texturas sin derramar luz hacia la mesa"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "amaran PT2c (o Nanlite PavoTube II 6C)",
+      "badge": "Tubo RGBWW Preciso",
+      "bestFor": "Crear degradados limpios en la pared trasera o esconderse tras una estantería sin parpadeos en cámara.",
+      "category": "Tubo LED RGBWW",
+      "connectivity": "USB-C, DMX inalámbrico, App Sidus Link",
+      "keySpecHighlight": "CRI 95 / TLCI 98 · Batería interna",
+      "priceRange": "120 € – 175 €",
+      "keySpecs": [
+        "Espectro RGBWW completo con ajuste preciso de tono (Hue), saturación e intensidad desde el 1 %",
+        "Regulación sin flicker hasta frecuencias altas de obturación para grabación 4K/60 fps",
+        "Imanes integrados y roscas 1/4-20 para fijarlo en estanterías, pies o esquinas"
+      ],
+      "pros": [
+        "Permite bajar al 5 %–15 % sin saltos de brillo ni cambios raros de color",
+        "Incluye baterías internas para ocultar el tubo sin cables a la vista"
+      ],
+      "cons": [
+        "Los tubos de 60 cm cubren menos superficie si tienes una pared muy ancha"
+      ],
+      "analysis": "A diferencia de las tiras LED domésticas baratas que producen parpadeos y tonos verdosos en la piel al rebotar, un tubo RGBWW profesional como el amaran PT2c o el Nanlite PavoTube II 6C permite controlar con exactitud la saturación y la intensidad desde el 1 %, evitando que el color invada la zona del locutor.",
+      "queryES": "Nanlite PavoTube II 6C tubo led rgb",
+      "queryUS": "Nanlite PavoTube II 6C RGB LED tube"
+    },
+    {
+      "name": "Govee Barra LED RGBIC",
+      "badge": "Opción Económica",
+      "bestFor": "Decorar esquinas o detrás del monitor en escritorios pequeños.",
+      "category": "Iluminación Ambiental RGBIC",
+      "connectivity": "Wi-Fi, Bluetooth, App móvil",
+      "keySpecHighlight": "Múltiples zonas · Difusor mate",
+      "priceRange": "45 € – 85 €",
+      "keySpecs": [
+        "Proyecta varios colores suaves en una misma pared",
+        "Difusor frontal mate sin puntos LED visibles",
+        "Regulación de brillo desde app móvil"
+      ],
+      "pros": [
+        "Fácil de ocultar detrás de plantas o monitores",
+        "Precio accesible para dar profundidad al fondo"
+      ],
+      "cons": [
+        "Menor fidelidad cromática y sin batería integrada"
+      ],
+      "analysis": "Para estudios domésticos con presupuesto contenido, las barras RGBIC con difusor cumplen si las colocas apuntando directo a la pared trasera por debajo del 20 % de brillo.",
+      "queryES": "Govee barras luz led rgbic escritorio",
+      "queryUS": "Govee RGBIC light bars desk"
+    }
+  ],
+  "sections": [
+    {
+      "id": "ley-inversa-cuadrado-distancia",
+      "heading": "La física del rebote: distancia mínima entre silla y pared",
+      "level": 2,
+      "paragraphs": [
+        "La física del rebote explica el fallo más común en videopodcasts domésticos: pegar la silla a 30 centímetros de la pared trasera y encender una luz azul detrás. Por la ley de la inversa del cuadrado, la luz que rebota en una pared clara conserva mucha energía a menos de un metro y baña los hombros y la mandíbula.",
+        "La solución más efectiva no cuesta dinero: adelanta tu escritorio o coloca la cámara en diagonal hacia la esquina más lejana. Conseguir entre 1,2 y 1,8 metros de aire entre tu espalda y la pared reduce el retorno cromático sobre la piel y mejora el desenfoque del fondo."
+      ],
+      "callout": {
+        "label": "Truco de cámara rápido",
+        "text": "Si tu habitación es muy estrecha y no puedes separarte más de 70 cm, coloca la luz RGB en un lateral apuntando en rasante sobre una cortina oscura o panel de madera; las superficies oscuras absorben el rebote en lugar de devolverlo hacia tu cara."
+      }
+    },
+    {
+      "id": "jerarquia-intensidad-y-key-light",
+      "heading": "Jerarquía de exposición: la luz principal siempre manda sobre el color",
+      "level": 2,
+      "paragraphs": [
+        "La contaminación de color ocurre cuando la luz RGB del fondo compite en potencia con la luz principal que ilumina tu rostro. Si tu key light es un aro LED pequeño a media potencia y atrás pones un foco RGB fuerte, la cámara mezclará ambos espectros y la piel adoptará un tinte enfermizo.",
+        "Trabaja siempre con una relación de contraste de al menos 3:1 a favor del rostro. Enciende primero tu foco principal blanco neutro (5600K o 5000K) con un softbox amplio, ajusta la exposición de la cámara hasta que tu cara se vea limpia y nítida, y solo entonces enciende las luces RGB del fondo subiéndolas poco a poco desde el 5 % hasta el 15 % o 25 % como máximo."
+      ]
+    },
+    {
+      "id": "balance-de-blancos-manual",
+      "heading": "Por qué debes bloquear el balance de blancos en manual",
+      "level": 2,
+      "paragraphs": [
+        "Muchas veces la cara no se tiñe por culpa física de la luz RGB, sino por el balance de blancos automático (AWB) de la cámara o webcam. Cuando el sensor detecta una gran mancha azul o magenta en el fondo, el procesador intenta neutralizarla añadiendo el color complementario —naranja o verde— a toda la imagen, arruinando el tono natural de tu piel.",
+        "Antes de grabar, fija el balance de blancos en manual a la temperatura exacta de tu luz principal (normalmente 5600K para luz día o 4500K si usas lámparas cálidas). De ese modo el sensor interpreta tu rostro con fidelidad absoluta mientras respeta el color real del fondo sin intentar corregirlo."
+      ]
+    },
+    {
+      "id": "armonias-cromaticas-elegantes",
+      "heading": "Armonías cromáticas que funcionan en videopodcast (sin parecer discoteca)",
+      "level": 2,
+      "paragraphs": [
+        "Usar tres o cuatro colores saturados distintos a la vez satura visualmente al espectador y resta credibilidad a formatos de entrevista, negocio o divulgación. La estética cinematográfica moderna se apoya en contrastes complementarios suaves o esquemas monocromáticos cálidos.",
+        "Si tu luz principal es neutra (5600K) o ligeramente cálida, estas combinaciones ofrecen separación inmediata entre sujeto y fondo sin contaminar la cara:"
+      ],
+      "bullets": [
+        "Teal & Orange: luz principal neutra en piel y fondo azul petróleo o cian desaturado (saturación al 60 %–75 %).",
+        "Ámbar y tungsteno: foco principal a 5600K y lámpara oculta a 2700K–3000K en el fondo.",
+        "Violeta profundo y azul marino: ideal para tecnología si mantienes la saturación baja y añades luz de recorte blanca."
+      ]
+    },
+    {
+      "id": "luz-de-recorte-y-direccionamiento",
+      "heading": "Dirección del haz y luz de recorte como barrera",
+      "level": 2,
+      "paragraphs": [
+        "Nunca orientes una barra RGB hacia la mesa o la cámara. Escóndelas detrás de un mueble o en un lateral bañando la pared en ángulo rasante de 30 a 45 grados. Además, una luz de recorte (rim light) blanca sobre tu hombro crea un halo fino que separa tu silueta del fondo coloreado."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Qué porcentaje de brillo es el ideal para las luces RGB del fondo?",
+      "answer": "En la mayoría de estudios domésticos con un foco principal de 60W a 100W, el rango óptimo para las luces RGB de fondo está entre el 10 % y el 25 %. Por encima del 40 % suelen quemar el canal azul o rojo del sensor y reflejarse en la cara o en las gafas."
+    },
+    {
+      "question": "¿Puedo usar tiras LED baratas de Amazon en el fondo del podcast?",
+      "answer": "Sí, pero debes revisar que no generen líneas horizontales de parpadeo (banding) al grabar a 1/50 s o 1/100 s y colocarlas siempre ocultas detrás de un borde o mueble para que solo se vea el halo en la pared."
+    },
+    {
+      "question": "¿Por qué mi cara sale verde cuando pongo el fondo de color magenta?",
+      "answer": "Porque tienes activado el balance de blancos automático (AWB). La cámara detecta exceso de magenta en la escena y compensa añadiendo verde a todo el fotograma. Cámbialo a manual en 5600K."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-kits-iluminacion-led-videopodcast",
+    "elgato-key-light",
+    "amaran-100x-s",
+    "amaran-60d-s-vs-godox-sl60iid",
+    "mejores-microfonos-podcast",
+    "mejores-microfonos-inalambricos-solapa-podcast"
+  ]
+}

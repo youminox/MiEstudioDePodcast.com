@@ -1,0 +1,269 @@
+{
+  "id": 31,
+  "slug": "amaran-100x-s",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "iluminacion-estudio-podcast",
+  "title": "Amaran 100x S: Análisis Foco COB 100W Bi-Color para Vídeo",
+  "metaDescription": "Analizamos el Amaran 100x S: LED de doble espectro con CRI 95+/TLCI 97+, montura Bowens universal, control Sidus Link y ruido de ventilador.",
+  "primaryKeyword": "amaran 100x s analisis opiniones",
+  "secondaryKeywords": [
+    "amaran 100x s analisis opiniones amazon",
+    "amaran 100x s analisis opiniones espana",
+    "amaran 100x s analisis opiniones precio",
+    "iluminacion estudio podcast"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product) orientada a comparar y elegir Amaran 100x S, Amaran 60d S, Godox SL60IID en Amazon.",
+  "amazonBrandsModels": [
+    "Amaran 100x S",
+    "Amaran 60d S",
+    "Godox SL60IID",
+    "Neewer MS60B"
+  ],
+  "gearSpecBadge": {
+    "category": "Foco LED COB Bi-Color 100W",
+    "connectivity": "Bluetooth (App Sidus Link) · Control físico trasero",
+    "gainOrResolution": "100W · 2.700 K – 6.500 K · CRI 95+ / TLCI 97+ / SSI 89",
+    "idealRoom": "Estudios de videopodcast de 1 a 4 personas con softbox Bowens",
+    "keyAlert": "No incluye trípode ni softbox; el cable de fuente AC es voluminoso"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-26",
+  "publishedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "readTime": "9 min de lectura",
+  "wordCount": 1782,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Amaran 100x S es el foco COB bi-color más equilibrado en Amazon para dar un salto cinematográfico en un estudio de videopodcast. Su nuevo chip LED de doble azul mejora de forma notable la fidelidad de los tonos de piel (SSI 89 en tungsteno, CRI 95+, TLCI 97+), ofrece 100 W reales compatibles con cualquier softbox Bowens y mantiene un ventilador prácticamente inaudible para el micrófono.",
+  "comparisonTable": {
+    "caption": "Amaran 100x S frente a sus tres rivales directos en Amazon",
+    "headers": [
+      "Modelo",
+      "Potencia / Color",
+      "Fidelidad (TLCI / SSI)",
+      "Montura modificadores",
+      "Enfoque principal"
+    ],
+    "rows": [
+      [
+        "Amaran 100x S",
+        "100 W · Bi-Color (2.700–6.500 K)",
+        "TLCI 97+ · SSI 89 (3200K)",
+        "Bowens universal",
+        "Luz principal versátil de estudio con pieles naturales"
+      ],
+      [
+        "Amaran 60d S",
+        "65 W · Luz día (5.600 K)",
+        "TLCI 99+ · SSI 86 (5600K)",
+        "Bowens universal",
+        "Setup compacto portátil con baterías NP-F"
+      ],
+      [
+        "Godox SL60IID",
+        "70 W · Luz día (5.600 K)",
+        "TLCI 97+ · CRI 96+",
+        "Bowens universal",
+        "Alternativa económica fija en 5.600 K con DMX opcional"
+      ],
+      [
+        "Neewer MS60B",
+        "65 W · Bi-Color (2.700–6.500 K)",
+        "TLCI 98+ · CRI 97+",
+        "Mini Neewer (adaptador Bowens)",
+        "Foco ultracompacto de viaje en maleta"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Amaran 100x S",
+      "badge": "Producto Analizado",
+      "bestFor": "Estudios fijos de videopodcast que buscan luz suave tipo cine con softbox grande y ajuste bi-color preciso.",
+      "category": "Foco LED COB Bi-Color",
+      "connectivity": "Bluetooth Sidus Link + diales físicos traseros",
+      "keySpecHighlight": "100W Bi-Color · Chip S-Series · Montura Bowens",
+      "priceRange": "220 € – 260 € (solo foco)",
+      "keySpecs": [
+        "Chip LED COB actualizado de doble azul con 100 W de salida y 30.500 lux a 1 m con reflector",
+        "Temperatura bi-color continua de 2.700 K a 6.500 K con CRI 95+ y TLCI 97+",
+        "Montura Bowens estándar compatible con softboxes parabólicos, octabox y fresnels",
+        "Control Bluetooth mediante la app Sidus Link y soporte de alimentación V-Mount 48V opcional"
+      ],
+      "pros": [
+        "Reproducción de tonos de piel superior frente a focos LED antiguos de espectro estrecho",
+        "Sobra potencia para iluminar mesas de 2 o 3 personas a través de doble difusión",
+        "Ventilador silencioso que no ensucia la pista de audio en grabación"
+      ],
+      "cons": [
+        "Lleva una fuente de alimentación externa pesada con cable colgando",
+        "El cuerpo es de policarbonato y el trípode + softbox deben comprarse aparte"
+      ],
+      "analysis": "La letra 'S' al final del Amaran 100x S marca una diferencia real frente al modelo original. Aputure rediseñó el conjunto de LEDs para rellenar los huecos del espectro rojo y verde, elevando el índice SSI (Spectral Similarity Index) hasta niveles propios de focos mucho más caros. En la práctica, las cámaras Sony y Canon capturan la piel humana sin ese matiz verdoso o pálido tan habitual en luces económicas. Sus 100 vatios bi-color permiten montar un softbox de 60 u 85 cm con doble tela difusora y seguir grabando con la cámara a ISO base, logrando sombras suaves y un contraste limpio digno de una producción televisiva.",
+      "queryES": "Amaran 100x S foco LED",
+      "queryUS": "Amaran 100x S bi-color LED video light"
+    },
+    {
+      "name": "Amaran 60d S",
+      "badge": "Alternativa Compacta",
+      "bestFor": "Creadores con habitaciones pequeñas que siempre graban a 5.600 K o necesitan usar baterías NP-F.",
+      "category": "Foco LED COB Luz Día",
+      "connectivity": "Bluetooth Sidus Link + dial trasero",
+      "keySpecHighlight": "65W · 5.600 K fijo · Tamaño miniatura",
+      "priceRange": "170 € – 195 €",
+      "keySpecs": [
+        "Potencia de 65 W con temperatura fija de 5.600 K y TLCI 99",
+        "Cuerpo cúbico muy ligero (675 g) fácil de montar en soportes ligeros",
+        "Incluye placa para dos baterías Sony NP-F además de adaptador AC",
+        "Montura Bowens completa pese a su tamaño reducido"
+      ],
+      "pros": [
+        "Mucho más ligero y fácil de transportar en mochila",
+        "Permite grabar sin enchufes usando baterías NP-F comunes"
+      ],
+      "cons": [
+        "No permite variar la temperatura a luz cálida (solo 5.600 K)",
+        "Si montas softboxes grandes de 90 cm pierde margen frente al 100x S"
+      ],
+      "analysis": "El Amaran 60d S comparte la misma tecnología de color mejorada que el 100x S, pero reduce el chasis a un cubo diminuto de 65 W y elimina el modo bi-color. Si tu estudio tiene poco espacio y siempre iluminas a 5.600 K, ahorras dinero y tamaño; si mezclas luz cálida de lámparas de fondo o iluminas mesas de varios invitados, el 100x S te da ese margen extra indispensable.",
+      "queryES": "Amaran 60d S foco LED",
+      "queryUS": "Amaran 60d S LED video light"
+    },
+    {
+      "name": "Godox SL60IID",
+      "badge": "Alternativa Económica",
+      "bestFor": "Presupuestos ajustados que quieren un foco Bowens fiable en luz día fija de 5.600 K.",
+      "category": "Foco LED COB Luz Día",
+      "connectivity": "Bluetooth (Godox Light) + mando opcional 2.4G",
+      "keySpecHighlight": "70W · 5.600 K · Fuente integrada",
+      "priceRange": "140 € – 165 €",
+      "keySpecs": [
+        "Potencia de 70 W en luz día fija (5.600 K) con CRI 96+ y TLCI 97+",
+        "Fuente de alimentación integrada dentro del propio cuerpo (solo un cable AC)",
+        "Ventilador mejorado mucho más silencioso que el antiguo SL60W",
+        "Montura Bowens y control mediante aplicación Godox Light"
+      ],
+      "pros": [
+        "Un solo cable de corriente sin ladrillo externo colgando del trípode",
+        "Precio muy competitivo para empezar con iluminación Bowens"
+      ],
+      "cons": [
+        "No es bi-color (la versión Bi es el SL60IIBi y sube de precio)",
+        "Menor potencia y menor suavidad espectral SSI que el Amaran 100x S"
+      ],
+      "analysis": "El Godox SL60IID renovó el clásico SL60W reduciendo por fin el ruido del ventilador y añadiendo control por app. Su gran ventaja ergonómica es llevar la fuente integrada en la carcasa. Sin embargo, se queda en 70 W y luz día fija; frente al Amaran 100x S pierdes la flexibilidad del bi-color y un 40 % de empuje luminoso.",
+      "queryES": "Godox SL60IID foco LED",
+      "queryUS": "Godox SL60IID LED video light"
+    },
+    {
+      "name": "Neewer MS60B",
+      "badge": "Alternativa Portátil",
+      "bestFor": "Grabaciones itinerantes fuera del estudio que priorizan ligereza sobre potencia bruta.",
+      "category": "Mini Foco COB Bi-Color",
+      "connectivity": "Bluetooth (App Neewer) + 2.4G",
+      "keySpecHighlight": "65W Bi-Color · 730 g · Montura Mini + adaptador",
+      "priceRange": "125 € – 150 €",
+      "keySpecs": [
+        "Salida bi-color de 65 W (2.700–6.500 K) en cuerpo metálico de aluminio",
+        "Incluye adaptador de montura Mini Neewer a Bowens estándar",
+        "Admite alimentación por corriente o baterías NP-F",
+        "Ventilador silencioso con varios modos de curva de atenuación"
+      ],
+      "pros": [
+        "Acabado metálico compacto con asa integrada",
+        "Precio contenido incluyendo adaptador Bowens y reflector"
+      ],
+      "cons": [
+        "Con softboxes pesados el adaptador Bowens añade palanca sobre el soporte",
+        "Menor potencia real que un foco de 100 W"
+      ],
+      "analysis": "El Neewer MS60B es una opción muy capaz para entrevistas fuera de oficina donde cada gramo en la maleta cuenta. En un estudio fijo de videopodcast, el Amaran 100x S ofrece montura Bowens nativa sin adaptadores intermedios, mayor potencia para difusores grandes y un ecosistema Sidus Link más pulido.",
+      "queryES": "Neewer MS60B foco LED",
+      "queryUS": "Neewer MS60B bi-color LED video light"
+    }
+  ],
+  "sections": [
+    {
+      "id": "calidad-espectral-ssi-y-piel",
+      "heading": "Por qué el apellido 'S' cambia por completo los tonos de piel",
+      "level": 2,
+      "paragraphs": [
+        "Durante años muchos focos LED económicos presumían de tener un CRI de 95 sobre el papel, pero en cámara dejaban la piel con un tono apagado o ligeramente verdoso. El motivo es que el índice CRI clásico no mide bien la reproducción de rojos profundos ni la continuidad espectral.",
+        "En la generación 'S', Amaran rediseñó el chip LED de doble azul logrando un índice SSI de 89 en tungsteno (3.200 K) y 82 en luz día (5.600 K), además de un TLCI superior a 97. Cuando grabas con cámaras como la Sony ZV-E10 o la Canon EOS R50, esa mejora espectral se traduce en rostros vivos y naturales directamente desde cámara, ahorrando horas de corrección de color en DaVinci Resolve o Premiere."
+      ]
+    },
+    {
+      "id": "potencia-100w-y-bicolor",
+      "heading": "100 W reales y rango bi-color para no pelear con las ventanas",
+      "level": 2,
+      "paragraphs": [
+        "La ventaja de pasar de un panel de escritorio o un foco de 60 W a 100 W reales aparece en cuanto colocas un softbox grande con doble tela difusora y rejilla (grid) para controlar dónde cae la luz. La difusión y la rejilla absorben fácilmente más de un paso de luz.",
+        "Con el Amaran 100x S puedes colocar un softbox octogonal de 60 u 85 cm a metro y medio de la mesa y seguir trabajando entre el 25 % y el 50 % de potencia. Además, al ser bi-color (2.700 K a 6.500 K), puedes igualar la luz fría de una ventana durante la mañana o bajar a 3.400 K por la noche para integrarte con las lámparas cálidas de tu decorado."
+      ],
+      "callout": {
+        "label": "Dato de estudio",
+        "text": "Usar el Amaran 100x S al 30-45 % con un softbox de 65 cm te da luz suave envolvente y mantiene el ventilador al mínimo de revoluciones."
+      }
+    },
+    {
+      "id": "ruido-ventilador-y-construccion",
+      "heading": "Ruido del ventilador junto a micrófonos y ergonomía de cables",
+      "level": 2,
+      "paragraphs": [
+        "En un videopodcast el micrófono está a pocos centímetros de tu boca, pero el foco suele quedar a un metro o metro y medio. Aputure ha calibrado el ventilador activo del 100x S por debajo de los 25-27 dBA a un metro, un nivel prácticamente inaudible frente al ruido ambiente normal de una habitación y totalmente enmascarado por cualquier micrófono dinámico.",
+        "El punto menos elegante del diseño es su alimentación: el cuerpo ligero de policarbonato se conecta mediante un cable largo de 3 pines a un ladrillo de corriente externo de 48V bastante grande. Conviene colgar esa fuente del propio pie de iluminación con la cinta de velcro incluida o apoyarla en el suelo para no forzar el conector."
+      ]
+    },
+    {
+      "id": "montura-bowens-y-sidus-link",
+      "heading": "Montura Bowens universal y control por app Sidus Link",
+      "level": 2,
+      "paragraphs": [
+        "La montura Bowens metálica convierte al Amaran 100x S en una herramienta escalable. Hoy puedes empezar con un softbox económico de plegado rápido de 60 cm (como el Light Dome Mini SE o el Neewer 65 cm) y mañana añadir una rejilla tipo nido de abeja para evitar que la luz contamine el fondo de tu set.",
+        "Por Bluetooth, la aplicación Sidus Link permite ajustar brillo, temperatura y nueve efectos de iluminación desde el móvil sentado en tu silla de grabación, sin levantarte cada vez a girar el dial trasero mientras miras el monitor de referencia."
+      ]
+    },
+    {
+      "id": "para-quien-si-y-no",
+      "heading": "Quién debería comprar el Amaran 100x S (y quién no)",
+      "level": 2,
+      "paragraphs": [
+        "Es la elección acertada si tienes un espacio dedicado para grabar videopodcast (solo o con invitados), quieres una calidad de imagen superior a la de los paneles LED planos y estás dispuesto a colocar un trípode con softbox en el suelo.",
+        "No lo compres si grabas en un escritorio pegado a la pared donde no cabe un pie de foco ni un softbox de 60 cm de fondo (en ese caso es mucho más práctica la Elgato Key Light), ni si necesitas usar el foco sin enchufe con baterías pequeñas NP-F (donde encaja mejor el Amaran 60d S o 60x S)."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Veredicto de compra: qué necesitas añadir al carrito",
+    "paragraphs": [
+      "Recuerda que el Amaran 100x S viene en caja con el foco, el reflector estándar de 15° y la fuente de alimentación, pero sin trípode ni softbox. Usar el foco a pelo con el reflector metálico produce una luz demasiado dura para caras.",
+      "Para completar un kit listo para grabar desde el primer día, añade un pie de estudio resistente con base ancha (mínimo 2,4 m de altura y amortiguación por aire o muelle) y un softbox octogonal Bowens de apertura rápida de 60 a 85 cm con rejilla incluida."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El Amaran 100x S incluye softbox o trípode en la caja?",
+      "answer": "No. Incluye el foco, el reflector metálico Bowens estándar, la cubierta protectora y el adaptador de corriente AC. El trípode y el softbox se compran aparte."
+    },
+    {
+      "question": "¿Se escucha el ventilador en la grabación del podcast?",
+      "answer": "En condiciones normales de estudio (foco a más de 1 metro y potencia entre el 20 % y el 60 %) el ventilador es muy silencioso y no se cuela en micrófonos dinámicos ni cardioides habituales."
+    },
+    {
+      "question": "¿Merece la pena pagar más por el 100x S frente al 60x S?",
+      "answer": "Para un estudio fijo, sí. El 100x S ofrece más potencia bruta al usar softboxes grandes con rejilla y un rango de inclinación más cómodo en pies altos, mientras el 60x S destaca sobre todo si necesitas portabilidad."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-kits-iluminacion-led-videopodcast",
+    "esquema-iluminacion-3-puntos-videopodcast",
+    "como-iluminar-videopodcast-sin-reflejos-gafas",
+    "como-disenar-decorar-fondo-estudio-podcast",
+    "mejores-microfonos-podcast",
+    "mejores-microfonos-inalambricos-solapa-podcast"
+  ]
+}

@@ -1,0 +1,203 @@
+{
+  "id": 112,
+  "slug": "usar-iphone-android-como-camara-4k-videopodcast",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "camaras-capturadoras-videopodcast",
+  "title": "Cómo Usar tu iPhone o Android como Cámara 4K de Estudio",
+  "metaDescription": "Comparativa práctica entre Continuity Camera, Camo Studio, Iriun y NDI por cable USB para empezar videopodcast aprovechando tu smartphone.",
+  "primaryKeyword": "usar movil iphone android como webcam 4k obs",
+  "secondaryKeywords": [
+    "usar movil iphone android como webcam 4k obs guia",
+    "usar movil iphone android como webcam 4k obs estudio podcast",
+    "camaras capturadoras videopodcast"
+  ],
+  "searchIntentSummary": "Intención educativa y técnica paso a paso para resolver: usar movil iphone android como webcam 4k obs.",
+  "amazonBrandsModels": [],
+  "gearSpecBadge": {
+    "category": "Guía de Vídeo Móvil para OBS",
+    "connectivity": "Cable USB-C / Lightning + Wi-Fi 5/6 GHz",
+    "gainOrResolution": "1080p60 sin latencia o 4K30 por cable",
+    "idealRoom": "Setups de videopodcast con buena iluminación frontal",
+    "keyAlert": "Evita el modo inalámbrico si grabas más de 30 minutos por batería y desfase"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-21",
+  "publishedAt": "2027-01-21",
+  "updatedAt": "2027-01-21",
+  "readTime": "6 min de lectura",
+  "wordCount": 1209,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para usar tu iPhone o Android como cámara 4K de videopodcast sin latencia ni cortes, conéctalo por cable USB al ordenador usando Continuity Camera (en Mac con iPhone), Camo Studio o Iriun Webcam. Selecciona siempre la cámara trasera principal en modo manual (ISO y balance de blancos fijos) y añádelo en OBS Studio como Dispositivo de Captura de Vídeo.",
+  "comparisonTable": {
+    "caption": "Comparativa de métodos para conectar un smartphone como webcam 4K en OBS",
+    "headers": [
+      "Herramienta",
+      "Plataforma",
+      "Conexión recomendada",
+      "Resolución y control manual",
+      "Coste"
+    ],
+    "rows": [
+      [
+        "Continuity Camera",
+        "iPhone + macOS",
+        "Cable USB o Wi-Fi",
+        "Hasta 4K/1080p · Retrato y Encuadre Centrado",
+        "Gratis (nativo en Apple)"
+      ],
+      [
+        "Camo Studio",
+        "iPhone/Android + Win/Mac",
+        "Cable USB-C / Lightning",
+        "4K · Control total de ISO, obturación y LUTs",
+        "Freemium (4K en versión Pro)"
+      ],
+      [
+        "Iriun Webcam",
+        "iPhone/Android + Win/Mac",
+        "Cable USB o Wi-Fi",
+        "Hasta 4K · Ajustes básicos de exposición",
+        "Gratis con marca / ~10 € Pro"
+      ],
+      [
+        "Android 14+ Nativo",
+        "Pixel / Android compatible",
+        "Cable USB-C directo",
+        "1080p UVC sin apps de terceros",
+        "Gratis (nativo en sistema)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Belkin Soporte MagSafe para Mac/Trípode",
+      "badge": "Soporte Estable para iPhone",
+      "bestFor": "Colocar un iPhone con Continuity Camera sobre un monitor o brazo articulado con rosca 1/4.",
+      "category": "Soporte de Cámara Móvil",
+      "connectivity": "MagSafe + rosca universal 1/4\" para trípode",
+      "keySpecHighlight": "Anclaje magnético firme · Compatible con Continuity Camera",
+      "priceRange": "30 € – 40 €",
+      "keySpecs": [
+        "Imán MagSafe de alta retención para iPhone 12 en adelante",
+        "Base compatible con monitores externos, pantallas de MacBook y rosca de trípode",
+        "Inclinación ajustable para encuadrar a la altura de los ojos"
+      ],
+      "pros": [
+        "Montaje y desmontaje en un segundo al terminar de grabar",
+        "Permite usar la cámara trasera principal mirando hacia ti"
+      ],
+      "cons": [
+        "Requiere funda compatible con MagSafe o iPhone sin funda"
+      ],
+      "analysis": "El mayor obstáculo al grabar con la cámara trasera del móvil es sujetarlo con estabilidad mirando hacia tu escritorio sin tapar las lentes. Este soporte magnético resuelve la ergonomía en escritorios pequeños o sobre el monitor.",
+      "queryES": "Belkin soporte iPhone Continuity Camera MagSafe",
+      "queryUS": "Belkin iPhone Mount with MagSafe for Mac"
+    },
+    {
+      "name": "Ulanzi ST-06S Pinza Zapato Frío",
+      "badge": "Universal Android / iPhone",
+      "bestFor": "Fijar cualquier smartphone Android o iPhone en trípode de mesa y añadir un foco LED encima.",
+      "category": "Pinza Metálica con Rosca 1/4\"",
+      "connectivity": "Rosca estándar 1/4\" + doble zapata fría",
+      "keySpecHighlight": "Giro 360° horizontal/vertical · Doble zapata para luz",
+      "priceRange": "15 € – 22 €",
+      "keySpecs": [
+        "Mordaza acolchada compatible con teléfonos de 6 a 9 cm de ancho",
+        "Cabezal giratorio 360 grados para pasar de 16:9 horizontal a 9:16 vertical",
+        "Doble zapata fría superior para acoplar receptor inalámbrico o luz de relleno"
+      ],
+      "pros": [
+        "Sirve tanto para planos horizontales de YouTube como para clips verticales",
+        "Construcción rígida con bloqueo por tornillo sin holguras"
+      ],
+      "cons": [
+        "No incluye trípode; requiere base de mesa o brazo articulado"
+      ],
+      "analysis": "Si usas Android o prefieres una sujeción mecánica segura por tornillo, la Ulanzi ST-06S te permite alternar en segundos entre videopodcast horizontal 16:9 y formato vertical para Reels o Shorts sin desmontar el teléfono.",
+      "queryES": "Ulanzi ST-06S soporte movil tripode",
+      "queryUS": "Ulanzi ST-06S phone tripod mount"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-movil-supera-webcam",
+      "heading": "Por qué tu smartphone supera a casi cualquier webcam por debajo de 200 €",
+      "level": 2,
+      "paragraphs": [
+        "Antes de gastar dinero en una webcam tradicional, conviene mirar el bolsillo: cualquier iPhone o Android de gama media-alta reciente monta un sensor principal mucho más grande que el de una webcam estándar, acompañado de lentes luminosas f/1.6 o f/1.8 y procesamiento HDR avanzado.",
+        "La clave para obtener imagen de estudio es no usar jamás la cámara frontal para selfies. Usa siempre la cámara trasera principal (1x), que ofrece mayor nitidez, mejor desenfoque natural de fondo y un rendimiento muy superior cuando la habitación no tiene luz de día."
+      ]
+    },
+    {
+      "id": "continuity-camera-vs-camo-iriun",
+      "heading": "Continuity Camera, Camo Studio, Iriun o NDI: qué app elegir",
+      "level": 2,
+      "paragraphs": [
+        "Si trabajas con Mac y iPhone, Continuity Camera viene integrada en el sistema: basta activar Cámara de Continuidad en Ajustes > General > AirPlay y Continuidad, acercar el iPhone bloqueado en horizontal al Mac o conectarlo por cable USB, y aparecerá al instante dentro de OBS Studio como una cámara más.",
+        "En Windows o con teléfonos Android, Camo Studio destaca como la opción más profesional porque desbloquea controles manuales completos de exposición, velocidad de obturación, balance de blancos y enfoque fijo. Si buscas algo ligero y económico sin florituras, Iriun Webcam funciona de forma estable tanto por cable USB (activando Depuración USB en Android) como por Wi-Fi."
+      ],
+      "callout": {
+        "label": "Regla de estabilidad en episodios largos",
+        "text": "Conecta siempre el móvil por cable USB al ordenador. El envío inalámbrico por Wi-Fi o NDI consume la batería rápidamente, calienta el teléfono y puede introducir microcortes de fotogramas a partir del minuto 30."
+      }
+    },
+    {
+      "id": "ajustes-manuales-evitar-parpadeos",
+      "heading": "Cómo bloquear exposición y enfoque para evitar saltos de luz",
+      "level": 2,
+      "paragraphs": [
+        "El error más delator al usar un móvil como cámara de estudio es dejar todo en automático. Cada vez que mueves la mano, enseñas un papel blanco o cambias de postura, el teléfono recalcula el brillo y el color de la piel, creando parpadeos molestos en la grabación.",
+        "Desde Camo Studio o apps equivalentes, fija el balance de blancos en Kelvin (alrededor de 5000–5600 K si usas luz de día o focos LED de estudio), bloquea la velocidad de obturación en 1/60 s para grabar a 30 fps (o 1/120 s para 60 fps) y desactiva el enfoque continuo una vez que estés nítido en tu silla."
+      ]
+    },
+    {
+      "id": "configuracion-en-obs-studio",
+      "heading": "Configuración óptima en OBS Studio y sincronización con el micrófono",
+      "level": 2,
+      "paragraphs": [
+        "En OBS Studio, añade una fuente de Dispositivo de Captura de Vídeo (en Windows) o Dispositivo de Captura de Vídeo de macOS, selecciona la cámara virtual de tu app y fija manualmente la resolución en 1920x1080 o 3840x2160 a 30 fps. Grabar en 4K a 30 fps te permite reencuadrar un plano medio y un plano cerrado en edición sin perder nitidez en un proyecto 1080p.",
+        "Recuerda que el procesamiento de vídeo por USB suele introducir un pequeño retardo de 40 a 100 milisegundos respecto a tu micrófono XLR o USB. Graba diez segundos dando tres palmadas frente a cámara, revisa en el editor si el golpe coincide con el pico de audio y añade ese mismo valor en milisegundos como Retardo de sincronización en Propiedades de audio avanzadas de OBS."
+      ],
+      "bullets": [
+        "Pon el teléfono en Modo Avión (con Wi-Fi desactivado si vas por cable) para evitar notificaciones o llamadas en mitad del episodio.",
+        "Limpia el cristal de las lentes traseras con un paño de microfibra antes de cada sesión; la grasa de los dedos genera halos en las luces del fondo."
+      ]
+    },
+    {
+      "id": "alternativa-grabar-tarjeta-interna",
+      "heading": "Cuándo conviene grabar directamente en la memoria del teléfono",
+      "level": 2,
+      "paragraphs": [
+        "Si tu ordenador va justo de potencia gráfica o quieres máxima calidad bitrate en 4K 10-bit (como Apple Log o ProRes en iPhone Pro), puedes usar el smartphone como grabadora de vídeo independiente y sincronizar después el archivo con la pista de audio en DaVinci Resolve o Premiere.",
+        "Usa aplicaciones como Blackmagic Camera (gratuita en iOS y Android) para tener histograma, cebras de exposición y bloqueo manual total, manteniendo la pantalla con el brillo al mínimo para evitar sobrecalentamientos."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Se sobrecalienta el móvil al grabar un videopodcast de una hora en 4K?",
+      "answer": "Puede calentarse si lo conectas por Wi-Fi o grabas a 4K60 bajo sol directo. Para sesiones de 60 a 90 minutos, usar cable USB a 1080p30 o 4K30 con el brillo de pantalla al mínimo y sin funda gruesa mantiene la temperatura controlada."
+    },
+    {
+      "question": "¿Necesito un cable USB especial para enviar vídeo 4K sin cortes?",
+      "answer": "Sí, evita cables de carga baratos que solo transmiten a velocidad USB 2.0 lenta o fallan al moverlos. Usa el cable original o un cable certificado de datos USB 3.0 / USB-C de al menos 5 Gbps."
+    },
+    {
+      "question": "¿Cómo sé qué estoy encuadrado si uso la cámara trasera del teléfono?",
+      "answer": "Al abrir OBS Studio en el ordenador verás tu encuadre en tiempo real en la pantalla del monitor. Coloca el móvil justo encima o al lado del monitor mirando hacia ti para mantener contacto visual natural."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-camaras-videopodcast-4k",
+    "mejores-webcams-4k-podcast-streaming",
+    "mejores-capturadoras-video-hdmi-videopodcast",
+    "sony-zv-e10-ii",
+    "mejores-microfonos-podcast",
+    "mejores-microfonos-inalambricos-solapa-podcast"
+  ]
+}

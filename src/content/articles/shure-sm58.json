@@ -1,0 +1,269 @@
+{
+  "id": 67,
+  "slug": "shure-sm58",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "microfonos-podcast",
+  "title": "Shure SM58 para Podcast: Análisis, Pros y Configuración",
+  "metaDescription": "Por qué el legendario Shure SM58 sigue siendo uno de los dinámicos XLR más fiables y económicos para grabar entrevistas y voz en casa.",
+  "primaryKeyword": "shure sm58 para podcast analisis",
+  "secondaryKeywords": [
+    "shure sm58 para podcast analisis amazon",
+    "shure sm58 para podcast analisis espana",
+    "shure sm58 para podcast analisis precio",
+    "microfonos podcast"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product) orientada a comparar y elegir Shure SM58, Røde PodMic, Samson Q2U en Amazon.",
+  "amazonBrandsModels": [
+    "Shure SM58",
+    "Røde PodMic",
+    "Samson Q2U",
+    "Audio-Technica AT2040"
+  ],
+  "gearSpecBadge": {
+    "category": "Micrófono Dinámico Cardioide XLR",
+    "connectivity": "XLR 3 pines balanceado (pasivo, sin +48V)",
+    "gainOrResolution": "-54,5 dBV/Pa · 50 Hz – 15 kHz · ~55 dB ganancia recomendada",
+    "idealRoom": "Habitaciones sin tratar, grabaciones móviles y entrevistas en mano",
+    "keyAlert": "Requiere interfaz o grabadora XLR; al usarlo en brazo conviene añadir espuma antipop externa"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2026-12-30",
+  "publishedAt": "2026-12-30",
+  "updatedAt": "2026-12-30",
+  "readTime": "8 min de lectura",
+  "wordCount": 1652,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Shure SM58 es una apuesta segura para podcast si buscas un micrófono dinámico XLR prácticamente indestructible, capaz de rechazar el eco de una habitación normal y grabar entrevistas tanto en brazo de estudio como en mano. Su realce vocal en medios-agudos aporta claridad inmediata, aunque exige una interfaz de audio y un filtro de espuma para controlar oclusivas a corta distancia.",
+  "comparisonTable": {
+    "caption": "Shure SM58 frente a sus tres rivales directos en Amazon",
+    "headers": [
+      "Modelo",
+      "Conexión",
+      "Sensibilidad",
+      "Uso en mano / mesa",
+      "Enfoque principal"
+    ],
+    "rows": [
+      [
+        "Shure SM58",
+        "XLR",
+        "-54,5 dBV/Pa",
+        "Excelente en mano y brazo",
+        "Todoterreno indestructible para estudio y entrevistas fuera"
+      ],
+      [
+        "Røde PodMic",
+        "XLR",
+        "-57,0 dBV/Pa",
+        "Solo brazo o pie pesado",
+        "Estética broadcast fija y antipop interno integrado"
+      ],
+      [
+        "Samson Q2U",
+        "USB + XLR",
+        "-54,0 dBV/Pa",
+        "Bueno en mano y trípode",
+        "Primer micrófono económico sin necesitar interfaz"
+      ],
+      [
+        "Audio-Technica AT2040",
+        "XLR",
+        "-53,0 dBV/Pa",
+        "Solo brazo o pie",
+        "Patrón hipercardioide muy cerrado para salas ruidosas"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Shure SM58",
+      "badge": "Producto Analizado",
+      "bestFor": "Podcasters que alternan estudio en casa, entrevistas presenciales en mano y grabación en exteriores.",
+      "category": "Micrófono Dinámico Cardioide",
+      "connectivity": "XLR (3 pines)",
+      "keySpecHighlight": "-54,5 dBV/Pa · Suspensión neumática interna",
+      "priceRange": "105 € – 125 €",
+      "keySpecs": [
+        "Cápsula dinámica cardioide con respuesta de 50 Hz a 15 kHz optimizada para voz",
+        "Sensibilidad de -54,5 dBV/Pa (1,85 mV) e impedancia nominal de 150 ohmios",
+        "Sistema de montaje antigolpes neumático interno que reduce ruido de manejo",
+        "Rejilla esférica de acero endurecido con filtro antiviento integrado"
+      ],
+      "pros": [
+        "Fiabilidad legendaria frente a golpes, humedad y transporte continuo en mochila",
+        "Aislamiento muy limpio en habitaciones sin paneles acústicos",
+        "Recambios de rejilla económicos y gran valor de reventa"
+      ],
+      "cons": [
+        "Sin puerto USB: obliga a contar con interfaz XLR o grabadora portátil",
+        "La rejilla esférica estándar deja pasar algo de golpe de aire en letras P y B si hablas muy pegado"
+      ],
+      "analysis": "El Shure SM58 nació para escenarios en directo, pero funciona muy bien en podcasting por tres motivos físicos: su suspensión neumática interna absorbe vibraciones del escritorio mejor que casi cualquier micro de 100 euros, su patrón cardioide ignora el rebote de paredes traseras y su curva atenúa subgraves por debajo de 100 Hz mientras da presencia entre 3 y 6 kHz. En dormitorios sin tratar evita el sonido embarrado, aunque exige trabajar a 5–10 cm con espuma antipop.",
+      "queryES": "Shure SM58 microfono dinamico XLR",
+      "queryUS": "Shure SM58 cardioid dynamic vocal microphone"
+    },
+    {
+      "name": "Røde PodMic",
+      "badge": "Alternativa Estética Broadcast",
+      "bestFor": "Escritorios fijos donde el micrófono siempre va montado en brazo articulado frente a cámara.",
+      "category": "Micrófono Dinámico Broadcast",
+      "connectivity": "XLR (3 pines)",
+      "keySpecHighlight": "-57 dBV/Pa · Antipop interno + 937 g",
+      "priceRange": "99 € – 115 €",
+      "keySpecs": [
+        "Cápsula dinámica cardioide de direccionamiento frontal con rango de 20 Hz a 20 kHz",
+        "Filtro antipop de doble capa y soporte basculante integrados en el chasis",
+        "Construcción íntegra en latón y acero de 937 gramos",
+        "Sensibilidad baja de -57 dBV/Pa que exige previos con buena reserva de ganancia"
+      ],
+      "pros": [
+        "Aspecto profesional en videopodcast y filtro antipop interno muy eficaz",
+        "Precio prácticamente idéntico al del Shure SM58"
+      ],
+      "cons": [
+        "Pesa casi un kilo: vence brazos articulados endebles y no sirve para entrevistas en mano",
+        "Necesita algo más de ganancia limpia en la interfaz que el SM58"
+      ],
+      "analysis": "El Røde PodMic cuesta casi lo mismo que el Shure SM58, pero está pensado exclusivamente para quedarse fijo en un brazo de escritorio. En cámara luce como un micro de radio y su rejilla controla bien las oclusivas. A cambio, el SM58 pesa tres veces menos, sirve para entrevistas en mano y pide algo menos de ganancia.",
+      "queryES": "Rode PodMic microfono XLR podcast",
+      "queryUS": "Rode PodMic dynamic podcasting microphone"
+    },
+    {
+      "name": "Samson Q2U",
+      "badge": "Alternativa USB + XLR Económica",
+      "bestFor": "Quienes empiezan con presupuesto ajustado y quieren enchufar directo al portátil sin interfaz.",
+      "category": "Micrófono Dinámico Dual",
+      "connectivity": "USB y XLR",
+      "keySpecHighlight": "USB + XLR · Incluye trípode, pinza y cables",
+      "priceRange": "65 € – 80 €",
+      "keySpecs": [
+        "Cápsula dinámica cardioide con salida simultánea USB y XLR",
+        "Salida de auriculares de 3,5 mm integrada con monitorización directa sin latencia",
+        "Conversión digital de 16-bit / 48 kHz por USB",
+        "Paquete completo con trípode de sobremesa, espuma antipop y cables"
+      ],
+      "pros": [
+        "Ahorra el coste inicial de una interfaz de audio gracias al puerto USB",
+        "Permite dar el salto futuro a mesa XLR sin cambiar de micrófono"
+      ],
+      "cons": [
+        "Construcción y rechazo de vibraciones claramente inferiores al Shure SM58",
+        "Conversión USB limitada a 16 bits frente a los 24 bits de cualquier interfaz moderna"
+      ],
+      "analysis": "El Samson Q2U es la puerta de entrada lógica si aún no tienes interfaz y tu presupuesto ronda los 75 euros. Suena correcto para voz hablada y trae todos los accesorios. Sin embargo, si ya posees interfaz XLR, el Shure SM58 ofrece un chasis mucho más robusto, menos ruido de manejo y medios más refinados.",
+      "queryES": "Samson Q2U microfono USB XLR",
+      "queryUS": "Samson Q2U USB XLR dynamic microphone"
+    },
+    {
+      "name": "Audio-Technica AT2040",
+      "badge": "Alternativa Hipercardioide",
+      "bestFor": "Locutores en habitaciones con ruido lateral constante (torre de PC, calle o aire acondicionado).",
+      "category": "Micrófono Dinámico Hipercardioide",
+      "connectivity": "XLR (3 pines)",
+      "keySpecHighlight": "Patrón hipercardioide · -53 dBV/Pa",
+      "priceRange": "95 € – 115 €",
+      "keySpecs": [
+        "Patrón polar hipercardioide de rechazo estrecho para aislar la voz",
+        "Respuesta en frecuencia de 80 Hz a 16 kHz con graves cálidos",
+        "Suspensión elástica interna y filtro multietapa integrado",
+        "Rosca integrada de 5/8\" con adaptador a 3/8\" incluido"
+      ],
+      "pros": [
+        "Aísla ligeramente mejor ruidos laterales que un cardioide estándar",
+        "Mayor sensibilidad (-53 dBV/Pa) que facilita la tarea a previos modestos"
+      ],
+      "cons": [
+        "Al ser hipercardioide, si giras la cabeza fuera del eje el volumen cae rápido",
+        "Formato voluminoso poco cómodo para sostener con la mano"
+      ],
+      "analysis": "El Audio-Technica AT2040 compite en precio con el SM58 aportando diseño broadcast y patrón hipercardioide. Si tienes un ordenador ruidoso al lado, su lóbulo estrecho contiene mejor ese zumbido; en cambio, si te mueves al hablar, el cardioide del SM58 perdona mejor los giros.",
+      "queryES": "Audio-Technica AT2040 microfono podcast",
+      "queryUS": "Audio-Technica AT2040 hypercardioid dynamic podcast microphone"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-funciona-en-podcast",
+      "heading": "Por qué un micrófono de directo de 1966 rinde tan bien en podcast",
+      "level": 2,
+      "paragraphs": [
+        "El Shure SM58 comparte exactamente la misma cápsula Unidyne III que el SM57 de estudio; la diferencia real está en la rejilla esférica con espuma interior pensada para cantar o hablar de cerca sin golpear el diafragma. Esa arquitectura, perfeccionada durante décadas en giras, resuelve dos problemas críticos del podcaster doméstico: el eco de habitaciones sin tratar y los golpes accidentales contra la mesa.",
+        "Su patrón polar cardioide tiene una caída progresiva muy predecible hacia los lados y la parte trasera. Cuando colocas el micrófono a un palmo corto de la boca y orientas la parte posterior hacia el ventilador del portátil o la ventana, el nivel de ruido ambiente cae de forma drástica frente a cualquier condensador USB."
+      ]
+    },
+    {
+      "id": "perfil-sonoro-y-oclusivas",
+      "heading": "Perfil sonoro, efecto proximidad y control de oclusivas",
+      "level": 2,
+      "paragraphs": [
+        "A nivel tímbrico, el SM58 no busca una respuesta plana de laboratorio: incluye un filtro natural suave por debajo de 100 Hz para limpiar retumbes de tráfico o pisadas, y un realce progresivo entre 3 y 6 kHz que da inteligibilidad inmediata a la voz hablada. En voces algo apagadas o con tendencia nasal, ese empujón en presencia evita horas de ecualización posterior.",
+        "Como todo dinámico cardioide, presenta un efecto proximidad marcado: cuanto más te acercas a la bola metálica, más ganan los graves. Si buscas un tono cálido tipo radio, trabajar a unos 5 o 6 centímetros ofrece mucho cuerpo, pero exige colocar el micrófono ligeramente ladeado a 30 grados respecto a la boca o añadir una espuma antiviento externa para que las letras P y B no generen golpes de aire graves."
+      ],
+      "callout": {
+        "label": "Truco rápido de colocación",
+        "text": "Si usas el SM58 en un brazo articulado sin filtro antipop de tela, gira la cápsula unos 30 grados hacia la comisura de los labios en lugar de apuntar recto a los dientes: mantendrás el cuerpo vocal y reducirás las oclusivas a la mitad."
+      }
+    },
+    {
+      "id": "ganancia-e-interfaces",
+      "heading": "Cuánta ganancia necesita y con qué interfaces funciona mejor",
+      "level": 2,
+      "paragraphs": [
+        "Con una sensibilidad de -54,5 dBV/Pa, el Shure SM58 no es tan exigente como un Shure SM7B (-59 dBV/Pa), pero tampoco entrega la señal alta de un condensador. En la práctica, la mayoría de locutores necesitan entre +50 y +55 dB de ganancia en su interfaz para situar los picos de voz entre -12 y -6 dBFS.",
+        "Cualquier interfaz moderna con al menos 55 a 60 dB de previo limpio —como la Focusrite Scarlett 2i2 4th Gen, la Vocaster One/Two, la Audient iD4 MKII o grabadoras como la Zoom PodTrak P4— lo mueve sin necesidad de comprar un preamplificador en línea tipo Cloudlifter o FetHead. Solo en interfaces antiguas con previos de 45 dB y mucho silbido al final del recorrido conviene añadir un activador externo."
+      ]
+    },
+    {
+      "id": "diferencias-sm58-lce-sm58s-y-copias",
+      "heading": "Versiones SM58-LCE vs SM58S y cómo evitar falsificaciones",
+      "level": 2,
+      "paragraphs": [
+        "En Amazon verás dos referencias legítimas: el Shure SM58-LCE (sin interruptor) y el SM58S (con interruptor). Para estudio conviene elegir el LCE y evitar apagados accidentales en mitad de una entrevista.",
+        "Compra siempre en vendedores oficiales o enviado por Amazon, desconfía de unidades nuevas por debajo de 80 euros y verifica que la caja incluya la pinza Shure A25D y la funda."
+      ]
+    },
+    {
+      "id": "para-quien-es-y-cuando-descartarlo",
+      "heading": "Cuándo comprar el Shure SM58 y cuándo elegir otro modelo",
+      "level": 2,
+      "paragraphs": [
+        "El Shure SM58 es la compra más inteligente si quieres un micrófono XLR para todo: grabar hoy en tu escritorio, meter dos en la mochila mañana para entrevistar en un evento y olvidarte de roturas durante años.",
+        "Descarta el SM58 si no tienes interfaz XLR ni piensas comprar una a corto plazo (ve directo al Samson Q2U o Røde PodMic USB), o si prefieres estética broadcast fija sin esponjas."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Veredicto final: qué necesitas en la cesta junto al SM58",
+    "paragraphs": [
+      "Recuerda que el Shure SM58 viene en su caja con pinza de rosca y funda blanda, pero sin cable XLR ni soporte de mesa. Para dejarlo operativo desde el primer día añade un cable XLR macho-hembra balanceado de 2 o 3 metros y un brazo articulado o pie de sobremesa con base pesada.",
+      "Si vas a hablar muy cerca del micrófono en grabaciones largas, sumar una espuma antipop específica como la Shure A58WS o un filtro de malla de pinza cuesta menos de 15 euros y eleva el resultado al nivel de micrófonos mucho más caros."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El Shure SM58 necesita alimentación Phantom +48V?",
+      "answer": "No. Es un micrófono dinámico pasivo y funciona sin +48V. Si la activas por accidente en una interfaz junto a otro micrófono de condensador, el SM58 no sufre ningún daño."
+    },
+    {
+      "question": "¿Hace falta un Cloudlifter o FetHead para usar el Shure SM58?",
+      "answer": "En la gran mayoría de interfaces actuales (Focusrite Scarlett 3ª/4ª Gen, Vocaster, Audient iD4, RødeCaster), no hace falta. Solo aporta ventaja si usas una interfaz antigua con menos de 50 dB de ganancia limpia."
+    },
+    {
+      "question": "¿Qué diferencia hay entre el Shure SM58 y el Shure SM57 para voz?",
+      "answer": "Comparten la misma cápsula acústica, pero la rejilla esférica del SM58 incorpora espuma antiviento pensada para hablar de cerca sin oclusivas, mientras que el SM57 tiene rejilla plana enfocada a instrumentos."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-microfonos-podcast",
+    "microfono-dinamico-vs-condensador-podcast",
+    "como-ajustar-ganancia-microfono-podcast",
+    "usb-vs-xlr-microfono-podcast",
+    "mejores-microfonos-inalambricos-solapa-podcast",
+    "mejores-grabadoras-portatiles-podcast"
+  ]
+}

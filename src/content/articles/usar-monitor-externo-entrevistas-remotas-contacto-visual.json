@@ -1,0 +1,184 @@
+{
+  "id": 258,
+  "slug": "usar-monitor-externo-entrevistas-remotas-contacto-visual",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "brazos-tripodes-accesorios",
+  "title": "Cómo Colocar un Monitor para Ver Invitados con Contacto Visual",
+  "metaDescription": "Truco de ubicación justo bajo la lente o mediante teleprompter para mirar a los ojos de tu invitado remoto mientras grabas.",
+  "primaryKeyword": "monitor externo ver invitado remoto contacto visual",
+  "secondaryKeywords": [
+    "monitor externo ver invitado remoto contacto visual guia",
+    "monitor externo ver invitado remoto contacto visual estudio podcast",
+    "brazos tripodes accesorios"
+  ],
+  "searchIntentSummary": "Intención educativa y técnica paso a paso para resolver: monitor externo ver invitado remoto contacto visual.",
+  "amazonBrandsModels": [],
+  "gearSpecBadge": {
+    "category": "Ergonomía de Vídeo y Contacto Visual",
+    "connectivity": "HDMI / USB-C · Teleprompter Beam Splitter o Monitor Bajo Lente",
+    "gainOrResolution": "Desviación máxima tolerada < 5 grados respecto al eje óptico",
+    "idealRoom": "Entrevistas remotas en Riverside, Zencastr, Zoom o SquadCast",
+    "keyAlert": "Si el monitor está a más de 15° bajo o al lado de la lente, parecerá que miras a otro sitio"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-04",
+  "publishedAt": "2027-04-04",
+  "updatedAt": "2027-04-04",
+  "readTime": "6 min de lectura",
+  "wordCount": 1176,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para mantener contacto visual real en entrevistas remotas, el ángulo entre los ojos de tu invitado en pantalla y la lente de tu cámara no debe superar los 5 grados. Puedes lograrlo de dos formas: colocando una pantalla portátil compacta justo debajo o encima del objetivo en el mismo eje central, o usando un teleprompter con cristal reflector que proyecta la videollamada exactamente delante de la lente.",
+  "comparisonTable": {
+    "caption": "Tres métodos para lograr contacto visual con invitados remotos en cámara",
+    "headers": [
+      "Método de montaje",
+      "Contacto visual logrado",
+      "Distancia recomendada",
+      "Inversión aproximada"
+    ],
+    "rows": [
+      [
+        "Teleprompter con cristal divisor (70/30)",
+        "100 % exacto (0 grados de desviación)",
+        "80 – 130 cm del rostro",
+        "110 € – 170 €"
+      ],
+      [
+        "Monitor portátil de 13–15\" bajo la lente",
+        "Muy bueno (~3 a 5 grados)",
+        "90 – 120 cm del rostro",
+        "90 € – 140 €"
+      ],
+      [
+        "Ventana reducida bajo la webcam",
+        "Aceptable si es pequeña",
+        "70 – 100 cm del rostro",
+        "0 € (configuración de ventana)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Elgato Prompter",
+      "badge": "Contacto Visual 100 % Exacto",
+      "bestFor": "Creadores que hacen entrevistas frecuentes en Riverside o Zoom y quieren mirar directamente al objetivo.",
+      "category": "Teleprompter con Pantalla Integrada",
+      "connectivity": "USB-C único (DisplayLink) · Rosca directa a objetivo",
+      "keySpecHighlight": "Pantalla de 9\" integrada · Funciona como monitor secundario",
+      "priceRange": "260 € – 299 €",
+      "keySpecs": [
+        "Pantalla integrada de 9 pulgadas reconocida como monitor extra en Windows y macOS",
+        "Cristal divisor que permite a la cámara grabar a través sin pérdida apreciable",
+        "Compatible con cámaras mirrorless, webcams y smartphones mediante anillos adaptadores"
+      ],
+      "pros": [
+        "Arrastras la ventana de Zoom o Riverside al Prompter y miras literalmente a los ojos del invitado",
+        "No requiere usar tu móvil o tablet aparte como pantalla"
+      ],
+      "cons": [
+        "Precio superior al de un teleprompter clásico sin pantalla",
+        "Añade peso al frontal de objetivos ligeros si no usas soporte adicional"
+      ],
+      "analysis": "El Elgato Prompter resuelve el problema de raíz porque convierte el cristal frontal de la cámara en un monitor secundario del ordenador. Al arrastrar la imagen del invitado ahí, mantienes una conversación humana natural mientras la grabación registra contacto visual directo con la audiencia.",
+      "queryES": "Elgato Prompter teleprompter monitor",
+      "queryUS": "Elgato Prompter monitor"
+    },
+    {
+      "name": "ARZOPA Monitor Portátil 14\" o 15,6\" FHD",
+      "badge": "Opción Versátil Bajo Lente",
+      "bestFor": "Quienes prefieren una pantalla ligera montada justo debajo de la cámara sin usar cristal teleprompter.",
+      "category": "Monitor Externo Portátil USB-C / HDMI",
+      "connectivity": "Mini HDMI y USB-C",
+      "keySpecHighlight": "Panel IPS 1080p · Delgado y ligero (~600 g)",
+      "priceRange": "85 € – 120 €",
+      "keySpecs": [
+        "Panel IPS Full HD mate antirreflejos ideal bajo focos de estudio",
+        "Se alimenta y recibe vídeo con un solo cable USB-C desde el portátil",
+        "Tamaño fino fácil de apoyar bajo el trípode de cámara o sobre un brazo articulado"
+      ],
+      "pros": [
+        "Sirve tanto para entrevistas como para tener notas, chat o niveles de audio a la vista",
+        "El acabado mate evita que los focos reflejen en la pantalla"
+      ],
+      "cons": [
+        "A distancias muy cortas (<60 cm) se nota ligeramente que miras un par de grados hacia abajo"
+      ],
+      "analysis": "Si no quieres poner un cristal delante de tu objetivo, un monitor portátil fino situado justo bajo la lente —y alejado al menos un metro de tu silla— reduce la desviación angular al mínimo perceptible.",
+      "queryES": "Arzopa monitor portatil 15.6 USB-C",
+      "queryUS": "Arzopa portable monitor 15.6 USB-C"
+    }
+  ],
+  "sections": [
+    {
+      "id": "la-regla-de-los-5-grados",
+      "heading": "La regla geométrica de los 5 grados y el truco de la distancia",
+      "level": 2,
+      "paragraphs": [
+        "En vídeo, el espectador detecta al instante cuando el presentador está mirando a un monitor lateral: la desconexión rompe la sensación de cercanía. Sin embargo, el ojo humano apenas percibe desviación cuando el punto de mirada está a menos de 4 o 5 grados del centro óptico de la lente.",
+        "Aquí entra en juego la trigonometría básica del estudio: si pegas tu monitor grande de 27 pulgadas a 50 cm de la cara y pones la cámara encima del marco superior, el ángulo hacia el centro de la pantalla supera los 18 grados y parecerá que miras hacia el escritorio. En cambio, si alejas la cámara y un monitor compacto a 110 cm de distancia y encoges la ventana de tu invitado justo debajo del objetivo, el ángulo cae por debajo de los 4 grados."
+      ]
+    },
+    {
+      "id": "metodo-monitor-bajo-lente",
+      "heading": "Montaje 1: monitor compacto justo debajo de la cámara",
+      "level": 2,
+      "paragraphs": [
+        "Esta configuración evita perder luz en cristales reflectores y funciona con cualquier cámara mirrorless o webcam. Baja el trípode o soporte de la cámara hasta que la lente quede a la altura de tus ojos, y coloca justo debajo —tocando prácticamente el cuerpo de la cámara o la base del objetivo— un monitor portátil de 13 a 15 pulgadas o una tablet en modo pantalla extendida.",
+        "Dentro de la plataforma de grabación (Riverside, SquadCast, StreamYard o Zoom), reduce el tamaño de la ventana y mueve el recuadro de la cara de tu invitado a la parte más alta de ese monitor, pegado al borde superior. Así mirarás al borde superior del monitor, a apenas dos centímetros del cristal de tu lente."
+      ],
+      "callout": {
+        "label": "Truco con tu monitor principal",
+        "text": "Si ya tienes un monitor grande y no quieres comprar otro, coloca la cámara delante de la parte superior de la pantalla mediante un brazo articulado o trípode alto y sube la ventana del invitado justo detrás del objetivo."
+      }
+    },
+    {
+      "id": "metodo-teleprompter",
+      "heading": "Montaje 2: teleprompter con cristal divisor (contacto visual perfecto)",
+      "level": 2,
+      "paragraphs": [
+        "Cuando grabas entrevistas largas en plano corto con objetivos de 35 mm o 50 mm, incluso 4 grados de desvío pueden notarse si la cámara está cerca. La solución definitiva usada en televisión y podcasts profesionales es un teleprompter con espejo semitransparente 70/30.",
+        "En lugar de cargar texto en la aplicación de teleprompter, simplemente usas esa pantalla inferior como segundo monitor del ordenador y arrastras allí la videollamada (activando el modo espejo horizontal si usas un teleprompter tradicional con tablet para que los gestos no salgan invertidos). Tu cámara graba a través del cristal sin ver la imagen proyectada, y tú miras directamente al centro de la lente."
+      ],
+      "bullets": [
+        "Asegúrate de desactivar la vista de tu propia cámara (Self-View) en Zoom o Riverside para no distraerte mirándote a ti mismo.",
+        "Cierra la capucha trasera del teleprompter para evitar que los focos del estudio entren por detrás del cristal y creen velos en la imagen."
+      ]
+    },
+    {
+      "id": "iluminacion-y-reflejos-gafas",
+      "heading": "Cuidado con el brillo de la pantalla si llevas gafas",
+      "level": 2,
+      "paragraphs": [
+        "Colocar una pantalla luminosa justo frente a tus ojos tiene un efecto secundario clásico si usas gafas graduadas: el rectángulo brillante del monitor se refleja en los cristales, especialmente si tienes el cuarto a oscuras o usas interfaz blanca.",
+        "Para evitarlo, baja el brillo del monitor externo al 25–35 %, activa el modo oscuro en tu sistema operativo y en la app de videollamada, y eleva ligeramente tu foco principal para equilibrar la exposición. Si usas teleprompter, ajustar el brillo al mínimo legible elimina el reflejo azulado en las pupilas y en las lentes."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿El cristal de un teleprompter quita mucha luz o nitidez a la cámara?",
+      "answer": "Un cristal divisor 70/30 de calidad suele restar alrededor de medio paso de luz (0,5 EV) y mantiene prácticamente intacta la nitidez en 4K. Basta con subir un poco el ISO o abrir medio punto el diafragma."
+    },
+    {
+      "question": "¿Dónde debo poner el micrófono para que no tape el monitor?",
+      "answer": "Coloca el brazo articulado del micrófono viniendo desde abajo o desde un lateral a 45 grados, manteniendo la cápsula por debajo de la línea de la barbilla. Así nunca bloqueará la visión de la pantalla ni tapará tu boca en plano."
+    },
+    {
+      "question": "¿Puedo usar un iPad o tablet Android como monitor externo bajo la cámara?",
+      "answer": "Sí. En Mac puedes usar Sidecar con un iPad por cable o Wi-Fi al instante; en Windows y Mac también funcionan aplicaciones como Duet Display o Spacedesk para convertir cualquier tablet en monitor secundario."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-brazos-articulados-microfono-podcast",
+    "mejores-tripodes-soportes-camara-podcast",
+    "mejores-teleprompters-camaras-podcast",
+    "elgato-stream-deck-plus",
+    "mejores-microfonos-podcast",
+    "mejores-microfonos-inalambricos-solapa-podcast"
+  ]
+}

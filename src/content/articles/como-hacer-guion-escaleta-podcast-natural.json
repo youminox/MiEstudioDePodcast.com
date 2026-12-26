@@ -1,0 +1,184 @@
+{
+  "id": 212,
+  "slug": "como-hacer-guion-escaleta-podcast-natural",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "acustica-kits-produccion",
+  "title": "Cómo Preparar una Escaleta de Podcast para No Sonar Leído",
+  "metaDescription": "Diferencia entre guion literal y escaleta por bloques con tiempos, transiciones y preguntas clave para mantener frescura al hablar.",
+  "primaryKeyword": "como hacer guion escaleta podcast ejemplo",
+  "secondaryKeywords": [
+    "como hacer guion escaleta podcast ejemplo guia",
+    "como hacer guion escaleta podcast ejemplo estudio podcast",
+    "acustica kits produccion"
+  ],
+  "searchIntentSummary": "Intención educativa y técnica paso a paso para resolver: como hacer guion escaleta podcast ejemplo.",
+  "amazonBrandsModels": [],
+  "gearSpecBadge": {
+    "category": "Estructura y Guionización de Podcast",
+    "connectivity": "Aplicable a episodios en solitario, tertulias y entrevistas",
+    "gainOrResolution": "Bloques de 8–12 min · Regla 3–5 palabras clave por punto",
+    "idealRoom": "Cualquier estudio de audio o videopodcast",
+    "keyAlert": "Leer frases completas delante del micrófono aplana la entonación y delata la vista fija en pantalla"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-12",
+  "publishedAt": "2027-03-12",
+  "updatedAt": "2027-03-12",
+  "readTime": "6 min de lectura",
+  "wordCount": 1117,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para no sonar leído en un podcast, sustituye el guion literal por una escaleta visual dividida en cuatro bloques con tiempos asignados: gancho inicial (30–60 s), contexto del tema, desarrollo en 3 o 4 puntos clave escritos en frases cortas de máximo 5 palabras y cierre con llamada a la acción. Si grabas en vídeo y miras apuntes, usa un teleprompter con viñetas breves para mantener el contacto visual.",
+  "comparisonTable": {
+    "caption": "Guion literal frente a escaleta por bloques: cuándo usar cada formato",
+    "headers": [
+      "Formato de preparación",
+      "Nivel de detalle",
+      "Naturalidad al hablar",
+      "Tiempo de edición posterior",
+      "Podcast recomendado"
+    ],
+    "rows": [
+      [
+        "Guion literal palabra por palabra",
+        "100% del texto redactado",
+        "Baja (suena a lectura salvo locutores pro)",
+        "Bajo en audio, alto en retomas",
+        "Ficción sonora, documentales o crónicas"
+      ],
+      [
+        "Escaleta por bloques con viñetas",
+        "Solo ideas, datos y transiciones",
+        "Muy alta (conversación espontánea)",
+        "Medio (requiere podar rodeos)",
+        "Entrevistas, tertulias y análisis en solitario"
+      ],
+      [
+        "Escaleta en teleprompter (bullets)",
+        "Titulares grandes + cifras exactas",
+        "Alta (mira a lente sin bajar la cabeza)",
+        "Muy bajo (pocas pausas para mirar notas)",
+        "Videopodcasts educativos y reviews técnicas"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Elgato Prompter",
+      "badge": "Apoyo Visual Sin Perder Mirada",
+      "bestFor": "Creadores de videopodcast en solitario que quieren consultar su escaleta mirando directamente a la lente.",
+      "category": "Teleprompter USB-C con Pantalla Integrada",
+      "connectivity": "USB-C único al ordenador (funciona como monitor secundario)",
+      "keySpecHighlight": "Pantalla 9 pulgadas integrada · Anillos para cámara",
+      "priceRange": "275 € – 300 €",
+      "keySpecs": [
+        "Pantalla de 9 pulgadas incluida (no depende de tu teléfono móvil ni tablet)",
+        "Compatible con cámaras DSLR/mirrorless, webcams y smartphones",
+        "Control de tamaño de fuente y desplazamiento desde el software Camera Hub"
+      ],
+      "pros": [
+        "Permite colocar una escaleta de 4 bloques en letra gigante sin desviar la vista hacia un portátil",
+        "También sirve para poner la ventana de Zoom o Riverside del invitado justo sobre la lente"
+      ],
+      "cons": [
+        "Si subes un texto redactado entero, caerás en la tentación de leerlo palabra por palabra"
+      ],
+      "analysis": "El error clásico en videopodcast es mirar cada diez segundos hacia abajo para consultar el iPad o el monitor lateral. Con el Elgato Prompter pones tu escaleta resumida en viñetas grandes justo delante del objetivo, manteniendo una expresión natural y cercana con la audiencia.",
+      "queryES": "Elgato Prompter teleprompter",
+      "queryUS": "Elgato Prompter teleprompter"
+    },
+    {
+      "name": "Røde PodMic USB",
+      "badge": "Claridad Vocal en Estudio",
+      "bestFor": "Locutores que graban episodios con escaleta y buscan cuerpo vocal consistente sin procesar mucho.",
+      "category": "Micrófono Dinámico USB-C / XLR",
+      "connectivity": "USB-C (con DSP integrado) y XLR analógico",
+      "keySpecHighlight": "Filtro antipop externo · DSP Aphex",
+      "priceRange": "195 € – 225 €",
+      "keySpecs": [
+        "Cápsula dinámica de neodimio optimizada para la inteligibilidad de la voz hablada",
+        "Procesamiento interno APHEX (compresor, puerta de ruido y Aural Exciter) por USB-C",
+        "Salida directa de auriculares sin latencia para escuchar tu propia cadencia"
+      ],
+      "pros": [
+        "Escucharte en tiempo real por auriculares te ayuda a hablar más pausado y natural",
+        "Funciona tanto directo al ordenador como conectado a una mesa XLR"
+      ],
+      "cons": [
+        "Su peso de 900 g exige un brazo articulado robusto"
+      ],
+      "analysis": "Monitorizar tu propia voz con cero latencia mientras sigues una escaleta corrige al instante el ritmo acelerado y los silencios incómodos, dos fallos habituales cuando se graba sin guion cerrado.",
+      "queryES": "Rode PodMic USB microfono",
+      "queryUS": "Rode PodMic USB microphone"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-suenas-leido",
+      "heading": "Por qué el cerebro detecta al instante cuando estás leyendo",
+      "paragraphs": [
+        "Cuando lees una frase escrita de principio a fin, cambias dos cosas sin darte cuenta: eliminas las micro-pausas naturales en las que el cerebro busca la siguiente palabra, y aplicas una entonación plana que sube o baja siempre al final del punto. El oyente, acostumbrado a conversaciones reales, percibe esa cadencia robótica en menos de cinco segundos y desconecta.",
+        "La única parte de un episodio que merece estar escrita palabra por palabra es el gancho inicial (los primeros 20 o 30 segundos donde prometes qué va a aprender el oyente) y las citas literales, estadísticas o nombres propios difíciles de pronunciar. Todo lo demás debe nacer de ideas claras, no de párrafos cerrados."
+      ]
+    },
+    {
+      "id": "estructura-escaleta-ejemplo",
+      "heading": "Estructura práctica de una escaleta por bloques (con tiempos)",
+      "paragraphs": [
+        "Una escaleta eficaz cabe en una sola página o media pantalla, con tipografía grande (16–18 pt) para localizar cada bloque de un vistazo sin perder el hilo. Asigna siempre un tiempo orientativo a cada tramo para evitar que la introducción se coma veinte minutos y el cierre quede apresurado."
+      ],
+      "bullets": [
+        "00:00 – 01:00 | Gancho (Cold Open): Frase de impacto o pregunta central que justifica escuchar el episodio hoy.",
+        "01:00 – 03:00 | Contexto e Intro: Sintonía breve, presentación rápida del tema (o del invitado) y por qué importa ahora.",
+        "03:00 – 25:00 | Desarrollo (3 Bloques de 7 min): Tres ideas nucleares ordenadas de forma lógica, cada una con un dato o anécdota de apoyo.",
+        "25:00 – 30:00 | Cierre y Llamada a la Acción: Resumen en dos frases, pregunta abierta a la audiencia y despedida limpia."
+      ]
+    },
+    {
+      "id": "regla-viñetas-y-transiciones",
+      "heading": "La regla de las 5 palabras y las frases puente",
+      "paragraphs": [
+        "En lugar de escribir: 'A continuación vamos a analizar por qué los micrófonos dinámicos funcionan mejor en habitaciones sin tratar gracias a su baja sensibilidad', escribe simplemente: 'Dinámico vs Condensador: eco habitación + distancia 10 cm'. Al ver cuatro palabras clave, tu cerebro construye la explicación con tu propio vocabulario y tono natural.",
+        "Lo que sí conviene anotar entre bloque y bloque son las transiciones o frases puente, por ejemplo: 'Sabiendo esto, ¿qué pasa cuando metemos dos micros en la misma mesa?'. Tener preparada esa bisagra evita los incómodos 'bueno, pues nada, pasamos al siguiente punto'."
+      ],
+      "callout": {
+        "label": "Truco para entrevistas",
+        "text": "No prepares una lista rígida de 15 preguntas numeradas. Prepara 4 grandes temas con 2 preguntas disparadoras en cada uno. Si el invitado dice algo interesante en el punto 1, síguele el hilo antes de saltar al punto 2."
+      }
+    },
+    {
+      "id": "trucos-ritmo-y-respiracion",
+      "heading": "Cómo sonar seguro en vídeo y audio desde el minuto uno",
+      "paragraphs": [
+        "Si grabas videopodcast, evita poner la escaleta en una segunda pantalla situada muy a la izquierda o muy abajo: cada giro de cuello rompe la conexión con quien te ve. Coloca las notas lo más cerca posible de la lente de la cámara o utiliza un teleprompter configurado con viñetas grandes en lugar de texto corrido.",
+        "Por último, haz una prueba de calentamiento de 60 segundos hablando en voz alta antes de pulsar grabar (o asume que los dos primeros minutos sirven para soltarse y recórtalos luego). La voz fría de la primera frase suele sonar rígida; a partir del segundo minuto la articulación y el ritmo se vuelven mucho más fluidos."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuánto debe durar una escaleta de podcast para un episodio de 30 minutos?",
+      "answer": "Lo ideal es que ocupe una sola cara de folio o una pantalla sin necesidad de hacer scroll constante. Suele equivaler a unas 150–250 palabras repartidas en 3 o 4 bloques temáticos."
+    },
+    {
+      "question": "¿Es buena idea enviar la escaleta al invitado antes de grabar?",
+      "answer": "Sí, pero envíale solo los 3 o 4 grandes bloques temáticos para que se sienta cómodo y prepare ejemplos, nunca una lista exacta de preguntas cerradas. Si se aprende las respuestas de memoria, la entrevista perderá espontaneidad."
+    },
+    {
+      "question": "¿Qué hago si me quedo en blanco mirando la escaleta?",
+      "answer": "Haz una pausa silenciosa de dos segundos, respira y vuelve a leer la última palabra clave de tu bloque. En edición de audio ese silencio se recorta en un clic; intentar rellenarlo con muletillas ('ehhh', 'o sea') ensucia mucho más la grabación."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-kits-completos-estudio-podcast",
+    "mejores-paneles-acusticos-estudio-podcast",
+    "trampas-graves-paneles-madera-acusticos",
+    "kits-podcast-2-personas-amazon",
+    "mejores-microfonos-podcast",
+    "mejores-microfonos-inalambricos-solapa-podcast"
+  ]
+}

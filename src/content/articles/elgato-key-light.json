@@ -1,0 +1,269 @@
+{
+  "id": 30,
+  "slug": "elgato-key-light",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "iluminacion-estudio-podcast",
+  "title": "Elgato Key Light: Análisis Panel LED 2800 lm con App Wi-Fi",
+  "metaDescription": "Analizamos la Elgato Key Light: 2.800 lúmenes difusos sin calor, soporte telescópico de mesa y control total desde PC o Stream Deck.",
+  "primaryKeyword": "elgato key light analisis opiniones",
+  "secondaryKeywords": [
+    "elgato key light analisis opiniones amazon",
+    "elgato key light analisis opiniones espana",
+    "elgato key light analisis opiniones precio",
+    "iluminacion estudio podcast"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product) orientada a comparar y elegir Elgato Key Light, Elgato Key Light Air, Logitech Litra Beam LX en Amazon.",
+  "amazonBrandsModels": [
+    "Elgato Key Light",
+    "Elgato Key Light Air",
+    "Logitech Litra Beam LX",
+    "Amaran 60d S"
+  ],
+  "gearSpecBadge": {
+    "category": "Panel LED Edge-Lit para Escritorio",
+    "connectivity": "Wi-Fi 2,4 / 5 GHz (App PC/Mac, móvil y Stream Deck)",
+    "gainOrResolution": "2.800 lúmenes · 2.900 K – 7.000 K · CRI >94",
+    "idealRoom": "Escritorios de videopodcast individual y setups de streaming",
+    "keyAlert": "Requiere mesa con borde para su pinza; no incluye batería ni soporte de suelo"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-26",
+  "publishedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "readTime": "9 min de lectura",
+  "wordCount": 1814,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La Elgato Key Light es la referencia más práctica para iluminar un escritorio de videopodcast sin ocupar espacio en el suelo ni montar voluminosos softboxes. Sus 2.800 lúmenes con difusión multicapa ofrecen una luz suave y sin calor molesto, mientras que su pinza telescópica y el control por Wi-Fi desde PC, Mac o Stream Deck permiten encender y ajustar todo el set con un clic.",
+  "comparisonTable": {
+    "caption": "Elgato Key Light frente a sus tres rivales directos en Amazon",
+    "headers": [
+      "Modelo",
+      "Flujo luminoso",
+      "Montaje incluido",
+      "Control inalámbrico",
+      "Enfoque principal"
+    ],
+    "rows": [
+      [
+        "Elgato Key Light",
+        "2.800 lúmenes",
+        "Pinza de mesa telescópica (55–125 cm)",
+        "Wi-Fi (Control Center + Stream Deck)",
+        "Luz principal potente para escritorio fijo"
+      ],
+      [
+        "Elgato Key Light Air",
+        "1.400 lúmenes",
+        "Base de sobremesa independiente",
+        "Wi-Fi (Control Center + Stream Deck)",
+        "Mesas sin borde para pinza o luz de relleno"
+      ],
+      [
+        "Logitech Litra Beam LX",
+        "400 lm frontal + RGB trasero",
+        "Soporte de mesa regulable",
+        "Bluetooth / USB (Logi G Hub)",
+        "Barra compacta dual con acento RGB detrás"
+      ],
+      [
+        "Amaran 60d S",
+        "Foco COB 65W (con softbox)",
+        "Ninguno (requiere trípode + softbox)",
+        "Bluetooth (App Sidus Link)",
+        "Estudio amplio con calidad cinematográfica"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Elgato Key Light",
+      "badge": "Producto Analizado",
+      "bestFor": "Creadores con escritorio fijo que buscan luz principal suave, cero estorbos en el suelo y control desde el ordenador.",
+      "category": "Panel LED Edge-Lit de Estudio",
+      "connectivity": "Wi-Fi (Control Center macOS/Windows/iOS/Android + Stream Deck)",
+      "keySpecHighlight": "2.800 lm · 2.900–7.000 K · Pinza telescópica",
+      "priceRange": "175 € – 200 €",
+      "keySpecs": [
+        "Potencia de 2.800 lúmenes con 160 LED OSRAM de emisión lateral (edge-lit)",
+        "Temperatura de color regulable de 2.900 K (cálido) a 7.000 K (frío)",
+        "Panel de vidrio opalino multicapa que suaviza la luz sin añadir softbox",
+        "Mástil telescópico metálico extensible de 55 a 125 cm con pinza acolchada"
+      ],
+      "pros": [
+        "Libera por completo el suelo al ir anclada directamente al borde de la mesa",
+        "Iluminación uniforme y agradable a la vista incluso si miras cerca del panel",
+        "Encendido y ajuste de brillo instantáneo desde Stream Deck o teclado"
+      ],
+      "cons": [
+        "Precio elevado frente a paneles genéricos de Amazon sin app ni pinza sólida",
+        "No tiene botones físicos en el panel salvo el interruptor de encendido trasero"
+      ],
+      "analysis": "El secreto de la Elgato Key Light está en cómo resuelve tres molestias clásicas de la iluminación doméstica: el espacio, el calor y el deslumbramiento. Al utilizar LED orientados hacia los bordes internos de un difusor opalino (tecnología edge-lit), nunca ves puntos brillantes directos que fatiguen la vista ni te hagan entrecerrar los ojos durante un episodio largo. Sus 2.800 lúmenes permiten trabajar al 30-50 % de potencia con una cámara mirrorless a f/2.8, reduciendo el consumo y manteniendo el panel totalmente silencioso sin ventiladores. El mástil telescópico incluido ahorra tener que comprar un trípode aparte y se esconde detrás del monitor.",
+      "queryES": "Elgato Key Light panel LED",
+      "queryUS": "Elgato Key Light LED panel"
+    },
+    {
+      "name": "Elgato Key Light Air",
+      "badge": "Alternativa Compacta",
+      "bestFor": "Mesas pegadas a la pared donde no cabe una pinza o setups que necesitan una segunda luz de relleno.",
+      "category": "Panel LED Edge-Lit Compacto",
+      "connectivity": "Wi-Fi (Control Center + Stream Deck)",
+      "keySpecHighlight": "1.400 lm · Base plana pesada · 2.900–7.000 K",
+      "priceRange": "115 € – 135 €",
+      "keySpecs": [
+        "Flujo de 1.400 lúmenes con la misma tecnología edge-lit sin deslumbramiento",
+        "Base plana metálica de sobremesa (no requiere borde libre para pinza)",
+        "Mástil telescópico más corto (60 a 88 cm) con canal guía para el cable",
+        "Control Wi-Fi idéntico desde ordenador, móvil o Stream Deck"
+      ],
+      "pros": [
+        "Cabe en mesas pegadas a la pared o de cristal donde una pinza no encaja",
+        "Ideal como luz de relleno lateral para suavizar sombras"
+      ],
+      "cons": [
+        "La mitad de potencia que la Key Light grande: justa si la alejas más de 1 metro",
+        "La base ocupa espacio útil encima del escritorio"
+      ],
+      "analysis": "La Elgato Key Light Air mantiene la misma suavidad de luz y ecosistema Wi-Fi que su hermana mayor, pero reduce la potencia a la mitad (1.400 lúmenes) y cambia la pinza por una base de mesa. Si tu escritorio está pegado a la pared o tiene un tablero de cristal fino, es la solución obligada; si puedes sujetar una pinza detrás de la mesa y quieres margen para usar ISO bajo en cámara, la Key Light estándar merece la diferencia.",
+      "queryES": "Elgato Key Light Air",
+      "queryUS": "Elgato Key Light Air LED panel"
+    },
+    {
+      "name": "Logitech Litra Beam LX",
+      "badge": "Alternativa Barra Dual",
+      "bestFor": "Streamers y podcasters con escritorios muy pequeños que buscan luz frontal suave más retroiluminación RGB.",
+      "category": "Barra LED Dual",
+      "connectivity": "Bluetooth / USB-C (Logi G Hub) + botones físicos",
+      "keySpecHighlight": "400 lm frontal + RGB trasero · Botones físicos",
+      "priceRange": "135 € – 160 €",
+      "keySpecs": [
+        "Barra vertical/horizontal de doble cara: luz frontal TrueSoft + LED RGB trasero",
+        "Brillo frontal máximo de 400 lúmenes con CRI >93",
+        "Botones físicos traseros de brillo y temperatura además de control por software",
+        "Soporte regulable en altura con adaptador de rosca 1/4\""
+      ],
+      "pros": [
+        "Incluye botones físicos por si el Wi-Fi o el software fallan",
+        "Ilumina la pared trasera con colores RGB sin comprar otra lámpara"
+      ],
+      "cons": [
+        "Solo 400 lúmenes frontales: pensada para estar muy cerca del rostro",
+        "Fuente de luz más estrecha que un panel ancho de 35 x 25 cm"
+      ],
+      "analysis": "La Logitech Litra Beam LX brilla por su versatilidad en mesas diminutas y por incorporar botones físicos reales en el chasis. No obstante, sus 400 lúmenes quedan muy lejos de los 2.800 lúmenes de la Elgato Key Light si grabas con cámara mirrorless a un metro de distancia o quieres rellenar un plano más abierto.",
+      "queryES": "Logitech Litra Beam LX",
+      "queryUS": "Logitech Litra Beam LX streaming light"
+    },
+    {
+      "name": "Amaran 60d S",
+      "badge": "Alternativa Cine/Estudio",
+      "bestFor": "Estudios de videopodcast amplios de 2 o más personas donde el foco va en trípode a 1,5 metros.",
+      "category": "Foco COB Bowens 65W",
+      "connectivity": "Bluetooth (App Sidus Link) + dial físico trasero",
+      "keySpecHighlight": "65W COB · Montura Bowens · CRI 96+",
+      "priceRange": "170 € – 195 € (solo foco)",
+      "keySpecs": [
+        "Foco puntual COB de 65W con luz día fija (5.600 K) y reproducción CRI 96+",
+        "Montura Bowens universal para acoplar softboxes de 45 a 90 cm",
+        "Alimentación por corriente AC o baterías NP-F / V-Mount",
+        "Control por dial físico trasero o app móvil Sidus Link"
+      ],
+      "pros": [
+        "Potencia y suavidad muy superiores si lo combinas con un softbox grande",
+        "Calidad espectral profesional para tonos de piel exigentes"
+      ],
+      "cons": [
+        "Necesitas comprar aparte el trípode de suelo y el softbox (suma 80–120 € más)",
+        "Tiene ventilador activo y ocupa mucho más volumen en la habitación"
+      ],
+      "analysis": "Un Amaran 60d S con un softbox octogonal de 60 cm produce una luz aún más envolvente que la Elgato Key Light, pero transforma la habitación en un plató con trípodes en el suelo. Si tu estudio es un escritorio compacto donde grabas a diario, la Key Light gana por limpieza y rapidez de puesta en marcha.",
+      "queryES": "Amaran 60d S foco LED",
+      "queryUS": "Amaran 60d S LED video light"
+    }
+  ],
+  "sections": [
+    {
+      "id": "tecnologia-edge-lit-y-potencia",
+      "heading": "2.800 lúmenes sin calor ni deslumbramiento gracias al diseño edge-lit",
+      "level": 2,
+      "paragraphs": [
+        "Muchos paneles LED baratos colocan cientos de diodos apuntando directo hacia tu cara tras una lámina fina de plástico. El resultado suele ser una luz dura que genera sombras marcadas debajo de la nariz y cansa la vista al cabo de veinte minutos.",
+        "La Elgato Key Light invierte la arquitectura: sus 160 LED OSRAM están ocultos en el marco perimetral y proyectan la luz hacia el interior de un difusor opalino multicapa. Esto convierte toda la superficie de 35 x 25 cm en una fuente uniforme y agradable. Además, como la carcasa trasera de aluminio disipa el calor de forma pasiva, no lleva ventiladores que metan ruido en el micrófono ni calienta tu cara en verano."
+      ]
+    },
+    {
+      "id": "montaje-telescopico-y-ergonomia",
+      "heading": "Pinza de escritorio telescópica: cero trípodes estorbando",
+      "level": 2,
+      "paragraphs": [
+        "El accesorio que suele pasar desapercibido y justifica buena parte del precio es el mástil telescópico incluido. Sujeta mediante una mordaza robusta tableros de hasta 60 mm de grosor y permite subir el panel hasta 125 cm por encima de la mesa.",
+        "Subir el panel por encima de la altura de los ojos e inclinarlo unos 30 grados hacia abajo sobre la rótula de bola resulta clave por dos motivos: modela mejor el rostro con una sombra suave bajo la barbilla y evita el temido reflejo rectangular blanco en las gafas. El único requisito es que tu mesa tenga un borde trasero o lateral accesible donde morder la pinza."
+      ],
+      "callout": {
+        "label": "Truco sin reflejos en gafas",
+        "text": "Extiende el mástil por encima de tu cabeza e inclina la Elgato Key Light hacia abajo a 45 grados a un lado de la cámara. Desaparecerá de los cristales de tus gafas."
+      }
+    },
+    {
+      "id": "control-wifi-y-stream-deck",
+      "heading": "Control Wi-Fi desde PC, Mac y Stream Deck (y qué pasa si falla)",
+      "level": 2,
+      "paragraphs": [
+        "Al no llevar rueda física de brillo en el panel, todo el ajuste se realiza por red local mediante la aplicación gratuita Elgato Control Center en Windows, macOS, iOS o Android. Si usas un Stream Deck, puedes crear un botón de inicio de grabación que encienda la Key Light al 45 % y 5.200 K al mismo tiempo que abre OBS.",
+        "Conviene saber un detalle práctico: si cambias de router o tienes una red Wi-Fi con aislamiento entre clientes (AP Isolation) o malla dual 2,4/5 GHz muy agresiva, la configuración inicial puede requerir conectar primero desde el móvil o fijar el panel en la banda de 2,4 GHz. Una vez enlazada, responde al instante y recuerda el último ajuste al apagarla desde el interruptor trasero."
+      ]
+    },
+    {
+      "id": "temperatura-color-y-cri",
+      "heading": "Rango de 2.900 K a 7.000 K para igualar cualquier habitación",
+      "level": 2,
+      "paragraphs": [
+        "Grabar de día junto a una ventana exige luz fría alrededor de 5.600 K, mientras que grabar de noche con lámparas cálidas de fondo pide bajar hacia 3.200–4.000 K para que tu piel no parezca azulada. La Key Light cubre todo ese abanico de 2.900 K a 7.000 K en pasos precisos de 50 K.",
+        "Su fidelidad cromática supera un CRI de 94, suficiente para que los tonos de piel se vean naturales en cámaras mirrorless como la Sony ZV-E10 o webcams 4K sin tintes verdosos ni magentas difíciles de corregir en edición."
+      ]
+    },
+    {
+      "id": "para-quien-si-y-no",
+      "heading": "Quién debería comprar la Elgato Key Light (y quién no)",
+      "level": 2,
+      "paragraphs": [
+        "Cómprala si grabas videopodcast o streaming sentado en un escritorio fijo, quieres liberar el suelo de trípodes y valoras automatizar el encendido y el brillo desde el ordenador sin levantarte de la silla.",
+        "Evítala si buscas iluminación portátil a batería para grabar fuera del estudio, si tu mesa es de cristal templado o está pegada a la pared sin hueco para pinza (en ese caso mira la Key Light Air), o si grabas una mesa grande de tres o cuatro personas donde un foco COB con softbox grande como el Amaran 100x S repartirá mejor la luz."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Veredicto de compra: Key Light vs Key Light Air",
+    "paragraphs": [
+      "Aunque la Elgato Key Light Air cuesta unos 60 euros menos en Amazon, la Elgato Key Light original ofrece el doble de potencia luminosa (2.800 lm frente a 1.400 lm) y un brazo de pinza que no roba espacio encima de la mesa. Esa reserva extra de luz te permite bajar el ISO de tu cámara para conseguir una imagen mucho más limpia y sin ruido.",
+      "La combinación más redonda si el presupuesto alcanza es usar una Key Light como luz principal a un lado y, más adelante, añadir una Key Light Air o una tira LED de fondo para separar tu silueta de la pared."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Se puede usar la Elgato Key Light sin conexión Wi-Fi una vez configurada?",
+      "answer": "Sí. El panel guarda en memoria el último nivel de brillo y temperatura de color, así que puedes encenderlo y apagarlo desde el interruptor físico trasero incluso si el Wi-Fi está apagado."
+    },
+    {
+      "question": "¿Sirve una sola Key Light para grabar a dos personas sentadas juntas?",
+      "answer": "Para dos personas muy próximas en un plano frontal puede servir colocándola centrada y alta, pero en mesas de entrevista enfrentadas o amplias es preferible usar dos paneles o un foco COB con softbox."
+    },
+    {
+      "question": "¿Hace algún zumbido eléctrico o ruido de ventilador?",
+      "answer": "No. Disipa el calor de forma pasiva a través de su chasis metálico trasero, por lo que es completamente silenciosa junto a micrófonos de condensador sensibles."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-kits-iluminacion-led-videopodcast",
+    "esquema-iluminacion-3-puntos-videopodcast",
+    "como-iluminar-videopodcast-sin-reflejos-gafas",
+    "como-disenar-decorar-fondo-estudio-podcast",
+    "mejores-microfonos-podcast",
+    "mejores-microfonos-inalambricos-solapa-podcast"
+  ]
+}

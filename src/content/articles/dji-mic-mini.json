@@ -1,0 +1,269 @@
+{
+  "id": 125,
+  "slug": "dji-mic-mini",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "microfonos-inalambricos-grabadoras",
+  "title": "DJI Mic Mini: Análisis del Inalámbrico Ultraligero de 10 g",
+  "metaDescription": "Evaluamos el DJI Mic Mini: autonomía de 48 horas, peso pluma en camisas finas, limitador automático y diferencias clave frente al DJI Mic 2.",
+  "primaryKeyword": "dji mic mini analisis opiniones",
+  "secondaryKeywords": [
+    "dji mic mini analisis opiniones amazon",
+    "dji mic mini analisis opiniones espana",
+    "dji mic mini analisis opiniones precio",
+    "microfonos inalambricos grabadoras"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product) orientada a comparar y elegir DJI Mic Mini, Hollyland Lark M2, DJI Mic 2 en Amazon.",
+  "amazonBrandsModels": [
+    "DJI Mic Mini",
+    "Hollyland Lark M2",
+    "DJI Mic 2",
+    "Røde Wireless ME"
+  ],
+  "gearSpecBadge": {
+    "category": "Micrófono Inalámbrico Ultraligero (2 TX + 1 RX)",
+    "connectivity": "2,4 GHz · USB-C · TRS 3,5 mm · Bluetooth OsmoAudio",
+    "gainOrResolution": "48 kHz / 24-bit · 120 dB SPL máx · 48 h con estuche",
+    "idealRoom": "Entrevistas en movimiento, calle, ferias y videopodcast discreto",
+    "keyAlert": "No incluye grabación interna en el transmisor ni entrada para micro de solapa 3,5 mm"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-28",
+  "publishedAt": "2027-01-28",
+  "updatedAt": "2027-01-28",
+  "readTime": "9 min de lectura",
+  "wordCount": 1801,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El DJI Mic Mini destaca por reducir cada transmisor a solo 10 gramos con imán y pinza integrados, alcanzando hasta 48 horas de autonomía total con su estuche de carga y 400 metros de alcance. Frente al DJI Mic 2, prescinde de grabación interna de 32 bits y conector de solapa para costar casi la mitad.",
+  "comparisonTable": {
+    "caption": "DJI Mic Mini frente a sus tres rivales directos en Amazon",
+    "headers": [
+      "Modelo",
+      "Peso transmisor",
+      "Autonomía (TX + Estuche)",
+      "Grabación interna",
+      "Enfoque principal"
+    ],
+    "rows": [
+      [
+        "DJI Mic Mini",
+        "10 g",
+        "11,5 h / hasta 48 h totales",
+        "No (requiere RX o Bluetooth)",
+        "Entrevistas ligeras, calle y cámaras/móviles sin peso"
+      ],
+      [
+        "Hollyland Lark M2",
+        "9 g",
+        "10 h / hasta 40 h totales",
+        "No",
+        "Formato botón minimalista para ropa fina y móviles"
+      ],
+      [
+        "DJI Mic 2",
+        "28 g",
+        "6 h / hasta 18 h totales",
+        "Sí (32-bit float · 14 h)",
+        "Producción profesional con respaldo anticlipping interno"
+      ],
+      [
+        "Røde Wireless ME",
+        "32 g",
+        "7 h (sin estuche de carga)",
+        "No",
+        "Grabación rápida con micrófono integrado también en el receptor"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "DJI Mic Mini (2 TX + 1 RX + Estuche)",
+      "badge": "Producto Analizado",
+      "bestFor": "Podcasters que graban entrevistas de pie, en eventos o con camisetas ligeras y priorizan autonomía extrema.",
+      "category": "Sistema Inalámbrico 2,4 GHz",
+      "connectivity": "USB-C, Jack TRS 3,5 mm cámara y Bluetooth directo (OsmoAudio)",
+      "keySpecHighlight": "10 g por micro · 48 h autonomía · Limitador",
+      "priceRange": "159 € – 175 €",
+      "keySpecs": [
+        "Transmisores de apenas 10 gramos con pinza posterior e imán de sujeción incluidos",
+        "Autonomía de 11,5 horas por carga y hasta 48 horas con el estuche compacto",
+        "Limitador automático anticlipping, canal de seguridad (-6 dB) y cancelación de ruido en 2 niveles",
+        "Alcance de hasta 400 metros y emparejamiento directo por Bluetooth con DJI Osmo Pocket 3 / Action 4 y 5 Pro"
+      ],
+      "pros": [
+        "No tira del cuello de camisetas o polos finos durante entrevistas largas",
+        "Dial físico de ganancia en 5 pasos en el receptor para ajustar al vuelo sin menús",
+        "Autonomía sobresaliente: puedes grabar varios días de feria sin cargar el estuche"
+      ],
+      "cons": [
+        "No graba audio interno de respaldo en el transmisor (a diferencia del DJI Mic 2)",
+        "Sin entrada TRS de 3,5 mm para conectar un micrófono lavalier con cable oculto"
+      ],
+      "analysis": "El DJI Mic Mini resuelve la principal queja frente a los sistemas inalámbricos cuadrados: el peso. Con solo 10 gramos, el transmisor queda firme sobre cualquier prenda ligera sin deformar la ropa. Pese a su tamaño diminuto, DJI mantiene herramientas críticas para grabar voz con seguridad: limitador automático anticlipping, pista de seguridad a -6 dB y dos niveles de cancelación de ruido ambiental para calles o ferias. Su autonomía de hasta 48 horas con el estuche lo hace muy cómodo para viajar.",
+      "queryES": "DJI Mic Mini 2 TX 1 RX estuche",
+      "queryUS": "DJI Mic Mini 2 TX 1 RX charging case"
+    },
+    {
+      "name": "Hollyland Lark M2 (Combo)",
+      "badge": "Rival Directo Botón",
+      "bestFor": "Quienes buscan transmisores redondos estilo botón aún más discretos visualmente en ropa de calle.",
+      "category": "Sistema Inalámbrico Ultraligero",
+      "connectivity": "USB-C, Lightning y TRS 3,5 mm según versión",
+      "keySpecHighlight": "9 g tipo botón · 40 h autonomía",
+      "priceRange": "135 € – 159 €",
+      "keySpecs": [
+        "Transmisores circulares de 9 gramos sin logotipo visible usando pegatinas incluidas",
+        "Hasta 10 horas por carga y 40 horas totales con estuche",
+        "Audio de 48 kHz / 24 bits y relación señal-ruido de 70 dB",
+        "Versión Combo compatible con cámara, iPhone (Lightning/USB-C) y Android"
+      ],
+      "pros": [
+        "Estética más discreta que una pastilla rectangular en planos medios",
+        "Muy cómodo de usar con collar magnético o clip"
+      ],
+      "cons": [
+        "No incluye pista de seguridad a -6 dB ni ecosistema Bluetooth OsmoAudio",
+        "El control de ganancia en la versión móvil depende de la app"
+      ],
+      "analysis": "El Hollyland Lark M2 es el rival más cercano en peso y precio. Su botón de 9 gramos pasa más desapercibido en cámara, pero el DJI Mic Mini responde con mayor autonomía (48 h frente a 40 h), pista de seguridad a -6 dB, dial físico de ganancia y Bluetooth directo OsmoAudio.",
+      "queryES": "Hollyland Lark M2 microfono inalambrico",
+      "queryUS": "Hollyland Lark M2 wireless lavalier microphone"
+    },
+    {
+      "name": "DJI Mic 2 (2 TX + 1 RX)",
+      "badge": "Hermano Mayor Pro",
+      "bestFor": "Productoras y podcasters de campo que exigen grabación interna de 32 bits flotantes como seguro antierrores.",
+      "category": "Sistema Inalámbrico Profesional",
+      "connectivity": "USB-C, Lightning, TRS 3,5 mm y entrada lavalier en TX",
+      "keySpecHighlight": "32-bit float interno · Entrada solapa",
+      "priceRange": "320 € – 350 €",
+      "keySpecs": [
+        "Grabación interna autónoma de hasta 14 horas en 32 bits flotantes en cada transmisor",
+        "Conector de 3,5 mm en el transmisor para ocultar un micrófono de solapa con cable",
+        "Pantalla táctil AMOLED en el receptor para ver niveles y ajustes con precisión",
+        "Hasta 18 horas de autonomía total con el estuche metálico"
+      ],
+      "pros": [
+        "Imposible perder una entrevista aunque falle el cable de la cámara o haya interferencias",
+        "Los 32 bits flotantes salvan gritos inesperados en postproducción"
+      ],
+      "cons": [
+        "Casi el triple de peso en la camisa (28 g) y el doble de precio que el Mic Mini",
+        "Menos horas de batería total que el modelo Mini"
+      ],
+      "analysis": "El DJI Mic 2 sigue siendo obligatorio si grabas bodas, documentales o entrevistas irrepetibles que exigen respaldo interno de 32 bits flotantes o entrada para lavalier oculto. Para entrevistas de videopodcast y grabaciones diarias con móvil o cámara, el DJI Mic Mini ofrece una calidad vocal muy similar siendo más cómodo y económico.",
+      "queryES": "DJI Mic 2 2 TX 1 RX",
+      "queryUS": "DJI Mic 2 wireless microphone 2 TX 1 RX"
+    },
+    {
+      "name": "Røde Wireless ME",
+      "badge": "Alternativa Compacta Røde",
+      "bestFor": "Entrevistadores en solitario que quieren grabar su propia voz desde el receptor montado en la cámara.",
+      "category": "Sistema Inalámbrico",
+      "connectivity": "USB-C y TRS 3,5 mm",
+      "keySpecHighlight": "Micro también en el receptor · GainAssist",
+      "priceRange": "135 € – 155 €",
+      "keySpecs": [
+        "Incluye micrófono integrado tanto en el transmisor como en el propio receptor",
+        "Tecnología GainAssist automática que nivela la señal sin configurar diales",
+        "Compatible con las aplicaciones Røde Central y Røde Capture",
+        "Batería interna de unas 7 horas sin estuche de carga"
+      ],
+      "pros": [
+        "Ideal si grabas entrevistas donde el cámara también hace preguntas",
+        "Calidad de cápsula Røde muy natural"
+      ],
+      "cons": [
+        "El transmisor pesa 32 g (más del triple que el DJI Mic Mini)",
+        "No incluye estuche de carga ni cancelación de ruido regulable en el receptor"
+      ],
+      "analysis": "El Røde Wireless ME aporta un micrófono en el receptor para que quien graba pueda hablar sin usar otro transmisor. Frente al DJI Mic Mini queda atrás en peso (32 g frente a 10 g) y autonomía (7 h frente a 48 h).",
+      "queryES": "Rode Wireless ME microfono inalambrico",
+      "queryUS": "Rode Wireless ME wireless microphone"
+    }
+  ],
+  "sections": [
+    {
+      "id": "peso-pluma-y-estuche-todo-en-uno",
+      "heading": "10 gramos en la ropa y un estuche que guarda hasta los cables",
+      "level": 2,
+      "paragraphs": [
+        "Cualquiera que haya grabado un videopodcast en exterior con un transmisor clásico de 30 gramos sabe lo frustrante que resulta ver cómo el cuello de la camiseta se vence hacia abajo. Con 10 gramos exactos y el tamaño aproximado de una moneda grande, el DJI Mic Mini se sostiene mediante su pinza trasera o con el imán incluido sin doblar telas finas.",
+        "El estuche de carga no solo guarda los dos transmisores y el receptor listos para emparejarse al abrir la tapa: deja espacio interno para mantener puestos los paravientos de pelo (deadcats) y aloja el adaptador USB-C y el cable TRS de cámara dentro de la propia caja."
+      ],
+      "callout": {
+        "label": "Detalle práctico de grabación",
+        "text": "Puedes guardar ambos transmisores con sus paravientos de pelo colocados dentro del estuche de carga sin tener que quitarlos ni perderlos entre tomas en exteriores."
+      }
+    },
+    {
+      "id": "calidad-audio-limitador-y-ruido",
+      "heading": "Calidad de audio, limitador automático y pista de seguridad a -6 dB",
+      "level": 2,
+      "paragraphs": [
+        "La cápsula omnidireccional del DJI Mic Mini entrega un sonido claro, con un ligero realce en presencia vocal que ayuda a que la voz destaque sobre el ambiente urbano. Aunque no dispone de 32 bits flotantes internos como el DJI Mic 2, compensa esa ausencia con dos salvavidas muy efectivos: un limitador automático que reduce picos antes de que saturen y una pista de seguridad que graba el segundo canal 6 dB por debajo al usar cámara por TRS.",
+        "Además, pulsando brevemente el botón de encendido del transmisor alternas dos niveles de cancelación activa de ruido: el modo Básico suaviza ventiladores o aire acondicionado en interiores, mientras que el modo Fuerte recorta el tráfico intenso en exteriores sin volver la voz excesivamente metálica."
+      ]
+    },
+    {
+      "id": "autonomia-48h-y-ecosistema-osmo",
+      "heading": "Autonomía récord de 48 horas y conexión directa OsmoAudio",
+      "level": 2,
+      "paragraphs": [
+        "Mientras la mayoría de micrófonos inalámbricos rondan las 6 o 7 horas por carga, cada transmisor del DJI Mic Mini alcanza hasta 11,5 horas continuas, y el estuche aporta cargas adicionales para rozar las 48 horas totales. En la práctica, puedes grabar una temporada entera de entrevistas cortas sin pasar por el enchufe.",
+        "Si utilizas cámaras de acción como la DJI Osmo Action 5 Pro o la Osmo Pocket 3, los transmisores se enlazan directamente por Bluetooth mediante OsmoAudio sin necesidad de acoplar el receptor en la zapata. También puedes conectar un transmisor directamente por Bluetooth a tu smartphone, aunque usando el receptor USB-C obtendrás mayor estabilidad y el uso simultáneo de los dos micros."
+      ]
+    },
+    {
+      "id": "que-pierdes-frente-al-dji-mic-2",
+      "heading": "Qué sacrificas exactamente frente al DJI Mic 2",
+      "level": 2,
+      "paragraphs": [
+        "Para lograr este peso y bajar el precio por debajo de los 175 euros, DJI ha eliminado tres características del Mic 2: no hay grabación interna en memoria del transmisor, no existe conector jack de 3,5 mm para enchufar un micrófono de solapa con cable y el receptor sustituye la pantalla táctil por un dial físico de cinco niveles y LEDs de estado.",
+        "En grabaciones normales con dos personas frente a la cámara o conectadas a un móvil por USB-C, esa pérdida rara vez se echa de menos. Solo resulta determinante si grabas bodas, eventos sin repetición posible o entrevistas donde el entrevistado exige ocultar por completo la pastilla bajo la chaqueta."
+      ]
+    },
+    {
+      "id": "configuracion-recomendada-podcast",
+      "heading": "Cómo configurarlo para grabar un podcast de dos personas",
+      "level": 2,
+      "paragraphs": [
+        "Si grabas con dos invitados en exterior o en un salón sin micrófonos de brazo, conecta el receptor del DJI Mic Mini al ordenador o al móvil por USB-C (o a tu cámara por TRS) en modo Estéreo para mantener cada voz separada en el canal izquierdo y derecho. Así podrás ecualizar y nivelar a cada persona de forma independiente en edición.",
+        "Coloca el transmisor a unos 15 o 20 centímetros bajo la barbilla, activa el modo Básico de cancelación solo si hay aire acondicionado o ruido de fondo constante y ajusta la rueda del receptor en el nivel 0 o +6 dB vigilando que el LED no parpadee en rojo."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Veredicto de compra: ¿DJI Mic Mini, Lark M2 o DJI Mic 2?",
+    "paragraphs": [
+      "El DJI Mic Mini es actualmente la compra más inteligente para la mayoría de creadores de podcast en vídeo y entrevistas en movilidad. Por unos 165 euros ofrece dos emisores ultraligeros de 10 gramos, estuche de 48 horas, pista de seguridad a -6 dB y dial físico de ganancia en el receptor, superando en prestaciones globales al Hollyland Lark M2.",
+      "Elige la versión completa (2 TX + 1 RX + Estuche) si grabas entrevistas de dos personas, o ahorra optando por el kit de 1 transmisor si grabas siempre en solitario. Solo da el salto al DJI Mic 2 si tu trabajo exige grabación interna de 32 bits flotantes como respaldo obligatorio."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El DJI Mic Mini incluye adaptador Lightning para iPhone antiguos?",
+      "answer": "El paquete estándar incluye el adaptador USB-C (compatible con iPhone 15/16, Android, iPad y PC/Mac) y el cable TRS de 3,5 mm para cámaras. El adaptador Lightning para iPhone 14 o anteriores se vende por separado."
+    },
+    {
+      "question": "¿Se puede usar el DJI Mic Mini conectado por USB-C directamente al ordenador como micro de podcast?",
+      "answer": "Sí. Al conectar el receptor por USB-C a Windows o macOS el sistema lo reconoce de inmediato como interfaz de audio USB estéreo, permitiendo grabar dos voces en pistas izquierda y derecha."
+    },
+    {
+      "question": "¿Tiene grabación interna por si se corta la señal inalámbrica?",
+      "answer": "No. A diferencia del DJI Mic 2, los transmisores del DJI Mic Mini no tienen memoria interna. Todo el audio se graba directamente en el dispositivo donde conectes el receptor o por Bluetooth."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-microfonos-inalambricos-solapa-podcast",
+    "mejores-grabadoras-portatiles-podcast",
+    "como-grabar-podcast-a-distancia-invitados-remotos",
+    "que-es-mix-minus-grabar-llamadas-podcast",
+    "mejores-microfonos-podcast",
+    "mejores-interfaces-audio-podcast"
+  ]
+}

@@ -1,0 +1,208 @@
+{
+  "id": 138,
+  "slug": "que-es-grabacion-32-bit-float-podcast",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "microfonos-podcast",
+  "title": "Qué Es la Grabación en 32 Bits Flotantes y Por Qué Salva Voces",
+  "metaDescription": "Explicación clara de cómo el audio 32-bit float amplía el rango dinámico para recuperar risas y gritos saturados en entrevistas y exteriores.",
+  "primaryKeyword": "que es grabacion 32 bits flotantes audio",
+  "secondaryKeywords": [
+    "que es grabacion 32 bits flotantes audio guia",
+    "que es grabacion 32 bits flotantes audio estudio podcast",
+    "microfonos podcast"
+  ],
+  "searchIntentSummary": "Intención educativa y técnica paso a paso para resolver: que es grabacion 32 bits flotantes audio.",
+  "amazonBrandsModels": [],
+  "gearSpecBadge": {
+    "category": "Formato de Profundidad de Bits",
+    "connectivity": "Grabadoras de campo, inalámbricos y USB-C",
+    "gainOrResolution": "1.528 dB teóricos · ~138 dB prácticos con doble ADC",
+    "idealRoom": "Entrevistas callejeras, directos imprevisibles y un solo operador",
+    "keyAlert": "No repara la saturación física de la cápsula si el SPL supera el límite del micro"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-03",
+  "publishedAt": "2027-02-03",
+  "updatedAt": "2027-02-03",
+  "readTime": "7 min de lectura",
+  "wordCount": 1400,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La grabación en 32 bits flotantes (32-bit float) utiliza notación científica digital junto con convertidores analógico-digitales duales para capturar un rango dinámico prácticamente ilimitado dentro del archivo WAV. Si un invitado ríe o grita por encima de 0 dBFS, la onda no se recorta de forma permanente: basta con bajar la ganancia en edición para recuperar la voz limpia.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica entre grabación en 16 bits, 24 bits enteros y 32 bits flotantes",
+    "headers": [
+      "Parámetro técnico",
+      "16 bits (Entero)",
+      "24 bits (Entero)",
+      "32 bits flotantes (Float)"
+    ],
+    "rows": [
+      [
+        "Rango dinámico teórico",
+        "96 dB",
+        "144 dB",
+        "1.528 dB"
+      ],
+      [
+        "Techo de recorte (0 dBFS)",
+        "Rígido e irrecuperable",
+        "Rígido e irrecuperable",
+        "Desplazable en postproducción"
+      ],
+      [
+        "Necesidad de ajustar ganancia",
+        "Crítica antes de grabar",
+        "Alta (margen de -12 a -6 dBFS)",
+        "Mínima con hardware de doble ADC"
+      ],
+      [
+        "Peso por minuto (48 kHz mono)",
+        "~5,5 MB",
+        "~8,2 MB",
+        "~11 MB"
+      ],
+      [
+        "Uso recomendado en podcast",
+        "Entrega final o emisoras",
+        "Estudio controlado con operador",
+        "Exteriores, ferias y charlas dinámicas"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Zoom F3",
+      "badge": "Referencia 32-Bit Portátil",
+      "bestFor": "Entrevistas en exteriores y rodajes donde no puedes vigilar niveles ni repetir tomas.",
+      "category": "Grabadora de Campo 32-Bit Float",
+      "connectivity": "2x XLR con +48V, USB-C, microSD",
+      "keySpecHighlight": "Doble convertidor AD · Sin rueda de ganancia física",
+      "priceRange": "280 € – 330 €",
+      "keySpecs": [
+        "Dos entradas XLR balanceadas con previos de bajo ruido y alimentación phantom",
+        "Doble etapa de conversión A/D para cubrir desde susurros hasta gritos sin recortes",
+        "Grabación directa en tarjeta microSD hasta 192 kHz en formato WAV 32-bit float",
+        "Funciona también como interfaz de audio USB-C de 2 entradas y 2 salidas"
+      ],
+      "pros": [
+        "Elimina por completo el ajuste manual de ganancia antes de entrevistar",
+        "Chasis metálico diminuto que cabe en el bolsillo o se fija a un trípode con velcro"
+      ],
+      "cons": [
+        "No incluye micrófonos integrados ni altavoz de referencia",
+        "Solo graba dos canales XLR simultáneos"
+      ],
+      "analysis": "La Zoom F3 demuestra de forma tangible cómo cambia el flujo de trabajo con 32 bits flotantes reales. Al carecer de potenciómetros de ganancia analógica, enciendes la grabadora, conectas dos micrófonos dinámicos o de condensador y pulsas REC. Aunque un entrevistado pase de susurrar a reír a carcajadas junto a la cápsula, la pista se normaliza en segundos en tu editor.",
+      "queryES": "Zoom F3 grabadora 32 bits flotantes",
+      "queryUS": "Zoom F3 32-bit float field recorder"
+    },
+    {
+      "name": "Røde Wireless PRO",
+      "badge": "Inalámbrico 32-Bit Interno",
+      "bestFor": "Creadores de vídeo podcast y reporteros que graban en movimiento con transmisores de solapa.",
+      "category": "Sistema Inalámbrico 2,4 GHz",
+      "connectivity": "USB-C, TRS 3,5 mm, Timecode",
+      "keySpecHighlight": "Grabación interna 32-bit float · 32 GB por transmisor",
+      "priceRange": "370 € – 430 €",
+      "keySpecs": [
+        "Memoria interna de 32 GB en cada transmisor con grabación autónoma en 32-bit float",
+        "Generador de código de tiempo (Timecode) integrado para multicámara",
+        "Incluye dos micrófonos lavalier Lavalier II y estuche de carga inteligente",
+        "Tecnología GainAssist automática en la salida hacia cámara"
+      ],
+      "pros": [
+        "Salva el audio incluso si falla la señal inalámbrica o si el invitado grita",
+        "Pack completísimo con antivientos, cables y pinzas magnéticas"
+      ],
+      "cons": [
+        "La transmisión inalámbrica hacia la cámara sigue yendo a 24 bits; los 32 bits residen en la memoria interna"
+      ],
+      "analysis": "En sistemas inalámbricos de solapa, el riesgo de que un invitado gire la cabeza o hable demasiado fuerte es constante. El Røde Wireless PRO guarda una copia interna en 32 bits flotantes dentro de cada emisor mientras envía una mezcla segura por radio, dándote un salvavidas absoluto en edición.",
+      "queryES": "Rode Wireless PRO microfono inalambrico 32 bits",
+      "queryUS": "Rode Wireless PRO wireless microphone 32-bit float"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencia-enteros-y-coma-flotante",
+      "heading": "Enteros de 24 bits frente a coma flotante de 32 bits: qué ocurre dentro del archivo",
+      "level": 2,
+      "paragraphs": [
+        "En la grabación tradicional de 16 o 24 bits enteros, cada muestra de audio se guarda como un número fijo dentro de una escalera con un suelo y un techo rígidos. El techo es el famoso 0 dBFS. Si la voz de un invitado supera ese límite, el convertidor no tiene números más altos disponibles y corta la cresta de la onda en plano, generando esa distorsión áspera e irreversible que arruina una entrevista.",
+        "La coma flotante de 32 bits cambia por completo la matemática del almacenamiento: divide los datos en una mantisa (el detalle de la señal) y un exponente (la escala o multiplicador). Gracias a esa notación científica, el archivo WAV puede representar valores por encima de 0 dBFS sin truncar la forma de onda. Cuando abres el archivo en Reaper, Audition o DaVinci Resolve y bajas la ganancia del clip -15 dB, las crestas vuelven a aparecer intactas."
+      ]
+    },
+    {
+      "id": "mito-software-vs-doble-adc",
+      "heading": "El secreto real del hardware: por qué necesitas doble convertidor A/D",
+      "level": 2,
+      "paragraphs": [
+        "Conviene aclarar un malentendido muy habitual: activar 32 bits flotantes en tu programa de grabación usando una interfaz USB básica de 24 bits no te protege contra la saturación. Si el previo analógico o el único convertidor A/D de tu interfaz ya recortó la señal antes de enviarla por el cable USB, el ordenador simplemente guardará una onda recortada dentro de un contenedor de 32 bits.",
+        "Para que la magia funcione desde el primer eslabón, grabadoras como la Zoom F3, la Sound Devices MixPre II o el Røde NT1 de quinta generación emplean dos convertidores analógico-digitales en paralelo por canal. Uno se encarga de los sonidos suaves con alta ganancia y el otro vigila los picos fuertes con atenuación; un procesador interno combina ambas corrientes en un único flujo de 32 bits flotantes sin saltos audibles."
+      ],
+      "callout": {
+        "label": "Regla de oro técnica",
+        "text": "Los 32 bits flotantes protegen frente al recorte digital del convertidor, pero no pueden arreglar una cápsula de micrófono que haya distorsionado físicamente por un volumen extremo."
+      }
+    },
+    {
+      "id": "casos-donde-marca-la-diferencia",
+      "heading": "Cuándo cambia realmente tu flujo de trabajo en podcasting",
+      "level": 2,
+      "paragraphs": [
+        "Si grabas siempre en tu dormitorio con el mismo micrófono dinámico a diez centímetros de la boca y controlas tu volumen frente a pantalla, 24 bits bien calibrados son más que suficientes. Sin embargo, en cuanto sales del estudio o metes a varios invitados sin experiencia ante el micro, el 32-bit float se convierte en un seguro de vida.",
+        "En ferias, congresos, grabaciones en coche o tertulias acaloradas donde nadie vigila los vúmetros porque el presentador también es técnico, olvidarte de ajustar la rueda de ganancia te permite concentrarte en la conversación. Tampoco vuelves a sufrir por voces demasiado bajas: si alguien habla tímido a treinta centímetros, puedes subir 24 dB en postproducción sin que aparezca el ruido de cuantización propio de los 16 bits."
+      ]
+    },
+    {
+      "id": "como-editar-archivos-32-bit-float",
+      "heading": "Cómo trabajar con archivos 32-bit float en tu editor sin errores",
+      "level": 2,
+      "paragraphs": [
+        "Al importar una pista de 32 bits flotantes con picos por encima de 0 dBFS en tu DAW, verás el bloque de audio pintado en rojo como si estuviera saturado. No te asustes: la información sigue ahí, simplemente supera el límite de reproducción de tus altavoces o auriculares actuales.",
+        "Lo primero que debes hacer antes de añadir compresores o exportarlo a MP3 es aplicar ganancia de clip (Clip Gain) negativa o normalizar el evento a -3 dBFS o -16 LUFS. Una vez que toda la forma de onda queda por debajo de 0 dBFS, ya puedes procesarla con normalidad y exportar la versión final del episodio en WAV de 24 bits o MP3 estéreo."
+      ],
+      "bullets": [
+        "Comprueba que tu editor trabaja internamente a 32 bits flotantes (Reaper, Audacity, Audition, Premiere y DaVinci Resolve lo hacen por defecto).",
+        "Aplica la reducción de ganancia al clip antes de pasar por plugins que emulan saturación analógica.",
+        "Nunca exportes el máster final para Spotify o Apple Podcasts en 32 bits: convierte el archivo final a 16 o 24 bits."
+      ]
+    },
+    {
+      "id": "limitaciones-que-no-cubre",
+      "heading": "Lo que los 32 bits flotantes NO pueden salvar por ti",
+      "level": 2,
+      "paragraphs": [
+        "Aunque la industria lo promocione como audio imposible de arruinar, existen límites físicos innegociables. Si un micrófono de solapa económico recibe un grito de 130 dB SPL, su diafragma choca mecánicamente y la distorsión nace en la propia cápsula antes de llegar al cable.",
+        "Del mismo modo, los 32 bits flotantes no eliminan el ruido acústico de una cafetería, el viento golpeando la rejilla sin antiviento ni el eco de una habitación vacía. Solo garantizan que la electrónica y la conversión digital capturen fielmente lo que recogió el micrófono, sea muy bajo o extremadamente alto."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Los archivos en 32 bits flotantes ocupan mucho más espacio en disco?",
+      "answer": "Ocupan un 33 % más que los archivos de 24 bits y el doble que los de 16 bits. A 48 kHz en mono, una hora de grabación pesa alrededor de 660 MB, una cifra muy asumible hoy en cualquier tarjeta microSD."
+    },
+    {
+      "question": "¿Puedo subir episodios en 32-bit float directamente a Spotify o iVoox?",
+      "answer": "No es recomendable ni compatible con la mayoría de distribuidores. Debes bajar primero los picos por debajo de 0 dBFS en tu editor y exportar el episodio terminado en MP3 o AAC, o en WAV de 16/24 bits si tu plataforma lo transcodifica."
+    },
+    {
+      "question": "¿Necesito 32 bits flotantes si ya tengo una interfaz Focusrite o RødeCaster?",
+      "answer": "Para un estudio fijo con pruebas previas de voz y función Auto Gain, los 24 bits son suficientes. Los 32 bits flotantes brillan sobre todo en grabadoras portátiles de campo y micrófonos inalámbricos autónomos sin técnico dedicado."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-microfonos-podcast",
+    "shure-sm7b",
+    "shure-mv7-plus",
+    "rode-podmic-usb",
+    "mejores-microfonos-inalambricos-solapa-podcast",
+    "mejores-grabadoras-portatiles-podcast"
+  ]
+}

@@ -1,0 +1,218 @@
+{
+  "id": 36,
+  "slug": "amaran-60d-s-vs-godox-sl60iid",
+  "type": "transactional",
+  "transactionalSubtype": "vs-comparison",
+  "cluster": "iluminacion-estudio-podcast",
+  "title": "Amaran 60d S vs Godox SL60IID: Focos COB Económicos",
+  "metaDescription": "Comparativa de potencia en lux, fidelidad cromática CRI/TLCI, tamaño compacto, ruido del ventilador y control por app para estudio.",
+  "primaryKeyword": "amaran 60d s vs godox sl60iid",
+  "secondaryKeywords": [
+    "amaran 60d s vs godox sl60iid amazon",
+    "amaran 60d s vs godox sl60iid espana",
+    "amaran 60d s vs godox sl60iid precio",
+    "iluminacion estudio podcast"
+  ],
+  "searchIntentSummary": "Intención comercial (vs-comparison) orientada a comparar y elegir Amaran 60d S, Godox SL60IID en Amazon.",
+  "amazonBrandsModels": [
+    "Amaran 60d S",
+    "Godox SL60IID"
+  ],
+  "gearSpecBadge": {
+    "category": "Focos LED COB Luz Día (5600K) Montura Bowens",
+    "connectivity": "App Sidus Link (Amaran) / App Godox Light + DMX opcional",
+    "gainOrResolution": "65 W vs 70 W · CRI 96+ · SSI (D56) 86 en Amaran",
+    "idealRoom": "Sets de videopodcast y YouTube con softbox de 60–90 cm",
+    "keyAlert": "El Amaran 60d S es ultracompacto y admite baterías NP-F/V-Mount; el Godox SL60IID lleva fuente integrada y es más silencioso en modo mute"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-26",
+  "publishedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "readTime": "8 min de lectura",
+  "wordCount": 1539,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Amaran 60d S es la mejor opción si grabas en habitaciones pequeñas, necesitas mover el equipo o quieres alimentar el foco con baterías, gracias a su cuerpo diminuto, mayor índice de fidelidad espectral (SSI 86) y el ecosistema Sidus Link. El Godox SL60IID gana en estudios fijos por su precio algo más ajustado, fuente de alimentación integrada sin transformador colgando y modo silencioso apagando el ventilador.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica: Amaran 60d S vs Godox SL60IID",
+    "headers": [
+      "Especificación",
+      "Amaran 60d S",
+      "Godox SL60IID"
+    ],
+    "rows": [
+      [
+        "Potencia LED nominal",
+        "65 W (76 W consumo máx.)",
+        "70 W"
+      ],
+      [
+        "Temperatura de color",
+        "5600K (Luz día fija)",
+        "5600K ± 200K (Luz día fija)"
+      ],
+      [
+        "Fidelidad cromática",
+        "CRI ≥96 · TLCI ≥99 · SSI (D56) 86",
+        "CRI ≥96 · TLCI ≥97"
+      ],
+      [
+        "Dimensiones y peso cuerpo",
+        "11,7 × 11,1 × 11,1 cm · 695 g",
+        "14 × 23,6 × 21,5 cm · 1,43 kg"
+      ],
+      [
+        "Alimentación",
+        "Transformador AC externo + placa NP-F doble / D-Tap",
+        "Cable AC directo (fuente integrada, sin batería)"
+      ],
+      [
+        "Control inalámbrico",
+        "Bluetooth vía app Sidus Link",
+        "Bluetooth vía app Godox Light + mando RC-A6 opcional"
+      ],
+      [
+        "Ventilador y ruido",
+        "Muy bajo (~27 dBA a 1 m), ventilador siempre activo",
+        "Silencioso con opción de apagar ventilador (limita potencia al 50 %)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Amaran 60d S",
+      "badge": "Mejor Calidad de Color y Portabilidad",
+      "bestFor": "Videopodcasts en espacios reducidos, creadores móviles y tonos de piel fieles en cámara.",
+      "category": "Foco COB Ultracompacto 65W",
+      "connectivity": "AC + Baterías NP-F / V-Mount · App Sidus Link",
+      "keySpecHighlight": "SSI (D56) 86 · 695 gramos · Montura Bowens",
+      "priceRange": "175 € – 205 €",
+      "keySpecs": [
+        "Chipset LED Dual-Blue mejorado (serie S) con CRI ≥96, TLCI ≥99 y SSI (D56) de 86",
+        "Cuerpo cúbico de apenas 11 cm y 695 gramos con montura Bowens estándar y soporte de paraguas",
+        "Hasta 37.800 lux a 1 metro con su hiperreflector incluido (y potencia limpia con softbox de 60–85 cm)",
+        "Incluye placa adaptadora para dos baterías Sony NP-F en la caja y admite V-Mount con cable D-Tap"
+      ],
+      "pros": [
+        "Reproducción de tonos de piel más natural sin tintes verdosos ni magenta en cámara",
+        "Cabe en cualquier mochila y se sostiene en trípodes ligeros sin vencerse hacia delante",
+        "La app Sidus Link permite ajustar intensidad y efectos desde el móvil sentado en el set"
+      ],
+      "cons": [
+        "Lleva fuente de alimentación externa tipo ladrillo que queda colgando o requiere pinza",
+        "Si montas un softbox grande y pesado de 90 cm la rótula plástica sufre más que en focos grandes"
+      ],
+      "analysis": "El Amaran 60d S refinó la fórmula del 60d original renovando por completo el espectro de su matriz LED. En vídeo de estudio eso se traduce en un índice SSI (Spectral Similarity Index) de 86 frente a luz natural de día: las pieles lucen sanas directamente en cámara sin tener que pelearte con correcciones de verde o magenta en edición. Con menos de 700 gramos de peso y un tamaño similar al de un objetivo zoom grande, es ideal para habitaciones pequeñas donde el trípode va pegado a la pared o detrás de los monitores. Además, poder alimentarlo con dos baterías NP-F cuando grabas una entrevista fuera del estudio le da una versatilidad que el Godox no tiene. Su ventilador emite un susurro constante casi inaudible a metro y medio que un micrófono dinámico a diez centímetros ignora por completo.",
+      "queryES": "Amaran 60d S foco LED Bowens",
+      "queryUS": "Amaran 60d S COB LED video light"
+    },
+    {
+      "name": "Godox SL60IID",
+      "badge": "Mejor Estudio Fijo Económico",
+      "bestFor": "Estudios permanentes en casa u oficina donde el foco queda fijo en trípode o brazo de techo.",
+      "category": "Foco COB Estudio 70W",
+      "connectivity": "Cable AC directo · App Godox Light",
+      "keySpecHighlight": "Fuente integrada · Modo Mute (ventilador 0 dB)",
+      "priceRange": "140 € – 170 €",
+      "keySpecs": [
+        "Potencia de 70 W a 5600K con CRI ≥96 y TLCI ≥97 para iluminación principal con softbox",
+        "Fuente de alimentación integrada en el chasis: un único cable directo a la pared",
+        "Modo silencioso integrado que apaga el ventilador por completo reduciendo la salida al 50 %",
+        "Control por Bluetooth mediante Godox Light o mando a distancia 2.4 GHz opcional"
+      ],
+      "pros": [
+        "Sin transformador externo colgando del trípode ni cables extra en el suelo",
+        "Rótula metálica robusta capaz de aguantar softboxes grandes de 90 cm con rejilla",
+        "Modo de ventilador apagado perfecto si grabas ASMR o con condensadores ultrasensibles"
+      ],
+      "cons": [
+        "Cuerpo más largo y pesado (1,43 kg) que requiere un pie de iluminación sólido",
+        "No admite baterías externas; depende siempre de una toma de corriente"
+      ],
+      "analysis": "La segunda generación del clásico foco económico de Godox, el SL60IID, corrigió los dos mayores defectos del modelo original: redujo drásticamente el ruido del ventilador y añadió control por Bluetooth desde el teléfono móvil. Frente al Amaran 60d S, juega la carta de la robustez tradicional de estudio. Al integrar la fuente de alimentación dentro de su carcasa de aluminio y plástico, solo tienes que enchufar un cable estándar de corriente y olvidarte de sujetar transformadores al trípode. Su rótula trasera aguanta sin cabecear softboxes octogonales de 85 o 90 centímetros con rejilla panal de abeja, algo muy útil para dirigir la luz solo hacia el locutor sin contaminar el fondo del estudio. Y si grabas con un micrófono de condensador muy cerca del foco, su botón silencioso detiene el ventilador por completo entregando unos 35 W reales totalmente mudos.",
+      "queryES": "Godox SL60IID foco LED estudio",
+      "queryUS": "Godox SL60IID LED video light"
+    }
+  ],
+  "sections": [
+    {
+      "id": "potencia-lux-y-uso-con-softbox",
+      "heading": "Potencia real en lux: ¿bastan 65–70 W para un videopodcast?",
+      "level": 2,
+      "paragraphs": [
+        "En un estudio doméstico de podcasting, donde el foco suele colocarse entre 1 y 1,5 metros del rostro dentro de un softbox difusor de 60 a 85 centímetros, tanto los 65 W del Amaran 60d S como los 70 W del Godox SL60IID ofrecen potencia de sobra.",
+        "De hecho, en la mayoría de grabaciones con cámara a f/2.8 o f/4 e ISO 400–800 trabajarás entre el 25 % y el 55 % de intensidad para no quemar las altas luces de la piel. La diferencia en potencia máxima bruta es marginal y en la práctica ambos rinden de forma casi idéntica como luz principal (key light)."
+      ]
+    },
+    {
+      "id": "fidelidad-cromatica-tonos-de-piel",
+      "heading": "Fidelidad cromática CRI, TLCI y el salto del índice SSI en el Amaran",
+      "level": 2,
+      "paragraphs": [
+        "Aunque ambos anuncian CRI ≥96, esa métrica clásica solo mide ocho tonos pastel y puede ocultar desviaciones en el rojo o el verde de la piel humana. El Amaran 60d S pertenece a la serie S de Aputure, diseñada específicamente para elevar el índice SSI (similitud espectral frente a la luz solar).",
+        "En cámara eso significa tonos de piel ligeramente más limpios y naturales sin necesidad de corregir dominantes en DaVinci Resolve o Premiere, especialmente si mezclas la luz del foco con luz natural que entra por una ventana."
+      ],
+      "callout": {
+        "label": "Nota práctica sobre temperatura fija 5600K",
+        "text": "Tanto el 60d S como el SL60IID son luz día fija (5600K). Si grabas en una habitación con bombillas cálidas de 3000K encendidas, apágalas o añade un gel corrector CTO al foco para no mezclar tonos."
+      }
+    },
+    {
+      "id": "ruido-ventilador-cerca-del-microfono",
+      "heading": "Ruido del ventilador: ¿se cuela en los micrófonos de podcast?",
+      "level": 2,
+      "paragraphs": [
+        "El primer Godox SL60W antiguo era famoso por sonar como un secador suave, un problema grave en estudios pequeños. El nuevo Godox SL60IID es muchísimo más silencioso y añade además un modo mudo que detiene por completo las aspas manteniendo hasta el 50 % de potencia (más que suficiente para un plano medio).",
+        "El Amaran 60d S mantiene su pequeño ventilador girando siempre, pero a un volumen tan contenido (~27 dBA a un metro) que resulta prácticamente inaudible para un micrófono dinámico como el SM7B, el MV7+ o el PodMic. Solo si usas un condensador muy sensible a menos de un metro del foco agradecerás el apagado total del Godox."
+      ]
+    },
+    {
+      "id": "tamano-montura-y-control-app",
+      "heading": "Tamaño, transformadores colgantes y control desde el móvil",
+      "level": 2,
+      "paragraphs": [
+        "La gran ventaja física del Amaran 60d S es que cabe en la palma de la mano y pesa 695 gramos, lo que te permite montarlo en pinzas de escritorio, brazos articulados o trípodes compactos. Su punto incómodo es el transformador externo que exige colgarlo del pie de foco para no tensar el conector.",
+        "El Godox SL60IID mide casi el doble y pesa 1,43 kg, pero integra toda la electrónica dentro del chasis y soporta mejor softboxes pesados sin cabecear. En software, Sidus Link de Amaran sigue un paso por delante de Godox Light en fluidez y estabilidad de conexión Bluetooth."
+      ],
+      "bullets": [
+        "Amaran 60d S: gana en portabilidad, alimentación con baterías NP-F/V-Mount y precisión cromática SSI.",
+        "Godox SL60IID: gana en precio, comodidad de cable único sin transformador externo y modo ventilador 0 dB."
+      ]
+    },
+    {
+      "id": "veredicto-iluminacion-videopodcast",
+      "heading": "Veredicto: cuál comprar para iluminar tu videopodcast",
+      "level": 2,
+      "paragraphs": [
+        "Elige el Amaran 60d S si tu estudio es un despacho estrecho, si quieres colocar el foco sobre un brazo de mesa en lugar de un trípode grande, si grabas de vez en cuando fuera con baterías o si priorizas la máxima fidelidad de piel sin retocar color.",
+        "Elige el Godox SL60IID si vas a dejar el foco montado en un trípode fijo en tu estudio, prefieres ahorrar unos 30–40 euros (que puedes invertir en el softbox Bowens de 65 cm), odias los transformadores colgando o grabas con micrófonos de condensador muy cerca del punto de luz."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Incluyen softbox en la caja el Amaran 60d S o el Godox SL60IID?",
+      "answer": "No. Ambos incluyen el reflector metálico estándar (campana Bowens) que produce luz dura. Para suavizar sombras en el rostro necesitas comprar aparte un softbox con montura Bowens de 60 a 85 cm."
+    },
+    {
+      "question": "¿Puedo usar un solo foco COB para un podcast de 2 personas?",
+      "answer": "Sí, colocando un foco de 65–70 W con un softbox grande de 85–90 cm centrado sobre la cámara o ligeramente ladeado a 45 grados para bañar a ambos interlocutores de forma uniforme."
+    },
+    {
+      "question": "¿Cuál dura más con batería: el Amaran 60d S con NP-F o con V-Mount?",
+      "answer": "Con dos baterías NP-F970 alcanza alrededor de una hora a máxima potencia, mientras que una batería V-Mount de 150 Wh ofrece cerca de dos horas continuas con un único cable D-Tap."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-kits-iluminacion-led-videopodcast",
+    "esquema-iluminacion-3-puntos-videopodcast",
+    "como-iluminar-videopodcast-sin-reflejos-gafas",
+    "como-disenar-decorar-fondo-estudio-podcast",
+    "mejores-microfonos-podcast",
+    "mejores-microfonos-inalambricos-solapa-podcast"
+  ]
+}

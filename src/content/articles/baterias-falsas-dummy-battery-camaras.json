@@ -1,0 +1,259 @@
+{
+  "id": 279,
+  "slug": "baterias-falsas-dummy-battery-camaras",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "brazos-tripodes-accesorios",
+  "title": "Mejores Dummy Batteries y Alimentación Continua para Cámaras",
+  "metaDescription": "Graba entrevistas de 3 horas sin quedarte sin batería: adaptadores AC y cables USB-C PD seguros para Sony NP-FW50, NP-FZ100 y Canon LP-E17.",
+  "primaryKeyword": "mejores dummy battery alimentacion continua camara",
+  "secondaryKeywords": [
+    "mejores dummy battery alimentacion continua camara amazon",
+    "mejores dummy battery alimentacion continua camara espana",
+    "mejores dummy battery alimentacion continua camara precio",
+    "brazos tripodes accesorios"
+  ],
+  "searchIntentSummary": "Intención comercial (product-type) orientada a comparar y elegir Dummy Battery NP-FW50 USB-C PD, Dummy Battery NP-FZ100 SmallRig, Adaptador AC Canon LP-E17 en Amazon.",
+  "amazonBrandsModels": [
+    "Dummy Battery NP-FW50 USB-C PD",
+    "Dummy Battery NP-FZ100 SmallRig",
+    "Adaptador AC Canon LP-E17",
+    "Cargador Anker 65W PD"
+  ],
+  "gearSpecBadge": {
+    "category": "Alimentación Continua para Cámaras",
+    "connectivity": "Acoplador DC · USB-C Power Delivery / Pared AC",
+    "gainOrResolution": "Salida regulada 7,4V – 8,4V · Sin cortes en sesiones 4K",
+    "idealRoom": "Estudios de videopodcast con sesiones de más de 60 minutos",
+    "keyAlert": "Evita cables USB-A antiguos de 5V; usa USB-C PD regulado o adaptador AC estable"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-15",
+  "publishedAt": "2027-04-15",
+  "updatedAt": "2027-04-15",
+  "readTime": "8 min de lectura",
+  "wordCount": 1650,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Una batería falsa (dummy battery) sustituye la batería interna de tu cámara por un acoplador conectado a un cargador USB-C Power Delivery o a un transformador de pared AC, permitiendo grabar videopodcasts de 3 horas seguidas sin interrupciones ni recalentamiento de celdas. Para Sony A6400/ZV-E10 necesitas formato NP-FW50; para A7 IV/FX30 el NP-FZ100 de SmallRig; para Canon R50/R10 el LP-E17, siempre junto a un cargador fiable como el Anker 65W PD.",
+  "comparisonTable": {
+    "caption": "Guía de compatibilidad de dummy batteries y fuentes de alimentación",
+    "headers": [
+      "Producto",
+      "Cámaras compatibles",
+      "Tipo de entrada",
+      "Ventaja principal"
+    ],
+    "rows": [
+      [
+        "Dummy Battery NP-FW50 USB-C PD",
+        "Sony ZV-E10, A6400, A6100, A6000, A5100",
+        "USB-C Power Delivery (9V/12V)",
+        "Cable único limpio hacia regleta o powerbank"
+      ],
+      [
+        "Dummy Battery NP-FZ100 SmallRig",
+        "Sony A7 III, A7 IV, A7S III, A6700, FX30, ZV-E1",
+        "USB-C PD / D-Tap (según versión)",
+        "Chip totalmente decodificado sin avisos en pantalla"
+      ],
+      [
+        "Adaptador AC Canon LP-E17",
+        "Canon EOS R50, R10, R8, RP, M50 II",
+        "Enchufe de pared AC (DR-E18)",
+        "Estabilidad directa sin depender de cargadores USB"
+      ],
+      [
+        "Cargador Anker 65W PD",
+        "Alimenta 1–2 dummy batteries USB-C PD",
+        "Enchufe pared con 2x USB-C + 1x USB-A",
+        "Voltaje limpio y estable sin caídas al grabar en 4K"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Dummy Battery NP-FW50 USB-C PD",
+      "badge": "Imprescindible en Sony APS-C",
+      "bestFor": "Usuarios de Sony ZV-E10, A6400 o A6000 que graban episodios largos o hacen directos en OBS.",
+      "category": "Acoplador DC USB-C PD",
+      "connectivity": "Acoplador NP-FW50 a USB-C Power Delivery",
+      "keySpecHighlight": "Conversor PD integrado · Salida 8,4V",
+      "priceRange": "22 € – 32 €",
+      "keySpecs": [
+        "Formato exacto NP-FW50 compatible con la tapa de goma lateral de Sony",
+        "Circuito regulador integrado que solicita 9V/12V por USB-C PD y entrega 8,4V estables",
+        "Protección interna contra sobretensión, cortocircuito y sobrecalentamiento",
+        "Cable flexible en espiral o recto para dirigirlo hacia el trípode sin tirones"
+      ],
+      "pros": [
+        "Elimina la autonomía de apenas 70 minutos de la pequeña batería NP-FW50",
+        "Reduce ligeramente el calor interno de la cámara al sacar fuera el conversor de voltaje",
+        "Compatible tanto con cargadores de pared USB-C PD como con baterías externas (powerbank)"
+      ],
+      "cons": [
+        "No funciona con puertos USB antiguos del ordenador: exige cargador PD de al menos 18W–30W"
+      ],
+      "analysis": "La batería NP-FW50 es el punto débil de cámaras tan populares en podcast como la Sony ZV-E10 y la A6400. Sustituirla por un acoplador USB-C Power Delivery transforma la cámara en un equipo de estudio fijo listo para grabar tres horas seguidas. Además, al usar USB-C PD en lugar de los viejos adaptadores de dos cables con ladrillo AC, reduces el lío de cables en el trípode.",
+      "queryES": "dummy battery NP-FW50 USB-C PD Sony A6400 ZV-E10",
+      "queryUS": "NP-FW50 dummy battery USB-C PD Sony"
+    },
+    {
+      "name": "Dummy Battery NP-FZ100 SmallRig",
+      "badge": "Calidad Pro Decodificada",
+      "bestFor": "Cuerpos Sony modernos (A7 IV, A6700, FX30, ZV-E1) que rechazan baterías falsas genéricas.",
+      "category": "Acoplador DC Profesional",
+      "connectivity": "USB-C PD / D-Tap según modelo",
+      "keySpecHighlight": "Chip decodificado · Cable trenzado",
+      "priceRange": "35 € – 48 €",
+      "keySpecs": [
+        "Chip totalmente decodificado que evita mensajes de advertencia de batería no original en Sony",
+        "Cable reforzado de alta calidad con longitud generosa para rigs y trípodes altos",
+        "Regulación térmica y eléctrica estable para grabación 4K 10-bit 4:2:2",
+        "Compatible con alimentación USB-C Power Delivery desde cargador de pared o V-Mount"
+      ],
+      "pros": [
+        "Fiabilidad mecánica y eléctrica muy superior a las copias sin marca de 15 euros",
+        "No bloquea el arranque de la cámara tras actualizaciones recientes de firmware Sony",
+        "Conectores firmes que no se sueltan si mueves ligeramente el trípode"
+      ],
+      "cons": [
+        "Cuesta casi el doble que un acoplador genérico, aunque protege una cámara de más de 1.500 €"
+      ],
+      "analysis": "En cámaras profesionales de gama media-alta como la Sony A7 IV o la A6700, ahorrar diez euros en una dummy battery sin marca es un riesgo innecesario: un pico de voltaje puede dañar la placa base o hacer que el firmware muestre avisos continuos. SmallRig fabrica acopladores decodificados con buena disipación y cables resistentes que funcionan a la primera.",
+      "queryES": "SmallRig dummy battery NP-FZ100 USB-C",
+      "queryUS": "SmallRig NP-FZ100 dummy battery USB-C"
+    },
+    {
+      "name": "Adaptador AC Canon LP-E17",
+      "badge": "Solución Estable para Canon",
+      "bestFor": "Estudios con Canon EOS R50, R10, R8 o M50 Mark II en plano fijo.",
+      "category": "Adaptador AC-DC (DR-E18)",
+      "connectivity": "Acoplador DR-E18 + Transformador AC pared",
+      "keySpecHighlight": "Alimentación directa AC · Sin batería",
+      "priceRange": "24 € – 36 €",
+      "keySpecs": [
+        "Sustituye la batería Canon LP-E17 mediante el acoplador estándar DR-E18",
+        "Transformador de corriente continua regulado para tomas domésticas de 100–240V",
+        "Paso de cable adaptado para la pestaña de goma de la tapa de batería Canon",
+        "Permite sesiones continuas sin descargar ni degradar tus baterías originales"
+      ],
+      "pros": [
+        "Listo para usar nada más sacarlo de la caja sin comprar cargador PD aparte",
+        "Las cámaras Canon suelen mostrarse muy estables en temperatura con acoplador AC"
+      ],
+      "cons": [
+        "Algunas Canon muestran un aviso inicial al encender si el acoplador no está decodificado (basta pulsar OK)",
+        "Incluye transformador intermedio que ocupa espacio en la regleta"
+      ],
+      "analysis": "Las baterías Canon LP-E17 (presentes en modelos muy usados para videopodcast como la EOS R50, R10 y R8) ofrecen una duración justa en vídeo 4K. Un kit adaptador AC con acoplador DR-E18 resuelve el problema de raíz para estudios fijos. Recuerda cerrar siempre la tapa inferior de la batería pasando el cable por la muesca de goma lateral: muchas Canon no encienden si detectan la compuerta abierta.",
+      "queryES": "adaptador AC Canon LP-E17 DR-E18 dummy battery",
+      "queryUS": "Canon LP-E17 DR-E18 AC power adapter dummy battery"
+    },
+    {
+      "name": "Cargador Anker 65W PD",
+      "badge": "Fuente Recomendada Multi-Cámara",
+      "bestFor": "Alimentar una o dos cámaras con dummy battery USB-C PD desde un único enchufe seguro.",
+      "category": "Cargador GaN USB-C Power Delivery",
+      "connectivity": "2x USB-C PD + 1x USB-A",
+      "keySpecHighlight": "65W GaN · Regulación térmica ActiveShield",
+      "priceRange": "35 € – 49 €",
+      "keySpecs": [
+        "Potencia total de 65W repartida en dos puertos USB-C Power Delivery (45W + 20W)",
+        "Tecnología GaN compacta que se calienta menos en sesiones continuas de varias horas",
+        "Protección frente a picos y fluctuaciones de red con monitoreo continuo",
+        "Permite alimentar dos cámaras Sony/Panasonic a la vez desde un solo enchufe"
+      ],
+      "pros": [
+        "Evita los reinicios de cámara provocados por cargadores de móvil baratos sin potencia real",
+        "Alimenta dos cámaras simultáneamente en setups de dos ángulos",
+        "Tamaño diminuto fácil de fijar bajo la mesa o conectar a un SAI"
+      ],
+      "cons": [
+        "Si desconectas o enchufas un segundo cable mientras la cámara graba, los cargadores multi-puerto renegocian energía durante medio segundo"
+      ],
+      "analysis": "De nada sirve comprar una buena dummy battery USB-C si luego la enchufas a un cargador viejo de 5V o a un puerto del ordenador sin suficiente amperaje. Un cargador GaN fiable como el Anker de 65W entrega los perfiles de 9V y 12V necesarios con estabilidad. Regla importante: no enchufes ni desenchufes el móvil en el segundo puerto mientras una cámara está grabando, porque la renegociación de vatios puede reiniciar la cámara.",
+      "queryES": "Anker 65W cargador USB-C PD GaN",
+      "queryUS": "Anker 65W USB-C PD GaN charger"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-funciona-dummy-battery",
+      "heading": "Qué es una dummy battery y por qué mejora la estabilidad térmica",
+      "level": 2,
+      "paragraphs": [
+        "Una batería falsa es un cartucho de plástico con la forma exacta de la batería original de tu cámara, pero hueco por dentro y unido a un cable de alimentación. En lugar de almacenar energía en celdas de litio, recibe corriente regulada desde un enchufe o cargador USB-C PD.",
+        "Además de ofrecer grabación ilimitada, tiene un beneficio térmico importante: las baterías de litio se calientan al descargarse rápido grabando en 4K. Al sacar la conversión de energía fuera del compartimento de la cámara, el cuerpo trabaja varios grados más frío."
+      ]
+    },
+    {
+      "id": "peligro-puertos-5v-y-cables-baratos",
+      "heading": "Errores críticos de voltaje: por qué no vale cualquier puerto USB",
+      "level": 2,
+      "paragraphs": [
+        "Las cámaras mirrorless trabajan internamente alrededor de 7,2V a 8,4V. Las dummy batteries USB antiguas que llevaban un conector USB-A normal tenían que elevar el voltaje desde 5V hasta 8,4V con poca eficiencia, provocando apagones repentinos cuando el sensor pedía más corriente en 4K.",
+        "Por eso debes elegir siempre modelos con protocolo USB-C Power Delivery (PD), que negocian 9V o 12V con el cargador y los reducen de forma limpia y eficiente a 8,4V, o bien adaptadores AC directos de marca reconocida."
+      ],
+      "callout": {
+        "label": "Cuidado al compartir cargador",
+        "text": "Si usas un cargador multipuerto como el Anker 65W para alimentar tu cámara, nunca conectes o desconectes otro dispositivo en los demás puertos durante la grabación: el breve microcorte de renegociación USB-C apagará la cámara."
+      }
+    },
+    {
+      "id": "tapa-bateria-y-fijacion-cables",
+      "heading": "El truco de la tapa de goma y cómo proteger el cable en el trípode",
+      "level": 2,
+      "paragraphs": [
+        "Casi todas las cámaras tienen un pequeño sensor interruptor en la puerta del compartimento de la batería: si dejas la tapa abierta, la cámara no enciende. Para evitarlo, busca una pequeña pestaña flexible de goma en el lateral de la compuerta de batería; ábrela con la uña, pasa el cable plano de la dummy battery por esa ranura y cierra la tapa hasta que haga clic.",
+        "Por último, sujeta el cable con una brida de velcro a la pata del trípode dejando un poco de holgura. Un tirón accidental al pasar caminando por el estudio podría arrancar el acoplador o dañar la tapa."
+      ],
+      "bullets": [
+        "Verifica siempre el código exacto de tu batería (ej. NP-FW50 vs NP-FZ100) antes de pedir.",
+        "Conecta la fuente de la cámara a un SAI si quieres evitar archivos MP4 corruptos ante apagones.",
+        "Desenchufa el acoplador cuando termines la jornada si no vas a usar el estudio en días."
+      ]
+    },
+    {
+      "id": "dummy-battery-vs-usbc-directo",
+      "heading": "Dummy battery frente a alimentar la cámara directo por su puerto USB-C",
+      "level": 2,
+      "paragraphs": [
+        "Cámaras recientes como la Sony ZV-E10, A7 IV o Canon R8 permiten alimentarse directamente por el puerto USB-C lateral manteniendo la batería puesta dentro. Es práctico para sesiones de una hora, pero en muchos modelos la batería interna sigue descargándose lentamente más rápido de lo que carga o genera calor extra dentro de la empuñadura.",
+        "Para un estudio fijo donde grabas maratones de varios episodios seguidos, la dummy battery sigue siendo la solución más fría, limpia y predecible."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Checklist rápido antes de comprar tu alimentación continua",
+    "paragraphs": [
+      "Mira la etiqueta de tu batería original antes de añadir nada al carrito: Sony ZV-E10 y A6400 usan NP-FW50; Sony A7 IV, A6700 y FX30 usan NP-FZ100; Canon R50, R10 y R8 usan LP-E17.",
+      "Si eliges una dummy battery con conector USB-C PD (como la de NP-FW50 o la SmallRig NP-FZ100), añade también un cargador GaN fiable como el Anker 65W PD para asegurar voltaje constante sin reinicios."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Una dummy battery puede estropear mi cámara?",
+      "answer": "Un modelo de marca fiable (SmallRig, Tether Tools o acopladores originales) con salida regulada a 8,4V es completamente seguro. El riesgo viene de adaptadores sin marca con soldaduras pobres o cargadores USB inestables."
+    },
+    {
+      "question": "¿Mi cámara no enciende con la dummy battery puesta, qué pasa?",
+      "answer": "En el 90 % de los casos ocurre por dos motivos: o no has cerrado por completo la tapa de la batería pasando el cable por la muesca de goma lateral, o estás usando un cargador USB antiguo de 5V en lugar de uno USB-C Power Delivery."
+    },
+    {
+      "question": "¿Qué pasa si se va la luz usando una dummy battery?",
+      "answer": "Al no haber batería de respaldo dentro de la cámara, esta se apagará al instante y el vídeo MP4 que estabas grabando quedará sin cerrar (corrupto). Por eso es muy recomendable conectar el cargador de la cámara a un SAI/UPS."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-brazos-articulados-microfono-podcast",
+    "mejores-tripodes-soportes-camara-podcast",
+    "mejores-teleprompters-camaras-podcast",
+    "como-colocar-brazo-microfono-sin-tapar-cara",
+    "mejores-microfonos-podcast",
+    "mejores-microfonos-inalambricos-solapa-podcast"
+  ]
+}

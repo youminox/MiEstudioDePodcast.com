@@ -1,0 +1,199 @@
+{
+  "id": 92,
+  "slug": "diseno-portada-podcast-medidas-oficiales",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "acustica-kits-produccion",
+  "title": "Diseño de Portada de Podcast: Medidas (3000×3000) y Claves",
+  "metaDescription": "Requisitos oficiales de Apple y Spotify, contraste tipográfico legible en miniatura de móvil y errores visuales que frenan los clics.",
+  "primaryKeyword": "medidas portada podcast requisitos spotify apple",
+  "secondaryKeywords": [
+    "medidas portada podcast requisitos spotify apple guia",
+    "medidas portada podcast requisitos spotify apple estudio podcast",
+    "acustica kits produccion"
+  ],
+  "searchIntentSummary": "Intención educativa y técnica paso a paso para resolver: medidas portada podcast requisitos spotify apple.",
+  "amazonBrandsModels": [],
+  "gearSpecBadge": {
+    "category": "Especificación Gráfica RSS",
+    "connectivity": "Compatible con Apple Podcasts, Spotify y YouTube",
+    "gainOrResolution": "3000 × 3000 px (1:1) · sRGB · JPEG o PNG",
+    "idealRoom": "Peso optimizado < 500 KB para carga instantánea en móvil",
+    "keyAlert": "Nunca exportes en CMYK ni pongas texto crítico en las esquinas inferiores"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-11",
+  "publishedAt": "2027-01-11",
+  "updatedAt": "2027-01-11",
+  "readTime": "6 min de lectura",
+  "wordCount": 1259,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Las medidas oficiales para la portada de un podcast en Apple Podcasts y Spotify son un cuadrado perfecto (1:1) de 3000 × 3000 píxeles, con un mínimo obligatorio de 1400 × 1400 píxeles. Debes exportarla en formato JPEG o PNG con espacio de color sRGB y mantener el peso por debajo de 500 KB para evitar rechazos en el feed RSS.",
+  "comparisonTable": {
+    "caption": "Requisitos técnicos oficiales de portada por plataforma en 2027",
+    "headers": [
+      "Plataforma",
+      "Resolución recomendada",
+      "Relación y formato",
+      "Peso máximo y color"
+    ],
+    "rows": [
+      [
+        "Apple Podcasts",
+        "3000 × 3000 px (mín. 1400 × 1400 px)",
+        "1:1 · JPEG o PNG",
+        "sRGB · Recomendado < 500 KB"
+      ],
+      [
+        "Spotify for Creators",
+        "3000 × 3000 px (mín. 640 × 640 px)",
+        "1:1 · JPEG, PNG o TIFF",
+        "sRGB · Máximo < 2 MB (ideal < 500 KB)"
+      ],
+      [
+        "YouTube Podcasts / Music",
+        "1280 × 1280 px o 3000 × 3000 px",
+        "1:1 · JPEG o PNG",
+        "RGB · Máximo 10 MB"
+      ],
+      [
+        "Feed RSS estándar (iVoox, Pocket Casts)",
+        "3000 × 3000 px",
+        "1:1 · JPEG progresivo o PNG",
+        "sRGB · < 500 KB para carga rápida"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "ASUS ProArt Display PA278QV",
+      "badge": "Monitor Calibrado sRGB",
+      "bestFor": "Diseñar portadas, miniaturas de YouTube y corregir color de videopodcast con fidelidad sRGB del 100 %.",
+      "category": "Monitor Profesional 27\" QHD",
+      "connectivity": "HDMI, DisplayPort, Mini DisplayPort, Hub USB 3.0",
+      "keySpecHighlight": "100 % sRGB · Calibrado Delta E < 2",
+      "priceRange": "290 € – 340 €",
+      "keySpecs": [
+        "Panel IPS de 27 pulgadas con resolución WQHD (2560 × 1440)",
+        "Cobertura 100 % sRGB y Rec. 709 verificada de fábrica (Delta E < 2)",
+        "Peana ergonómica regulable en altura, giro y pivote vertical"
+      ],
+      "pros": [
+        "Garantiza que los colores de tu portada se vean igual en iPhone y Android",
+        "Espacio de trabajo amplio para editar audio, vídeo y diseño gráfico"
+      ],
+      "cons": [
+        "No incluye puerto USB-C con carga para portátil en esta versión"
+      ],
+      "analysis": "Trabajar la identidad visual de un podcast en una pantalla mal calibrada suele provocar portadas demasiado oscuras o con tonos neón que pierden contraste al abrir Spotify en el teléfono. El ASUS ProArt PA278QV viene calibrado de fábrica al estándar sRGB que exigen los directorios de podcast.",
+      "queryES": "ASUS ProArt PA278QV monitor diseno",
+      "queryUS": "ASUS ProArt PA278QV monitor"
+    },
+    {
+      "name": "Wacom Intuos Small Bluetooth",
+      "badge": "Tableta Gráfica Compacta",
+      "bestFor": "Retocar retratos, recortar siluetas para miniaturas y dibujar trazos limpios en portadas.",
+      "category": "Tableta Digitalizadora",
+      "connectivity": "USB y Bluetooth",
+      "keySpecHighlight": "4096 niveles de presión · 4 ExpressKeys",
+      "priceRange": "75 € – 95 €",
+      "keySpecs": [
+        "Lápiz sin batería con 4096 niveles de sensibilidad a la presión",
+        "Área activa compacta ideal para escritorios de podcasting pequeños",
+        "Compatible con macOS, Windows, Photoshop, Affinity y Canva"
+      ],
+      "pros": [
+        "Mucho más precisa que un ratón para recortar caras y ajustar máscaras",
+        "Conexión Bluetooth para mantener el escritorio libre de cables"
+      ],
+      "cons": [
+        "Requiere un par de días de práctica si nunca has usado lápiz digital"
+      ],
+      "analysis": "Si diseñas tus propias portadas y miniaturas de episodio con fotografía de invitados, una tableta compacta como la Wacom Intuos agiliza los recortes y las correcciones de iluminación sin ocupar apenas sitio junto al micrófono.",
+      "queryES": "Wacom Intuos Small Bluetooth tableta grafica",
+      "queryUS": "Wacom Intuos Small Bluetooth drawing tablet"
+    }
+  ],
+  "sections": [
+    {
+      "id": "especificaciones-oficiales-rss",
+      "heading": "Medidas exactas y especificaciones técnicas de Apple y Spotify",
+      "level": 2,
+      "paragraphs": [
+        "Aunque cada plataforma publica sus propias guías, existe un estándar universal que garantiza que tu podcast sea aceptado sin avisos en Apple Podcasts, Spotify, iVoox, Amazon Music y Pocket Casts: un archivo cuadrado de 3000 × 3000 píxeles a 72 ppp, guardado en formato JPEG o PNG y con perfil de color sRGB.",
+        "El peso del archivo importa casi tanto como los píxeles. Muchos diseñadores exportan un PNG sin comprimir que supera los 4 o 5 MB; eso ralentiza la carga en las aplicaciones móviles y puede hacer que el validador de Apple Podcasts rechace la actualización del feed RSS. Con una compresión JPEG al 85–90 % de calidad obtienes nitidez impecable en menos de 450 KB."
+      ]
+    },
+    {
+      "id": "regla-miniatura-movil",
+      "heading": "La regla de la miniatura: diseña para 55 × 55 píxeles",
+      "level": 2,
+      "paragraphs": [
+        "El error más costoso al diseñar una portada es trabajar a pantalla completa en el ordenador y olvidar dónde la verá realmente el oyente. En los rankings de Spotify, en las búsquedas de Apple Podcasts o en las listas de reproducción, tu carátula aparece reducida a un icono de entre 55 y 110 píxeles.",
+        "Antes de dar por bueno cualquier boceto, aléjate o reduce el zoom en tu programa de diseño hasta que la imagen mida apenas dos centímetros en pantalla. Si el título no se lee en menos de un segundo o la fotografía central parece una mancha borrosa, el diseño necesita menos elementos y mayor tamaño de letra."
+      ],
+      "callout": {
+        "label": "Prueba rápida de lectura",
+        "text": "Envía tu portada por mensajería a tu móvil y mírala en la lista de chats sin abrirla en grande: si entiendes el tema al instante, funcionará en los directorios."
+      }
+    },
+    {
+      "id": "tipografia-contraste-zonas-seguras",
+      "heading": "Tipografía, contraste y zonas seguras frente a insignias",
+      "level": 2,
+      "paragraphs": [
+        "Una buena portada de podcast funciona como una señal de tráfico, no como la portada de un libro. Limita el texto al nombre del programa (idealmente entre dos y cuatro palabras cortas) usando tipografías gruesas sans-serif o display con alto contraste respecto al fondo. Evita tipografías manuscritas finas o subtítulos largos que desaparecen al escalar.",
+        "Respeta siempre los márgenes de seguridad en los cuatro bordes, especialmente en la esquina inferior izquierda y la esquina inferior derecha. Spotify y Apple suelen superponer insignias de episodio nuevo, iconos de vídeo o botones de reproducción justo sobre esas zonas, tapando cualquier dato que hayas pegado al borde."
+      ],
+      "bullets": [
+        "Usa un máximo de dos familias tipográficas y dos o tres colores dominantes.",
+        "Deja al menos un 10 % de margen libre alrededor de todos los bordes.",
+        "Si incluyes tu rostro, recórtalo en primer plano con buena iluminación y separa el fondo."
+      ]
+    },
+    {
+      "id": "errores-rechazo-y-clic",
+      "heading": "Errores técnicos y visuales que hunden los clics y bloquean el RSS",
+      "level": 2,
+      "paragraphs": [
+        "Además de los fallos de legibilidad, existen errores técnicos que provocan el rechazo automático de tu feed. Exportar desde Photoshop o Illustrator en modo CMYK (pensado para imprenta) hace que los colores se vean apagados o que el servidor de Apple devuelva error de formato. Comprueba siempre que el documento esté en RGB / sRGB de 8 bits.",
+        "En el plano visual, huye de tres clichés que saturan los directorios: dibujar un micrófono genérico gigante como único icono, incluir las palabras «Podcast» o «Show» cuando no aportan nada, o pegar logotipos de Spotify y Apple sobre tu carátula (algo que incumple las políticas de marca de ambas compañías y puede motivar la retirada de la portada)."
+      ]
+    },
+    {
+      "id": "flujo-exportacion-y-actualizacion",
+      "heading": "Flujo paso a paso para exportar y actualizar tu portada sin perder histórico",
+      "level": 2,
+      "paragraphs": [
+        "Prepara tu lienzo maestro a 3000 × 3000 px en herramientas como Figma, Affinity Designer, Photoshop o Canva Pro. Cuando termines, exporta en JPEG (calidad 85 %) o pasa el PNG por una herramienta de compresión sin pérdida visual como Squoosh o TinyPNG hasta bajar de 500 KB.",
+        "Si vas a renovar la portada de un podcast ya publicado, sube el archivo nuevo a tu alojamiento (RSS.com, Podbean, Transistor, Spotify for Creators o iVoox) con un nombre de archivo distinto, por ejemplo portada-v2.jpg. Cambiar el nombre del archivo fuerza a la caché de Apple y Spotify a descargar la nueva imagen en pocas horas en lugar de mostrar la antigua durante semanas."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Es mejor subir la portada del podcast en formato JPEG o PNG?",
+      "answer": "Para fotografías y degradados complejos, JPEG al 85–90 % de calidad es mejor porque pesa mucho menos de 500 KB sin perder nitidez. Reserva PNG solo para diseños vectoriales planos con muy pocos colores que ya pesen poco."
+    },
+    {
+      "question": "¿Puedo cambiar la portada de cada episodio individualmente?",
+      "answer": "Sí. Tu feed RSS permite asignar una carátula general al programa y una imagen específica de 3000 × 3000 px a cada episodio mediante la etiqueta itunes:image, aunque muchas aplicaciones muestran la portada general en las listas."
+    },
+    {
+      "question": "¿Cuánto tarda en actualizarse la nueva portada en Apple Podcasts y Spotify?",
+      "answer": "En Spotify suele reflejarse en menos de 2 a 6 horas tras actualizar el feed. Apple Podcasts puede tardar entre 12 y 48 horas dependiendo de su caché, especialmente si no cambiaste el nombre del archivo de imagen."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-kits-completos-estudio-podcast",
+    "mejores-paneles-acusticos-estudio-podcast",
+    "trampas-graves-paneles-madera-acusticos",
+    "kits-podcast-2-personas-amazon",
+    "mejores-microfonos-podcast",
+    "mejores-microfonos-inalambricos-solapa-podcast"
+  ]
+}

@@ -1,0 +1,220 @@
+{
+  "id": 200,
+  "slug": "calcular-espacio-tarjetas-sd-wav-mp3-podcast",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "microfonos-inalambricos-grabadoras",
+  "title": "Cuánto Ocupa Grabar un Podcast en WAV vs MP3 (Tabla GB/Hora)",
+  "metaDescription": "Cálculo exacto de megabytes por hora según número de pistas, 24-bit vs 32-bit float y formateo correcto en grabadoras portátiles.",
+  "primaryKeyword": "cuanto ocupa grabar podcast wav tarjeta sd",
+  "secondaryKeywords": [
+    "cuanto ocupa grabar podcast wav tarjeta sd guia",
+    "cuanto ocupa grabar podcast wav tarjeta sd estudio podcast",
+    "microfonos inalambricos grabadoras"
+  ],
+  "searchIntentSummary": "Intención educativa y técnica paso a paso para resolver: cuanto ocupa grabar podcast wav tarjeta sd.",
+  "amazonBrandsModels": [],
+  "gearSpecBadge": {
+    "category": "Cálculo de Almacenamiento y Formatos",
+    "connectivity": "Tarjetas SDHC / SDXC (UHS-I V30)",
+    "gainOrResolution": "24-bit / 48 kHz: ~518 MB/h por pista mono · 32-bit float: ~691 MB/h",
+    "idealRoom": "Grabadoras portátiles (Zoom, Tascam) y consolas autónomas (RødeCaster)",
+    "keyAlert": "Formatea tarjetas de 64 GB o más en exFAT desde la propia grabadora, nunca en FAT32 si grabas sesiones largas sin cortes"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-06",
+  "publishedAt": "2027-03-06",
+  "updatedAt": "2027-03-06",
+  "readTime": "7 min de lectura",
+  "wordCount": 1402,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Una hora de podcast grabada en WAV sin comprimir a 24 bits y 48 kHz ocupa aproximadamente 518 MB por cada pista mono (o 1,04 GB en estéreo). Si grabas en 32-bit float a 48 kHz, el peso sube a unos 691 MB por hora y pista, mientras que un MP3 a 192 kbps apenas consume 86 MB por hora. Para un episodio multipista de cuatro micrófonos en WAV de 24 bits y dos horas de duración necesitas unos 4,2 GB reales, por lo que una tarjeta SD de 64 GB o 128 GB V30 ofrece margen sobrado para varias jornadas.",
+  "comparisonTable": {
+    "caption": "Peso exacto por hora según formato, resolución y número de pistas (48 kHz salvo indicación)",
+    "headers": [
+      "Formato y resolución",
+      "MB por minuto (1 pista mono)",
+      "MB por hora (1 pista mono)",
+      "GB por hora (4 pistas mono)",
+      "Uso recomendado en podcast"
+    ],
+    "rows": [
+      [
+        "WAV 16-bit / 44,1 kHz",
+        "5,29 MB",
+        "317 MB",
+        "1,27 GB",
+        "Grabación ligera compatible con hardware antiguo"
+      ],
+      [
+        "WAV 24-bit / 48 kHz",
+        "8,64 MB",
+        "518 MB",
+        "2,07 GB",
+        "Estándar profesional para audio y videopodcast"
+      ],
+      [
+        "WAV 32-bit float / 48 kHz",
+        "11,52 MB",
+        "691 MB",
+        "2,76 GB",
+        "Exteriores y grabadoras modernas sin riesgo de clipping"
+      ],
+      [
+        "WAV 24-bit / 96 kHz",
+        "17,28 MB",
+        "1,04 GB",
+        "4,15 GB",
+        "Diseño sonoro exigente (innecesario para voz hablada)"
+      ],
+      [
+        "MP3 320 kbps (Estéreo)",
+        "2,40 MB",
+        "144 MB",
+        "No multipista",
+        "Maquetas rápidas o entrega final de audio"
+      ],
+      [
+        "MP3 128 kbps (Mono)",
+        "0,96 MB",
+        "58 MB",
+        "No multipista",
+        "Publicación final en feed RSS para voz hablada"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "SanDisk Extreme PRO SDXC UHS-I 128 GB (V30)",
+      "badge": "Tarjeta Fiable Estudio",
+      "bestFor": "Grabadoras portátiles y consolas de podcast que exigen escritura sostenida sin cortes en multipista.",
+      "category": "Tarjeta de Memoria SDXC",
+      "connectivity": "SDXC UHS-I · Clase 10 / U3 / V30",
+      "keySpecHighlight": "128 GB · Hasta 200 MB/s lectura y 90 MB/s escritura",
+      "priceRange": "20 € – 28 €",
+      "keySpecs": [
+        "Capacidad de 128 GB suficiente para más de 60 horas de podcast en 4 pistas WAV 24-bit/48 kHz",
+        "Certificación V30 (mínimo 30 MB/s sostenidos) muy por encima de lo que piden 8 canales WAV",
+        "Resistencia térmica, a golpes y rayos X para grabaciones en exteriores",
+        "Compatible con Zoom PodTrak P4, H4essential, H6essential y consolas Tascam"
+      ],
+      "pros": [
+        "Velocidad de escritura estable que evita errores de buffer lento en grabadoras multipista",
+        "Excelente relación coste por gigabyte y disponibilidad inmediata"
+      ],
+      "cons": [
+        "Para RødeCaster Pro II o Duo necesitarás la variante microSDXC con adaptador"
+      ],
+      "analysis": "Aunque el flujo de datos de cuatro pistas WAV a 24 bits y 48 kHz apenas supera los 0,6 MB/s, las grabadoras portátiles sufren microcortes cuando usan tarjetas genéricas con caídas aleatorias de escritura. La gama SanDisk Extreme PRO V30 mantiene un flujo constante y reduce drásticamente el riesgo de archivos corruptos al apagar o cambiar baterías.",
+      "queryES": "SanDisk Extreme PRO SDXC 128GB V30",
+      "queryUS": "SanDisk Extreme PRO 128GB SDXC UHS-I V30"
+    },
+    {
+      "name": "Zoom H4essential",
+      "badge": "Referencia 32-bit Float",
+      "bestFor": "Entrevistas móviles y grabaciones de campo donde no puedes vigilar el nivel de ganancia constantemente.",
+      "category": "Grabadora Portátil Multipista",
+      "connectivity": "2x XLR/TRS, microSDXC hasta 1 TB, USB-C",
+      "keySpecHighlight": "32-bit float hasta 96 kHz · 4 pistas simultáneas",
+      "priceRange": "195 € – 230 €",
+      "keySpecs": [
+        "Grabación en coma flotante de 32 bits sin necesidad de ajustar ganancia analógica",
+        "Dos entradas combo XLR/TRS con +48V más cápsulas XY integradas",
+        "Admite tarjetas microSDHC y microSDXC de hasta 1 TB",
+        "Funciona también como interfaz de audio USB-C de 4 entradas y 2 salidas"
+      ],
+      "pros": [
+        "Imposible saturar digitalmente una risa o grito inesperado gracias a los 32-bit float",
+        "Permite llevar meses de grabaciones en una sola microSDXC de 128 GB"
+      ],
+      "cons": [
+        "Los archivos en 32-bit float ocupan un 33 % más que los de 24-bit"
+      ],
+      "analysis": "La Zoom H4essential ejemplifica por qué conviene entender el peso real del formato WAV moderno: al grabar a 32-bit float y 48 kHz en cuatro pistas genera unos 2,76 GB por hora, una cifra muy manejable para cualquier tarjeta microSDXC V30 actual.",
+      "queryES": "Zoom H4essential grabadora 32 bit",
+      "queryUS": "Zoom H4essential 4-track 32-bit float recorder"
+    }
+  ],
+  "sections": [
+    {
+      "id": "formula-calculo-wav-mp3",
+      "heading": "La fórmula exacta para calcular cuánto ocupa un archivo WAV o MP3",
+      "level": 2,
+      "paragraphs": [
+        "Un archivo WAV guarda audio PCM sin compresión, por lo que su tamaño es totalmente predecible antes incluso de pulsar el botón de grabación. Solo necesitas multiplicar cuatro factores: frecuencia de muestreo (en hercios), profundidad de bits, número de canales y duración en segundos, y dividir el resultado entre 8 para pasar de bits a bytes.",
+        "Por ejemplo, una pista mono a 48.000 Hz y 24 bits consume 48.000 × 24 × 1 = 1.152.000 bits por segundo, es decir, 144.000 bytes por segundo (unos 140,6 KB/s). Multiplicado por 3.600 segundos, una hora exacta equivale a 518,4 MB decimales (aproximadamente 494 MiB reales en el sistema operativo). En MP3 el cálculo es aún más directo: divides el bitrate entre 8. A 192 kbps consumes 24 KB por segundo, lo que supone unos 86,4 MB por hora en estéreo."
+      ]
+    },
+    {
+      "id": "24-bit-vs-32-bit-float",
+      "heading": "24-bit vs 32-bit float: cuánto espacio extra cuesta no saturar nunca",
+      "level": 2,
+      "paragraphs": [
+        "Las grabadoras modernas como la serie Zoom Essential, Tascam Portacapture o Røde Wireless PRO ofrecen grabación en 32-bit float. Frente a los 24 bits tradicionales, cada muestra pasa de ocupar 3 bytes a ocupar 4 bytes, lo que incrementa exactamente un 33,3 % el espacio necesario en la tarjeta SD.",
+        "Ese tercio adicional de almacenamiento es una inversión mínima comparada con la tranquilidad que aporta: con 32 bits en coma flotante el margen dinámico supera los 1.500 dB teóricos, de modo que si un invitado grita o golpea la mesa podrás recuperar la onda intacta bajando el volumen en tu editor sin distorsión digital."
+      ],
+      "callout": {
+        "label": "Regla práctica de estudio",
+        "text": "Graba siempre a 48 kHz (no a 96 kHz). En podcast y videopodcast nadie distingue 96 kHz en voz humana, pero duplicar la frecuencia duplica el tamaño de tus tarjetas y copias de seguridad."
+      }
+    },
+    {
+      "id": "multipista-y-calculo-real",
+      "heading": "El factor multiplicador de las grabaciones multipista y pistas de seguridad",
+      "level": 2,
+      "paragraphs": [
+        "El error más habitual al calcular la capacidad de una tarjeta SD es olvidar que las grabadoras y consolas de podcast generan un archivo independiente por cada micrófono, más una pista estéreo de mezcla final (Show Mix) y en ocasiones canales Bluetooth o USB.",
+        "Si grabas una tertulia de cuatro personas en una RødeCaster Duo o un Zoom PodTrak P4 a 24-bit / 48 kHz, en realidad estás escribiendo cuatro pistas mono más dos canales de mezcla estéreo: el equivalente a seis canales simultáneos. Eso eleva el consumo de 2,07 GB/hora a unos 3,11 GB por cada hora de charla. En una jornada de tres episodios seguidos de 90 minutos necesitarás cerca de 14 GB libres."
+      ]
+    },
+    {
+      "id": "formateo-fat32-exfat-y-velocidad",
+      "heading": "Formateo correcto: FAT32 vs exFAT, límite de 4 GB y velocidad V30",
+      "level": 2,
+      "paragraphs": [
+        "La capacidad no sirve de nada si el sistema de archivos corta la grabación a mitad de entrevista. Las tarjetas SDHC de hasta 32 GB utilizan FAT32, un formato que impide crear archivos individuales mayores de 4 GB; cuando una pista estéreo larga alcanza ese límite, la grabadora divide el audio en varios ficheros o puede detenerse si no soporta segmentación continua.",
+        "Las tarjetas SDXC de 64 GB en adelante emplean exFAT de fábrica y eliminan esa barrera. Eso sí, formatea siempre la tarjeta desde el menú interno de tu grabadora antes de cada proyecto importante, nunca desde Windows o macOS, para asegurar el tamaño de clúster óptimo del fabricante."
+      ],
+      "bullets": [
+        "Para grabadoras de 2 a 4 pistas basta una tarjeta UHS-I clase U3 o V30 (30 MB/s sostenidos).",
+        "Deja siempre un 15 % de espacio libre en la tarjeta para evitar fragmentación y errores de cierre de archivo.",
+        "Evita tarjetas microSD genéricas con adaptador flojo si tu grabadora acepta SD de tamaño completo."
+      ]
+    },
+    {
+      "id": "cuando-grabar-wav-y-cuando-mp3",
+      "heading": "Cuándo conviene grabar en WAV y cuándo tiene sentido usar MP3",
+      "level": 2,
+      "paragraphs": [
+        "Graba siempre en WAV (24-bit o 32-bit float a 48 kHz) mientras estés capturando material que vas a editar, ecualizar, comprimir o sincronizar con vídeo. Editar un archivo MP3 y volver a exportarlo como MP3 aplica una doble compresión con pérdida que introduce artefactos metálicos en las sibilancias.",
+        "El MP3 directo en grabadora solo tiene sentido para notas de voz rápidas, actas de reuniones o borradores que no van a pasar por mezcla, o bien como archivo final exportado a 128 kbps mono (o 192 kbps estéreo si lleva música) justo antes de subir el episodio a tu plataforma de hosting."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuántas horas caben en una tarjeta SD de 64 GB grabando en WAV?",
+      "answer": "En una sola pista mono a 24-bit / 48 kHz caben unas 115 horas reales (descontando formato). Si grabas en multipista con cuatro micrófonos más mezcla estéreo, dispondrás de aproximadamente 18 a 20 horas continuas."
+    },
+    {
+      "question": "¿Es mejor 44,1 kHz o 48 kHz para un podcast?",
+      "answer": "El estándar actual más recomendable es 48 kHz porque coincide con la frecuencia nativa de cámaras de vídeo, OBS Studio y la mayoría de plataformas de videopodcast, evitando desfases de sincronización."
+    },
+    {
+      "question": "¿Por qué mi grabadora divide los archivos WAV cada cierto tiempo?",
+      "answer": "Ocurre por el límite de 2 GB o 4 GB por archivo del sistema FAT32 o de la especificación WAV clásica en grabadoras antiguas, no por un fallo de la tarjeta."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-microfonos-inalambricos-solapa-podcast",
+    "mejores-grabadoras-portatiles-podcast",
+    "dji-mic-2",
+    "rode-wireless-pro",
+    "mejores-microfonos-podcast",
+    "mejores-interfaces-audio-podcast"
+  ]
+}

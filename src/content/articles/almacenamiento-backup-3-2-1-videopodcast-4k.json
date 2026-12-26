@@ -1,0 +1,191 @@
+{
+  "id": 254,
+  "slug": "almacenamiento-backup-3-2-1-videopodcast-4k",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "camaras-capturadoras-videopodcast",
+  "title": "Almacenamiento y Copias de Seguridad (Regla 3-2-1) en 4K",
+  "metaDescription": "Cómo calcular terabytes anuales, trabajar con proxies ligeros en SSD externos y archivar temporadas completas sin colapsar tu ordenador.",
+  "primaryKeyword": "como organizar backups almacenamiento videopodcast 4k",
+  "secondaryKeywords": [
+    "como organizar backups almacenamiento videopodcast 4k guia",
+    "como organizar backups almacenamiento videopodcast 4k estudio podcast",
+    "camaras capturadoras videopodcast"
+  ],
+  "searchIntentSummary": "Intención educativa y técnica paso a paso para resolver: como organizar backups almacenamiento videopodcast 4k.",
+  "amazonBrandsModels": [],
+  "gearSpecBadge": {
+    "category": "Flujo de Almacenamiento y Backup 4K",
+    "connectivity": "SSD NVMe USB-C (edición) + NAS / HDD (archivo)",
+    "gainOrResolution": "Regla 3-2-1 · ~60–180 GB por episodio multicámara",
+    "idealRoom": "Videopodcasts semanales en 4K con 1 a 3 cámaras",
+    "keyAlert": "Un RAID en tu NAS NO es una copia de seguridad: si falla o entra ransomware, pierdes todo"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-02",
+  "publishedAt": "2027-04-02",
+  "updatedAt": "2027-04-02",
+  "readTime": "6 min de lectura",
+  "wordCount": 1145,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para no quedarte sin disco ni perder episodios grabados en 4K, aplica la regla 3-2-1 adaptada a vídeo: edita el episodio actual sobre un SSD externo rápido USB-C (copia 1), vuelca automáticamente los brutos a un NAS o disco HDD local al terminar de grabar (copia 2) y sincroniza la carpeta maestra o los proyectos terminados con un almacenamiento en la nube cifrado o un disco guardado fuera del estudio (copia 3). Un videopodcast semanal de 2 cámaras a 100 Mbps consume entre 4 y 6 TB al año.",
+  "comparisonTable": {
+    "caption": "Cálculo real de espacio por episodio de 60 minutos en videopodcast",
+    "headers": [
+      "Configuración de grabación",
+      "Bitrate aproximado",
+      "Peso por hora (1 cámara)",
+      "Peso anual (50 episodios, 2 cámaras)"
+    ],
+    "rows": [
+      [
+        "1080p H.264 estándar (OBS / Webcam)",
+        "15 – 20 Mbps",
+        "7 – 9 GB",
+        "~750 – 900 GB / año"
+      ],
+      [
+        "4K 30fps 8-bit estándar (Sony / Canon)",
+        "60 – 100 Mbps",
+        "27 – 45 GB",
+        "~2,7 – 4,5 TB / año"
+      ],
+      [
+        "4K 30fps 10-bit 4:2:2 (Mirrorless Pro)",
+        "140 – 200 Mbps",
+        "63 – 90 GB",
+        "~6,3 – 9 TB / año"
+      ],
+      [
+        "4K ProRes 422 (Grabador externo)",
+        "~500 Mbps",
+        "~225 GB",
+        "~22,5 TB / año"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Samsung T7 Shield 2TB",
+      "badge": "SSD de Edición Diaria",
+      "bestFor": "Editar líneas de tiempo 4K multicámara directamente desde el disco externo sin tirones.",
+      "category": "SSD Externo NVMe USB 3.2 Gen 2",
+      "connectivity": "USB-C (hasta 1.050 MB/s)",
+      "keySpecHighlight": "1.050 MB/s sostenidos · Resistente IP65",
+      "priceRange": "155 € – 195 €",
+      "keySpecs": [
+        "Velocidad de lectura/escritura secuencial hasta 1.050 / 1.000 MB/s por USB-C",
+        "Carcasa engomada resistente a caídas de 3 metros, polvo y salpicaduras (IP65)",
+        "Control térmico que evita caídas bruscas de velocidad al copiar 100 GB de vídeo"
+      ],
+      "pros": [
+        "Mantiene tasas de escritura estables al volcar tarjetas SD de cámaras 4K",
+        "Suficientemente rápido para editar en Premiere o DaVinci sin llenar el disco interno del Mac"
+      ],
+      "cons": [
+        "No debe usarse como único archivo a largo plazo sin respaldo en HDD o nube"
+      ],
+      "analysis": "Editar vídeo 4K en el SSD interno del portátil acaba llenando el sistema operativo en dos meses. El Samsung T7 Shield de 2 TB funciona como tu mesa de trabajo móvil: vuelcas ahí las tarjetas SD de las cámaras y la grabadora de audio, editas con fluidez a 1.000 MB/s y, al publicar el episodio, mueves los brutos al archivo frío.",
+      "queryES": "Samsung T7 Shield 2TB SSD externo",
+      "queryUS": "Samsung T7 Shield 2TB portable SSD"
+    },
+    {
+      "name": "Synology DiskStation DS224+",
+      "badge": "Archivo Local en Estudio",
+      "bestFor": "Centralizar temporadas completas de podcast en casa/estudio con copia automática a la nube.",
+      "category": "NAS de 2 Bahías",
+      "connectivity": "2x Gigabit Ethernet · 2x USB 3.2",
+      "keySpecHighlight": "2 bahías SATA (hasta 36+ TB) · Cloud Sync nativo",
+      "priceRange": "320 € – 360 € (sin discos)",
+      "keySpecs": [
+        "Procesador Intel Celeron de 4 núcleos capaz de gestionar copias automáticas en segundo plano",
+        "Dos bahías para discos duros de 3,5\" en espejo RAID 1 / SHR frente a fallo de un disco",
+        "Aplicación nativa Hyper Backup y Cloud Sync para enviar copia cifrada a Backblaze B2 o Google Drive"
+      ],
+      "pros": [
+        "Automatiza la tercera copia en la nube sin tener que dejar tu portátil encendido",
+        "Permite buscar clips antiguos de cualquier temporada desde la red local"
+      ],
+      "cons": [
+        "Requiere comprar aparte dos discos duros NAS (como WD Red Plus o Seagate IronWolf)"
+      ],
+      "analysis": "Cuando superas los 30 episodios en 4K, acumular discos sueltos en un cajón se vuelve inmanejable. El Synology DS224+ te da un repositorio central conectado al router: vuelcas la temporada terminada y el propio NAS se encarga de mantener la copia redundante local y subir la copia de seguridad externa por la noche.",
+      "queryES": "Synology DiskStation DS224+ NAS",
+      "queryUS": "Synology DiskStation DS224+ NAS"
+    }
+  ],
+  "sections": [
+    {
+      "id": "regla-3-2-1-aplicada-a-podcast",
+      "heading": "Cómo aplicar la regla 3-2-1 sin arruinarte comprando terabytes",
+      "level": 2,
+      "paragraphs": [
+        "La regla clásica 3-2-1 exige conservar tres copias de tus datos, en dos soportes distintos (por ejemplo, SSD y disco duro mecánico/NAS), con al menos una copia fuera de la ubicación física del estudio. Si solo guardas tus grabaciones en un SSD externo y se cae al suelo o lo roban en una mochila, pierdes meses de trabajo.",
+        "La clave para que el presupuesto no se dispare es diferenciar entre almacenamiento caliente (el episodio que estás editando esta semana, en un SSD rápido) y almacenamiento frío (episodios ya publicados, en discos mecánicos HDD de gran capacidad, mucho más baratos por terabyte)."
+      ]
+    },
+    {
+      "id": "estructura-de-carpetas-estandar",
+      "heading": "Estructura de carpetas por episodio para no perder archivos vinculados",
+      "level": 2,
+      "paragraphs": [
+        "Antes de copiar una sola tarjeta SD, crea una carpeta plantilla numerada que dupliques en cada grabación. Si dejas archivos sueltos en Descargas o en el Escritorio, cuando muevas el proyecto al disco de archivo Premiere o DaVinci Resolve perderán los enlaces.",
+        "Usa una jerarquía limpia y predecible para cada capítulo:"
+      ],
+      "bullets": [
+        "01_AUDIO: pistas WAV limpias de la grabadora/consola + mezcla final.",
+        "02_VIDEO: subcarpetas CAM_A, CAM_B y PANTALLA para no mezclar nombres de archivo repetidos (C0001.MP4).",
+        "03_PROYECTO: archivo .prproj o .drp y carpeta de caché/proxies aislada.",
+        "04_EXPORTS: máster final en 4K, archivo MP3 de audio y clips verticales para redes."
+      ]
+    },
+    {
+      "id": "proxies-ligeros-y-limpieza-de-brutos",
+      "heading": "Proxies ligeros para editar fluido y qué borrar tras publicar",
+      "level": 2,
+      "paragraphs": [
+        "Grabar en 4K a 10 bits ofrece una imagen espectacular, pero hace sufrir a muchos portátiles al reproducir dos o tres cámaras a la vez en multicámara. Activa la generación automática de proxies a 720p o 1080p ProRes Proxy en tu editor: ocupan una fracción mínima, la línea de tiempo vuela sin tirones y al exportar final el programa vuelve a usar los originales en 4K.",
+        "Una vez publicado el episodio, borra siempre las carpetas de 'Render Cache' y 'Proxies' antes de archivar el proyecto en el NAS o HDD. Esos archivos temporales pueden sumar 40 o 60 GB inútiles por capítulo y se regeneran solos si alguna vez reabres la edición."
+      ],
+      "callout": {
+        "label": "Ahorro de nube inteligente",
+        "text": "Si tu fibra de subida es lenta, sube a la nube en la tercera copia únicamente los másters finales, las pistas WAV multipista y los archivos de proyecto, o usa copias frías económicas tipo Backblaze B2 para los brutos."
+      }
+    },
+    {
+      "id": "error-del-raid-y-nube-sincronizada",
+      "heading": "Por qué un RAID 1 en tu NAS no sustituye a una copia de seguridad",
+      "level": 2,
+      "paragraphs": [
+        "Es frecuente pensar que tener un NAS con dos discos en espejo (RAID 1) equivale a tener dos copias de seguridad. En realidad, el RAID protege únicamente frente a la rotura física de uno de los discos para que no pares de trabajar.",
+        "Si borras por accidente una carpeta del episodio 40, si una subida de tensión quema la fuente del NAS o si un virus cifrador ataca tu ordenador conectado en red, el fallo se replica al instante en ambos discos. Por eso la tercera copia externa (desconectada o en la nube con historial de versiones) sigue siendo irrenunciable."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuánto dura un SSD externo guardado en un cajón sin enchufar?",
+      "answer": "Los SSD almacenan datos mediante carga eléctrica en celdas flash y pueden empezar a perder retención tras varios años sin corriente (sobre todo con calor). Para archivo frío de temporadas antiguas son más fiables los discos duros mecánicos (HDD)."
+    },
+    {
+      "question": "¿Puedo formatear la tarjeta SD de la cámara nada más copiarla al ordenador?",
+      "answer": "Nunca la formatees hasta comprobar que los archivos se reproducen bien y que existen ya en al menos dos discos distintos (por ejemplo, SSD de trabajo y copia en NAS o segundo HDD)."
+    },
+    {
+      "question": "¿Qué capacidad de NAS necesito para empezar un videopodcast 4K semanal?",
+      "answer": "Con dos discos de 8 TB o 12 TB en configuración espejo (RAID 1) tendrás espacio real de 8 a 12 TB útiles, suficiente para cubrir entre dos y tres años de episodios semanales en 4K."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-camaras-videopodcast-4k",
+    "mejores-webcams-4k-podcast-streaming",
+    "mejores-capturadoras-video-hdmi-videopodcast",
+    "sony-zv-e10-ii",
+    "mejores-microfonos-podcast",
+    "mejores-microfonos-inalambricos-solapa-podcast"
+  ]
+}

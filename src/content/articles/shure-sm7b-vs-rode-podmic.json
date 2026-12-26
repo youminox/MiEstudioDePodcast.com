@@ -1,0 +1,205 @@
+{
+  "id": 203,
+  "slug": "shure-sm7b-vs-rode-podmic",
+  "type": "transactional",
+  "transactionalSubtype": "vs-comparison",
+  "cluster": "microfonos-podcast",
+  "title": "Shure SM7B vs Røde PodMic: ¿Merece la Pena Pagar 4x Más?",
+  "metaDescription": "Comparamos el sonido real, rechazo de eco, ganancia requerida y construcción entre el Shure SM7B y el superventas Røde PodMic XLR.",
+  "primaryKeyword": "shure sm7b vs rode podmic",
+  "secondaryKeywords": [
+    "shure sm7b vs rode podmic amazon",
+    "shure sm7b vs rode podmic espana",
+    "shure sm7b vs rode podmic precio",
+    "microfonos podcast"
+  ],
+  "searchIntentSummary": "Intención comercial (vs-comparison) orientada a comparar y elegir Shure SM7B, Røde PodMic en Amazon.",
+  "amazonBrandsModels": [
+    "Shure SM7B",
+    "Røde PodMic"
+  ],
+  "gearSpecBadge": {
+    "category": "Comparativa Dinámicos Broadcast XLR",
+    "connectivity": "XLR balanceado (ambos pasivos, sin +48V)",
+    "gainOrResolution": "SM7B: -59 dBV (60 dB) · PodMic: -57 dBV (55–58 dB)",
+    "idealRoom": "Habitaciones sin tratar acústicamente y mesas de varios locutores",
+    "keyAlert": "Ambos necesitan interfaz con previos potentes (≥ 60 dB) o activador en línea; el SM7B cuesta unas 4 veces más"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-08",
+  "publishedAt": "2027-03-08",
+  "updatedAt": "2027-03-08",
+  "readTime": "7 min de lectura",
+  "wordCount": 1389,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para el 80 % de los podcasters que empiezan o graban con presupuesto ajustado, no merece la pena pagar cuatro veces más por el Shure SM7B frente al Røde PodMic: con un mínimo de ecualización, el PodMic ofrece una voz limpia, sólida y muy similar en plataformas comprimidas como Spotify o YouTube. El Shure SM7B solo justifica sus 390–430 euros cuando buscas suavidad natural en voces sibilantes sin posproducción agresiva, un aislamiento interno superior frente a golpes de mesa y un estándar estético inconfundible.",
+  "comparisonTable": {
+    "caption": "Cara a cara técnico: Shure SM7B frente a Røde PodMic XLR",
+    "headers": [
+      "Especificación",
+      "Shure SM7B",
+      "Røde PodMic"
+    ],
+    "rows": [
+      [
+        "Precio aproximado en Amazon",
+        "390 € – 430 €",
+        "95 € – 115 €"
+      ],
+      [
+        "Sensibilidad",
+        "-59 dBV/Pa (1,12 mV)",
+        "-57 dBV/Pa (1,6 mV)"
+      ],
+      [
+        "Ganancia recomendada",
+        "58 – 64 dB limpios",
+        "54 – 60 dB limpios"
+      ],
+      [
+        "Respuesta en frecuencia",
+        "50 Hz – 20 kHz (con 2 interruptores EQ)",
+        "20 Hz – 20 kHz (fija, perfil medio-agudo)"
+      ],
+      [
+        "Filtro antipop integrado",
+        "Dos espumas externas incluidas (estándar y gruesa)",
+        "Rejilla metálica + espuma interna (pide pop extra cerca)"
+      ],
+      [
+        "Suspensión interna / peso",
+        "Suspensión neumática excelente · 765 g",
+        "Soporte rígido interno básico · 937 g"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Shure SM7B",
+      "badge": "El Estándar Legendario",
+      "bestFor": "Locutores profesionales, estudios de videopodcast consolidados y voces agudas o con mucha sibilancia.",
+      "category": "Micrófono Dinámico Cardioide",
+      "connectivity": "XLR 3 pines (pasivo)",
+      "keySpecHighlight": "50 Hz – 20 kHz · Suspensión neumática + blindaje electromagnético",
+      "priceRange": "390 € – 430 €",
+      "keySpecs": [
+        "Cápsula dinámica cardioide con respuesta suave y graves cálidos sin estridencias",
+        "Dos interruptores traseros en hardware: filtro paso alto y realce de presencia",
+        "Aislamiento interno por suspensión neumática contra golpes en el brazo o escritorio",
+        "Blindaje contra zumbidos electromagnéticos de monitores y fuentes de alimentación"
+      ],
+      "pros": [
+        "Suaviza de forma orgánica las eses agresivas y picos vocales sin sonar apagado",
+        "Rechazo lateral excepcional y aislamiento frente a vibraciones mecánicas de la mesa"
+      ],
+      "cons": [
+        "Precio elevado (~400 €) al que hay que sumar interfaz de 60+ dB o activador",
+        "Estética clásica muy grande que puede tapar parte del rostro si no ajustas bien el brazo"
+      ],
+      "analysis": "El Shure SM7B no es famoso por capricho ni solo por estética en YouTube. Su verdadera magia está en la transición entre medios y agudos: doma las frecuencias ásperas entre 4 y 7 kHz que suelen fatigar el oído tras una hora de escucha, y su suspensión neumática interna absorbe los golpes accidentales sobre el escritorio mucho mejor que cualquier dinámico económico. Además, incluye dos filtros físicos traseros muy útiles para aligerar voces muy graves o dar aire a voces oscuras.",
+      "queryES": "Shure SM7B microfono",
+      "queryUS": "Shure SM7B vocal dynamic microphone"
+    },
+    {
+      "name": "Røde PodMic",
+      "badge": "Rey Calidad-Precio",
+      "bestFor": "Creadores que equipan 1 a 4 puestos de podcast con estética broadcast por una fracción del coste.",
+      "category": "Micrófono Dinámico Broadcast",
+      "connectivity": "XLR 3 pines (pasivo)",
+      "keySpecHighlight": "Construcción íntegra en acero · 95 € – 115 €",
+      "priceRange": "95 € – 115 €",
+      "keySpecs": [
+        "Cápsula dinámica optimizada específicamente para voz hablada y radio",
+        "Cuerpo macizo totalmente metálico con soporte basculante integrado",
+        "Filtro antipop interno de espuma y rejilla de acero inoxidable",
+        "Presencia natural en medios-altos que corta bien la mezcla sin ecualización previa"
+      ],
+      "pros": [
+        "Cuesta cuatro veces menos que el SM7B, permitiendo equipar cuatro puestos por el precio de uno",
+        "Construcción blindada prácticamente indestructible y tamaño compacto en cámara"
+      ],
+      "cons": [
+        "Transmite más vibraciones de mesa si golpeas el escritorio o mueves el brazo barato",
+        "Sonido algo más brillante y nasal que el SM7B, y las oclusivas (P/B) pasan si no añades espuma"
+      ],
+      "analysis": "El Røde PodMic cambió las reglas del juego del podcasting doméstico al ofrecer estética de estudio de radio y un timbre vocal muy inteligible alrededor de los 100 euros. Frente al SM7B suena algo más delgado en graves profundos y más presente en medios-agudos, algo que ayuda a que la voz destaque rápido en altavoces de móvil sin apenas tocar el ecualizador. Sus dos puntos débiles frente al Shure son el ruido de manejo si golpeas la mesa y la necesidad de añadir una espuma externa barata (como el WS2) si hablas muy pegado.",
+      "queryES": "Rode PodMic microfono XLR",
+      "queryUS": "Rode PodMic dynamic podcasting microphone"
+    }
+  ],
+  "sections": [
+    {
+      "id": "sonido-real-y-timbre",
+      "heading": "Diferencia real de sonido: calidez sedosa frente a presencia brillante",
+      "level": 2,
+      "paragraphs": [
+        "Si colocas el Shure SM7B y el Røde PodMic exactamente a diez centímetros de la misma voz y los igualas en volumen, la diferencia tonal aparece enseguida pero es mucho menor de lo que sugiere la etiqueta de precio. El SM7B entrega unos graves más redondos y unos agudos sedosos que jamás chirrían, incluso cuando el locutor se ríe fuerte o eleva el tono.",
+        "El Røde PodMic recorta ligeramente los subgraves y empuja la zona de presencia entre 2 y 5 kHz para ganar inteligibilidad inmediata. En voces graves suena nítido y directo, aunque en voces muy agudas o sibilantes puede sonar un punto más metálico hasta que aplicas un filtro de-esser o un ligero recorte en ecualización."
+      ]
+    },
+    {
+      "id": "ganancia-previos-y-ruido",
+      "heading": "Requisitos de ganancia: la trampa del presupuesto oculto",
+      "level": 2,
+      "paragraphs": [
+        "Existe la idea equivocada de que el Røde PodMic es mucho más fácil de mover que el Shure SM7B. En realidad, sus sensibilidades están separadas por apenas 2 dB (-57 dBV/Pa frente a -59 dBV/Pa). Ambos son micrófonos dinámicos de baja salida que sufren en interfaces económicas antiguas con apenas 45 o 50 dB de ganancia máxima.",
+        "La buena noticia es que las interfaces modernas —como la Focusrite Vocaster Two (70 dB), la Scarlett 2i2 4th Gen (69 dB) o la RødeCaster Duo (76 dB)— mueven tanto al PodMic como al SM7B de sobra sin necesidad de comprar un Cloudlifter o FetHead adicional. Si ya tienes una interfaz antigua con ruido al máximo, el ahorro del PodMic te permite renovar interfaz antes que gastar 400 euros en el micrófono."
+      ],
+      "callout": {
+        "label": "Regla de presupuesto",
+        "text": "Un Røde PodMic (105 €) conectado a una interfaz moderna de 70 dB (170 €) suena infinitamente mejor que un Shure SM7B (400 €) forzado al límite en una interfaz barata de 60 €."
+      }
+    },
+    {
+      "id": "rechazo-eco-y-vibraciones",
+      "heading": "Rechazo de eco ambiental y golpes de escritorio",
+      "level": 2,
+      "paragraphs": [
+        "En rechazo al eco de una habitación sin paneles acústicos hay un empate técnico muy ajustado: ambos tienen un patrón cardioide limpio que ignora el rebote de las paredes si mantienes la boca a entre 5 y 10 centímetros del filtro antipop.",
+        "Donde el Shure SM7B marca distancia clara es en el aislamiento mecánico y el control de oclusivas. Su cápsula flota sobre una suspensión neumática interna que filtra los golpes de teclado o taconeo transmitidos por el brazo, y su espuma gruesa A7WS frena las letras P y B sin esfuerzo. El PodMic pesa casi un kilo y su montura metálica rígida transmite cualquier golpe directo en la mesa si no usas un brazo articulado robusto."
+      ]
+    },
+    {
+      "id": "coste-total-en-set-multipersona",
+      "heading": "El coste multiplicado en podcasts de 2 a 4 micrófonos",
+      "level": 2,
+      "paragraphs": [
+        "Cuando grabas en solitario, estirar el presupuesto 300 euros extra por el Shure SM7B puede ser un capricho asumible si el podcast te genera ingresos o quieres un equipo definitivo para diez años. Pero en cuanto montas una mesa de tres o cuatro personas, la cuenta cambia por completo.",
+        "Cuatro Røde PodMic cuestan alrededor de 420 euros en total: prácticamente lo mismo que un solo Shure SM7B. Con lo que ahorras puedes invertir en brazos articulados de perfil bajo, auriculares cerrados para todos los invitados, una grabadora multipista de calidad y paneles acústicos para quitar el eco de la sala."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Veredicto final: cuál comprar según tu proyecto",
+    "paragraphs": [
+      "Compra el Røde PodMic si estás montando tu primer estudio serio, si necesitas dos, tres o cuatro micrófonos iguales para invitados o si prefieres destinar la diferencia de 300 euros a mejorar la cámara, la iluminación LED o el tratamiento acústico de la habitación, factores que el público nota mucho más.",
+      "Elige el Shure SM7B si grabas en solitario o en un estudio ya tratado, buscas el estándar absoluto de la industria broadcast con la máxima suavidad en agudos, odias tener que retocar ecualización en cada episodio y quieres un micrófono que mantenga su valor de reventa durante décadas."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Con qué interfaz barata funciona bien el Røde PodMic o el Shure SM7B?",
+      "answer": "Cualquier interfaz moderna con al menos 65–70 dB de ganancia limpia, como la Focusrite Vocaster One/Two, Focusrite Scarlett Solo/2i2 4th Gen o Elgato Wave XLR, los mueve sin necesidad de preamplificador externo."
+    },
+    {
+      "question": "¿Conviene comprar el Røde PodMic USB en lugar del PodMic XLR?",
+      "answer": "El PodMic USB cuesta alrededor del doble que el XLR, pero añade salida USB-C directa con DSP Aphex, salida de auriculares y filtro antipop externo incluido. Si solo grabas por ordenador sin interfaz, es muy cómodo; si ya tienes consola o interfaz XLR, el PodMic clásico ofrece mejor valor."
+    },
+    {
+      "question": "¿El Røde PodMic necesita espuma antipop externa?",
+      "answer": "Aunque trae una rejilla metálica con espuma fina dentro, si hablas a menos de 8 centímetros se agradecen una espuma externa económica (como la Røde WS2) para evitar golpes de aire en las letras P y B."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-microfonos-podcast",
+    "microfono-dinamico-vs-condensador-podcast",
+    "como-ajustar-ganancia-microfono-podcast",
+    "usb-vs-xlr-microfono-podcast",
+    "mejores-microfonos-inalambricos-solapa-podcast",
+    "mejores-grabadoras-portatiles-podcast"
+  ]
+}

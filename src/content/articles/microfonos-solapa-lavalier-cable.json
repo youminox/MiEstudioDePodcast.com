@@ -1,0 +1,298 @@
+{
+  "id": 235,
+  "slug": "microfonos-solapa-lavalier-cable",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "microfonos-inalambricos-grabadoras",
+  "title": "Mejores Micrófonos de Solapa (Lavalier) con Cable",
+  "metaDescription": "Comparamos lavaliers discretos con conector TRS/TRRS y XLR para entrevistas fijas y grabadoras: Røde Lavalier II, Shure MVL, Boya BY-M1 y Sennheiser XS Lav.",
+  "primaryKeyword": "mejores microfonos lavalier cable entrevista",
+  "secondaryKeywords": [
+    "mejores microfonos lavalier cable entrevista amazon",
+    "mejores microfonos lavalier cable entrevista espana",
+    "mejores microfonos lavalier cable entrevista precio",
+    "microfonos inalambricos grabadoras"
+  ],
+  "searchIntentSummary": "Intención comercial (product-type) orientada a comparar y elegir Røde Lavalier II, Røde SmartLav+, Shure MVL en Amazon.",
+  "amazonBrandsModels": [
+    "Røde Lavalier II",
+    "Røde SmartLav+",
+    "Shure MVL",
+    "Boya BY-M1 Pro II",
+    "Sennheiser XS Lav"
+  ],
+  "gearSpecBadge": {
+    "category": "Micrófonos Lavalier de Condensador con Cable",
+    "connectivity": "3,5 mm TRS (cámaras/petacas) · TRRS (móviles) · USB-C",
+    "gainOrResolution": "Patrón Omnidireccional · 20 Hz – 20 kHz",
+    "idealRoom": "Entrevistas sentadas, grabadoras de bolsillo y directos discretos",
+    "keyAlert": "Conectar un micro TRRS directo a una cámara TRS (o viceversa) deja la pista muda sin adaptador"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-24",
+  "publishedAt": "2027-03-24",
+  "updatedAt": "2027-03-24",
+  "readTime": "10 min de lectura",
+  "wordCount": 1898,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Røde Lavalier II es el mejor micrófono de solapa con cable por su cápsula plana ultradiscreta, respuesta vocal natural y conector TRS con rosca compatible con transmisores y grabadoras profesionales. Si grabas directamente en un smartphone, el Shure MVL o el Røde SmartLav+ ofrecen fiabilidad TRRS probada; para conectar por USB-C directo al portátil o móvil, el Sennheiser XS Lav USB-C es la vía más limpia.",
+  "comparisonTable": {
+    "caption": "Comparativa de los mejores micrófonos lavalier con cable en Amazon",
+    "headers": [
+      "Modelo",
+      "Conector nativo",
+      "Longitud de cable",
+      "Alimentación",
+      "Mejor uso en entrevista"
+    ],
+    "rows": [
+      [
+        "Røde Lavalier II",
+        "3,5 mm TRS con rosca",
+        "1,2 m (cable plano)",
+        "Plug-in power (cámara/petaca)",
+        "Con transmisor inalámbrico o grabadora de bolsillo"
+      ],
+      [
+        "Røde SmartLav+",
+        "3,5 mm TRRS",
+        "1,2 m (reforzado Kevlar)",
+        "Plug-in power (smartphone)",
+        "Grabación directa en móvil con adaptador"
+      ],
+      [
+        "Shure MVL",
+        "3,5 mm TRRS",
+        "1,32 m",
+        "Plug-in power (smartphone)",
+        "Entrevistas rápidas en iOS/Android con gran rechazo RF"
+      ],
+      [
+        "Boya BY-M1 Pro II",
+        "3,5 mm TRRS/TRS conmutador",
+        "6 metros",
+        "Sin pila (pasivo en modo cámara/móvil)",
+        "Presupuesto mínimo para planos largos fijos"
+      ],
+      [
+        "Sennheiser XS Lav",
+        "USB-C o 3,5 mm TRRS",
+        "2 metros",
+        "Bus USB-C / Plug-in power",
+        "Videollamadas, portátil o móvil moderno sin adaptadores"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Røde Lavalier II",
+      "badge": "Mejor Lavalier Profesional",
+      "bestFor": "Creadores que combinan grabadoras portátiles (Zoom F2, Tascam DR-10L) o sistemas Wireless GO/PRO buscando máxima discreción.",
+      "category": "Lavalier Omnidireccional TRS",
+      "connectivity": "3,5 mm TRS con rosca de seguridad",
+      "keySpecHighlight": "Cápsula plana de perfil bajo · Cable antienredos",
+      "priceRange": "85 € – 105 €",
+      "keySpecs": [
+        "Diseño de cápsula plana de perfil bajo que queda pegada a la camisa sin sobresalir",
+        "Cable plano de 1,2 m resistente a dobleces y fácil de ocultar bajo la ropa",
+        "Conector TRS de 3,5 mm con tuerca de bloqueo compatible con Røde y Sennheiser",
+        "Incluye estuche rígido, filtro antipop de espuma, peluche antiviento y anillas de color"
+      ],
+      "pros": [
+        "Sonido vocal muy equilibrado, sin el pico estridente en 8 kHz de solapas baratas",
+        "La rosca bloquea el cable para que no se desconecte por un tirón accidental",
+        "Casi invisible en cámara frente a cápsulas cilíndricas tradicionales"
+      ],
+      "cons": [
+        "Su cable de 1,2 m está pensado para ir a la cintura o bolsillo, no hasta una cámara lejana",
+        "Requiere adaptador SC4/SC7 si quieres conectarlo a una toma TRRS de móvil"
+      ],
+      "analysis": "El Røde Lavalier II mejora en todo a los solapas de entrada gracias a su cápsula de diafragma plano, que facilita ocultarlo entre botones o bajo una solapa sin que abulte ni capte tantos roces de tela. Su sonido tiene cuerpo en medios-graves y agudos sedosos, evitando el timbre metálico típico de los micrófonos de 20 euros. Si ya tienes un Røde Wireless PRO, Wireless ME o una grabadora de bolsillo de 32 bits, es el complemento más fiable del mercado.",
+      "queryES": "Rode Lavalier II microfono solapa",
+      "queryUS": "Rode Lavalier II omnidirectional lavalier microphone"
+    },
+    {
+      "name": "Røde SmartLav+",
+      "badge": "Estándar Móvil TRRS",
+      "bestFor": "Periodistas y podcasters que graban entrevistas usando el teléfono móvil como grabadora de respaldo en el bolsillo.",
+      "category": "Lavalier Omnidireccional TRRS",
+      "connectivity": "3,5 mm TRRS (móviles y tablets)",
+      "keySpecHighlight": "Cable reforzado con Kevlar · 20 Hz–20 kHz",
+      "priceRange": "55 € – 72 €",
+      "keySpecs": [
+        "Cápsula omnidireccional de condensador con 27 dB de relación señal-ruido equivalente (SPL máx 110 dB)",
+        "Cable blindado reforzado con fibra de Kevlar para soportar tirones diarios",
+        "Conector TRRS nativo pensado para smartphones (con adaptador Lightning/USB-C si el móvil no tiene jack)",
+        "Pinza metálica resistente y paravientos de espuma incluidos"
+      ],
+      "pros": [
+        "Extremadamente resistente al trote diario y al guardado rápido en mochilas",
+        "Funciona al instante con la app Røde Reporter y grabadoras de voz móviles"
+      ],
+      "cons": [
+        "Necesitas el adaptador SC3 (TRRS a TRS) para enchufarlo a una cámara o grabadora estándar",
+        "El Lavalier II suena algo más abierto y tiene mejor estuche de serie"
+      ],
+      "analysis": "El Røde SmartLav+ lleva años siendo el favorito para entrevistas callejeras en las que cada participante lleva un móvil grabando en el bolsillo. Aunque los teléfonos actuales obligan a usar un pequeño dongle USB-C a jack 3,5 mm, su cable reforzado con Kevlar y su cápsula consistente siguen garantizando pistas limpias sin depender de baterías inalámbricas.",
+      "queryES": "Rode SmartLav+ microfono solapa",
+      "queryUS": "Rode SmartLav+ lavalier microphone"
+    },
+    {
+      "name": "Shure MVL",
+      "badge": "Mejor Rechazo de Interferencias",
+      "bestFor": "Entrevistas en entornos urbanos con mucho Wi-Fi/5G o grabaciones directas en smartphone.",
+      "category": "Lavalier Omnidireccional TRRS",
+      "connectivity": "3,5 mm TRRS",
+      "keySpecHighlight": "Blindaje RF Shure · SPL máximo 124 dB",
+      "priceRange": "65 € – 80 €",
+      "keySpecs": [
+        "Cápsula MEMS omnidireccional con excelente inmunidad frente a interferencias GSM/RF",
+        "Soporta hasta 124 dB SPL sin distorsionar aunque el entrevistado hable muy alto",
+        "Cable de 1,32 metros con conector TRRS de 3,5 mm",
+        "Incluye pinza de sujeción, paravientos de espuma y funda de transporte"
+      ],
+      "pros": [
+        "Cero zumbidos de radiofrecuencia incluso pegado al teléfono móvil en el bolsillo",
+        "Muy difícil de saturar gracias a su alto techo de presión sonora"
+      ],
+      "cons": [
+        "Al ser TRRS nativo, exige adaptador para cámaras DSLR o grabadoras Zoom",
+        "El cable no tiene rosca de bloqueo"
+      ],
+      "analysis": "Uno de los problemas ocultos al grabar con un lavalier enchufado al teléfono es el clásico zumbido de interferencia móvil cuando entra una notificación. El Shure MVL destaca precisamente por su blindaje frente a radiofrecuencias y por aguantar voces muy potentes sin distorsión, entregando un tono claro y directo para la palabra hablada.",
+      "queryES": "Shure MVL microfono solapa",
+      "queryUS": "Shure MVL omnidirectional condenser lavalier"
+    },
+    {
+      "name": "Boya BY-M1 Pro II",
+      "badge": "Mejor Cable Largo Económico",
+      "bestFor": "Principiantes con presupuesto ajustado que necesitan 6 metros de cable hasta la cámara.",
+      "category": "Lavalier Económico Multiuso",
+      "connectivity": "3,5 mm TRRS/TRS conmutador integrado",
+      "keySpecHighlight": "6 metros de cable · Atenuador -10 dB",
+      "priceRange": "18 € – 26 €",
+      "keySpecs": [
+        "Cable extralargo de 6 metros para conectar directamente del entrevistado a la cámara en trípode",
+        "Selector físico en el cable para modo Cámara (TRS) o Smartphone/PC (TRRS)",
+        "Pad atenuador de 0 / -10 dB para evitar recortes en voces fuertes y salida de monitorización",
+        "Esta segunda generación prescinde de la pila de botón LR44 del modelo antiguo"
+      ],
+      "pros": [
+        "Precio imbatible con 6 metros de alcance sin cables extensores aparte",
+        "Ya no depende de pilas de botón que se agotan justo antes de grabar"
+      ],
+      "cons": [
+        "El ruido propio electrónico es algo mayor que en Røde o Shure",
+        "Cápsula y pinza más voluminosas y sensibles al roce de la ropa"
+      ],
+      "analysis": "El Boya BY-M1 Pro II corrige el mayor engorro de su antecesor (la dichosa pila LR44) y mantiene sus dos bazas: un cable de seis metros que llega cómodamente desde tu silla hasta la cámara en el trípode, y un conmutador físico para alternar entre cámara y móvil sin adaptadores. No tiene la finura tímbrica del Røde Lavalier II, pero cumple con nota si estás empezando.",
+      "queryES": "Boya BY-M1 Pro II microfono solapa",
+      "queryUS": "Boya BY-M1 Pro II lavalier microphone"
+    },
+    {
+      "name": "Sennheiser XS Lav",
+      "badge": "Mejor Opción USB-C Directa",
+      "bestFor": "Podcasts remotos, tutoriales en portátil o entrevistas rápidas conectando directo por USB-C.",
+      "category": "Lavalier Digital USB-C / Analógico",
+      "connectivity": "USB-C (versión USB-C) o 3,5 mm TRRS (versión Mobile)",
+      "keySpecHighlight": "Cápsula Sennheiser ME 2 · Cable de 2 metros",
+      "priceRange": "49 € – 65 €",
+      "keySpecs": [
+        "Disponible en versión USB-C nativa (conversor digital integrado) y versión Mobile TRRS",
+        "Cable generoso de 2 metros ideal para moverse frente al escritorio",
+        "Cápsula omnidireccional calibrada para voz clara y presente",
+        "Incluye pinza de solapa, espuma antiviento y bolsa de tela"
+      ],
+      "pros": [
+        "Conexión directa a Mac, PC, iPad o Android moderno sin interfaz ni dongles (versión USB-C)",
+        "Sonido limpio y natural respaldado por la experiencia broadcast de Sennheiser"
+      ],
+      "cons": [
+        "La versión USB-C no sirve para cámaras DSLR ni transmisores inalámbricos",
+        "No incluye controles de volumen ni botón de mute en el cable"
+      ],
+      "analysis": "Si grabas entrevistas remotas desde el ordenador o vídeos en móvil Android/iPhone 15+ sin querer cargar con interfaces ni pilas, el Sennheiser XS Lav USB-C resuelve el problema en un solo cable de 2 metros. Aporta una voz mucho más limpia que cualquier auricular con micrófono integrado y ocupa el espacio de unas llaves.",
+      "queryES": "Sennheiser XS Lav USB-C microfono",
+      "queryUS": "Sennheiser XS Lav USB-C lavalier microphone"
+    }
+  ],
+  "sections": [
+    {
+      "id": "cable-vs-inalambrico-en-entrevistas",
+      "heading": "Por qué un lavalier con cable sigue ganando a uno inalámbrico barato",
+      "level": 2,
+      "paragraphs": [
+        "Los sistemas inalámbricos de 2,4 GHz son cómodos cuando te mueves por una feria o grabas planos de cuerpo entero, pero en entrevistas sentadas o grabaciones de estudio añaden baterías que vigilar, posible compresión inalámbrica y riesgo de cortes por saturación Wi-Fi.",
+        "Un micrófono de solapa con cable conectado a una grabadora de bolsillo o directamente a la cámara ofrece latencia cero, cero interferencias de radio y un coste por canal muy inferior, manteniendo una calidad vocal idéntica o superior a kits inalámbricos que cuestan el triple."
+      ]
+    },
+    {
+      "id": "trs-trrs-y-usbc-compatibilidad",
+      "heading": "TRS vs TRRS vs USB-C: el error de conector que deja el audio mudo",
+      "level": 2,
+      "paragraphs": [
+        "Antes de pulsar comprar en Amazon, mira las rayas negras de la clavija de 3,5 mm. Los conectores TRS tienen dos anillos negros (tres contactos) y son el estándar de cámaras DSLR, grabadoras Zoom/Tascam y emisores inalámbricos. Los conectores TRRS tienen tres anillos negros (cuatro contactos) y están pensados para la toma de auriculares+micro de teléfonos móviles.",
+        "Si enchufas un Shure MVL o SmartLav+ (TRRS) directamente en la entrada de micrófono de tu cámara Sony o Canon (TRS), los contactos no coinciden y grabarás silencio absoluto. Para cruzarlos necesitas un adaptador pasivo específico (como el Røde SC3 de TRRS a TRS, o el SC4 al revés)."
+      ],
+      "callout": {
+        "label": "Conector XLR para mesa",
+        "text": "Si quieres enchufar un lavalier de 3,5 mm TRS a una interfaz de podcast con entrada XLR (+48V), necesitas un adaptador conversor de voltaje activo como el Røde VXLR+."
+      }
+    },
+    {
+      "id": "colocacion-y-roce-de-ropa",
+      "heading": "Dónde colocar la pinza para evitar roces y voz apagada",
+      "level": 2,
+      "paragraphs": [
+        "La distancia ideal de un lavalier omnidireccional está a unos 15–20 cm por debajo de la barbilla, centrado en el esternón o en la solapa contraria al lado hacia el que el invitado gira la cabeza con más frecuencia. Si lo pegas demasiado al cuello, la barbilla tapará los agudos y sonará encajonado.",
+        "Para evitar el crujido de camisas rígidas o cremalleras, haz un pequeño bucle de seguridad con el cable bajo la pinza (broadcast loop) y asegúrate de que la cabeza de la cápsula no toque directamente ninguna tela en movimiento."
+      ]
+    },
+    {
+      "id": "alimentacion-plugin-power-y-ocultacion",
+      "heading": "Alimentación Plug-in Power, blindaje y ocultación bajo la ropa",
+      "level": 2,
+      "paragraphs": [
+        "Los micrófonos lavalier analógicos de 3,5 mm no son micrófonos pasivos: llevan dentro un diminuto transistor FET que necesita entre 2 y 5 voltios de corriente continua conocidos como Plug-in Power. Todas las cámaras con entrada de micrófono, los teléfonos móviles y las grabadoras de bolsillo entregan este voltaje automáticamente por el conector, pero si enchufas el solapa a una entrada de línea (Line In) de una mesa o tarjeta de sonido externa, el micrófono no recibirá energía y grabará silencio.",
+        "Cuando necesites ocultar el micrófono por completo bajo una camisa o chaqueta en videopodcast, evita que la tela roce la rejilla creando un pequeño triángulo de alivio con cinta médica hipoalergénica (o adhesivos específicos tipo Rycote Stickies) sobre la piel o la costura interior. Además, procura que el cable del lavalier no discurra paralelo junto a regletas eléctricas ni pegado a un teléfono móvil con datos móviles activos en el mismo bolsillo, evitando así ruidos de inducción o radiofrecuencia."
+      ],
+      "bullets": [
+        "En grabaciones en interiores con aire acondicionado o ventiladores, usa siempre la espuma básica incluida para frenar corrientes de aire sutiles.",
+        "Si el invitado mueve mucho las manos cerca del pecho, pasa el cable por dentro de la camisa hasta la cintura antes de sacarlo hacia la grabadora."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué lavalier con cable comprar según tu equipo actual",
+    "paragraphs": [
+      "Si ya grabas con grabadora portátil (Zoom F2, Tascam DR-10L) o quieres mejorar la cápsula que venía con tu kit inalámbrico, ve directo a por el Røde Lavalier II: su conector TRS con rosca y su cápsula plana marcan la diferencia.",
+      "Si tu grabadora es tu smartphone, elige entre el Shure MVL (mejor frente a interferencias) o el Røde SmartLav+. Si buscas el cable largo más barato para enchufar directo a la cámara en trípode, el Boya BY-M1 Pro II cumple sin pilas, mientras que el Sennheiser XS Lav USB-C es la compra directa para ordenadores."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo conectar dos micrófonos lavalier de cable a una sola cámara?",
+      "answer": "Sí, usando un cable divisor estéreo a doble mono (como el Røde SC11) que envía un micrófono al canal izquierdo y el otro al derecho, para separarlos luego al editar."
+    },
+    {
+      "question": "¿Un lavalier omnidireccional capta mucho eco en una habitación vacía?",
+      "answer": "Al ser omnidireccional capta en 360 grados, pero como va colocado a apenas 18 cm de la boca suele ofrecer una voz inteligible. Aun así, en salas muy reverberantes un micrófono dinámico de brazo siempre aislará mejor."
+    },
+    {
+      "question": "¿Necesitan alimentación phantom +48V?",
+      "answer": "No directamente: funcionan con 'Plug-in Power' (entre 2 y 5 voltios) que ya entregan las cámaras, móviles y grabadoras de bolsillo. Si los conectas a un puerto XLR de +48V sin adaptador reductor (como el VXLR+), puedes dañar la cápsula."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-microfonos-inalambricos-solapa-podcast",
+    "mejores-grabadoras-portatiles-podcast",
+    "como-grabar-podcast-a-distancia-invitados-remotos",
+    "que-es-mix-minus-grabar-llamadas-podcast",
+    "mejores-microfonos-podcast",
+    "mejores-interfaces-audio-podcast"
+  ]
+}

@@ -1,0 +1,198 @@
+{
+  "id": 266,
+  "slug": "enrutamiento-audio-virtual-gratis-windows-mac",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "interfaces-mezcladoras-audio",
+  "title": "Enrutamiento de Audio Virtual Gratis en Windows y Mac",
+  "metaDescription": "Guía práctica de BlackHole en macOS y Voicemeeter Banana o SteelSeries Sonar en Windows para separar Discord, navegador y micrófono.",
+  "primaryKeyword": "voicemeeter banana blackhole audio virtual podcast",
+  "secondaryKeywords": [
+    "voicemeeter banana blackhole audio virtual podcast guia",
+    "voicemeeter banana blackhole audio virtual podcast estudio podcast",
+    "interfaces mezcladoras audio"
+  ],
+  "searchIntentSummary": "Intención educativa y técnica paso a paso para resolver: voicemeeter banana blackhole audio virtual podcast.",
+  "amazonBrandsModels": [],
+  "gearSpecBadge": {
+    "category": "Cables y Mezcladores Virtuales (Software)",
+    "connectivity": "CoreAudio (macOS) · WDM / ASIO / MME (Windows)",
+    "gainOrResolution": "Latencia < 5 ms · Hasta 16 canales virtuales en BlackHole",
+    "idealRoom": "Grabaciones con invitados en Discord/Zoom, directos OBS y sintonías",
+    "keyAlert": "Evita mezclar frecuencias distintas: fija todo en 48 kHz / 24-bit para evitar chasquidos"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-08",
+  "publishedAt": "2027-04-08",
+  "updatedAt": "2027-04-08",
+  "readTime": "6 min de lectura",
+  "wordCount": 1218,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para separar en pistas independientes tu micrófono, Discord y el navegador sin comprar una consola cara, usa BlackHole (2ch o 16ch) combinado con la utilidad nativa Configuración de Audio MIDI en macOS, o bien SteelSeries Sonar (más visual y sencillo) y Voicemeeter Banana (más potente y configurable) en Windows. La clave técnica es fijar todos los dispositivos a 48 kHz para evitar cortes ni ecos de retorno.",
+  "comparisonTable": {
+    "caption": "Comparativa de herramientas gratuitas de enrutamiento de audio virtual",
+    "headers": [
+      "Herramienta",
+      "Sistema operativo",
+      "Curva de aprendizaje",
+      "Mix-Minus para llamadas",
+      "Mejor caso de uso"
+    ],
+    "rows": [
+      [
+        "BlackHole + Audio MIDI Setup",
+        "macOS",
+        "Media (sin interfaz gráfica propia)",
+        "Sí, creando dispositivos agregados/salida múltiple",
+        "Separar audio de sistema/Zoom hacia OBS, Logic o Reaper en Mac"
+      ],
+      [
+        "SteelSeries Sonar",
+        "Windows 10/11",
+        "Baja (interfaz moderna por canales)",
+        "Sí (canales Chat, Media, Aux, Mic)",
+        "Creadores que quieren separar Discord, juego y navegador en 5 minutos"
+      ],
+      [
+        "Voicemeeter Banana",
+        "Windows 10/11",
+        "Media-Alta (mesa de mezclas virtual)",
+        "Sí (buses A1/A2 y B1/B2 independientes)",
+        "Control total con ASIO, ecualización y envío multipista a DAW"
+      ],
+      [
+        "Loopback por hardware (Vocaster / Wave Link)",
+        "Windows y macOS",
+        "Baja",
+        "Sí, integrado",
+        "Estabilidad máxima sin conflictos tras actualizaciones del SO"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Elgato Wave:3",
+      "badge": "Alternativa USB con Wave Link",
+      "bestFor": "Quienes prefieren evitar Voicemeeter y usar el mezclador virtual Wave Link incluido con el micrófono.",
+      "category": "Micrófono USB-C con Mezclador Virtual",
+      "connectivity": "USB-C · Salida auriculares 3,5 mm",
+      "keySpecHighlight": "Incluye software Wave Link (9 canales virtuales) · 24-bit/96 kHz",
+      "priceRange": "135 € – 160 €",
+      "keySpecs": [
+        "Desbloquea el mezclador digital Elgato Wave Link en Windows y macOS",
+        "Permite crear mezclas distintas para tus auriculares y para OBS/grabación",
+        "Tecnología Clipguard que evita distorsión por picos de voz",
+        "Soporta plugins VST de reducción de ruido o compresión en tiempo real"
+      ],
+      "pros": [
+        "Mucho más estable y fácil de configurar que Voicemeeter Banana",
+        "Control independiente de lo que oyes tú frente a lo que se graba"
+      ],
+      "cons": [
+        "Wave Link exige tener conectado un producto compatible de Elgato"
+      ],
+      "analysis": "Si tras probar cables virtuales gratuitos te cansas de reconfigurar entradas tras cada actualización de Windows, un micrófono como el Elgato Wave:3 (o una interfaz Wave XLR) te da acceso a Wave Link, probablemente el enrutador virtual más intuitivo del mercado para separar música, Discord y voz.",
+      "queryES": "Elgato Wave 3 microfono streaming podcast",
+      "queryUS": "Elgato Wave 3 USB condenser microphone"
+    },
+    {
+      "name": "Focusrite Vocaster Two",
+      "badge": "Solución Loopback por Hardware",
+      "bestFor": "Podcasters con micrófonos XLR que quieren pistas separadas y Mix-Minus sin drivers virtuales complejos.",
+      "category": "Interfaz Podcast con Loopback",
+      "connectivity": "USB-C · 2x XLR · Bluetooth · TRRS",
+      "keySpecHighlight": "2 canales Loopback nativos + Mix-Minus automático",
+      "priceRange": "150 € – 200 €",
+      "keySpecs": [
+        "Dos previos XLR de 70 dB para micrófonos dinámicos exigentes",
+        "Dos canales estéreo de Loopback integrados en el controlador Vocaster Hub",
+        "Bluetooth con cancelación de eco automática para llamadas",
+        "Doble salida independiente de auriculares"
+      ],
+      "pros": [
+        "Cero latencia añadida al monitorizar tu propia voz por auriculares",
+        "Envía cada canal por separado a tu DAW sin instalar drivers de terceros"
+      ],
+      "cons": [
+        "Inversión económica frente a soluciones gratuitas de software"
+      ],
+      "analysis": "Cuando el enrutamiento por software te da chasquidos o conflictos de reloj, pasar a una interfaz con Loopback nativo como la Focusrite Vocaster Two resuelve el problema en la raíz, manteniendo el audio del navegador, el teléfono y los micrófonos en pistas independientes.",
+      "queryES": "Focusrite Vocaster Two interfaz podcast",
+      "queryUS": "Focusrite Vocaster Two podcast audio interface"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-separar-pistas-virtuales",
+      "heading": "Por qué necesitas audio virtual: evitar que todo se mezcle en una pista",
+      "level": 2,
+      "paragraphs": [
+        "Cuando grabas un podcast con un invitado remoto en Discord o reproduces un vídeo de YouTube para comentarlo, el sistema operativo junta por defecto todos los sonidos en una única salida estéreo. Si grabas eso directamente, no podrás bajar después el volumen de la música de fondo ni limpiar un ruido en la voz de tu invitado sin afectar a tu propia pista.",
+        "Un cable de audio virtual crea dispositivos de entrada y salida ficticios dentro de Windows o macOS. Al enviar Discord a un cable virtual y el navegador a otro, puedes escuchar ambos en tus auriculares mientras tu grabador (OBS, Reaper, Audacity o Logic Pro) los captura en pistas aisladas y aplicas Mix-Minus para que el invitado no escuche su propio eco."
+      ]
+    },
+    {
+      "id": "configurar-blackhole-en-mac",
+      "heading": "Cómo configurar BlackHole en macOS paso a paso",
+      "level": 2,
+      "paragraphs": [
+        "En Mac no hace falta instalar paneles pesados ni mezcladores que consuman CPU: macOS permite combinar dispositivos directamente desde la aplicación nativa 'Configuración de Audio MIDI'. Descarga e instala BlackHole 2ch (gratuito y de código abierto desde Existential Audio) y reinicia si el sistema lo pide.",
+        "Para escuchar lo que envías al cable virtual sin perder el sonido en tus auriculares, sigue estos cuatro pasos:"
+      ],
+      "bullets": [
+        "Abre 'Configuración de Audio MIDI' (búscalo con Spotlight) y pulsa el icono '+' abajo a la izquierda para crear un 'Dispositivo de salida múltiple'.",
+        "Marca en la lista tus auriculares (o tu interfaz de audio) y 'BlackHole 2ch'. Activa la casilla 'Corrección de deriva' en BlackHole.",
+        "Selecciona ese Dispositivo de salida múltiple como salida de sonido del Mac: ahora escucharás el audio y, a la vez, viajará de forma invisible hacia BlackHole.",
+        "En OBS, Logic Pro o Reaper elige 'BlackHole 2ch' como fuente de entrada para capturar el audio del sistema, y crea una pista aparte solo para tu micrófono."
+      ]
+    },
+    {
+      "id": "voicemeeter-banana-vs-steelseries-sonar",
+      "heading": "Windows: Voicemeeter Banana frente a SteelSeries Sonar",
+      "level": 2,
+      "paragraphs": [
+        "En Windows el estándar clásico es Voicemeeter Banana (donationware). Funciona como una mesa de mezclas virtual con tres entradas físicas (Hardware Input 1–3), dos entradas virtuales (Voicemeeter VAIO y AUX) y dos buses de salida hacia aplicaciones (B1 y B2). Por ejemplo, mandas tu micrófono por el bus B1 hacia Discord, y mandas tanto tu micrófono como el audio de Discord hacia OBS sin provocar retorno.",
+        "Si Voicemeeter te resulta intimidante, SteelSeries Sonar (parte gratuita de SteelSeries GG, funciona con cualquier marca de micrófono o auriculares) ofrece cinco canales preconfigurados —Game, Chat, Media, Aux y Mic— donde simplemente arrastras el icono de Chrome o Discord al canal deseado y ajustas qué se envía al directo y qué escuchas tú."
+      ],
+      "callout": {
+        "label": "Evita los chasquidos robóticos",
+        "text": "El 90 % de los problemas de audio entrecortado en Voicemeeter y BlackHole ocurren por mezclar frecuencias de muestreo. Entra en las propiedades de sonido de Windows (o Audio MIDI en Mac) y fija exactamente 48.000 Hz y 24 bits en TODOS los dispositivos reales y virtuales."
+      }
+    },
+    {
+      "id": "como-hacer-mix-minus-virtual",
+      "heading": "Cómo montar un Mix-Minus virtual para invitados en Discord o Zoom",
+      "level": 2,
+      "paragraphs": [
+        "Si pones música o efectos de sonido desde el ordenador y quieres que el invitado los escuche, pero no puedes enviarle todo el audio del escritorio porque entonces oiría su propia voz con retraso, necesitas configurar un Mix-Minus en los buses de envío.",
+        "En Voicemeeter Banana, activa el botón 'A1' en todas las pistas (tus auriculares) para oírlo todo. Sin embargo, en el canal donde entra Discord (por ejemplo, Voicemeeter AUX), deja DESACTIVADO el botón 'B1' (que es el micrófono que vuelve hacia Discord). Activa 'B1' únicamente en tu micrófono físico y en la pista del navegador o sintonías. Así tu invitado te escucha a ti y a los clips, pero jamás a sí mismo."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿BlackHole o Voicemeeter añaden retraso (latencia) a mi voz en los auriculares?",
+      "answer": "Sí añaden entre 5 y 15 ms de latencia si monitorizas tu propia voz a través del software. Por eso debes escuchar tu micrófono mediante la monitorización directa sin latencia de tu interfaz de audio o micrófono USB, y usar el enrutador virtual solo para el audio de programas y la mezcla hacia el DAW."
+    },
+    {
+      "question": "¿SteelSeries Sonar funciona si no tengo auriculares ni micrófono SteelSeries?",
+      "answer": "Sí. Aunque forme parte de la suite SteelSeries GG, Sonar es completamente gratuito y compatible con cualquier interfaz Focusrite, micrófono Shure, webcam o auriculares conectados al PC."
+    },
+    {
+      "question": "¿Qué versión de BlackHole debo descargar en Mac: 2ch, 16ch o 64ch?",
+      "answer": "Para la inmensa mayoría de podcasts basta con BlackHole 2ch (estéreo). Solo instala BlackHole 16ch si quieres enviar simultáneamente por separado el navegador, Discord, Spotify y un sampler hacia un DAW multipista como Reaper o Logic Pro."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-interfaces-audio-podcast",
+    "mejores-consolas-mezcladoras-podcast",
+    "rodecaster-pro-ii",
+    "focusrite-scarlett-2i2-4th-gen",
+    "mejores-microfonos-podcast",
+    "mejores-microfonos-inalambricos-solapa-podcast"
+  ]
+}

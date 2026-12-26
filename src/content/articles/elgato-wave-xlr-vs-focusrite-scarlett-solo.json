@@ -1,0 +1,212 @@
+{
+  "id": 273,
+  "slug": "elgato-wave-xlr-vs-focusrite-scarlett-solo",
+  "type": "transactional",
+  "transactionalSubtype": "vs-comparison",
+  "cluster": "interfaces-mezcladoras-audio",
+  "title": "Elgato Wave XLR vs Focusrite Scarlett Solo 4ª Gen",
+  "metaDescription": "¿Software de mezcla Wave Link + 75 dB + Clipguard de Elgato o la fiabilidad de estudio de Focusrite Scarlett 4ª Gen?",
+  "primaryKeyword": "elgato wave xlr vs focusrite scarlett solo",
+  "secondaryKeywords": [
+    "elgato wave xlr vs focusrite scarlett solo amazon",
+    "elgato wave xlr vs focusrite scarlett solo espana",
+    "elgato wave xlr vs focusrite scarlett solo precio",
+    "interfaces mezcladoras audio"
+  ],
+  "searchIntentSummary": "Intención comercial (vs-comparison) orientada a comparar y elegir Elgato Wave XLR, Focusrite Scarlett Solo 4th Gen en Amazon.",
+  "amazonBrandsModels": [
+    "Elgato Wave XLR",
+    "Focusrite Scarlett Solo 4th Gen"
+  ],
+  "gearSpecBadge": {
+    "category": "Comparativa Interfaces USB-C 1 Canal",
+    "connectivity": "USB-C · 1x XLR (+48V) · Auriculares",
+    "gainOrResolution": "Elgato: 75 dB / 96 kHz · Scarlett: 57 dB / 192 kHz",
+    "idealRoom": "Estudios de 1 locutor, streaming, videopodcast y locución",
+    "keyAlert": "La Scarlett Solo 4ª Gen ofrece 57 dB en su entrada XLR; para un SM7B va más justa que la Wave XLR (75 dB)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-12",
+  "publishedAt": "2027-04-12",
+  "updatedAt": "2027-04-12",
+  "readTime": "7 min de lectura",
+  "wordCount": 1408,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Elgato Wave XLR es mejor opción si grabas podcast o streaming en solitario y necesitas mover micrófonos dinámicos exigentes sin accesorios extra, gracias a sus 75 dB de ganancia, protección Clipguard y el mezclador virtual Wave Link. La Focusrite Scarlett Solo 4ª Gen gana si también grabas guitarra, valoras salidas balanceadas para monitores de estudio y prefieres un flujo tradicional de DAW.",
+  "comparisonTable": {
+    "caption": "Elgato Wave XLR frente a Focusrite Scarlett Solo 4ª Generación",
+    "headers": [
+      "Especificación",
+      "Elgato Wave XLR",
+      "Focusrite Scarlett Solo 4th Gen"
+    ],
+    "rows": [
+      [
+        "Ganancia máxima de previo XLR",
+        "Hasta 75 dB ultra limpios",
+        "57 dB (previo Solo 4ª Gen)"
+      ],
+      [
+        "Resolución máxima",
+        "24-bit / 48–96 kHz",
+        "24-bit / 192 kHz"
+      ],
+      [
+        "Entradas de instrumento / línea",
+        "No (solo 1x XLR)",
+        "Sí (1x Jack Hi-Z 6,35 mm)"
+      ],
+      [
+        "Salidas para monitores de estudio",
+        "No (solo salida auriculares 3,5 mm)",
+        "Sí (2x TRS balanceadas L/R)"
+      ],
+      [
+        "Protección anti-saturación",
+        "Clipguard propietario en hardware",
+        "Modo Air y medidores halo LED"
+      ],
+      [
+        "Software y enrutamiento virtual",
+        "Wave Link (mezclador multicanal + VST)",
+        "Focusrite Control 2 + Loopback"
+      ],
+      [
+        "Botón físico de silencio",
+        "Sensor táctil capacitivo silencioso",
+        "Sin botón dedicado de mute"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Elgato Wave XLR",
+      "badge": "Mejor para Podcast y Streaming",
+      "bestFor": "Creadores de voz en solitario con dinámicos exigentes (SM7B, PodMic) y necesidad de mezcla virtual en directo.",
+      "category": "Interfaz XLR Especializada",
+      "connectivity": "USB-C, 1x XLR trasero, 1x Auriculares 3,5 mm",
+      "keySpecHighlight": "75 dB ganancia · Clipguard · Wave Link",
+      "priceRange": "155 € – 170 €",
+      "keySpecs": [
+        "Previo de ultra bajo ruido con 75 dB de ganancia y alimentación +48V",
+        "Tecnología Clipguard que redirige picos de volumen para evitar distorsión digital",
+        "Botón capacitivo superior para silenciar el micrófono sin ruido mecánico",
+        "Desbloquea el mezclador Wave Link con soporte de plugins VST en tiempo real"
+      ],
+      "pros": [
+        "75 dB reales mueven un Shure SM7B sin Cloudlifter ni amplificador en línea",
+        "Wave Link permite separar voz, música, Discord y navegador con mezclas distintas para ti y tu audiencia",
+        "Mute táctil silencioso y formato inclinado muy cómodo en escritorio"
+      ],
+      "cons": [
+        "Sin salidas traseras balanceadas para altavoces monitores de estudio",
+        "Toma de auriculares de 3,5 mm en lugar de 6,35 mm profesional"
+      ],
+      "analysis": "Elgato diseñó el Wave XLR observando exactamente qué falla cuando un streamer o podcaster compra una interfaz musical clásica. Su gran baza no es solo el hardware —que ofrece 75 dB de ganancia muy limpia, filtro paso alto integrado y el sistema anti-recortes Clipguard—, sino que actúa como llave física para Wave Link. Con Wave Link puedes insertar un ecualizador, un compresor o el reductor de ruido NVIDIA Broadcast / VST directamente antes de que la señal llegue a OBS, Zoom o Riverside, ahorrando trabajo posterior y manteniendo el escritorio minimalista.",
+      "queryES": "Elgato Wave XLR interfaz microfono USB-C",
+      "queryUS": "Elgato Wave XLR audio interface"
+    },
+    {
+      "name": "Focusrite Scarlett Solo 4th Gen",
+      "badge": "Mejor para Música y Monitores",
+      "bestFor": "Creadores que combinan podcast en solitario con grabación de guitarra o uso de monitores de estudio.",
+      "category": "Interfaz de Estudio Clásica",
+      "connectivity": "USB-C, 1x XLR, 1x Jack Hi-Z, 2x TRS Salida, Auriculares 6,35 mm",
+      "keySpecHighlight": "Conversión 192 kHz · Modo Air · Salidas TRS",
+      "priceRange": "135 € – 155 €",
+      "keySpecs": [
+        "Previo de micrófono de cuarta generación con hasta 57 dB de ganancia y +48V",
+        "Entrada frontal de instrumento Hi-Z para guitarra eléctrica o bajo",
+        "Salidas estéreo balanceadas TRS para conectar monitores activos de estudio",
+        "Modo Air con realce analógico y función Loopback integrada en drivers"
+      ],
+      "pros": [
+        "Construcción metálica muy robusta y conversión hasta 192 kHz",
+        "Incluye salidas balanceadas para altavoces y entrada Hi-Z para instrumentos",
+        "Amplificador de auriculares de 6,35 mm con buena reserva de potencia"
+      ],
+      "cons": [
+        "Sus 57 dB de ganancia se quedan cortos para un SM7B sin activador externo",
+        "No tiene botón físico de mute instantáneo ni mezclador virtual multicanal tipo Wave Link"
+      ],
+      "analysis": "Ojo con un detalle técnico que confunde a muchos compradores: mientras la Scarlett 2i2 de 4ª generación sube a 69 dB de ganancia, la Scarlett Solo 4ª Gen mantiene un previo de 57 dB. Esto la hace perfecta para micrófonos de condensador (que piden 30–35 dB) o dinámicos con salida generosa como el PodMic USB en modo XLR cercano, pero si enchufas un Shure SM7B o un Electro-Voice RE20 tendrás que subir la ganancia al límite o sumar un preamplificador en línea. A cambio, te llevas una interfaz musical sólida con salidas para monitores y entrada de guitarra.",
+      "queryES": "Focusrite Scarlett Solo 4th Gen interfaz audio",
+      "queryUS": "Focusrite Scarlett Solo 4th Gen audio interface"
+    }
+  ],
+  "sections": [
+    {
+      "id": "ganancia-previos-y-microfonos-dinamicos",
+      "heading": "Ganancia real del previo: 75 dB frente a 57 dB con micrófonos dinámicos",
+      "level": 2,
+      "paragraphs": [
+        "La diferencia más determinante entre ambos modelos está dentro del previo XLR. El Elgato Wave XLR entrega hasta 75 dB de ganancia limpia con un ruido equivalente de entrada muy contenido, lo que le permite alimentar sin ayuda externa cualquier micrófono dinámico de baja sensibilidad del mercado.",
+        "La Focusrite Scarlett Solo 4ª Gen ofrece 57 dB de rango de ganancia en su entrada XLR trasera. Con un micrófono de condensador como el Røde NT1 o el Audio-Technica AT2020 sobra potencia, pero si buscas un Shure SM7B o un Shure SM58 hablando a cierta distancia, esos 18 dB de diferencia respecto a Elgato obligan a añadir un Cloudlifter o FetHead si quieres evitar ruido de fondo al subir volumen en edición."
+      ],
+      "callout": {
+        "label": "Matiz importante de gama",
+        "text": "Si te gusta Focusrite pero necesitas 69–70 dB para un dinámico exigente, el rival equivalente en ganancia dentro de la marca no es la Scarlett Solo, sino la Scarlett 2i2 4ª Gen o la Focusrite Vocaster One/Two."
+      }
+    },
+    {
+      "id": "wave-link-vs-focusrite-control",
+      "heading": "Wave Link vs Focusrite Control: enrutamiento y plugins en vivo",
+      "level": 2,
+      "paragraphs": [
+        "Si grabas videopodcasts en OBS, haces directos o entrevistas por Discord y Riverside, el software Wave Link incluido con la Elgato Wave XLR marca una diferencia enorme. Permite crear canales virtuales independientes para el micrófono, el navegador, la música de fondo y el chat de voz, enviando una mezcla limpia a la grabación y otra personalizada a tus auriculares.",
+        "Además, Wave Link aloja plugins VST3 o Audio Units directamente sobre tu micrófono en tiempo real: puedes aplicar un filtro paso alto, un reductor de ruido y un compresor suave sin abrir un DAW pesado. Focusrite Control 2 incluye función Loopback para capturar audio del sistema, pero está pensado como panel de control clásico para trabajar después dentro de Reaper, Logic o Audition."
+      ]
+    },
+    {
+      "id": "conectividad-monitores-e-instrumentos",
+      "heading": "Conexiones físicas: monitores de estudio, guitarra y botón mute",
+      "level": 2,
+      "paragraphs": [
+        "En conectividad física pura, la Scarlett Solo 4ª Gen es más versátil si haces algo más que hablar. Sus dos salidas traseras TRS balanceadas permiten conectar monitores de estudio sin zumbidos de masa, y su entrada frontal Hi-Z acepta una guitarra eléctrica o acústica electrificada para grabar cortinillas musicales propias.",
+        "El Elgato Wave XLR prescinde por completo de salidas para altavoces y entradas de instrumento: toda su ergonomía se centra en la voz. A cambio, integra un botón capacitivo superior que silencia el micrófono al instante con un toque suave (sin el chasquido mecánico de un interruptor físico) y un dial multifunción con anillo LED blanco/rojo para alternar entre ganancia, volumen de auriculares y mezcla entre micrófono y PC."
+      ]
+    },
+    {
+      "id": "clipguard-y-proteccion-picos",
+      "heading": "Clipguard frente a Modo Air: qué hace cada uno por tu voz",
+      "level": 2,
+      "paragraphs": [
+        "Cuando un locutor se ríe fuerte o se acerca demasiado al micrófono durante un momento de emoción, el audio digital puede recortar y arruinar la toma. Elgato incorpora Clipguard: una ruta secundaria atenuada que entra en acción automáticamente si el pico supera el umbral, manteniendo la voz limpia.",
+        "Focusrite responde con el botón Air en la Scarlett Solo 4ª Gen, heredado de sus consolas de estudio ISA. Al activarlo añade un ligero brillo armónico y presencia en frecuencias medias-altas que da más aire a voces apagadas o guitarras acústicas, aunque no evita por sí solo la saturación si ajustaste mal la ganancia."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Veredicto final: cuál comprar según tu estudio",
+    "paragraphs": [
+      "Elige el Elgato Wave XLR si tu prioridad es la voz: podcast en solitario, locución, videopodcast en OBS, reuniones profesionales o streaming. Sus 75 dB de ganancia te ahorran dinero en activadores externos, el mute táctil es comodísimo en directo y Wave Link te resuelve el enrutamiento y los efectos VST sin complicaciones.",
+      "Elige la Focusrite Scarlett Solo 4ª Gen si grabas con micrófono de condensador, si tocas la guitarra o el bajo además de hacer podcast, o si tienes una pareja de monitores de estudio activos en tu escritorio que necesitan salidas balanceadas TRS."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El Elgato Wave XLR necesita Cloudlifter para un Shure SM7B?",
+      "answer": "No. Sus 75 dB de ganancia limpia son más que suficientes para alimentar un Shure SM7B, un Røde PodMic o un Electro-Voice RE20 directamente con un cable XLR estándar."
+    },
+    {
+      "question": "¿La Focusrite Scarlett Solo 4ª Gen tiene Auto Gain y Clip Safe?",
+      "answer": "A diferencia de la Scarlett 2i2 4ª Gen y la 4i4 4ª Gen, la Scarlett Solo 4ª Gen no incluye los botones Auto Gain ni Clip Safe en el panel frontal, aunque sí incorpora el modo Air y Loopback."
+    },
+    {
+      "question": "¿Puedo conectar dos micrófonos a cualquiera de estas dos interfaces?",
+      "answer": "No. Tanto el Elgato Wave XLR como la Focusrite Scarlett Solo 4ª Gen cuentan con una sola entrada XLR para micrófono. Si necesitas dos voces presenciales, debes dar el salto a la Focusrite Vocaster Two o la Scarlett 2i2."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-interfaces-audio-podcast",
+    "mejores-consolas-mezcladoras-podcast",
+    "que-es-funcion-loopback-interfaz-audio",
+    "grabacion-multipista-vs-estereo-podcast",
+    "mejores-microfonos-podcast",
+    "mejores-microfonos-inalambricos-solapa-podcast"
+  ]
+}

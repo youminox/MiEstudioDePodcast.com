@@ -1,0 +1,203 @@
+{
+  "id": 37,
+  "slug": "microfono-dinamico-vs-condensador-podcast",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "microfonos-podcast",
+  "title": "Micrófono Dinámico vs Condensador para Podcast en Casa",
+  "metaDescription": "Descubre la diferencia técnica real entre un micrófono dinámico y uno de condensador y cuál elimina mejor el eco en habitaciones sin tratar.",
+  "primaryKeyword": "microfono dinamico vs condensador podcast",
+  "secondaryKeywords": [
+    "microfono dinamico vs condensador podcast guia",
+    "microfono dinamico vs condensador estudio podcast",
+    "microfonos podcast"
+  ],
+  "searchIntentSummary": "Intención educativa y técnica paso a paso para resolver: microfono dinamico vs condensador podcast.",
+  "amazonBrandsModels": [],
+  "gearSpecBadge": {
+    "category": "Comparativa Acústica de Cápsulas",
+    "connectivity": "Aplicable a modelos USB-C y XLR",
+    "gainOrResolution": "Dinámico: -55 dBV/Pa · Condensador: -36 dBV/Pa",
+    "idealRoom": "Dinámico en salas sin tratar · Condensador en cabinas tratadas",
+    "keyAlert": "Un condensador exige +48V Phantom por XLR y amplifica el eco de paredes"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-26",
+  "publishedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "readTime": "6 min de lectura",
+  "wordCount": 1132,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para grabar un podcast en casa sin tratamiento acústico, el micrófono dinámico es casi siempre mejor opción que el de condensador. Al tener un diafragma más pesado y menor sensibilidad, exige hablar cerca (8–12 cm) y rechaza el eco de las paredes, ventiladores y teclados. El condensador captura más detalle, pero exige una sala silenciosa y tratada.",
+  "comparisonTable": {
+    "caption": "Diferencias técnicas clave entre micrófono dinámico y condensador",
+    "headers": [
+      "Criterio técnico",
+      "Micrófono Dinámico",
+      "Micrófono de Condensador"
+    ],
+    "rows": [
+      [
+        "Principio físico",
+        "Bobina móvil e imán (inducción electromagnética)",
+        "Placa fija y membrana cargada (capacitancia)"
+      ],
+      [
+        "Alimentación Phantom +48V",
+        "No la necesita (pasivo por XLR)",
+        "Obligatoria por XLR (interna por USB)"
+      ],
+      [
+        "Sensibilidad típica",
+        "Baja (-59 a -50 dBV/Pa)",
+        "Alta (-40 a -28 dBV/Pa)"
+      ],
+      [
+        "Rechazo de eco y ruido",
+        "Alto a 8–12 cm de distancia",
+        "Bajo: capta reflexiones y ruidos lejanos"
+      ],
+      [
+        "Respuesta a transitorios",
+        "Suaviza picos y sibilancias",
+        "Muy rápida y detallada en agudos"
+      ],
+      [
+        "Entorno recomendado",
+        "Dormitorios, oficinas y estudios con 2+ voces",
+        "Cabinas tratadas con paneles y silencio"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Shure MV7+",
+      "badge": "Referencia Dinámica Híbrida",
+      "bestFor": "Locutores en habitaciones sin paneles acústicos que buscan voz limpia por USB-C o XLR.",
+      "category": "Micrófono Dinámico",
+      "connectivity": "USB-C y XLR",
+      "keySpecHighlight": "-55 dBV/Pa · Aislamiento vocal con DSP",
+      "priceRange": "275 € – 310 €",
+      "keySpecs": [
+        "Cápsula dinámica cardioide con respuesta de 50 Hz a 16 kHz",
+        "Doble salida USB-C y XLR sin necesidad de +48V",
+        "Reductor de ruido en tiempo real y nivelación automática en modo USB"
+      ],
+      "pros": [
+        "Ignora el eco de paredes paralelas y el sonido de teclado cercano",
+        "Funciona sin interfaz externa gracias a su salida USB-C"
+      ],
+      "cons": [
+        "Requiere hablar cerca del filtro antipop para mantener el cuerpo vocal"
+      ],
+      "analysis": "Ejemplo claro de por qué la tecnología dinámica domina el podcasting doméstico: su cápsula cardioide y su baja sensibilidad concentran la captura en los 10 cm frente a la rejilla, evitando que el micrófono recoja el rebote del cuarto.",
+      "queryES": "Shure MV7+ microfono dinamico podcast",
+      "queryUS": "Shure MV7+ dynamic podcast microphone"
+    },
+    {
+      "name": "Røde NT1 5th Gen",
+      "badge": "Referencia Condensador Estudio",
+      "bestFor": "Voces en off, audiolibros y podcast en solitario dentro de habitaciones tratadas acústicamente.",
+      "category": "Micrófono de Condensador",
+      "connectivity": "USB-C (32-bit float) y XLR (+48V)",
+      "keySpecHighlight": "4 dBA ruido propio · -32 dBV/Pa",
+      "priceRange": "235 € – 270 €",
+      "keySpecs": [
+        "Cápsula de condensador de diafragma grande HF6 de 1 pulgada",
+        "Ruido propio ultrabajo de 4 dBA y sensibilidad alta de -32 dBV/Pa",
+        "Salida dual XLR (+48V) y USB-C con grabación en coma flotante de 32 bits"
+      ],
+      "pros": [
+        "Captura cada matiz vocal con un nivel de ruido electrónico prácticamente nulo",
+        "Los 32 bits flotantes por USB impiden la saturación digital"
+      ],
+      "cons": [
+        "En una habitación vacía amplifica muchísimo la reverberación y ruidos de la calle"
+      ],
+      "analysis": "El Røde NT1 de quinta generación ilustra el potencial y la exigencia de un condensador de diafragma grande: en una cabina con absorción acústica ofrece una naturalidad cristalina, pero en un salón sin cortinas ni alfombras expondrá cada eco de la sala.",
+      "queryES": "Rode NT1 5th Gen microfono condensador",
+      "queryUS": "Rode NT1 5th Gen condenser microphone"
+    }
+  ],
+  "sections": [
+    {
+      "id": "fisica-acustica-capsula",
+      "heading": "Física acústica: por qué suenan distinto una bobina y un condensador",
+      "level": 2,
+      "paragraphs": [
+        "Un micrófono dinámico funciona como un altavoz a la inversa: las ondas de tu voz empujan una membrana ligera pegada a una bobina de cobre que se mueve alrededor de un imán, generando corriente eléctrica por inducción. Esa masa física que hay que desplazar aporta una amortiguación natural ante sonidos débiles o muy rápidos.",
+        "En cambio, un micrófono de condensador utiliza una lámina finísima de mylar recubierta de oro suspendida a micras de una placa metálica fija, formando un condensador eléctrico. Al no haber una bobina pesada frenando el movimiento, la membrana reacciona al instante ante la mínima variación de presión del aire, capturando frecuencias altas y detalles sutiles con enorme precisión."
+      ]
+    },
+    {
+      "id": "sensibilidad-y-mitos",
+      "heading": "Sensibilidad y ruido de sala: desmontando el mito del alcance",
+      "level": 2,
+      "paragraphs": [
+        "Suele repetirse que un micrófono de condensador capta sonidos más lejanos que uno dinámico. En rigor físico, el patrón polar cardioide de ambos atenúa igual los sonidos laterales si están bien diseñados, pero la diferencia real está en la sensibilidad: un condensador típico entrega unos 20 a 25 dB más de señal eléctrica que un dinámico.",
+        "Al necesitar menos ganancia de previo para escuchar tu voz al mismo volumen, cualquier ruido ambiental de fondo —el zumbido de la nevera, el tráfico tras la ventana o el rebote de la pared trasera— entra con una relación señal-ruido mucho más presente si no estás muy pegado a la cápsula."
+      ],
+      "callout": {
+        "label": "Prueba rápida de habitación",
+        "text": "Si grabas en un cuarto con suelo duro, paredes lisas y sin cortinas gruesas, un condensador hará que suenes como dentro de una caja aunque uses ecualización posterior."
+      }
+    },
+    {
+      "id": "rechazo-fuera-de-eje",
+      "heading": "Rechazo fuera de eje y grabaciones con dos personas en la misma mesa",
+      "level": 2,
+      "paragraphs": [
+        "Cuando dos locutores graban cara a cara en una mesa de escritorio, la voz de la persona A llega inevitablemente al micrófono de la persona B unas milésimas de segundo después. Ese fenómeno, llamado bleed o diafonía, produce un efecto hueco (filtro de peine) al mezclar ambas pistas.",
+        "Los micrófonos dinámicos cardioides o supercardioides son el estándar en mesas de tertulia precisamente porque su caída de respuesta por la parte trasera y su menor sensibilidad reducen drásticamente ese sangrado entre pistas, facilitando la edición automática o el uso de puertas de ruido."
+      ]
+    },
+    {
+      "id": "requerimientos-ganancia-y-48v",
+      "heading": "Alimentación Phantom +48V y requisitos de ganancia de tu interfaz",
+      "level": 2,
+      "paragraphs": [
+        "Por conexión XLR, todo micrófono de condensador necesita activar el botón +48V (alimentación phantom) en la interfaz de audio para polarizar la cápsula y alimentar su previo interno. A cambio, suele requerir apenas 30 o 35 dB de ganancia en el potenciómetro.",
+        "Un dinámico clásico no utiliza +48V (salvo que intercales un activador en línea), pero pide entre 50 y 60 dB de ganancia limpia. Si tu interfaz es antigua y genera silbido al subir el mando por encima del 80 %, un dinámico de baja sensibilidad como el SM7B sufrirá salvo que añadas un amplificador en línea."
+      ]
+    },
+    {
+      "id": "cuando-elegir-cada-uno",
+      "heading": "Cuándo elegir micrófono dinámico y cuándo apostar por condensador",
+      "level": 2,
+      "paragraphs": [
+        "Elige un micrófono dinámico si grabas en un dormitorio o despacho normal, si compartes mesa con otro invitado, si tienes un teclado mecánico cerca o si buscas esa calidez broadcast con graves controlados y agudos sin estridencias.",
+        "Apuesta por un micrófono de condensador si trabajas en solitario en una habitación tratada con paneles de espuma gruesa o lana de roca, si grabas narración de audiolibros o ASMR donde cada respiración aporta valor, o si por cámara necesitas colocar el micrófono algo más retirado de la boca (20–25 cm) en una sala muy silenciosa."
+      ],
+      "bullets": [
+        "Dinámico recomendado para podcast general, entrevistas y YouTube en salas domésticas.",
+        "Condensador recomendado para locución profesional en cabina, doblaje y lectura pausada."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Se puede romper un micrófono dinámico si activo por error los +48V?",
+      "answer": "Los micrófonos dinámicos modernos con cableado XLR balanceado estándar ignoran los +48V sin dañarse. El único riesgo real existe con micrófonos de cinta antiguos o cables defectuosos en mal estado."
+    },
+    {
+      "question": "¿Un micrófono de condensador USB necesita interfaz con +48V?",
+      "answer": "No. Los modelos de condensador USB toman los 5 voltios del puerto USB del ordenador y elevan internamente la tensión necesaria para su cápsula."
+    },
+    {
+      "question": "¿Por qué los podcasters famosos usan el Shure SM7B en estudios ya tratados?",
+      "answer": "Porque además de su rechazo ambiental, la cápsula dinámica suaviza de forma natural las sibilancias agresivas y permite grabar charlas enérgicas con varios micrófonos abiertos sin sangrado excesivo."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-microfonos-podcast",
+    "shure-sm7b",
+    "shure-mv7-plus",
+    "rode-podmic-usb",
+    "mejores-microfonos-inalambricos-solapa-podcast",
+    "mejores-grabadoras-portatiles-podcast"
+  ]
+}

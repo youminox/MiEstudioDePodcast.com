@@ -1,0 +1,199 @@
+{
+  "id": 232,
+  "slug": "como-configurar-compresor-limitador-voz-podcast",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "microfonos-podcast",
+  "title": "Cómo Configurar un Compresor y Limitador para Voz de Radio",
+  "metaDescription": "Valores reales de umbral (Threshold), ratio 3:1, ataque rápido y liberación para lograr una voz consistente y cercana sin bombeo artificial.",
+  "primaryKeyword": "como configurar compresor voz podcast",
+  "secondaryKeywords": [
+    "como configurar compresor voz podcast guia",
+    "como configurar compresor voz podcast estudio podcast",
+    "microfonos podcast"
+  ],
+  "searchIntentSummary": "Intención educativa y técnica paso a paso para resolver: como configurar compresor voz podcast.",
+  "amazonBrandsModels": [],
+  "gearSpecBadge": {
+    "category": "Procesamiento Dinámico de Voz",
+    "connectivity": "Aplicable en DAW (plugins) o procesadores hardware",
+    "gainOrResolution": "Ratio 3:1 · Ataque 5–15 ms · Techo -1,0 dBTP",
+    "idealRoom": "Cualquier estudio de voz hablada o emisión en directo",
+    "keyAlert": "Comprimir más de 6–8 dB en sala con eco amplifica la reverberación del cuarto"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-22",
+  "publishedAt": "2027-03-22",
+  "updatedAt": "2027-03-22",
+  "readTime": "6 min de lectura",
+  "wordCount": 1227,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para conseguir una voz de radio consistente en un podcast, ajusta el compresor con un ratio de 3:1, un ataque rápido-medio de entre 5 y 15 ms, una liberación de 80 a 120 ms y un umbral (Threshold) que reduzca entre 3 y 6 dB de ganancia en las sílabas más fuertes. Coloca después un limitador brickwall con techo (Ceiling) en -1,0 dBTP para impedir cualquier recorte digital.",
+  "comparisonTable": {
+    "caption": "Parámetros de partida recomendados según el tipo de voz y programa",
+    "headers": [
+      "Escenario vocal",
+      "Ratio",
+      "Ataque (Attack)",
+      "Liberación (Release)",
+      "Reducción objetivo"
+    ],
+    "rows": [
+      [
+        "Conversación estándar (1–2 voces)",
+        "3:1",
+        "10 ms",
+        "100 ms",
+        "3 a 5 dB en picos"
+      ],
+      [
+        "Voz de radio / locución enérgica",
+        "4:1",
+        "5 ms",
+        "80 ms",
+        "5 a 7 dB constantes"
+      ],
+      [
+        "Audiolibro o narración pausada",
+        "2:1 a 2,5:1",
+        "15–20 ms",
+        "150 ms",
+        "2 a 4 dB suaves"
+      ],
+      [
+        "Limitador final de seguridad",
+        "∞:1 (Brickwall)",
+        "0,1–1 ms",
+        "50 ms (Auto)",
+        "Solo 1–2 dB en risas o gritos"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "dbx 286s",
+      "badge": "Procesador Hardware Clásico",
+      "bestFor": "Locutores que emiten en directo y quieren compresión, de-esser y puerta de ruido analógica antes del ordenador.",
+      "category": "Previo y Procesador de Canal",
+      "connectivity": "XLR entrada/salida, TRS Insert",
+      "keySpecHighlight": "Compresor OverEasy + De-esser + Enhancer",
+      "priceRange": "155 € – 190 €",
+      "keySpecs": [
+        "Previo de micrófono integrado con alimentación phantom +48V y hasta 60 dB de ganancia",
+        "Compresor con controles simplificados Drive y Density para nivelar la voz sin complicaciones",
+        "De-esser ajustable en frecuencia (800 Hz – 10 kHz) y expansor/puerta de ruido"
+      ],
+      "pros": [
+        "Entrega una voz lista para emitir en directo sin cargar la CPU del ordenador",
+        "Controles giratorios directos ideales para ajustar de oído en segundos"
+      ],
+      "cons": [
+        "Exige una interfaz con entrada de línea para no pasar por dos previos seguidos",
+        "No guarda preajustes digitales para distintos invitados"
+      ],
+      "analysis": "El dbx 286s sigue siendo un estándar en cabinas de radio domésticas porque integra en un solo módulo de rack el previo, la compresión suave tipo OverEasy y un de-esser físico que doma las eses antes de llegar al software de grabación.",
+      "queryES": "dbx 286s procesador microfono",
+      "queryUS": "dbx 286s microphone preamp processor"
+    },
+    {
+      "name": "Focusrite Vocaster Two",
+      "badge": "Interfaz con DSP Integrado",
+      "bestFor": "Podcasters que prefieren aplicar compresión y ecualización vocal limpia con un solo botón en hardware.",
+      "category": "Interfaz USB-C con Procesamiento",
+      "connectivity": "USB-C, 2x XLR, Bluetooth",
+      "keySpecHighlight": "70 dB de ganancia · Perfiles Enhance DSP",
+      "priceRange": "150 € – 200 €",
+      "keySpecs": [
+        "Dos previos de 70 dB capaces de alimentar micrófonos dinámicos exigentes",
+        "Botón Enhance con cuatro curvas preconfiguradas de compresión y EQ en tiempo real",
+        "Auto Gain para fijar el nivel de entrada sin saturaciones en 10 segundos"
+      ],
+      "pros": [
+        "Evita configurar plugins complejos si grabas entrevistas semanales con prisa",
+        "Graba la pista limpia en paralelo por si quieres reajustar la compresión después"
+      ],
+      "cons": [
+        "No permite editar manualmente los milisegundos de ataque o liberación"
+      ],
+      "analysis": "Si todavía no quieres pelearte con cadenas de plugins en tu DAW, los perfiles Enhance de la Focusrite Vocaster Two aplican exactamente la combinación de filtro paso alto y compresión 3:1 que necesita la voz hablada.",
+      "queryES": "Focusrite Vocaster Two interfaz podcast",
+      "queryUS": "Focusrite Vocaster Two podcast audio interface"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencia-compresor-y-limitador",
+      "heading": "Qué hace exactamente un compresor frente a un limitador",
+      "level": 2,
+      "paragraphs": [
+        "Un compresor reduce automáticamente la diferencia de volumen entre las partes más suaves y las más fuertes de tu voz. Cuando hablas cerca del micrófono, una sílaba enfatizada o una risa puede dispararse 12 dB por encima de tus frases normales; el compresor atenúa esos picos según una proporción fijada para que puedas subir el volumen general (Makeup Gain) sin que el oyente tenga que tocar el mando del coche.",
+        "El limitador es, en esencia, un compresor extremo con un ratio de 10:1 o infinito (brickwall). Su única misión en un podcast es actuar como muro de contención al final de la cadena: impide que cualquier golpe accidental, estornudo o carcajada supere el techo digital de 0 dBFS y genere distorsión desagradable."
+      ]
+    },
+    {
+      "id": "parametros-clave-paso-a-paso",
+      "heading": "Los cinco controles del compresor explicados para voz hablada",
+      "level": 2,
+      "paragraphs": [
+        "Threshold (Umbral) marca el nivel en decibelios a partir del cual el compresor empieza a trabajar. Si tu voz promedio ronda los -18 dBFS, sitúa el umbral alrededor de -22 o -20 dBFS para que solo actúe sobre los acentos y frases enérgicas, dejando intactas las pausas y respiraciones suaves.",
+        "Ratio define cuánto se aplasta la señal que supera ese umbral. Un valor de 3:1 significa que por cada 3 dB que tu voz pase del umbral, solo saldrá 1 dB. Es el punto dulce para radio y podcast: controla la dinámica con naturalidad sin sonar apretado. El Attack (5–15 ms) decide lo rápido que reacciona el circuito ante una consonante explosiva, mientras que el Release (80–120 ms) controla cuánto tarda en soltar la señal antes de la siguiente palabra.",
+        "Por último, ajusta el Makeup Gain para compensar los decibelios reducidos. Si el medidor de reducción de ganancia (Gain Reduction) marca -4 dB en tus frases normales, añade +3 o +4 dB de salida para mantener el nivel percibido constante."
+      ],
+      "callout": {
+        "label": "Regla de oro del Release",
+        "text": "Si notas un efecto de respiración artificial o bombeo entre palabras, la liberación es demasiado rápida o el umbral está demasiado bajo. Sube el Release hacia 120 ms."
+      }
+    },
+    {
+      "id": "cadena-en-serie-y-deesser",
+      "heading": "Orden correcto de la cadena vocal y control de sibilancias",
+      "level": 2,
+      "paragraphs": [
+        "El orden en que colocas los procesos cambia por completo el resultado. Empieza siempre con un filtro paso alto (High-Pass Filter) a 80–100 Hz para eliminar retumbes de mesa o aire acondicionado; si no lo haces, esas frecuencias graves dispararán el compresor sin que apenas las oigas.",
+        "A continuación coloca una ecualización correctiva suave y el compresor principal. Si usas un segundo compresor en serie (técnica habitual en radio profesional), deja el primero muy rápido (ataque 2 ms, ratio 4:1) solo para cazar picos aislados de 2 dB, y el segundo más lento (ataque 15 ms, ratio 2,5:1) para dar cohesión general. Termina con un De-esser entre 5 y 8 kHz, ya que la compresión tiende a subir las eses afiladas, y cierra con el limitador en -1,0 dBTP."
+      ],
+      "bullets": [
+        "1. Filtro paso alto (80–100 Hz) para limpiar graves inútiles.",
+        "2. Ecualizador sustractivo para quitar resonancias nasales o de caja.",
+        "3. Compresor vocal (Ratio 3:1, reducción de 3 a 6 dB).",
+        "4. De-esser para suavizar consonantes sibilantes tras comprimir.",
+        "5. Limitador final con techo en -1,0 dBTP (objetivo -16 LUFS en estéreo)."
+      ]
+    },
+    {
+      "id": "errores-tipicos-bombeo-y-eco",
+      "heading": "Errores frecuentes: el eco de la sala y la sobrecompresión",
+      "level": 2,
+      "paragraphs": [
+        "El error más habitual al buscar esa voz cercana de emisora FM consiste en bajar el Threshold demasiado hasta lograr 12 o 15 dB de reducción constante. En una habitación doméstica sin tratamiento acústico, comprimir tan agresivamente hace que entre frase y frase el compresor suelte de golpe y suba el ruido del ordenador, el ventilador y el rebote de las paredes.",
+        "Si tu cuarto tiene reverberación, es preferible aplicar una compresión moderada de 3–4 dB, acercar más el micrófono dinámico a unos 10 cm de la boca y usar una puerta de ruido o expansor suave (reducción de apenas 6–9 dB, nunca corte total a silencio absoluto) para que los silencios sigan sonando naturales."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Conviene grabar con el compresor ya aplicado o añadirlo en edición?",
+      "answer": "Salvo que emitas en directo o uses un procesador hardware muy bien calibrado, graba siempre la pista limpia en 24 bits y aplica el compresor en tu DAW al editar. Un archivo sobrecomprimido de origen no se puede deshacer."
+    },
+    {
+      "question": "¿Qué nivel en LUFS debo buscar tras el compresor y el limitador?",
+      "answer": "El estándar práctico para podcast en Spotify y Apple Podcasts es -16 LUFS integrados en archivos estéreo (o -19 LUFS si exportas en mono), manteniendo siempre los picos reales (True Peak) por debajo de -1,0 dBTP."
+    },
+    {
+      "question": "¿El Knee (codo) del compresor debe ser Hard o Soft para voz?",
+      "answer": "Para conversación y entrevistas funciona mejor un Soft Knee (codo suave de 4 a 6 dB), ya que introduce la compresión de forma gradual antes de llegar al umbral y resulta mucho más transparente al oído."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-microfonos-podcast",
+    "shure-sm7b",
+    "shure-mv7-plus",
+    "rode-podmic-usb",
+    "mejores-microfonos-inalambricos-solapa-podcast",
+    "mejores-grabadoras-portatiles-podcast"
+  ]
+}

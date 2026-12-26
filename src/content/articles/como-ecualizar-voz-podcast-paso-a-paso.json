@@ -1,0 +1,199 @@
+{
+  "id": 214,
+  "slug": "como-ecualizar-voz-podcast-paso-a-paso",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "microfonos-podcast",
+  "title": "Cómo Ecualizar una Voz para Podcast Paso a Paso (Mapa EQ)",
+  "metaDescription": "Guía práctica de frecuencias vocales: filtro paso alto a 80 Hz, limpiar barro en 250 Hz, presencia en 3–5 kHz y control de sibilancias.",
+  "primaryKeyword": "como ecualizar voz para podcast frecuencias",
+  "secondaryKeywords": [
+    "como ecualizar voz para podcast frecuencias guia",
+    "como ecualizar voz para podcast frecuencias estudio podcast",
+    "microfonos podcast"
+  ],
+  "searchIntentSummary": "Intención educativa y técnica paso a paso para resolver: como ecualizar voz para podcast frecuencias.",
+  "amazonBrandsModels": [],
+  "gearSpecBadge": {
+    "category": "Procesamiento y Ecualización Vocal",
+    "connectivity": "Aplicable en Reaper, Audition, Premiere, Resolve o OBS",
+    "gainOrResolution": "HPF 80–100 Hz · Recorte barro 250 Hz · Presencia +2 dB @ 3,5 kHz",
+    "idealRoom": "Cualquier grabación de voz hablada en mono",
+    "keyAlert": "Recorta primero con campanas estrechas (Q alto) antes de realzar; no subas más de +3 dB para no sonar artificial"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-13",
+  "publishedAt": "2027-03-13",
+  "updatedAt": "2027-03-13",
+  "readTime": "6 min de lectura",
+  "wordCount": 1238,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para ecualizar una voz de podcast paso a paso sigue este orden: 1) Aplica un filtro paso alto (HPF) entre 80 y 100 Hz para eliminar golpes de mesa y retumbo; 2) Atenúa entre 2 y 4 dB alrededor de 200–350 Hz si la voz suena encajonada o con barro; 3) Limpia la nasalidad en 500–800 Hz si hace falta; 4) Realza suavemente +1,5 a +3 dB en 3–5 kHz para ganar inteligibilidad en altavoces de móvil; y 5) Controla las 's' agresivas entre 5 y 8 kHz con un De-Esser.",
+  "comparisonTable": {
+    "caption": "Mapa de frecuencias para ecualizar voz hablada en podcast",
+    "headers": [
+      "Banda de frecuencia",
+      "Qué hay aquí en la voz",
+      "Ajuste recomendado",
+      "Error habitual a evitar"
+    ],
+    "rows": [
+      [
+        "20 Hz – 80/100 Hz",
+        "Golpes de brazo, aire acondicionado y oclusivas",
+        "Filtro Paso Alto (HPF) a 12–18 dB/oct",
+        "Subirlo a 140 Hz en voces graves (deja la voz fina)"
+      ],
+      [
+        "120 Hz – 200 Hz",
+        "Cuerpo y calidez fundamental del pecho",
+        "Dejar intacto o ajustar ±1,5 dB según cercanía",
+        "Recortar aquí por miedo al efecto proximidad"
+      ],
+      [
+        "220 Hz – 350 Hz",
+        "Barro, resonancia de habitación y sonido 'de caja'",
+        "Recorte suave de -2 a -4 dB (Q medio)",
+        "Abusar del recorte hasta dejar la voz metálica"
+      ],
+      [
+        "500 Hz – 900 Hz",
+        "Tono nasal o sonido 'de teléfono'",
+        "Atenuar -1,5 a -3 dB solo si suena acartonado",
+        "Hacer barridos extremos innecesarios"
+      ],
+      [
+        "2,5 kHz – 5 kHz",
+        "Presencia, articulación y claridad de consonantes",
+        "Realce ancho (Q bajo) de +1,5 a +3 dB",
+        "Subir +6 dB (cansa el oído en 10 minutos)"
+      ],
+      [
+        "5,5 kHz – 8 kHz",
+        "Sibilancias ('s', 'ch', 'z') y dureza",
+        "Usar De-Esser dinámico antes que EQ fija",
+        "Cortar con EQ estática y apagar toda la voz"
+      ],
+      [
+        "10 kHz – 16 kHz",
+        "Aire, brillo y respiración natural",
+        "High Shelf +1 a +2 dB solo en micros oscuros",
+        "Realzar en micros baratos (sube el siseo)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Shure MV7+",
+      "badge": "EQ y De-Esser en Tiempo Real",
+      "bestFor": "Podcasters que prefieren que el micrófono limpie graves y sibilancias antes de llegar al editor.",
+      "category": "Micrófono Dinámico USB-C / XLR",
+      "connectivity": "USB-C (con DSP MOTIV Mix) y XLR",
+      "keySpecHighlight": "HPF integrado · Denoiser · Modo tono ajustable",
+      "priceRange": "275 € – 310 €",
+      "keySpecs": [
+        "Filtro paso alto seleccionable (75 Hz o 150 Hz) directo en el DSP interno",
+        "Control deslizante de tono (Oscuro, Natural, Brillante) que aplica curvas de EQ probadas",
+        "Reventador de sibilancias y nivelador automático por conexión USB-C"
+      ],
+      "pros": [
+        "Reduce drásticamente el tiempo de ecualización posterior en programas como Premiere o Audacity",
+        "Su cápsula dinámica minimiza las resonancias graves de habitaciones pequeñas"
+      ],
+      "cons": [
+        "El procesamiento DSP integrado solo actúa por la salida USB-C, no por XLR"
+      ],
+      "analysis": "Si no quieres pelearte con curvas paramétricas cada semana, el Shure MV7+ por USB-C te permite activar el filtro paso alto y el realce de presencia directamente en su app antes de grabar, entregando una pista ya equilibrada.",
+      "queryES": "Shure MV7+ microfono podcast",
+      "queryUS": "Shure MV7+ dynamic podcast microphone"
+    },
+    {
+      "name": "Audio-Technica ATH-M40x",
+      "badge": "Imprescindible para Ecualizar Bien",
+      "bestFor": "Escuchar con fidelidad el barro en 250 Hz y las sibilancias reales al editar.",
+      "category": "Auricular Cerrado de Respuesta Plana",
+      "connectivity": "Cable desmontable Jack 3,5 / 6,3 mm",
+      "keySpecHighlight": "Respuesta lineal · 35 Ω · Aislamiento cerrado",
+      "priceRange": "95 € – 115 €",
+      "keySpecs": [
+        "Transductores de 40 mm con curva plana sin graves hinchados artificialmente",
+        "Buen aislamiento pasivo para concentrarse en detalles sutiles de la voz",
+        "Construcción plegable y cable intercambiable"
+      ],
+      "pros": [
+        "Evita que recortes graves de más por culpa de unos auriculares comerciales con 'Bass Boost'",
+        "Revela al instante sibilancias en 6 kHz y zumbidos en 60 Hz"
+      ],
+      "cons": [
+        "Las almohadillas originales pueden resultar algo firmes en ediciones de más de tres horas"
+      ],
+      "analysis": "Ecualizar un podcast con auriculares de consumo o altavoces de portátil es el motivo número uno por el que luego suena mal en el coche o en el móvil. Unos ATH-M40x neutros te enseñan exactamente lo que hay en 200 Hz y 4 kHz.",
+      "queryES": "Audio-Technica ATH-M40x auriculares",
+      "queryUS": "Audio-Technica ATH-M40x studio headphones"
+    }
+  ],
+  "sections": [
+    {
+      "id": "orden-correcto-cadena-vocal",
+      "heading": "El orden importa: primero limpiar, luego dar presencia",
+      "paragraphs": [
+        "Un error clásico al abrir un ecualizador paramétrico es empezar subiendo los agudos para que la voz suene 'más profesional'. Si la pista arrastra retumbo de tráfico en 50 Hz o resonancia de habitación en 250 Hz, subir los agudos no arregla el problema: solo crea una voz chillona por arriba y embarrada por abajo.",
+        "La regla de oro en ingeniería vocal es la ecualización sustractiva primero: elimina lo que estorba con cortes suaves y, solo cuando la voz respire limpia, decide si necesita un pequeño empujón en medios-agudos para destacar sobre la música o en altavoces pequeños."
+      ]
+    },
+    {
+      "id": "paso-1-2-limpieza-graves",
+      "heading": "Pasos 1 y 2: filtro paso alto (80 Hz) y limpieza del barro (250 Hz)",
+      "paragraphs": [
+        "Paso 1: Activa un filtro paso alto (High-Pass Filter / Low Cut) entre 80 Hz y 95 Hz con una pendiente de 12 o 18 dB por octava. La voz humana hablada apenas genera información útil por debajo de 85 Hz (salvo locutores masculinos muy graves, donde conviene parar en 70–75 Hz). Este filtro elimina de golpe roces en la mesa, aire acondicionado y golpes de viento.",
+        "Paso 2: Si grabaste muy cerca de un micrófono dinámico (efecto proximidad) o en una habitación con paredes desnudas, notarás una sensación de voz 'pesada' o 'enlatada'. Crea una banda entre 200 Hz y 320 Hz, baja entre -2 y -4 dB con un ancho (Q) moderado de 1,5 y activa/desactiva el ajuste: notarás al instante que la voz gana claridad sin perder su peso natural."
+      ]
+    },
+    {
+      "id": "paso-3-4-presencia-y-sibilancias",
+      "heading": "Pasos 3 y 4: inteligibilidad en 3–5 kHz y control de sibilancias",
+      "paragraphs": [
+        "La mayoría de tus oyentes escuchan el podcast con auriculares intrauditivos en el metro o desde el altavoz del teléfono en la ducha. Para que las palabras se entiendan sin subir el volumen al máximo, añade una campana ancha (Q de 0,8 a 1,0) centrada entre 3 kHz y 4,5 kHz y súbela apenas +1,5 o +2,5 dB.",
+        "Si al hacer esto las letras 's' y 'ch' se vuelven cortantes, no bajes la banda de 6 kHz de forma fija con el ecualizador, porque apagarías el brillo de toda la voz. Coloca un De-Esser después de la EQ apuntando entre 5,5 kHz y 7,5 kHz para que solo atenúe esos picos cuando aparezca una 's' fuerte."
+      ],
+      "callout": {
+        "label": "Regla de los ±3 dB",
+        "text": "Si para que una voz suene bien necesitas aplicar subidas o recortes de 8 o 10 dB en el ecualizador, el problema no está en la mezcla: está en la distancia al micrófono, el ángulo fuera de eje o el eco de la sala."
+      }
+    },
+    {
+      "id": "eq-antes-o-despues-compresor",
+      "heading": "¿La ecualización va antes o después del compresor?",
+      "paragraphs": [
+        "En podcasting, el flujo más limpio suele ser: Filtro Paso Alto + EQ sustractiva (limpiar 250 Hz) -> Compresor vocal -> EQ de color suave (si hace falta) -> De-Esser -> Limitador a -1 dBTP.",
+        "Al limpiar primero los graves innecesarios y el barro antes del compresor, evitas que un golpe en la mesa o una 'p' fuerte dispare la compresión y haga que el volumen de la voz baje artificialmente."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Sirve la misma curva de ecualización para voz masculina y femenina?",
+      "answer": "La estructura de pasos es idéntica, pero cambian los puntos exactos: en voces masculinas graves el filtro paso alto suele ir a 75–85 Hz y la limpieza de barro en 200–280 Hz; en voces femeninas o agudas puedes subir el filtro paso alto a 95–110 Hz y vigilar más la zona de 2,5–3,5 kHz y las sibilancias en 6,5–8 kHz."
+    },
+    {
+      "question": "¿Puedo guardar un preset de ecualización y usarlo en todos mis episodios?",
+      "answer": "Sí, siempre que grabes con el mismo micrófono, a la misma distancia y en la misma habitación. Si cambias de invitado o de sala, ajusta al menos el recorte de 250 Hz y el umbral del De-Esser a oído."
+    },
+    {
+      "question": "¿Qué ecualizador gratuito recomiendan para empezar?",
+      "answer": "TDR Nova (gratuito) es excelente porque combina ecualizador paramétrico estándar con bandas dinámicas ideales para domar sibilancias o resonancias puntuales. También sirven ReaEQ (en Reaper) o el EQ paramétrico nativo de DaVinci Resolve y Audition."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-microfonos-podcast",
+    "shure-sm7b",
+    "shure-mv7-plus",
+    "rode-podmic-usb",
+    "mejores-microfonos-inalambricos-solapa-podcast",
+    "mejores-grabadoras-portatiles-podcast"
+  ]
+}

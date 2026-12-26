@@ -1,0 +1,270 @@
+{
+  "id": 101,
+  "slug": "audient-id4-mkii",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "interfaces-mezcladoras-audio",
+  "title": "Audient iD4 MKII: Análisis de Previos de Consola y Loopback",
+  "metaDescription": "Evaluamos la Audient iD4 MKII: previos clase A de consola analógica, doble salida de auriculares, rueda ScrollControl y sonido ultra cristalino.",
+  "primaryKeyword": "audient id4 mkii analisis",
+  "secondaryKeywords": [
+    "audient id4 mkii analisis amazon",
+    "audient id4 mkii analisis espana",
+    "audient id4 mkii analisis precio",
+    "interfaces mezcladoras audio"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product) orientada a comparar y elegir Audient iD4 MKII, Focusrite Scarlett Solo 4th Gen, Audient EVO 4 en Amazon.",
+  "amazonBrandsModels": [
+    "Audient iD4 MKII",
+    "Focusrite Scarlett Solo 4th Gen",
+    "Audient EVO 4",
+    "Universal Audio Volt 276"
+  ],
+  "gearSpecBadge": {
+    "category": "Interfaz USB-C de Estudio Profesional",
+    "connectivity": "1x XLR · 1x JFET Instrumento · 2x Auriculares · 2x TRS",
+    "gainOrResolution": "58 dB previo Clase A · 24-bit / 96 kHz · 126 dB rango dinámico",
+    "idealRoom": "Locución profesional, podcast individual y producción musical exigente",
+    "keyAlert": "Sus 58 dB son suficientes para dinámicos estándar, pero justos para un Shure SM7B sin booster"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-16",
+  "publishedAt": "2027-01-16",
+  "updatedAt": "2027-01-16",
+  "readTime": "9 min de lectura",
+  "wordCount": 1813,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La Audient iD4 MKII es la interfaz USB-C de un canal con mejor calidad de conversión y limpieza de previo en el tramo de los 150 euros. Hereda el circuito Clase A de las consolas analógicas Audient, añade doble salida simultánea de auriculares (6,35 mm y 3,5 mm), función Loopback integrada y la práctica rueda ScrollControl, todo en un chasis metálico indestructible.",
+  "comparisonTable": {
+    "caption": "Audient iD4 MKII frente a sus tres rivales directos en Amazon",
+    "headers": [
+      "Modelo",
+      "Entradas / Ganancia",
+      "Salidas de auriculares",
+      "Construcción y extras",
+      "Perfil recomendado"
+    ],
+    "rows": [
+      [
+        "Audient iD4 MKII",
+        "1 XLR + 1 JFET · 58 dB",
+        "2 (6,35 mm + 3,5 mm)",
+        "Metálica · ScrollControl · Loopback",
+        "Locución de alta fidelidad y mezcla con monitores"
+      ],
+      [
+        "Focusrite Scarlett Solo 4th Gen",
+        "1 XLR + 1 Inst · 57 dB",
+        "1 (6,35 mm)",
+        "Metálica roja · Modo Air · Loopback",
+        "Músicos y podcasters que prefieren coloración Air"
+      ],
+      [
+        "Audient EVO 4",
+        "2 XLR/TRS · 58 dB",
+        "1 (6,35 mm)",
+        "Policarbonato · Smartgain automático",
+        "2 micrófonos económicos con ajuste automático"
+      ],
+      [
+        "Universal Audio Volt 276",
+        "2 XLR/TRS · 55 dB",
+        "1 (6,35 mm)",
+        "Metálica + madera · Compresor 76",
+        "Voz con compresión analógica vintage al grabar"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Audient iD4 MKII",
+      "badge": "Producto Analizado",
+      "bestFor": "Locutores, podcasters en solitario y creadores que priorizan transparencia sonora y durabilidad metálica.",
+      "category": "Interfaz USB-C Clase A",
+      "connectivity": "USB-C, 1x XLR/TRS, 1x JFET D.I., 2x TRS Salida, 2x Auriculares",
+      "keySpecHighlight": "Previo Consola Clase A · Dual Auriculares · 126 dB DAC",
+      "priceRange": "140 € – 165 €",
+      "keySpecs": [
+        "Un previo de micrófono Audient Console Clase A con 58 dB de ganancia y -129 dBu EIN",
+        "Conversores de 24-bit / 96 kHz con 126 dB de rango dinámico en salida",
+        "Doble toma frontal de auriculares (6,35 mm y 3,5 mm) alimentadas por un amplificador potente",
+        "Rueda iD con modo ScrollControl y función Audio Loop-back integrada"
+      ],
+      "pros": [
+        "Sonido neutro, abierto y con piso de ruido bajísimo para locución y condensadores",
+        "Chasis entero de acero y aluminio con potenciómetros sólidos y precisos",
+        "Permite conectar dos auriculares distintos a la vez sin adaptadores"
+      ],
+      "cons": [
+        "58 dB de ganancia se quedan cortos si usas un Shure SM7B sin FetHead o Cloudlifter",
+        "Solo incluye una entrada de micrófono XLR (la segunda entrada es de instrumento)"
+      ],
+      "analysis": "La Audient iD4 MKII brilla donde muchas interfaces de entrada recortan gastos: en la etapa de conversión y en la arquitectura discreta de su previo. Mientras otras marcas usan chips integrados estándar, Audient monta el mismo diseño Clase A de sus mesas de estudio de gran formato. El resultado en voz hablada es una captura limpia, sin velos ni coloraciones artificiales, ideal tanto para micrófonos de condensador como para dinámicos de sensibilidad media como el Shure MV7+ o el Røde PodMic. Además, su amplificador de auriculares de 600 ohmios mueve sin despeinarse cascos exigentes de estudio (como los Beyerdynamic DT 770 Pro de 250 ohmios) y ofrece dos clavijas frontales para que puedas escuchar sin adaptadores. La rueda central iD añade un toque ergonómico muy útil al editar: al pulsar el botón iD se convierte en un controlador físico para mover cualquier fader o parámetro de tu DAW sobre el que pases el ratón.",
+      "queryES": "Audient iD4 MKII interfaz audio",
+      "queryUS": "Audient iD4 MKII audio interface"
+    },
+    {
+      "name": "Focusrite Scarlett Solo 4th Gen",
+      "badge": "Rival Directo",
+      "bestFor": "Usuarios que quieren un brillo vocal extra con el botón Air y software guiado muy sencillo.",
+      "category": "Interfaz de Estudio USB-C",
+      "connectivity": "USB-C, 1x XLR, 1x Instrumento, 2x TRS, 1x Auriculares",
+      "keySpecHighlight": "57 dB ganancia · Modo Air · 192 kHz",
+      "priceRange": "125 € – 145 €",
+      "keySpecs": [
+        "Previo de cuarta generación con 57 dB de ganancia y circuito Air",
+        "Resolución hasta 24-bit / 192 kHz",
+        "Aros luminosos Dynamic Gain Halos alrededor de los diales"
+      ],
+      "pros": [
+        "Indicadores visuales de nivel muy intuitivos para principiantes",
+        "El modo Air realza ligeramente los agudos para voces apagadas"
+      ],
+      "cons": [
+        "Una única salida de auriculares frente a las dos de la Audient",
+        "Amplificador de auriculares menos potente con impedancias altas"
+      ],
+      "analysis": "La Scarlett Solo de cuarta generación compite euro a euro con la iD4 MKII. Es algo más amigable para quien empieza desde cero gracias a sus anillos LED de ganancia, pero la Audient iD4 MKII ofrece un chasis más pesado, doble toma de auriculares, mejor amplificación para cascos de estudio y un sonido más neutro.",
+      "queryES": "Focusrite Scarlett Solo 4th Gen",
+      "queryUS": "Focusrite Scarlett Solo 4th Gen"
+    },
+    {
+      "name": "Audient EVO 4",
+      "badge": "Alternativa 2 Canales",
+      "bestFor": "Podcasters con presupuesto ajustado que necesitan dos entradas XLR y calibración automática.",
+      "category": "Interfaz Compacta 2x2",
+      "connectivity": "USB-C, 2x Combo XLR/TRS, 1x Auriculares, 2x TRS",
+      "keySpecHighlight": "2 previos XLR · Smartgain automático",
+      "priceRange": "115 € – 135 €",
+      "keySpecs": [
+        "Dos previos EVO con 58 dB de ganancia y alimentación +48V",
+        "Función Smartgain que ajusta el nivel de ambos micros en segundos",
+        "Loopback integrado y mezcla de monitorización por software"
+      ],
+      "pros": [
+        "Permite grabar a dos personas con micrófonos XLR por menos dinero",
+        "Smartgain evita saturaciones si no dominas el ajuste manual de ganancia"
+      ],
+      "cons": [
+        "Construcción en plástico ligero en lugar del bloque metálico de la iD4",
+        "Solo una salida de auriculares y previos algo menos refinados"
+      ],
+      "analysis": "Dentro de la propia casa Audient, la EVO 4 sacrifica el chasis metálico, el previo discreto de consola y la segunda toma de auriculares a cambio de darte dos entradas XLR y Smartgain automático por menos precio. Si grabas solo, la iD4 MKII es superior en construcción y fidelidad; si grabas entrevistas de dos personas, la EVO 4 es la opción práctica.",
+      "queryES": "Audient EVO 4 interfaz audio",
+      "queryUS": "Audient EVO 4 audio interface"
+    },
+    {
+      "name": "Universal Audio Volt 276",
+      "badge": "Alternativa con Compresor",
+      "bestFor": "Locutores que buscan compresión analógica tipo 1176 integrada al grabar.",
+      "category": "Interfaz USB-C con DSP Analógico",
+      "connectivity": "USB-C, 2x Combo XLR/TRS, MIDI, 2x TRS, 1x Auriculares",
+      "keySpecHighlight": "Compresor 76 integrado · Modo Vintage",
+      "priceRange": "250 € – 295 €",
+      "keySpecs": [
+        "Dos entradas combo con modo Vintage de emulación valvular",
+        "Compresor analógico 76 con tres preajustes (Vocal, Guitar, Fast)",
+        "Construcción robusta con laterales de madera y medidores LED"
+      ],
+      "pros": [
+        "Entrega una voz lista para publicar con compresión analógica real",
+        "Dos entradas XLR y conectividad MIDI incluida"
+      ],
+      "cons": [
+        "Cuesta casi el doble que la Audient iD4 MKII",
+        "Sus 55 dB de ganancia tampoco sobran para dinámicos muy duros"
+      ],
+      "analysis": "La Universal Audio Volt 276 añade dos canales XLR y un compresor analógico muy agradecido en voz hablada, pero su precio casi duplica al de la iD4 MKII. Si ya sabes comprimir en tu DAW o buscas el sonido más fiel posible sin coloración añadida, la Audient ahorra más de 100 euros.",
+      "queryES": "Universal Audio Volt 276 interfaz",
+      "queryUS": "Universal Audio Volt 276 audio interface"
+    }
+  ],
+  "sections": [
+    {
+      "id": "construccion-y-conectividad-id4",
+      "heading": "Construcción metálica, controles táctiles y doble salida de auriculares",
+      "level": 2,
+      "paragraphs": [
+        "Al sacar la Audient iD4 MKII de la caja se nota al instante que está hecha para durar años en un estudio o en una mochila de viaje. Todo el cuerpo y los potenciómetros principales son de metal mecanizado con un tacto firme y sin holguras, en contraste con el acabado plástico de muchas interfaces económicas.",
+        "En el frontal encontrarás dos tomas de auriculares conectadas en paralelo —una de 6,35 mm y otra de 3,5 mm— junto a la entrada JFET de instrumento, mientras que detrás quedan la entrada combo XLR/TRS, el puerto USB-C y las dos salidas balanceadas para monitores de estudio. Poder enchufar unos auriculares profesionales y unos de botón a la vez sin buscar adaptadores es un detalle que se agradece a diario."
+      ]
+    },
+    {
+      "id": "previos-clase-a-y-ganancia",
+      "heading": "Previos Clase A y 58 dB de ganancia: claridad frente a fuerza bruta",
+      "level": 2,
+      "paragraphs": [
+        "El corazón de la iD4 MKII es el previo discreto Clase A heredado de las consolas de grabación Audient ASP8024-HE, con un ruido equivalente de entrada de -129 dBu. En grabaciones de voz hablada con micrófonos de condensador o dinámicos de sensibilidad media, la señal resulta sorprendentemente limpia, con graves controlados y agudos sedosos sin aspereza digital.",
+        "Conviene ser honestos con sus 58 dB de ganancia máxima: son suficientes para un Audio-Technica AT2020, un Røde NT1 o un Shure MV7+, pero si conectas un Shure SM7B o un Electro-Voice RE20 tendrás que subir el potenciómetro casi al 95 % para obtener buen nivel. En ese escenario concreto, la Elgato Wave XLR (75 dB) o añadir un activador en línea como el Triton FetHead resultan más cómodos."
+      ],
+      "callout": {
+        "label": "Alimentación USB-C real",
+        "text": "La Audient iD4 MKII funciona íntegramente alimentada por el bus USB-C (sin cargador externo) entregando +48V Phantom completos y hasta 600 ohmios en auriculares, aunque requiere un puerto USB-C o USB 3.0 con buena entrega de corriente."
+      }
+    },
+    {
+      "id": "scrollcontrol-y-monitorizacion",
+      "heading": "Rueda ScrollControl y mezcla de monitorización sin latencia",
+      "level": 2,
+      "paragraphs": [
+        "La gran rueda central de volumen cumple una doble función que agiliza la edición de podcast en Reaper, Logic o Audition. Cuando el botón iD está apagado, regula el volumen de tus altavoces o auriculares (con botón físico de Mute integrado para silenciar monitores al instante al grabar).",
+        "Al pulsar el botón iD, la rueda activa el modo ScrollControl: se transforma en una perilla física para cualquier parámetro de tu DAW o plugin sobre el que coloques el cursor del ratón. Ajustar un umbral de compresor o hacer barridos de ecualización con una rueda metálica precisa cansa mucho menos que arrastrar el ratón píxel a píxel."
+      ]
+    },
+    {
+      "id": "loopback-en-windows-y-mac",
+      "heading": "Función Loopback en Windows y macOS para entrevistas y clips",
+      "level": 2,
+      "paragraphs": [
+        "Aunque la iD4 MKII nació como interfaz de estudio musical, Audient actualizó su software iD Mixer para incluir una pestaña dedicada de Audio Loop-back. Esta función permite capturar el sonido que reproduce tu ordenador (llamadas de Zoom, vídeos de YouTube, notas de voz o sintonías) y enviarlo a tu programa de grabación junto con tu micrófono.",
+        "No ofrece nueve canales virtuales independientes como el Wave Link de Elgato, pero cumple con soltura si solo necesitas grabar un invitado remoto, capturar audio del navegador o emitir en directo combinando voz y música desde un único panel sencillo."
+      ],
+      "bullets": [
+        "Mezcla directa Monitor Mix física entre la entrada analógica y el retorno DAW para cero latencia.",
+        "Amplificador de auriculares capaz de mover modelos de 300 a 600 ohmios con volumen sobrado."
+      ]
+    },
+    {
+      "id": "para-quien-es-audient-id4-mkii",
+      "heading": "Quién debería comprar la Audient iD4 MKII (y quién no)",
+      "level": 2,
+      "paragraphs": [
+        "Elige la Audient iD4 MKII si grabas tu podcast en solitario con un micrófono de condensador o un dinámico estándar, si valoras una calidad de audio de estudio real, si escuchas con auriculares de alta impedancia o monitores de campo cercano y quieres un chasis metálico que sobreviva a años de uso.",
+        "Pasa de largo si vas a grabar a dos personas en la misma sala (necesitas dos entradas XLR como en la Focusrite Vocaster Two o la Audient EVO 4) o si tu micrófono principal es un Shure SM7B clásico y no quieres comprar un preamplificador en línea aparte."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Veredicto de compra: Audient iD4 MKII frente a Elgato Wave XLR y Scarlett Solo",
+    "paragraphs": [
+      "En la franja de los 140 a 165 euros en Amazon, la decisión entre interfaces monocanal se reduce a dos prioridades. Si tu prioridad absoluta es enchufar un micrófono dinámico de baja sensibilidad sin accesorios y gestionar muchas pistas virtuales en directo, la Elgato Wave XLR gana por sus 75 dB y Wave Link.",
+      "En cambio, si buscas fidelidad sonora de consola analógica, salidas balanceadas para altavoces de estudio, entrada de instrumento JFET, doble toma de auriculares y una construcción metálica superior, la Audient iD4 MKII sigue siendo la referencia técnica de su categoría."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿La Audient iD4 MKII sirve para un Shure SM7B?",
+      "answer": "Funciona, pero sus 58 dB de ganancia van justos para voz hablada suave a cierta distancia. Si usas un Shure SM7B clásico con la iD4 MKII, es recomendable añadir un activador en línea como el Triton FetHead o grabar muy cerca de la espuma."
+    },
+    {
+      "question": "¿Pueden escucharse dos personas a la vez por sus dos salidas de auriculares?",
+      "answer": "Sí, ambos conectores (6,35 mm y 3,5 mm) funcionan simultáneamente, aunque comparten la misma mezcla y el mismo control de volumen general."
+    },
+    {
+      "question": "¿Es compatible la Audient iD4 MKII con iPad o iPhone USB-C?",
+      "answer": "Sí, es Class Compliant y funciona en iPadOS e iOS USB-C sin drivers, aunque para alimentar micrófonos con +48V Phantom conviene usar un hub USB-C con entrada de corriente externa."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-interfaces-audio-podcast",
+    "mejores-consolas-mezcladoras-podcast",
+    "que-es-funcion-loopback-interfaz-audio",
+    "grabacion-multipista-vs-estereo-podcast",
+    "mejores-microfonos-podcast",
+    "mejores-microfonos-inalambricos-solapa-podcast"
+  ]
+}

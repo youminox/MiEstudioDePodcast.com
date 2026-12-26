@@ -1,0 +1,212 @@
+{
+  "id": 98,
+  "slug": "musica-libre-derechos-intros-podcast-sin-strikes",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "acustica-kits-produccion",
+  "title": "Música Libre de Derechos para Intros de Podcast sin Strikes",
+  "metaDescription": "Diferencias entre licencias Royalty-Free, Creative Commons y bibliotecas seguras para evitar reclamaciones de Content ID en YouTube.",
+  "primaryKeyword": "musica sin copyright para intro podcast youtube",
+  "secondaryKeywords": [
+    "musica sin copyright para intro podcast youtube guia",
+    "musica sin copyright para intro podcast youtube estudio podcast",
+    "acustica kits produccion"
+  ],
+  "searchIntentSummary": "Intención educativa y técnica paso a paso para resolver: musica sin copyright para intro podcast youtube.",
+  "amazonBrandsModels": [],
+  "gearSpecBadge": {
+    "category": "Guía Legal y Técnica de Audio",
+    "connectivity": "YouTube Content ID · Spotify · Apple Podcasts",
+    "gainOrResolution": "Mezcla intro: -16 a -14 LUFS · Voz sobre música: -18 dB ducking",
+    "idealRoom": "Válido para podcasts monetizados, patrocinios y videopodcasts",
+    "keyAlert": "Evita pistas CC-NC (No Comercial) si incluyes anuncios o enlaces de afiliado"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-14",
+  "publishedAt": "2027-01-14",
+  "updatedAt": "2027-01-14",
+  "readTime": "7 min de lectura",
+  "wordCount": 1309,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para usar música en la intro de tu podcast sin strikes ni reclamaciones de Content ID en YouTube, necesitas pistas con licencia Royalty-Free comercial, música de YouTube Audio Library o piezas Creative Commons CC0 y CC BY sin cláusula No Comercial. Descarga siempre el certificado PDF de la licencia y vincula tu canal antes de publicar.",
+  "comparisonTable": {
+    "caption": "Tipos de licencias musicales para intros de podcast y riesgo en YouTube",
+    "headers": [
+      "Tipo de licencia",
+      "Coste habitual",
+      "Apto para monetización",
+      "Riesgo de Content ID",
+      "Requisito clave"
+    ],
+    "rows": [
+      [
+        "Royalty-Free por suscripción",
+        "9 € – 20 €/mes",
+        "Sí (YouTube, Spotify, patrocinios)",
+        "Muy bajo (lista blanca de canal)",
+        "Vincular URL de YouTube antes de subir"
+      ],
+      [
+        "Licencia única por pista",
+        "15 € – 45 € pago único",
+        "Sí (según nivel estándar o broadcast)",
+        "Medio (reclamación inicial liberable)",
+        "Guardar certificado PDF con código de compra"
+      ],
+      [
+        "YouTube Audio Library",
+        "Gratuita",
+        "Sí (dentro y fuera de YouTube)",
+        "Nulo en pistas oficiales",
+        "Añadir atribución si aparece el icono CC"
+      ],
+      [
+        "Creative Commons CC BY 4.0",
+        "Gratuita",
+        "Sí",
+        "Bajo-medio si alguien la registró",
+        "Citar autor, título y enlace en la descripción"
+      ],
+      [
+        "Creative Commons CC BY-NC",
+        "Gratuita",
+        "No (prohibido uso comercial)",
+        "Alto en canales con AdSense o sponsors",
+        "Solo válida para proyectos sin ánimo de lucro"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Elgato Stream Deck MK.2",
+      "badge": "Control de Intros en Directo",
+      "bestFor": "Podcasters que disparan sintonías, cortinillas y efectos musicales en tiempo real sin editar después.",
+      "category": "Controlador de Estudio USB",
+      "connectivity": "USB-C a USB-A",
+      "keySpecHighlight": "15 teclas LCD programables · Integración OBS y Wave Link",
+      "priceRange": "135 € – 160 €",
+      "keySpecs": [
+        "15 teclas con pantalla LCD personalizable mediante iconos y carpetas",
+        "Disparo instantáneo de intros, outros y transiciones musicales con un toque",
+        "Compatible con OBS Studio, Elgato Wave Link, Spotify y reproductores locales",
+        "Soporte de sobremesa desmontable con ángulo de 45 grados"
+      ],
+      "pros": [
+        "Permite lanzar la intro musical mientras hablas sin perder ritmo ni mirar ventanas",
+        "Regula el volumen de la música de fondo (ducking manual) con acciones dedicadas"
+      ],
+      "cons": [
+        "No reproduce audio por sí mismo: controla el software de tu ordenador"
+      ],
+      "analysis": "Una vez tienes tu sintonía con licencia limpia, dispararla desde un Stream Deck MK.2 conectado a OBS o Wave Link evita tener que montarla pista por pista en cada episodio semanal.",
+      "queryES": "Elgato Stream Deck MK.2 controlador estudio",
+      "queryUS": "Elgato Stream Deck MK.2 studio controller"
+    },
+    {
+      "name": "Audio-Technica ATH-M50x",
+      "badge": "Monitorización para Mezcla",
+      "bestFor": "Creadores que ajustan el volumen entre música de intro y voz hablada sin fatigarse.",
+      "category": "Auriculares Cerrados de Estudio",
+      "connectivity": "Jack 3,5 mm + adaptador 6,35 mm",
+      "keySpecHighlight": "Transductores de 45 mm · Aislamiento cerrado",
+      "priceRange": "135 € – 165 €",
+      "keySpecs": [
+        "Respuesta en frecuencia de 15 Hz a 28 kHz con graves definidos",
+        "Copas giratorias de 90 grados para escucha con un solo oído",
+        "Tres cables desmontables incluidos (espiral y rectos)"
+      ],
+      "pros": [
+        "Detectan rápido si los graves de la intro tapan la entrada de tu voz",
+        "Aislamiento pasivo alto para evitar que la música se cuele por el micrófono"
+      ],
+      "cons": [
+        "Almohadillas de polipiel algo calurosas en sesiones de edición de más de dos horas"
+      ],
+      "analysis": "Mezclar la transición entre la música de cabecera y el primer saludo requiere auriculares neutros y cerrados como los ATH-M50x para no dejar la sintonía demasiado alta respecto a la locución.",
+      "queryES": "Audio-Technica ATH-M50x auriculares estudio",
+      "queryUS": "Audio-Technica ATH-M50x studio headphones"
+    }
+  ],
+  "sections": [
+    {
+      "id": "royalty-free-vs-copyright-free",
+      "heading": "Royalty-Free no significa sin copyright: qué compras realmente",
+      "level": 2,
+      "paragraphs": [
+        "Uno de los errores más frecuentes al montar un videopodcast es confundir «libre de derechos» con «sin copyright». Toda composición moderna tiene derechos de autor desde el instante en que se graba, salvo que su creador la ceda explícitamente al dominio público o hayan pasado décadas desde su fallecimiento.",
+        "Cuando pagas por una pista Royalty-Free (libre de regalías), abonas una única tarifa o suscripción para obtener permiso de sincronización sin pagar porcentajes por cada reproducción futura. El compositor conserva la propiedad intelectual y, con frecuencia, registra la obra en sistemas automáticos de huella acústica para evitar que terceros la usen gratis."
+      ]
+    },
+    {
+      "id": "como-funciona-content-id",
+      "heading": "Cómo funciona Content ID en YouTube y diferencia entre reclamación y strike",
+      "level": 2,
+      "paragraphs": [
+        "Content ID no es una sanción penal, sino un escáner automático que compara el audio de tu vídeo con millones de referencias registradas. Si detecta una coincidencia, emite una reclamación (claim) que suele redirigir los ingresos publicitarios al titular o bloquear el vídeo en ciertos países, pero no cierra tu canal.",
+        "Un strike por derechos de autor ocurre cuando el titular solicita manualmente la retirada legal del vídeo; acumular tres strikes en noventa días supone el cierre de la cuenta. Aunque uses música de pago, Content ID puede saltar si no añadiste tu canal de YouTube a la lista blanca (safelist) de la plataforma musical antes de publicar."
+      ],
+      "callout": {
+        "label": "Regla de oro antes de subir",
+        "text": "Si usas música de suscripción, mantén el vídeo en estado Oculto durante 30 minutos tras subirlo a YouTube Studio: así verificas si el chequeo automático de copyright queda en verde sin afectar al estreno."
+      }
+    },
+    {
+      "id": "licencias-creative-commons",
+      "heading": "Creative Commons: las siglas que debes revisar si monetizas",
+      "level": 2,
+      "paragraphs": [
+        "Muchos creadores buscan temas gratuitos en portales como Free Music Archive o SoundCloud bajo licencias Creative Commons, pero ignoran sus restricciones combinadas. Un fallo en una sola sigla invalida el permiso legal en cuanto activas anuncios o lees una mención patrocinada.",
+        "Solo deberías usar pistas CC0 (dedicación al dominio público, sin restricciones) o CC BY (permite uso comercial siempre que menciones al autor, el título y el enlace de la licencia en las notas del episodio). Descarta automáticamente cualquier pista marcada como NC (Non-Commercial) si tienes AdSense, Patreon o afiliados de Amazon, y evita las ND (No Derivatives) porque impiden recortar la canción o mezclarla bajo tu voz."
+      ],
+      "bullets": [
+        "CC0: uso libre total sin obligación de atribución ni límites comerciales.",
+        "CC BY 4.0: apta para podcasts monetizados citando autor y licencia en la descripción.",
+        "CC BY-NC / CC BY-ND: incompatibles con intros editadas o episodios con ingresos."
+      ]
+    },
+    {
+      "id": "bibliotecas-seguras-podcast",
+      "heading": "Bibliotecas fiables para conseguir intros sin sustos",
+      "level": 2,
+      "paragraphs": [
+        "Para producciones semanales o canales que crecen en YouTube, los catálogos con lista blanca directa son la vía más tranquila. Servicios como Epidemic Sound, Artlist o Uppbeat permiten vincular tu canal de YouTube y tu feed RSS; mientras la suscripción esté activa al publicar el episodio, esas piezas quedan cubiertas a perpetuidad incluso si cancelas meses después (verifica siempre las cláusulas vigentes de cada plan).",
+        "Si el presupuesto inicial es cero, la Biblioteca de Audio de YouTube Studio ofrece cientos de sintonías limpias que puedes descargar en MP3 o WAV y usar también en Spotify y Apple Podcasts. Para comprar una sola melodía corporativa de 15 segundos sin cuotas mensuales, plataformas de licencia única como AudioJungle o Pond5 funcionan bien, siempre que descargues el certificado PDF y lo guardes por si toca disputar una reclamación automática."
+      ]
+    },
+    {
+      "id": "mezcla-tecnica-intro-y-documentacion",
+      "heading": "Ajuste técnico de volumen y archivo de certificados",
+      "level": 2,
+      "paragraphs": [
+        "Además de la parte legal, una intro mal nivelada arruina la retención del oyente. La voz principal de un podcast suele exportarse alrededor de -16 LUFS en estéreo (-14 LUFS si el destino principal es YouTube). Si la sintonía entra al mismo volumen o más fuerte, obligará a la audiencia a bajar el volumen del móvil en los primeros cinco segundos.",
+        "Mantén la música sola entre -18 y -16 LUFS durante los primeros 3 a 5 segundos y aplica una automatización de ganancia (ducking) para bajarla entre 15 y 20 dB en cuanto empieces a hablar. Guarda en una carpeta en la nube el recibo de compra, el código de licencia y la URL original de la pista: si años más tarde un agregador reclama el audio por error, resolverás la disputa en minutos enviando ese PDF."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo usar 5 segundos de una canción comercial famosa en la intro sin permiso?",
+      "answer": "No. El mito de los 5 o 10 segundos libres no existe en la ley de propiedad intelectual ni en Content ID: el algoritmo reconoce fragmentos de apenas 3 segundos y el uso legítimo (fair use) no cubre sintonías decorativas."
+    },
+    {
+      "question": "¿Qué hago si me llega una reclamación de Content ID teniendo licencia de pago?",
+      "answer": "No borres el episodio. Entra en YouTube Studio, abre la reclamación, selecciona «Impugnar» y adjunta el código de licencia o el enlace al certificado PDF emitido por la biblioteca musical; suele liberarse en 24 a 72 horas."
+    },
+    {
+      "question": "¿Si cancelo mi suscripción a Epidemic Sound o Artlist pierdo los episodios ya publicados?",
+      "answer": "En las licencias estándar de estos servicios, los vídeos y episodios publicados mientras la suscripción estaba activa siguen cubiertos indefinidamente, pero no podrás usar esas mismas pistas en capítulos nuevos tras darte de baja."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-kits-completos-estudio-podcast",
+    "mejores-paneles-acusticos-estudio-podcast",
+    "trampas-graves-paneles-madera-acusticos",
+    "kits-podcast-2-personas-amazon",
+    "mejores-microfonos-podcast",
+    "mejores-microfonos-inalambricos-solapa-podcast"
+  ]
+}

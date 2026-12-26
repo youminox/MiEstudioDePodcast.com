@@ -1,0 +1,198 @@
+{
+  "id": 68,
+  "slug": "como-medir-ruido-fondo-noise-floor-habitacion",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "acustica-kits-produccion",
+  "title": "Cómo Medir el Ruido de Fondo (Noise Floor) de tu Habitación",
+  "metaDescription": "Aprende a leer tu medidor dBFS antes de hablar (-60 dBFS objetivo) y localizar fuentes ocultas como neveras, aire acondicionado o PC.",
+  "primaryKeyword": "como medir ruido fondo noise floor estudio",
+  "secondaryKeywords": [
+    "como medir ruido fondo noise floor estudio guia",
+    "como medir ruido fondo noise floor estudio estudio podcast",
+    "acustica kits produccion"
+  ],
+  "searchIntentSummary": "Intención educativa y técnica paso a paso para resolver: como medir ruido fondo noise floor estudio.",
+  "amazonBrandsModels": [],
+  "gearSpecBadge": {
+    "category": "Diagnóstico Acústico y Señal dBFS",
+    "connectivity": "Aplicable a cualquier DAW (Audacity, Reaper, Logic, Audition)",
+    "gainOrResolution": "Objetivo de sala: ≤ -60 dBFS con ganancia vocal calibrada",
+    "idealRoom": "Habitación silenciosa sin zumbidos eléctricos ni ventiladores directos",
+    "keyAlert": "Medir el ruido con la ganancia al mínimo falsea la prueba; calibra primero tu voz"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2026-12-30",
+  "publishedAt": "2026-12-30",
+  "updatedAt": "2026-12-30",
+  "readTime": "6 min de lectura",
+  "wordCount": 1154,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para medir el ruido de fondo (noise floor) de tu habitación, ajusta primero la ganancia de tu micrófono hasta que tu voz normal marque picos entre -12 y -6 dBFS. Después guarda silencio absoluto durante diez segundos sin tocar el mando y observa el medidor del DAW: un estudio doméstico sano debe situarse por debajo de -60 dBFS.",
+  "comparisonTable": {
+    "caption": "Escala práctica de ruido de fondo (dBFS) con ganancia vocal calibrada",
+    "headers": [
+      "Lectura en silencio",
+      "Diagnóstico acústico",
+      "Causa más habitual",
+      "Acción recomendada"
+    ],
+    "rows": [
+      [
+        "Por debajo de -65 dBFS",
+        "Excelente (nivel profesional)",
+        "Sala silenciosa y previos limpios",
+        "Graba directo; apenas necesitarás puerta de ruido"
+      ],
+      [
+        "Entre -60 y -55 dBFS",
+        "Aceptable para podcast hablado",
+        "Leve ruido de ordenador o calle lejana",
+        "Controlable con filtro paso alto y reducción suave"
+      ],
+      [
+        "Entre -54 y -45 dBFS",
+        "Problemático al comprimir",
+        "Ventilador de PC, aire acondicionado o previo ruidoso",
+        "Localiza la fuente física antes de grabar"
+      ],
+      [
+        "Por encima de -45 dBFS",
+        "Crítico (ruido intrusivo)",
+        "Nevera cercana, ventana abierta o fallo de masa USB",
+        "Detén la grabación y aísla o cambia de estancia"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Shure MV7+",
+      "badge": "Solución para Salas Ruidosas",
+      "bestFor": "Locutores en pisos urbanos o despachos con ruido constante de ordenador que necesitan rechazo físico.",
+      "category": "Micrófono Dinámico USB-C / XLR",
+      "connectivity": "USB-C y XLR",
+      "keySpecHighlight": "Rechazo cardioide cercano · DSP antiruido en tiempo real",
+      "priceRange": "275 € – 310 €",
+      "keySpecs": [
+        "Cápsula dinámica cardioide optimizada para trabajar a 5–10 cm de la boca",
+        "Aislamiento vocal y reductor de ruido Denoiser en tiempo real por USB-C",
+        "Doble salida XLR y USB-C sin depender de previos externos ruidosos"
+      ],
+      "pros": [
+        "Reduce drásticamente la entrada de ventiladores y tráfico frente a un condensador",
+        "Permite monitorizar en tiempo real cualquier zumbido desde su toma de auriculares"
+      ],
+      "cons": [
+        "No sustituye apagar un aire acondicionado ruidoso justo detrás de ti"
+      ],
+      "analysis": "Cuando tu habitación no baja de -52 dBFS pese a apagar electrodomésticos, pasar de un condensador sensible a un dinámico de captación cercana como el Shure MV7+ mejora al instante la relación señal-ruido.",
+      "queryES": "Shure MV7+ microfono dinamico podcast",
+      "queryUS": "Shure MV7+ dynamic podcast microphone"
+    },
+    {
+      "name": "Elgato Wave Panels (Pack 6)",
+      "badge": "Control de Reverberación",
+      "bestFor": "Habitaciones con eco metálico que amplifican cualquier ruido residual entre paredes paralelas.",
+      "category": "Paneles Acústicos Modulares",
+      "connectivity": "Montaje en pared sin obras",
+      "keySpecHighlight": "Espuma de doble densidad · Fijación modular",
+      "priceRange": "55 € – 70 €",
+      "keySpecs": [
+        "Seis paneles hexagonales con marcos EasyClick de montaje rápido",
+        "Espuma de doble densidad para absorber reflexiones medias y agudas",
+        "Instalación reversible con tiras adhesivas o tornillos"
+      ],
+      "pros": [
+        "Acorta la cola de eco en paredes cercanas al escritorio",
+        "Instalación limpia en pisos de alquiler"
+      ],
+      "cons": [
+        "No insonorizan ruidos graves procedentes de la calle o vecinos"
+      ],
+      "analysis": "Aunque la espuma no bloquea el ruido de motores externos, colocar paneles en los puntos de primera reflexión evita que el zumbido ambiente rebote repetidamente hacia la cápsula.",
+      "queryES": "Elgato Wave Panels paneles acusticos",
+      "queryUS": "Elgato Wave Panels acoustic foam"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencia-spl-y-dbfs",
+      "heading": "Por qué no debes confundir decibelios de sala (dB SPL) con dBFS",
+      "level": 2,
+      "paragraphs": [
+        "Una aplicación de sonómetro en el móvil mide presión acústica ambiental (dB SPL), donde 0 dB es el umbral del silencio humano y 35 dB equivale a un dormitorio tranquilo. En cambio, tu programa de grabación mide decibelios relativos a la escala completa digital (dBFS), donde 0 dBFS es el techo máximo antes de distorsionar y los valores válidos son siempre negativos.",
+        "Para un podcaster, la lectura que realmente importa es la del medidor dBFS dentro del DAW con el micrófono ya calibrado. Un cuarto puede parecer silencioso al oído, pero si tu interfaz introduce siseo eléctrico o tienes un transformador cerca del cable, la pista grabada mostrará un suelo de ruido elevado que arruinará la mezcla al comprimir."
+      ]
+    },
+    {
+      "id": "protocolo-medicion-paso-a-paso",
+      "heading": "Protocolo exacto en 4 pasos para medir tu noise floor real",
+      "level": 2,
+      "paragraphs": [
+        "Medir el ruido con la ganancia al mínimo falsea la prueba. Sigue este orden estricto:",
+        "1) Coloca el micro a tu distancia real (8–12 cm dinámicos, 15–20 cm condensadores). 2) Habla normal y ajusta la ganancia hasta marcar picos entre -12 y -6 dBFS. 3) Graba diez segundos en silencio absoluto sin tocar nada. 4) Mide el nivel RMS y pico de ese tramo mudo."
+      ],
+      "bullets": [
+        "En Audacity o Reaper, selecciona el fragmento mudo y ejecuta la medición de amplitud RMS/pico.",
+        "Si el ruido marca -60 dBFS o menos, tienes una relación señal-ruido de unos 48–50 dB respecto a tu voz: margen excelente para publicar."
+      ]
+    },
+    {
+      "id": "fuentes-ocultas-de-ruido",
+      "heading": "Cómo cazar fuentes ocultas: neveras, PC, luces LED y bucles de masa",
+      "level": 2,
+      "paragraphs": [
+        "Si el tramo mudo supera -55 dBFS, apaga elementos uno a uno mirando el medidor: suelen ser neveras cercanas, tiras LED o ventiladores del PC.",
+        "Desconecta el micro sin mover la ganancia: si el medidor sigue en -50 dBFS, el ruido es eléctrico (previo o bucle USB); si cae a -75 dBFS, entra por el aire."
+      ],
+      "callout": {
+        "label": "Prueba de los auriculares cerrados",
+        "text": "Sube temporalmente el volumen de tus auriculares cerrados mientras escuchas la sala en silencio: oirás al instante frecuencias graves de aire acondicionado o ventiladores que tu cerebro suele ignorar de forma inconsciente."
+      }
+    },
+    {
+      "id": "efecto-compresor-en-ruido",
+      "heading": "Qué ocurre con el ruido de fondo cuando aplicas compresión y LUFS",
+      "level": 2,
+      "paragraphs": [
+        "Un error habitual es pensar que -50 dBFS en crudo no molestan porque casi no se oyen al reproducir la pista sin procesar. El problema aparece al final de la cadena de edición: para llevar un podcast al estándar de -16 LUFS en estéreo o -19 LUFS en mono, aplicas compresión y ganancia de compensación (makeup gain) de entre 10 y 15 dB.",
+        "Ese empujón sube exactamente los mismos decibelios tanto tu voz como el suelo de ruido. Un noise floor inicial de -50 dBFS pasa a sonar a -35 dBFS cada vez que haces una pausa para respirar, creando ese efecto de soplido que entra y sale de golpe cuando usas puertas de ruido agresivas."
+      ]
+    },
+    {
+      "id": "como-bajar-noise-floor-sin-obras",
+      "heading": "Cómo bajar 10 dB el ruido de fondo sin hacer obras",
+      "level": 2,
+      "paragraphs": [
+        "Antes de confiar en filtros digitales destructivos que dejan la voz metálica, aplica tres correcciones físicas inmediatas: acerca el micrófono de 20 cm a 8–10 cm (ganarás unos 6 dB de señal vocal limpia sin subir el previo), orienta la parte trasera del patrón cardioide directamente hacia la torre del ordenador o la ventana, y coloca una manta gruesa o cortina detrás de tu espalda.",
+        "Por último, graba siempre a 24 bits (o 32-bit float si tu equipo lo permite), nunca a 16 bits, y aplica un filtro paso alto suave a 75–80 Hz en edición para eliminar de raíz el retumbe grave de tráfico y electrodomésticos sin afectar el cuerpo de la voz."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuál es el noise floor ideal para audiolibros en ACX o plataformas exigentes?",
+      "answer": "Las plataformas profesionales como ACX exigen que el suelo de ruido máximo en silencio nunca supere los -60 dBFS después de masterizar el audio final, lo que requiere grabar idealmente por debajo de -68 dBFS en crudo."
+    },
+    {
+      "question": "¿Es mejor eliminar el ruido de fondo con IA o bajando la ganancia?",
+      "answer": "Bajar la ganancia no cambia la relación entre tu voz y el ruido de la sala; solo reduce ambos a la vez. La única mejora real consiste en acercar el micrófono, apagar la fuente del ruido o usar un dinámico cardioide antes de recurrir a reductores suaves."
+    },
+    {
+      "question": "¿Por qué mi micrófono USB hace un pitido agudo constante en el medidor?",
+      "answer": "Suele deberse a interferencias eléctricas del puerto USB (especialmente en frontales de torre de PC o hubs sin alimentación). Prueba conectándolo a un puerto trasero directo de la placa base o usando un cable USB apantallado con ferrita."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-kits-completos-estudio-podcast",
+    "mejores-paneles-acusticos-estudio-podcast",
+    "trampas-graves-paneles-madera-acusticos",
+    "kits-podcast-2-personas-amazon",
+    "mejores-microfonos-podcast",
+    "mejores-microfonos-inalambricos-solapa-podcast"
+  ]
+}

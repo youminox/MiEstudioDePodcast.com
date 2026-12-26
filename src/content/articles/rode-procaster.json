@@ -1,0 +1,269 @@
+{
+  "id": 75,
+  "slug": "rode-procaster",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "microfonos-podcast",
+  "title": "Røde Procaster: Análisis Broadcast XLR frente al SM7B",
+  "metaDescription": "Analizamos el Røde Procaster: micrófono dinámico broadcast XLR de gran cuerpo con shock mount interno, respuesta vocal cálida y aislamiento ambiental.",
+  "primaryKeyword": "rode procaster analisis opiniones",
+  "secondaryKeywords": [
+    "rode procaster analisis opiniones amazon",
+    "rode procaster analisis opiniones espana",
+    "rode procaster analisis opiniones precio",
+    "microfonos podcast"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product) orientada a comparar y elegir Røde Procaster, Shure SM7B, Røde PodMic en Amazon.",
+  "amazonBrandsModels": [
+    "Røde Procaster",
+    "Shure SM7B",
+    "Røde PodMic",
+    "Electro-Voice RE20"
+  ],
+  "gearSpecBadge": {
+    "category": "Micrófono Dinámico Broadcast XLR",
+    "connectivity": "XLR balanceado (no requiere +48V Phantom)",
+    "gainOrResolution": "Sensibilidad -56 dBV/Pa · Pide 55–60 dB de ganancia",
+    "idealRoom": "Habitaciones sin tratar o mesas con varios locutores",
+    "keyAlert": "Pesa 745 g y necesita brazo articulado robusto más interfaz con buenos previos"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-03",
+  "publishedAt": "2027-01-03",
+  "updatedAt": "2027-01-03",
+  "readTime": "9 min de lectura",
+  "wordCount": 1720,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Røde Procaster es un micrófono dinámico XLR de dirección frontal diseñado específicamente para radio y podcasting, con suspensión interna antivibración y filtro antipop integrado. Ofrece una presencia vocal clara, excelente aislamiento ambiental y un sonido muy cercano al de emisoras profesionales por casi la mitad de precio que el Shure SM7B, siempre que tu interfaz entregue 55–60 dB de ganancia limpia.",
+  "comparisonTable": {
+    "caption": "Røde Procaster frente a sus tres rivales dinámicos broadcast en Amazon",
+    "headers": [
+      "Modelo",
+      "Sensibilidad",
+      "Ganancia recomendada",
+      "Suspensión / Antipop",
+      "Perfil sonoro"
+    ],
+    "rows": [
+      [
+        "Røde Procaster",
+        "-56 dBV/Pa",
+        "55 – 60 dB",
+        "Shock mount interno + antipop",
+        "Medio-agudos claros, graves controlados (75 Hz)"
+      ],
+      [
+        "Shure SM7B",
+        "-59 dBV/Pa",
+        "60+ dB",
+        "Yugo aislado + doble espuma",
+        "Oscuro, sedoso, muy tolerante a sibilancias"
+      ],
+      [
+        "Røde PodMic",
+        "-57 dBV/Pa",
+        "55 – 60 dB",
+        "Antipop interno básico",
+        "Directo y algo más brillante en medios"
+      ],
+      [
+        "Electro-Voice RE20",
+        "-57 dBV/Pa",
+        "55 – 60 dB",
+        "Suspensión interna + Variable-D",
+        "Muy natural, sin efecto proximidad brusco"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Røde Procaster",
+      "badge": "Producto Analizado",
+      "bestFor": "Locutores y podcasters XLR que buscan estética broadcast clásica, buen aislamiento y voz articulada sin pagar el sobrecoste del SM7B.",
+      "category": "Micrófono Dinámico Broadcast",
+      "connectivity": "XLR 3 pines",
+      "keySpecHighlight": "Shock mount interno · Respuesta 75 Hz – 18 kHz",
+      "priceRange": "175 € – 215 €",
+      "keySpecs": [
+        "Cápsula dinámica de neodimio de alta salida con patrón polar cardioide estricto",
+        "Suspensión interna para reducir golpes de escritorio y ruidos de manipulación",
+        "Filtro antipop integrado bajo la rejilla metálica frontal",
+        "Cuerpo de acero sólido de 745 gramos con abrazadera giratoria RM2 incluida"
+      ],
+      "pros": [
+        "Excelente rechazo de ruido ambiental y eco en habitaciones sin paneles acústicos",
+        "Aislamiento interno muy efectivo frente a vibraciones del brazo o teclado",
+        "Garantía de 10 años de Røde al registrar el producto"
+      ],
+      "cons": [
+        "Su peso elevado (745 g) dobla los brazos articulados baratos de muelles flojos",
+        "Exige interfaces con al menos 55–60 dB de ganancia limpia o un activador en línea"
+      ],
+      "analysis": "El Røde Procaster ofrece un micrófono de radio serio por casi la mitad que el Shure SM7B. Su dirección frontal, el filtro antipop interno y la suspensión elástica interna atenúan vibraciones y oclusivas, mientras su recorte natural bajo 75 Hz y empuje entre 3 y 6 kHz aportan claridad vocal inmediata.",
+      "queryES": "Rode Procaster microfono dinamico xlr",
+      "queryUS": "Rode Procaster broadcast dynamic microphone"
+    },
+    {
+      "name": "Shure SM7B",
+      "badge": "Referencia de Industria",
+      "bestFor": "Estudios fijos, voces con sibilancia marcada o creadores que buscan el estándar visual y sonoro de la industria.",
+      "category": "Micrófono Dinámico Broadcast",
+      "connectivity": "XLR 3 pines",
+      "keySpecHighlight": "Interruptores Bass Rolloff / Presence · -59 dBV/Pa",
+      "priceRange": "365 € – 410 €",
+      "keySpecs": [
+        "Cápsula dinámica cardioide con blindaje contra interferencias electromagnéticas",
+        "Conmutadores traseros para corte de graves y realce de presencia",
+        "Soporte en yugo integrado y dos pantallas antiviento incluidas (estándar y A7WS)",
+        "Sensibilidad baja de -59 dBV/Pa que pide previos muy limpios"
+      ],
+      "pros": [
+        "Suaviza agudos ásperos y sibilancias mejor que prácticamente cualquier rival",
+        "Construcción legendaria y enorme valor de reventa"
+      ],
+      "cons": [
+        "Cuesta casi el doble que el Røde Procaster",
+        "Aún más exigente en ganancia que el Procaster si tu interfaz es modesta"
+      ],
+      "analysis": "El Shure SM7B es la referencia frente a la que se mide el Procaster. Aporta unos agudos ligeramente más sedosos y un mayor cuerpo en graves bajos si tienes una voz fina o muy sibilante, además de los selectores traseros de ecualización pasiva. Sin embargo, para el 80 % de podcasters con presupuesto ajustado, pagar casi 200 euros extra por el SM7B cuando el Procaster ya resuelve el aislamiento y la presencia vocal solo compensa si buscas específicamente ese timbre más oscuro.",
+      "queryES": "Shure SM7B microfono estudio",
+      "queryUS": "Shure SM7B vocal dynamic microphone"
+    },
+    {
+      "name": "Røde PodMic",
+      "badge": "Hermano Económico",
+      "bestFor": "Montajes multipista de 2 a 4 personas donde el presupuesto por micrófono ronda los 100 euros.",
+      "category": "Micrófono Dinámico Podcast",
+      "connectivity": "XLR 3 pines",
+      "keySpecHighlight": "Compacto y metálico · Precio ajustado",
+      "priceRange": "95 € – 115 €",
+      "keySpecs": [
+        "Cápsula dinámica cardioide calibrada para voz hablada",
+        "Soporte basculante integrado con rosca estándar",
+        "Filtro antipop interno y construcción íntegramente metálica (937 g)",
+        "Respuesta en frecuencia de 20 Hz a 20 kHz con realce en medios"
+      ],
+      "pros": [
+        "Relación calidad-precio imbatible para equipar una mesa de cuatro locutores",
+        "Estética compacta que invade poco plano en cámara"
+      ],
+      "cons": [
+        "Aislamiento contra golpes de mesa inferior al del Procaster",
+        "Sonido algo más fino en graves y más duro en medios-altos"
+      ],
+      "analysis": "El Røde PodMic cuesta casi la mitad que el Procaster y comparte filosofía de marca, pero recorta en dos puntos clave: no tiene el mismo nivel de suspensión interna frente a vibraciones (si golpeas la mesa se nota más) y su timbre es algo más nasal y brillante, requiriendo un poco más de ecualización en voces agudas. Si equipas un solo puesto y puedes estirarte al Procaster, notarás mayor refinamiento y menos trabajo en postproducción.",
+      "queryES": "Rode PodMic microfono podcast xlr",
+      "queryUS": "Rode PodMic dynamic podcasting microphone"
+    },
+    {
+      "name": "Electro-Voice RE20",
+      "badge": "Estándar Radio USA",
+      "bestFor": "Locutores que se mueven mucho al hablar y quieren evitar cambios bruscos de graves por efecto proximidad.",
+      "category": "Micrófono Dinámico Variable-D",
+      "connectivity": "XLR 3 pines",
+      "keySpecHighlight": "Tecnología Variable-D · Sin efecto proximidad",
+      "priceRange": "460 € – 520 €",
+      "keySpecs": [
+        "Sistema acústico Variable-D que mantiene constante el tono aunque cambies de distancia",
+        "Diafragma Acoustalloy de gran tamaño y filtro paso alto conmutable",
+        "Suspensión interna elástica y carcasa de acero antirreflejos",
+        "Sensibilidad de -57 dBV/Pa con rechazo excelente fuera de eje"
+      ],
+      "pros": [
+        "Puedes girar la cabeza o separarte unos centímetros sin que la voz pierda cuerpo de golpe",
+        "Naturalidad vocal superior en narración y radio profesional"
+      ],
+      "cons": [
+        "Precio superior a 450 euros y requiere araña dedicada 309A bastante cara",
+        "Tamaño grande que ocupa bastante presencia en plano de vídeo"
+      ],
+      "analysis": "El Electro-Voice RE20 es el otro gran titán de la radiodifusión junto al SM7B. Su tecnología Variable-D evita el efecto proximidad exagerado cuando te acercas o alejas, algo muy útil en tertulias dinámicas. No obstante, su coste más que duplica al del Røde Procaster, situándolo en una gama profesional superior.",
+      "queryES": "Electro-Voice RE20 microfono",
+      "queryUS": "Electro-Voice RE20 dynamic microphone"
+    }
+  ],
+  "sections": [
+    {
+      "id": "construccion-y-aislamiento-interno",
+      "heading": "Construcción pesada, shock mount interno y antipop integrado",
+      "level": 2,
+      "paragraphs": [
+        "Al sacar el Røde Procaster de la caja llama la atención su densidad: son 745 gramos de acero mecanizado que transmiten robustez industrial desde el primer contacto. A diferencia de los micrófonos de condensador que exigen una araña externa aparatosa para no recoger pisadas o golpes de teclado, el Procaster suspende su cápsula dinámica internamente sobre anillos amortiguadores.",
+        "Bajo la rejilla frontal incorpora además una capa de espuma antipop interna que atenúa bastante las consonantes oclusivas (P y B) si colocas el micrófono ligeramente en ángulo de 30 grados respecto a la boca. Para locutores con una dicción muy explosiva, añadir la espuma externa opcional Røde WS2 termina de blindar la toma sin alterar apenas los agudos."
+      ]
+    },
+    {
+      "id": "firma-sonora-y-rechazo-ambiental",
+      "heading": "Firma sonora broadcast y rechazo real en salas sin tratar",
+      "level": 2,
+      "paragraphs": [
+        "El Procaster no busca ser un micrófono plano de laboratorio para grabar violines; está afinado de fábrica para la voz humana hablada. Su respuesta en frecuencia arranca en 75 Hz con una caída progresiva que limpia automáticamente el retumbo de aire acondicionado, tráfico lejano o graves excesivos al hablar pegado.",
+        "En la banda media-alta aporta un empuje limpio que mejora la inteligibilidad sin necesidad de ecualizadores agresivos. Combinado con su patrón cardioide estrecho, el resultado en un dormitorio doméstico con paredes desnudas es sorprendente: el eco de la habitación cae en picado siempre que mantengas la boca a una distancia constante de entre 5 y 10 centímetros."
+      ],
+      "callout": {
+        "label": "Consejo de colocación",
+        "text": "Inclina el Procaster unos 30 grados hacia la comisura de los labios en lugar de apuntar recto a la boca; así evitas golpes de aire directos y mantienes todo el cuerpo vocal."
+      }
+    },
+    {
+      "id": "requisitos-de-ganancia-y-previos",
+      "heading": "Ganancia necesaria: ¿hace falta Cloudlifter o FetHead?",
+      "level": 2,
+      "paragraphs": [
+        "Con una sensibilidad de -56 dBV/Pa, el Røde Procaster es un micrófono exigente en ganancia, aunque aproximadamente 3 dB más fácil de mover que el Shure SM7B. Si lo conectas a una interfaz de audio moderna con previos de 69 a 76 dB reales (como la Focusrite Vocaster, Scarlett 4th Gen, RødeCaster Duo o Audient iD4 MKII), no necesitas ningún amplificador en línea.",
+        "En cambio, si tu grabadora o mesa antigua apenas alcanza 50–54 dB de ganancia máxima y empieza a meter silbido en el último tramo del potenciómetro, un activador en línea como el Triton Audio FetHead o el Cloudlifter CL-1 (alimentado con los +48V de tu interfaz) te dará unos 25 dB extra de margen totalmente limpio."
+      ]
+    },
+    {
+      "id": "procaster-vs-sm7b-y-podmic",
+      "heading": "Røde Procaster frente al Shure SM7B y al Røde PodMic",
+      "level": 2,
+      "paragraphs": [
+        "Frente al Shure SM7B, la diferencia práctica reside en dos matices: el SM7B suena un poco más oscuro, redondeado y tolerante con voces muy agudas o sibilantes, mientras que el Procaster suena ligeramente más abierto y definido en medios-altos. En una mezcla final de podcast comprimida y publicada en Spotify a -16 LUFS, la mayoría de oyentes difícilmente distinguirá cuál es cuál, pero tu bolsillo notará casi 180 euros de diferencia.",
+        "Respecto a su hermano pequeño, el Røde PodMic, el Procaster justifica su precio extra con un aislamiento interno muy superior frente a golpes de mesa, una menor tendencia a sonar encajonado en medios y un manejo más suave de las oclusivas sin depender tanto de un filtro externo."
+      ]
+    },
+    {
+      "id": "brazo-articulado-y-montaje",
+      "heading": "Brazo articulado recomendado y detalles de montaje",
+      "level": 2,
+      "paragraphs": [
+        "Un detalle que suele pillar por sorpresa a quien compra el Procaster es el peso del conjunto. Aunque incluye la pinza giratoria RM2 (compatible con roscas de 3/8 y 5/8 pulgadas), sus 745 gramos hacen que los brazos articulados baratos de 20 euros cedan poco a poco hasta quedar colgando sobre el teclado.",
+        "Para trabajar cómodo en escritorio necesitas un brazo con muelles o pistón de alta carga como el Røde PSA1+, el Elgato Wave Mic Arm o un brazo de perfil bajo robusto. Si prefieres algo aún más sólido contra vibraciones, la araña opcional Røde PSM1 combina a la perfección, aunque el shock mount interno ya cumple bien en el día a día."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Veredicto de compra: ¿para quién es la compra más inteligente?",
+    "paragraphs": [
+      "El Røde Procaster ocupa un punto dulce muy atractivo entre los micrófonos económicos de 100 euros y los iconos de 400 euros. Si ya tienes una interfaz XLR decente (con 55–65 dB de ganancia limpia) y un brazo articulado firme, ofrece estética broadcast seria, aislamiento real de estudio doméstico y una voz clara que requiere mínima edición.",
+      "Solo recomendaría saltarlo en dos escenarios: si prefieres evitar por completo los cables XLR y el brazo grande (en ese caso mira el Røde PodMic USB o el Shure MV7+), o si tu presupuesto es ilimitado y tienes una voz especialmente sibilante que agradece la calidez más oscura del Shure SM7B."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El Røde Procaster necesita alimentación Phantom +48V?",
+      "answer": "No. Es un micrófono dinámico pasivo y funciona directamente sin +48V. Solo deberás activar los +48V en tu interfaz si intercalas un preamplificador en línea como un FetHead o Cloudlifter."
+    },
+    {
+      "question": "¿Puedo conectar el Røde Procaster directamente al ordenador por USB?",
+      "answer": "No directamente. Tiene salida XLR analógica profesional, por lo que requiere una interfaz de audio USB (como Focusrite Vocaster, Scarlett o Røde AI-1) o una consola tipo RødeCaster."
+    },
+    {
+      "question": "¿Incluye filtro antipop o araña en la caja?",
+      "answer": "Incluye un filtro antipop interno y suspensión elástica interna integrados dentro del propio cuerpo, además de la pinza de montaje RM2 y una funda de transporte con cremallera. El brazo y el cable XLR se compran aparte."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-microfonos-podcast",
+    "microfono-dinamico-vs-condensador-podcast",
+    "como-ajustar-ganancia-microfono-podcast",
+    "usb-vs-xlr-microfono-podcast",
+    "mejores-microfonos-inalambricos-solapa-podcast",
+    "mejores-grabadoras-portatiles-podcast"
+  ]
+}

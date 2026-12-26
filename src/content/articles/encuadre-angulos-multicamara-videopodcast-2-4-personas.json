@@ -1,0 +1,199 @@
+{
+  "id": 90,
+  "slug": "encuadre-angulos-multicamara-videopodcast-2-4-personas",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "camaras-capturadoras-videopodcast",
+  "title": "Encuadre y Ángulos Multicámara para Videopodcast (Regla 180°)",
+  "metaDescription": "Diagrama práctico de 1, 2 y 3 cámaras (plano general + planos cruzados) para mantener la línea de mirada natural en entrevistas.",
+  "primaryKeyword": "como colocar camaras videopodcast 2 3 4 personas",
+  "secondaryKeywords": [
+    "como colocar camaras videopodcast 2 3 4 personas guia",
+    "como colocar camaras videopodcast 2 3 4 personas estudio podcast",
+    "camaras capturadoras videopodcast"
+  ],
+  "searchIntentSummary": "Intención educativa y técnica paso a paso para resolver: como colocar camaras videopodcast 2 3 4 personas.",
+  "amazonBrandsModels": [],
+  "gearSpecBadge": {
+    "category": "Dirección de Fotografía en Videopodcast",
+    "connectivity": "HDMI · SDI · Mezcladores ATEM / OBS",
+    "gainOrResolution": "Focales 24 mm (general) · 35–50 mm (planos cortos)",
+    "idealRoom": "Mesas de 2, 3 o 4 participantes en entrevista o tertulia",
+    "keyAlert": "Cruzar el eje de 180° hace que los invitados parezcan mirar hacia el mismo lado"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-10",
+  "publishedAt": "2027-01-10",
+  "updatedAt": "2027-01-10",
+  "readTime": "6 min de lectura",
+  "wordCount": 1232,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para colocar cámaras en un videopodcast de 2 a 4 personas, traza una línea imaginaria entre los invitados y mantén todas las cámaras en el mismo lado (regla de los 180°). Usa una cámara central abierta (24 mm) como plano general y cámaras cruzadas (35–50 mm) para primeros planos, manteniendo la mirada de cada locutor enfrentada de forma natural al alternar cortes.",
+  "comparisonTable": {
+    "caption": "Configuraciones recomendadas según el número de cámaras y participantes",
+    "headers": [
+      "Configuración",
+      "Participantes",
+      "Distribución de planos y focales",
+      "Ventaja principal"
+    ],
+    "rows": [
+      [
+        "1 cámara 4K (recorte a 1080p)",
+        "2 personas",
+        "1 plano general central (24 mm) + reencuadres digitales",
+        "Cero inversión extra y sin sincronización"
+      ],
+      [
+        "2 cámaras (Plano A + Plano B)",
+        "2 personas",
+        "2 planos medios cruzados (35–50 mm) o 1 general + 1 corto",
+        "Ritmo dinámico de entrevista real"
+      ],
+      [
+        "3 cámaras (Estándar Pro)",
+        "2 personas",
+        "1 general abierto (24 mm) + 2 cortos cruzados (50 mm)",
+        "Cubre pausas, gestos y reacciones con fluidez"
+      ],
+      [
+        "3–4 cámaras en semicírculo",
+        "3–4 personas",
+        "1 general abierto + 2–3 planos individuales/parejas",
+        "Mantiene la orientación espacial en tertulias"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Blackmagic Design ATEM Mini Pro",
+      "badge": "Mezclador Multicámara Clave",
+      "bestFor": "Estudios de videopodcast de 2 a 4 cámaras que quieren cambiar de plano en directo o grabar en disco USB.",
+      "category": "Conmutador de Vídeo HDMI",
+      "connectivity": "4x HDMI In · HDMI Out · USB-C · Ethernet",
+      "keySpecHighlight": "4 entradas HDMI · Multiview · Grabación directa",
+      "priceRange": "285 € – 330 €",
+      "keySpecs": [
+        "Cuatro entradas HDMI con reescalado automático para mezclar cámaras distintas",
+        "Salida USB-C reconocida como webcam en OBS, Zoom o Riverside",
+        "Vista múltiple (Multiview) en un monitor para vigilar todas las cámaras a la vez"
+      ],
+      "pros": [
+        "Ahorra horas de montaje al cambiar de plano en vivo durante la grabación",
+        "Permite grabar el programa directamente en un SSD externo por USB-C"
+      ],
+      "cons": [
+        "La versión Mini Pro estándar graba la mezcla final, no pistas ISO separadas (eso es el Pro ISO)"
+      ],
+      "analysis": "Con tres cámaras HDMI conectadas, el ATEM Mini Pro permite supervisar los tres encuadres en una sola pantalla y alternar entre el plano general y los planos cortos con un botón.",
+      "queryES": "Blackmagic ATEM Mini Pro mezclador",
+      "queryUS": "Blackmagic Design ATEM Mini Pro live switcher"
+    },
+    {
+      "name": "Elgato Wave Mic Arm LP",
+      "badge": "Imprescindible en Plano",
+      "bestFor": "Mesas de videopodcast donde los brazos de micrófono altos tapan la cara o bloquean la línea de cámara.",
+      "category": "Brazo Articulado de Perfil Bajo",
+      "connectivity": "Canal oculto para XLR/USB",
+      "keySpecHighlight": "Perfil bajo bajo el hombro · Giro 360°",
+      "priceRange": "95 € – 105 €",
+      "keySpecs": [
+        "Diseño horizontal de perfil bajo que discurre por debajo de la línea de los hombros",
+        "Canales magnéticos ocultos para esconder el cable XLR del micrófono",
+        "Cabezal esférico con roscas de 1/4, 3/8 y 5/8 pulgadas"
+      ],
+      "pros": [
+        "Despeja por completo el rostro y el torso en los planos generales y cortos",
+        "Mantiene la mesa visualmente limpia sin cables colgando"
+      ],
+      "cons": [
+        "Requiere espacio libre en el lateral o borde de la mesa para pivotar"
+      ],
+      "analysis": "En videopodcast, un brazo de tijera tradicional suele cruzar justo por delante de la cámara contraria; el perfil bajo mantiene la boca limpia en cuadro.",
+      "queryES": "Elgato Wave Mic Arm LP brazo bajo",
+      "queryUS": "Elgato Wave Mic Arm LP low profile"
+    }
+  ],
+  "sections": [
+    {
+      "id": "regla-180-grados-videopodcast",
+      "heading": "La regla de los 180 grados aplicada a entrevistas y tertulias",
+      "level": 2,
+      "paragraphs": [
+        "Imagina una línea recta invisible que une la nariz del anfitrión con la nariz del invitado sentado enfrente. La regla de los 180 grados establece que todas tus cámaras deben colocarse exclusivamente en un mismo semicírculo (un solo lado de esa línea) durante toda la conversación.",
+        "Si colocas la cámara del anfitrión a un lado de la línea y la del invitado al lado opuesto, al cortar entre ambos planos parecerá que los dos están mirando hacia el mismo borde de la pantalla en lugar de mirarse entre sí. Respetando el eje, el locutor de la izquierda siempre mirará hacia la derecha y el de la derecha hacia la izquierda, generando una conversación natural."
+      ],
+      "callout": {
+        "label": "Cómo comprobar el eje en 5 segundos",
+        "text": "Antes de grabar, mira los dos monitores de tus planos cortos juntos: el anfitrión debe tener aire hacia el lado donde está sentado el invitado, y el invitado hacia el lado contrario."
+      }
+    },
+    {
+      "id": "esquema-1-y-2-camaras",
+      "heading": "Esquemas prácticos con 1, 2 y 3 cámaras para 2 personas",
+      "level": 2,
+      "paragraphs": [
+        "Si empiezas con 1 sola cámara 4K, colócala centrada frente a la mesa con un objetivo angular (20–24 mm equivalente) para sacar a ambos participantes en plano general y exporta el episodio en 1080p: así podrás hacer zoom digital al 150–200 % sobre cada persona en edición sin perder nitidez.",
+        "Con 2 cámaras tienes dos caminos: usar dos planos medios cruzados (apuntando en diagonal a cada persona desde el hombro opuesto del compañero) o combinar un plano general abierto con una segunda cámara que vaya alternando, aunque el estándar profesional real es el sistema de 3 cámaras: un plano general central (24 mm) más dos planos medios-cortos cruzados (35 o 50 mm)."
+      ]
+    },
+    {
+      "id": "mesas-3-y-4-personas",
+      "heading": "Cómo colocar cámaras en tertulias de 3 y 4 personas",
+      "level": 2,
+      "paragraphs": [
+        "Sentar a cuatro personas en una mesa cuadrada enfrentadas dos a dos complica enormemente la iluminación y los cruces de cámara. La disposición más agradecida para videopodcast grupal es la mesa en arco, herradura o en L amplia, donde todos miran ligeramente hacia el centro abierto donde se sitúa el plano general.",
+        "Con 3 o 4 participantes y 3 cámaras disponibles, dedica la cámara central a un plano general abierto que incluya a todo el grupo, y asigna las dos cámaras laterales (35 mm) a cubrir en plano medio a las parejas o extremos de la mesa. Si cuentas con una cuarta cámara, resérvala para el presentador principal o planos detalle."
+      ],
+      "bullets": [
+        "Evita sentar a un invitado totalmente de espaldas al plano general.",
+        "Deja al menos 60–80 cm entre sillas para que los invitados no se solapen en los planos cruzados.",
+        "En planos individuales, deja 'aire en la mirada': si mira hacia la derecha, coloca su cabeza ligeramente en el tercio izquierdo."
+      ]
+    },
+    {
+      "id": "altura-lente-focal-y-microfonos",
+      "heading": "Altura de la lente, profundidad de campo y micrófonos sin tapar caras",
+      "level": 2,
+      "paragraphs": [
+        "Coloca siempre la lente de todas las cámaras exactamente a la altura de los ojos de los participantes sentados. Grabar desde demasiado abajo resulta poco favorecedor y desde arriba empequeñece al invitado. Si usas objetivos de 35 mm o 50 mm a f/2.8–f/4, conseguirás un fondo suavemente desenfocado sin perder foco si alguien se inclina ligeramente hacia delante.",
+        "El mayor enemigo visual del videopodcast es un micrófono tapando la boca o un brazo articulado cruzando por delante de la cara en el plano general. Usa brazos de perfil bajo que lleguen por debajo del pecho, o coloca el micrófono ligeramente ladeado a 30 grados por debajo de la barbilla."
+      ]
+    },
+    {
+      "id": "sincronizacion-y-edicion-multicam",
+      "heading": "Sincronización de color, audio y cambio de plano",
+      "level": 2,
+      "paragraphs": [
+        "Antes de pulsar grabar, iguala manualmente en todas las cámaras la velocidad de obturación (1/50 s para 25p o 1/48 s para 24p), el balance de blancos en Kelvin fijos (por ejemplo 5600K) y el mismo perfil de color. Dejar el balance de blancos en automático provoca cambios molestos de tono de piel entre cortes.",
+        "Si grabas en tarjetas SD independientes, da una palmada fuerte visible para todas las cámaras al principio para sincronizar por onda de audio en DaVinci Resolve o Premiere en un clic. Si quieres ahorrar ese paso, un mezclador como el ATEM Mini Pro te permite conmutar planos en vivo mientras grabas."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo usar cámaras de marcas distintas en un videopodcast multicámara?",
+      "answer": "Sí, pero conviene fijar el mismo balance de blancos en Kelvin y usar un perfil de color estándar neutro (Rec.709) en todas para que el cambio entre planos no salte a la vista."
+    },
+    {
+      "question": "¿Qué distancia focal es mejor para planos cortos en una habitación pequeña?",
+      "answer": "En habitaciones estrechas, un 35 mm (o 24 mm en sensor APS-C) permite lograr un plano medio agradable sin pegar la cámara contra la pared contraria."
+    },
+    {
+      "question": "¿Es mejor grabar en 4K o en 1080p para multicámara?",
+      "answer": "Si tus cámaras no se sobrecalientan, grabar en 4K permite reencuadrar y corregir ligeros errores de composición manteniendo una exportación final muy nítida en 1080p o 4K."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-camaras-videopodcast-4k",
+    "mejores-webcams-4k-podcast-streaming",
+    "mejores-capturadoras-video-hdmi-videopodcast",
+    "sony-zv-e10-ii",
+    "mejores-microfonos-podcast",
+    "mejores-microfonos-inalambricos-solapa-podcast"
+  ]
+}

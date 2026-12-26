@@ -1,0 +1,166 @@
+{
+  "id": 172,
+  "slug": "evitar-fatiga-auditiva-edicion-grabacion-podcast",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "auriculares-monitorizacion",
+  "title": "Cómo Evitar la Fatiga Auditiva en Grabación y Edición Larga",
+  "metaDescription": "Nivel seguro de monitorización en dB SPL, pausas auditivas 50/10 y cómo la fatiga engaña tus decisiones de ecualización en agudos.",
+  "primaryKeyword": "como evitar fatiga auditiva editando podcast",
+  "secondaryKeywords": [
+    "como evitar fatiga auditiva editando podcast guia",
+    "como evitar fatiga auditiva editando podcast estudio podcast",
+    "auriculares monitorizacion"
+  ],
+  "searchIntentSummary": "Intención educativa y técnica paso a paso para resolver: como evitar fatiga auditiva editando podcast.",
+  "amazonBrandsModels": [],
+  "gearSpecBadge": {
+    "category": "Salud Auditiva y Precisión de Mezcla",
+    "connectivity": "Auriculares de estudio cerrados / abiertos y monitores de campo cercano",
+    "gainOrResolution": "Nivel seguro de trabajo: 70–75 dB SPL · Máximo 85 dB (8h)",
+    "idealRoom": "Sesiones de edición superiores a 60 minutos en DAW",
+    "keyAlert": "Subir el volumen por cansancio provoca mezclas apagadas y exceso de sibilancias en 4–8 kHz"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-20",
+  "publishedAt": "2027-02-20",
+  "updatedAt": "2027-02-20",
+  "readTime": "5 min de lectura",
+  "wordCount": 1006,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para evitar la fatiga auditiva al grabar o editar un podcast debes trabajar con un volumen de monitorización bajo-medio (entre 70 y 75 dB SPL, nivel de conversación normal), aplicar pausas obligatorias de 10 minutos cada 50 minutos de escucha (regla 50/10) y utilizar auriculares con respuesta equilibrada sin picos agresivos en agudos ni exceso de presión física en las almohadillas.",
+  "comparisonTable": {
+    "caption": "Límites de exposición sonora y su impacto en sesiones de edición de podcast",
+    "headers": [
+      "Nivel en dB SPL",
+      "Referencia cotidiana",
+      "Tiempo seguro continuo",
+      "Efecto en tus decisiones de mezcla"
+    ],
+    "rows": [
+      [
+        "65 – 75 dB SPL",
+        "Conversación tranquila en oficina",
+        "8+ horas (óptimo para editar)",
+        "Percepción estable de medios y sibilancias"
+      ],
+      [
+        "80 – 85 dB SPL",
+        "Tráfico urbano denso",
+        "Máximo 8 horas (NIOSH)",
+        "Aparece compresión auditiva tras 90 minutos"
+      ],
+      [
+        "90 – 95 dB SPL",
+        "Auriculares al 75–85 % de volumen",
+        "Menos de 1 a 2 horas",
+        "Sobreestimas graves y recortas demasiado los agudos"
+      ],
+      [
+        "100+ dB SPL",
+        "Auriculares al máximo en interfaz",
+        "Daño potencial en menos de 15 min",
+        "Acúfenos temporales y pérdida de claridad en 4 kHz"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Beyerdynamic DT 770 Pro (80 Ohm)",
+      "badge": "Comodidad Prolongada",
+      "bestFor": "Locutores y editores que pasan varias horas seguidas con auriculares cerrados puestos.",
+      "category": "Auriculares Cerrados de Estudio",
+      "connectivity": "Cable recto 3 m · Jack 3,5 mm + adaptador 6,35 mm",
+      "keySpecHighlight": "Almohadillas de terciopelo · 80 Ohm",
+      "priceRange": "139 € – 155 €",
+      "keySpecs": [
+        "Diseño circumaural cerrado que envuelve toda la oreja sin aplastar el cartílago",
+        "Almohadillas suaves de terciopelo (velour) transpirables y reemplazables",
+        "Impedancia de 80 Ohm compatible con la mayoría de interfaces de escritorio"
+      ],
+      "pros": [
+        "Evitan el sudor y el dolor de mandíbula en sesiones de 3 horas",
+        "Aíslan bien la voz durante la grabación sin filtrarse al micrófono"
+      ],
+      "cons": [
+        "Tienen un ligero realce en agudos (6–8 kHz) que conviene vigilar si editas a volumen alto"
+      ],
+      "analysis": "Gran parte de la fatiga al editar no es solo acústica sino física: almohadillas de polipiel rígidas que aprietan las gafas o recalientan el oído. El terciopelo de los DT 770 Pro permite trabajar más cómodo durante montajes largos.",
+      "queryES": "Beyerdynamic DT 770 Pro 80 Ohm",
+      "queryUS": "Beyerdynamic DT 770 Pro 80 Ohm"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-se-cansa-el-oido-al-editar",
+      "heading": "Por qué se fatiga el oído: física de la fatiga auditiva y efecto Fletcher-Munson",
+      "level": 2,
+      "paragraphs": [
+        "El oído humano posee un mecanismo de defensa llamado reflejo acústico: cuando te expones de forma continua a sonidos intensos o a frecuencias agudas mantenidas (como las sibilancias de una entrevista mal grabada), los pequeños músculos del oído medio se tensan para proteger la cóclea.",
+        "Ese mecanismo reduce tu sensibilidad temporalmente, sobre todo entre los 2 kHz y los 6 kHz, justo la zona donde vive la inteligibilidad de la palabra. Además, por las curvas de igual sonoridad (Fletcher-Munson), a medida que el oído se cansa percibes menos brillo y menos cuerpo, lo que te empuja inconscientemente a subir el potenciómetro de los auriculares cada veinte minutos."
+      ]
+    },
+    {
+      "id": "como-engana-la-fatiga-a-tu-ecualizacion",
+      "heading": "Cómo la fatiga auditiva arruina tu ecualización y de-essing",
+      "level": 2,
+      "paragraphs": [
+        "Editar cansado tiene una consecuencia directa en la calidad de tu podcast: tomas malas decisiones de mezcla. Cuando tu oído ha perdido sensibilidad en la zona alta tras dos horas limpiando respiraciones, empiezas a sentir que la voz suena apagada y subes el ecualizador en 5 kHz o quitas el de-esser.",
+        "Al día siguiente, con los oídos descansados, reproduces el episodio en el coche o en unos auriculares normales y descubres que las eses suenan estridentes y metálicas. Si notas que quieres subir el volumen para 'entender mejor' lo que estás editando, no necesitas más ganancia: necesitas parar diez minutos."
+      ],
+      "callout": {
+        "label": "Prueba del volumen bajo",
+        "text": "Comprueba tu mezcla final bajando el volumen al mínimo audible: si a ese nivel sigues entendiendo cada palabra de la voz principal por encima de la música de fondo, el equilibrio vocal es correcto."
+      }
+    },
+    {
+      "id": "regla-50-10-y-calibracion-spl",
+      "heading": "Protocolo práctico: regla 50/10 y calibración a 70–75 dB SPL",
+      "level": 2,
+      "paragraphs": [
+        "Fija un límite físico antes de empezar la sesión. Si trabajas con monitores de estudio, coloca un sonómetro (o una app calibrada en el móvil a la altura de tu cabeza) reproduciendo ruido rosa o un podcast de referencia y marca con un pequeño trozo de cinta la posición exacta del dial donde marca 72–75 dB SPL.",
+        "Con auriculares es más difícil medir los decibelios reales en el tímpano, pero sirve una prueba sencilla: debes poder escuchar chasquear tus dedos junto a la oreja por encima del audio que estás editando. Acompaña ese nivel moderado con la regla 50/10: cincuenta minutos de edición concentrada y diez minutos de silencio real sin cascos puestos."
+      ],
+      "bullets": [
+        "Activa un filtro paso alto (80–100 Hz) desde el principio para eliminar retumbes de mesa que agotan el oído sin aportar información.",
+        "Usa un de-esser suave antes de empezar a cortar silencios para no recibir cientos de 'eses' afiladas durante toda la tarde.",
+        "Alterna entre auriculares y altavoces de escritorio siempre que la habitación lo permita."
+      ]
+    },
+    {
+      "id": "elegir-auriculares-para-edicion-larga",
+      "heading": "Auriculares cerrados vs abiertos para sesiones de varias horas",
+      "level": 2,
+      "paragraphs": [
+        "Durante la grabación con micrófono abierto necesitas auriculares cerrados (como los Sony MDR-7506, Audio-Technica ATH-M50x o Beyerdynamic DT 770 Pro) para evitar que el sonido se cuele en la cápsula. Sin embargo, los auriculares cerrados sellan la presión del aire contra el tímpano y fatigan antes.",
+        "Si editas en un despacho silencioso sin nadie alrededor, unos auriculares abiertos (como los Sennheiser HD 600, HD 560S o Beyerdynamic DT 990 Pro) dejan escapar parte de la presión acústica, ventilan mucho mejor las orejas y permiten editar jornadas completas con mucha menor sensación de aturdimiento."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué me pitan los oídos después de editar un episodio de una hora?",
+      "answer": "El pitido temporal (acúfeno o tinnitus transitorio) indica que has superado el umbral seguro de volumen o que has estado expuesto a picos repetidos de frecuencias agudas sin limitador. Baja el volumen de monitorización de inmediato y descansa al menos 24 horas de auriculares."
+    },
+    {
+      "question": "¿Es mejor editar podcast con monitores de estudio o con auriculares?",
+      "answer": "Para limpiar ruidos de boca, clics y ediciones finas, los auriculares revelan antes los defectos. Para ajustar el volumen general y la ecualización sin fatigar el oído, unos monitores de estudio a 70–75 dB SPL resultan mucho más descansados."
+    },
+    {
+      "question": "¿La cancelación activa de ruido (ANC) ayuda a evitar la fatiga auditiva?",
+      "answer": "Solo si editas en un entorno ruidoso como un tren o una cafetería, porque evita que tengas que subir el volumen para tapar el ruido exterior. En una habitación tranquila no aporta ventaja acústica para mezclar."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-auriculares-estudio-podcast",
+    "audio-technica-ath-m50x",
+    "beyerdynamic-dt-770-pro",
+    "audio-technica-ath-m50x-vs-beyerdynamic-dt-770-pro",
+    "mejores-microfonos-podcast",
+    "mejores-microfonos-inalambricos-solapa-podcast"
+  ]
+}

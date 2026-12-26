@@ -1,0 +1,199 @@
+{
+  "id": 150,
+  "slug": "frecuencia-muestreo-44-1-khz-vs-48-khz-podcast",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "microfonos-podcast",
+  "title": "44.1 kHz vs 48 kHz y 16-bit vs 24-bit: Ajuste para Podcast",
+  "metaDescription": "Descubre por qué 48 kHz a 24 bits es el estándar correcto si publicas videopodcast en YouTube y Spotify, evitando desincronización de audio.",
+  "primaryKeyword": "44.1 khz vs 48 khz para podcast y video",
+  "secondaryKeywords": [
+    "44.1 khz vs 48 khz para podcast y video guia",
+    "44.1 khz vs 48 khz para podcast y video estudio podcast",
+    "microfonos podcast"
+  ],
+  "searchIntentSummary": "Intención educativa y técnica paso a paso para resolver: 44.1 khz vs 48 khz para podcast y video.",
+  "amazonBrandsModels": [],
+  "gearSpecBadge": {
+    "category": "Configuración Digital de Audio",
+    "connectivity": "Aplicable a interfaces USB-C, grabadoras SD, OBS y DAWs",
+    "gainOrResolution": "Estándar recomendado: 48 kHz / 24-bit (WAV)",
+    "idealRoom": "Cualquier podcast en audio o videopodcast para YouTube y Spotify",
+    "keyAlert": "Mezclar pistas de 44,1 kHz con vídeo a 48 kHz puede provocar desfase labial progresivo"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-09",
+  "publishedAt": "2027-02-09",
+  "updatedAt": "2027-02-09",
+  "readTime": "7 min de lectura",
+  "wordCount": 1389,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Configura siempre tu interfaz, grabadora y software de grabación a 48 kHz y 24 bits. Mientras 44,1 kHz es una herencia del antiguo CD de música, toda la industria del vídeo (cámaras, YouTube, Spotify Video, Premiere y DaVinci Resolve) trabaja de forma nativa a 48 kHz; igualar esta frecuencia evita conversiones innecesarias y desincronización entre boca y voz en episodios largos, mientras que los 24 bits te regalan un margen dinámico seguro para grabar sin miedo al ruido ni al recorte.",
+  "comparisonTable": {
+    "caption": "Comparativa práctica de formatos de grabación digital para podcast",
+    "headers": [
+      "Ajuste",
+      "Rango dinámico / Techo",
+      "Compatibilidad con vídeo",
+      "Recomendación en podcast"
+    ],
+    "rows": [
+      [
+        "44,1 kHz / 16-bit",
+        "96 dB",
+        "Requiere remuestreo en editores de vídeo",
+        "Solo si tu grabadora antigua no ofrece 24-bit/48 kHz"
+      ],
+      [
+        "48 kHz / 24-bit",
+        "144 dB",
+        "Nativa en cámaras, YouTube y Spotify",
+        "Estándar óptimo para audio y videopodcast"
+      ],
+      [
+        "96 kHz / 24-bit",
+        "144 dB",
+        "Nativa (múltiplo de 48 kHz), archivos el doble de pesados",
+        "Innecesario para voz hablada; útil en diseño sonoro"
+      ],
+      [
+        "48 kHz / 32-bit float",
+        "> 1.500 dB teóricos",
+        "Nativa en editores modernos (Premiere, DaVinci, Reaper)",
+        "Excelente en grabadoras portátiles sin operador"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Focusrite Scarlett 2i2 4th Gen",
+      "badge": "Estándar 48 kHz / 24-bit",
+      "bestFor": "Estudios de podcast de 1 o 2 micrófonos que buscan conversión limpia a 48 kHz y 24 bits sin desfase en vídeo.",
+      "category": "Interfaz de Audio USB-C (2 Entradas XLR)",
+      "connectivity": "USB-C · 2x XLR Mic · 2x TRS Balanceado · Auriculares",
+      "keySpecHighlight": "69 dB ganancia · 24-bit / hasta 192 kHz · Auto Gain",
+      "priceRange": "175 € – 205 €",
+      "keySpecs": [
+        "Conversores de 24 bits con rango dinámico de 120 dB y reloj interno estable a 48 kHz",
+        "Preamplificadores con 69 dB de ganancia limpia suficientes para dinámicos exigentes",
+        "Funciones Auto Gain y Clip Safe para evitar saturaciones durante conversaciones intensas"
+      ],
+      "pros": [
+        "Drivers sólidos en Windows y macOS que mantienen fija la frecuencia a 48 kHz sin saltos",
+        "Loopback integrado para grabar invitados remotos o música en pistas limpias"
+      ],
+      "cons": [
+        "Solo incluye dos entradas de micrófono; mesas de 3 o 4 personas requieren la 4i4 o una mesa mayor"
+      ],
+      "analysis": "La cuarta generación de la Focusrite Scarlett 2i2 ofrece un reloj digital estable a 48 kHz y 24 bits con margen de ganancia de sobra para micrófonos dinámicos de podcast. Su función Clip Safe protege la toma si un invitado ríe fuerte cerca de la cápsula.",
+      "queryES": "Focusrite Scarlett 2i2 4th Gen interfaz",
+      "queryUS": "Focusrite Scarlett 2i2 4th Gen"
+    },
+    {
+      "name": "Zoom H6essential",
+      "badge": "32-bit Float Sin Clippings",
+      "bestFor": "Podcasters itinerantes y entrevistas sin técnico que graban en 48 kHz / 32 bits flotantes directamente en tarjeta SD.",
+      "category": "Grabadora Multipista Portátil (6 Pistas)",
+      "connectivity": "4x Combo XLR/TRS · Cápsulas X/Y · USB-C (interfaz 32-bit)",
+      "keySpecHighlight": "32-bit float · 48 / 96 kHz · 4 entradas XLR",
+      "priceRange": "290 € – 340 €",
+      "keySpecs": [
+        "Grabación multipista de hasta 6 canales simultáneos en 32 bits flotantes a 48 kHz o 96 kHz",
+        "Cuatro entradas combo XLR/TRS con alimentación phantom +48V independiente",
+        "Funciona también como interfaz de audio USB-C conectada al ordenador"
+      ],
+      "pros": [
+        "Elimina por completo la preocupación por ajustar la ganancia antes de grabar",
+        "Sincronización fiable a 48 kHz para editar luego multicámara en Premiere o DaVinci Resolve"
+      ],
+      "cons": [
+        "Los archivos WAV en 32-bit float ocupan algo más de espacio en tarjeta SD que los de 24 bits"
+      ],
+      "analysis": "Tal como explicamos en la comparativa de formatos, los 32 bits flotantes a 48 kHz de la Zoom H6essential marcan la diferencia cuando grabas fuera del estudio sin operador. Puedes recuperar picos que habrían distorsionado en 16 o 24 bits manteniendo compatibilidad nativa con vídeo.",
+      "queryES": "Zoom H6essential grabadora 32 bit",
+      "queryUS": "Zoom H6essential 32-bit float recorder"
+    }
+  ],
+  "sections": [
+    {
+      "id": "que-es-frecuencia-muestreo",
+      "heading": "Qué es la frecuencia de muestreo (44,1 kHz vs 48 kHz) sin fórmulas",
+      "level": 2,
+      "paragraphs": [
+        "Cuando un micrófono convierte tu voz en electricidad analógica, la interfaz de audio toma miles de «fotografías» por segundo de esa onda para guardarla en el ordenador. A 44,1 kHz realiza 44.100 capturas cada segundo; a 48 kHz realiza 48.000.",
+        "Según el teorema de Nyquist, ambas frecuencias capturan con total fidelidad hasta los 20.000 Hz (el límite superior del oído humano). En una prueba a ciegas de voz hablada, nadie distingue un archivo grabado a 44,1 kHz de uno a 48 kHz. La diferencia real no está en cómo suenan por separado, sino en cómo conviven con el resto de tus herramientas."
+      ]
+    },
+    {
+      "id": "problema-441-en-videopodcast",
+      "heading": "El problema real de grabar a 44,1 kHz si publicas videopodcast",
+      "level": 2,
+      "paragraphs": [
+        "El formato 44,1 kHz nació en los años ochenta para encajar con los primeros discos compactos de audio. En cambio, todas las cámaras mirrorless, capturadoras HDMI, smartphones, televisores y plataformas de vídeo como YouTube trabajan por defecto a 48 kHz.",
+        "Si grabas el micrófono en Audacity o en una interfaz ajustada a 44,1 kHz y luego importas esa pista sobre el vídeo de tu cámara (que viene a 48 kHz), el editor tiene que remuestrear el audio sobre la marcha. En episodios de 45 o 60 minutos, una mínima discrepancia de reloj entre dispositivos suele provocar ese desfase progresivo en el que al principio la voz cuadra con los labios y al minuto 40 ya llega medio segundo tarde."
+      ],
+      "callout": {
+        "label": "Regla de oro del estudio",
+        "text": "Comprueba que la frecuencia de muestreo coincida en cuatro sitios a la vez: panel de sonido de Windows/Mac, driver de tu interfaz, proyecto de tu DAW/OBS y secuencia de tu editor de vídeo (todos en 48 kHz)."
+      }
+    },
+    {
+      "id": "profundidad-bits-16-vs-24",
+      "heading": "16-bit vs 24-bit: por qué la profundidad de bits sí cambia tu tranquilidad",
+      "level": 2,
+      "paragraphs": [
+        "Mientras la frecuencia de muestreo controla el tiempo (cuántas muestras por segundo), la profundidad de bits determina la precisión de volumen de cada muestra. Un archivo de 16 bits ofrece 96 dB de rango dinámico; uno de 24 bits ofrece 144 dB.",
+        "En una conversación real de podcast, un invitado puede pasar de hablar suave a soltar una carcajada fuerte. A 16 bits te ves obligado a grabar muy cerca del techo (0 dBFS) para no acercarte al piso de ruido digital, arriesgándote a saturar. A 24 bits puedes ajustar cómodamente tus niveles medios entre -18 dBFS y -12 dBFS sabiendo que tienes margen limpio de sobra arriba para evitar distorsiones y silencio absoluto abajo cuando subas el volumen al masterizar."
+      ]
+    },
+    {
+      "id": "que-pasa-con-96khz-y-32bit-float",
+      "heading": "¿Sirve de algo grabar un podcast a 96 kHz o en 32 bits flotantes?",
+      "level": 2,
+      "paragraphs": [
+        "Grabar voz hablada a 96 kHz o 192 kHz no aporta mejora audible en podcast: la voz humana apenas tiene energía útil por encima de los 12–14 kHz y, al exportar luego a MP3 o AAC para Spotify y Apple Podcasts, todo ese exceso ultrasónico se descarta. Solo duplicas el peso de los archivos y exiges más procesador al ordenador.",
+        "Los 32 bits flotantes (presentes en grabadoras como la Zoom H6essential o micrófonos como el Røde NT1 5th Gen), en cambio, sí tienen una utilidad práctica real en exteriores o grabaciones sin técnico: impiden que un pico imprevisto destruya la toma por recorte digital, aunque en un estudio controlado a 24 bits bien ajustado el resultado final tras mezclar es idéntico."
+      ]
+    },
+    {
+      "id": "ajustes-exactos-por-programa",
+      "heading": "Configuración exacta paso a paso en tus programas habituales",
+      "level": 2,
+      "paragraphs": [
+        "Dejar esta configuración fijada una sola vez te ahorrará problemas de sincronía y edición durante años. Revisa estos cuatro puntos en tu ordenador:",
+        "En Windows, entra en Panel de control de sonido > Propiedades del dispositivo de grabación > Opciones avanzadas y selecciona «24 bits, 48000 Hz». En macOS, abre «Configuración de Audio MIDI» y pon tanto la entrada como la salida de tu interfaz en «48.000 Hz / 24-bit entero». En OBS Studio ve a Ajustes > Audio > Frecuencia de muestreo: 48 kHz. Por último, exporta tu episodio final en MP3 a 128–192 kbps (mono para una sola voz o estéreo para música/varias pistas) o en WAV 48 kHz / 24-bit si lo subes dentro de un archivo de vídeo MP4."
+      ],
+      "bullets": [
+        "Grabación multipista en DAW (Reaper, Audition, Audacity): Proyecto a 48 kHz / 24-bit WAV.",
+        "Grabación directa en OBS o Riverside: Audio configurado a 48 kHz.",
+        "Exportación final solo audio (RSS): MP3 constante 128 kbps (mono) o 192 kbps (estéreo) normalizado a -16 LUFS."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Spotify o Apple Podcasts rechazan un episodio grabado a 48 kHz?",
+      "answer": "No. Tanto Spotify como Apple Podcasts, YouTube e Ivoox aceptan y procesan perfectamente audio a 48 kHz (de hecho, los sistemas de vídeo y streaming modernos prefieren 48 kHz)."
+    },
+    {
+      "question": "¿Cuánto ocupa una hora de podcast grabada a 48 kHz y 24 bits en WAV?",
+      "answer": "Una pista mono de 60 minutos a 48 kHz y 24 bits ocupa aproximadamente 495 MB (casi 1 GB si es estéreo). Para un podcast de cuatro pistas independientes durante una hora conviene tener al menos 2 GB libres por episodio antes de exportar a MP3."
+    },
+    {
+      "question": "¿Qué hago si un invitado remoto me envía su pista grabada a 44,1 kHz?",
+      "answer": "Importa su archivo en tu DAW configurado a 48 kHz permitiendo que el programa convierta la frecuencia de muestreo al importarlo. Si aun así notas un ligero desfase al final de una charla de una hora, usa la herramienta de estiramiento temporal suave o corta silencios para realinear."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-microfonos-podcast",
+    "shure-sm7b",
+    "shure-mv7-plus",
+    "rode-podmic-usb",
+    "mejores-microfonos-inalambricos-solapa-podcast",
+    "mejores-grabadoras-portatiles-podcast"
+  ]
+}

@@ -1,0 +1,272 @@
+{
+  "id": 99,
+  "slug": "elgato-wave-xlr",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "interfaces-mezcladoras-audio",
+  "title": "Elgato Wave XLR: Análisis 75 dB, Clipguard y Wave Link",
+  "metaDescription": "Analizamos la Elgato Wave XLR: 75 dB de ganancia silenciosa para SM7B, botón mute capacitivo, Clipguard y control total de mezclas en Wave Link.",
+  "primaryKeyword": "elgato wave xlr analisis",
+  "secondaryKeywords": [
+    "elgato wave xlr analisis amazon",
+    "elgato wave xlr analisis espana",
+    "elgato wave xlr analisis precio",
+    "interfaces mezcladoras audio"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product) orientada a comparar y elegir Elgato Wave XLR, Focusrite Scarlett Solo 4th Gen, Audient iD4 MKII en Amazon.",
+  "amazonBrandsModels": [
+    "Elgato Wave XLR",
+    "Focusrite Scarlett Solo 4th Gen",
+    "Audient iD4 MKII",
+    "RødeCaster Duo"
+  ],
+  "gearSpecBadge": {
+    "category": "Interfaz USB-C Monocanal para Creadores",
+    "connectivity": "1x XLR · USB-C · Salida Auriculares 3,5 mm",
+    "gainOrResolution": "75 dB ganancia ultra limpia · 24-bit / 96 kHz",
+    "idealRoom": "Podcasters en solitario, streamers y videollamadas en escritorio",
+    "keyAlert": "Solo tiene 1 entrada XLR y carece de salidas traseras para monitores de estudio"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-15",
+  "publishedAt": "2027-01-15",
+  "updatedAt": "2027-01-15",
+  "readTime": "9 min de lectura",
+  "wordCount": 1805,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La Elgato Wave XLR es una de las mejores interfaces USB-C de un solo canal para podcasters individuales y creadores en escritorio gracias a sus 75 dB de ganancia ultra silenciosa, suficientes para mover un Shure SM7B sin Cloudlifter. Suma tecnología antidistorsión Clipguard, botón de silencio capacitivo sin ruidos mecánicos y el mezclador virtual Wave Link con soporte VST.",
+  "comparisonTable": {
+    "caption": "Elgato Wave XLR frente a sus tres rivales directos en Amazon",
+    "headers": [
+      "Modelo",
+      "Ganancia máx. XLR",
+      "Salidas de monitor",
+      "Software / Mezclador",
+      "Enfoque ideal"
+    ],
+    "rows": [
+      [
+        "Elgato Wave XLR",
+        "75 dB",
+        "No (solo auriculares 3,5 mm)",
+        "Wave Link (9 canales + VST)",
+        "Podcast individual, streaming y voz en directo"
+      ],
+      [
+        "Focusrite Scarlett Solo 4th Gen",
+        "57 dB",
+        "Sí (2x TRS balanceadas)",
+        "Focusrite Control 2 + Modo Air",
+        "Músicos y podcasters con guitarra y monitores"
+      ],
+      [
+        "Audient iD4 MKII",
+        "58 dB",
+        "Sí (2x TRS + 2x auriculares)",
+        "Audient iD Mixer + Loopback",
+        "Grabación de voz cristalina y mezcla en estudio"
+      ],
+      [
+        "RødeCaster Duo",
+        "76 dB (2 canales)",
+        "Sí (2x TRS + 2x auriculares)",
+        "Consola táctil + microSD + APHEX",
+        "Estudio autónomo de 2 personas sin depender del PC"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Elgato Wave XLR",
+      "badge": "Producto Analizado",
+      "bestFor": "Locutores en solitario que usan micrófonos dinámicos exigentes y quieren mezclar música o invitados en Wave Link.",
+      "category": "Interfaz USB-C de Voz",
+      "connectivity": "USB-C, 1x XLR (+48V), 1x Auriculares 3,5 mm",
+      "keySpecHighlight": "75 dB de ganancia · Clipguard · Mute capacitivo",
+      "priceRange": "135 € – 165 €",
+      "keySpecs": [
+        "Previo de micrófono con hasta 75 dB de ganancia limpia y ruido equivalente de -130 dBV",
+        "Conversión de audio hasta 24-bit / 96 kHz y alimentación phantom +48V conmutable",
+        "Tecnología propietaria Clipguard que redirige picos de volumen para evitar saturación",
+        "Botón superior capacitivo para silenciar al instante y mezclador Wave Link con plugins VST"
+      ],
+      "pros": [
+        "Mueve micrófonos como el Shure SM7B o Røde PodMic sin preamplificadores externos",
+        "Wave Link permite enrutar navegador, Discord, música y micrófono en mezclas separadas",
+        "Botón mute táctil totalmente silencioso que no mete golpes mecánicos en la grabación"
+      ],
+      "cons": [
+        "Sin salidas balanceadas traseras para altavoces de estudio",
+        "Toma de auriculares trasera de 3,5 mm en lugar de jack frontal de 6,35 mm"
+      ],
+      "analysis": "La Elgato Wave XLR rompe con el diseño tradicional de las interfaces pensadas para músicos y se centra al 100 % en quien habla frente a un ordenador. Su cifra de 75 dB de ganancia limpia marca una diferencia real frente a rivales de precio similar que rondan los 57 o 58 dB: puedes conectar un micrófono dinámico de baja sensibilidad sin gastar en un activador en línea ni sufrir silbido de fondo. A nivel práctico, el dial multifunción frontal cambia entre ganancia, volumen de auriculares y mezcla entre tu voz y el PC, mientras el sensor capacitivo superior silencia el micrófono con un roce suave. El verdadero valor añadido está en Wave Link, incluido gratis con el hardware, que crea hasta nueve canales virtuales y aplica ecualizadores, compresores o puertas de ruido VST en tiempo real antes de enviar la señal a OBS, Riverside o Zoom.",
+      "queryES": "Elgato Wave XLR interfaz microfono",
+      "queryUS": "Elgato Wave XLR audio interface"
+    },
+    {
+      "name": "Focusrite Scarlett Solo 4th Gen",
+      "badge": "Alternativa Musical",
+      "bestFor": "Creadores que además de podcasting graban guitarra o teclados y usan monitores de estudio.",
+      "category": "Interfaz de Estudio USB-C",
+      "connectivity": "USB-C, 1x XLR, 1x Instrumento, 2x Línea TRS, Auriculares",
+      "keySpecHighlight": "57 dB ganancia · Modo Air · Salidas de monitor",
+      "priceRange": "125 € – 145 €",
+      "keySpecs": [
+        "Previo de cuarta generación con 57 dB de ganancia y modo Air analógico",
+        "Conversión de alta resolución hasta 24-bit / 192 kHz",
+        "Entrada dedicada Hi-Z para guitarra y salidas traseras TRS para altavoces",
+        "Loopback integrado para capturar audio del sistema"
+      ],
+      "pros": [
+        "Incluye salidas balanceadas para monitores y toma frontal de auriculares de 6,35 mm",
+        "Excelente rango dinámico si grabas instrumentos musicales"
+      ],
+      "cons": [
+        "Sus 57 dB se quedan cortos para un Shure SM7B sin activador externo",
+        "No tiene mezclador virtual multicapa tan completo como Wave Link"
+      ],
+      "analysis": "La Focusrite Scarlett Solo de cuarta generación cuesta casi lo mismo que la Wave XLR, pero apunta a otro perfil. Gana claramente si tienes altavoces de estudio en el escritorio o tocas la guitarra; sin embargo, para voz pura con micrófonos dinámicos exigentes, sus 57 dB de ganancia te obligarán a subir el dial casi al máximo o comprar un preamplificador adicional.",
+      "queryES": "Focusrite Scarlett Solo 4th Gen interfaz",
+      "queryUS": "Focusrite Scarlett Solo 4th Gen audio interface"
+    },
+    {
+      "name": "Audient iD4 MKII",
+      "badge": "Alternativa Audiofilo",
+      "bestFor": "Locutores que buscan sonido de consola analógica, doble salida de auriculares y alta fidelidad.",
+      "category": "Interfaz de Estudio USB-C",
+      "connectivity": "USB-C, 1x XLR, 1x JFET Instrumento, 2x Auriculares, 2x TRS",
+      "keySpecHighlight": "Previo Audient Clase A · 58 dB · Dual Auriculares",
+      "priceRange": "140 € – 165 €",
+      "keySpecs": [
+        "Previo de micrófono discreto Clase A heredado de consolas ASP8024-HE",
+        "Doble salida de auriculares simultánea (6,35 mm y 3,5 mm)",
+        "Rueda ScrollControl que permite ajustar parámetros en pantalla",
+        "Loopback sencillo integrado en los drivers oficiales"
+      ],
+      "pros": [
+        "Chasis totalmente metálico con una calidad de audio muy limpia y natural",
+        "Permite conectar dos pares de auriculares al mismo tiempo"
+      ],
+      "cons": [
+        "58 dB de ganancia: justa para dinámicos muy duros sin booster",
+        "Carece de sistema integrado tipo Clipguard o mute capacitivo instantáneo"
+      ],
+      "analysis": "La Audient iD4 MKII destaca por la transparencia de su previo Clase A y por ofrecer salidas para dos auriculares y monitores de estudio en un cuerpo metálico robusto. Frente a la Wave XLR, pierde en potencia bruta para micrófonos de baja sensibilidad (58 dB frente a 75 dB) y en flexibilidad de enrutamiento virtual para directos.",
+      "queryES": "Audient iD4 MKII interfaz audio",
+      "queryUS": "Audient iD4 MKII audio interface"
+    },
+    {
+      "name": "RødeCaster Duo",
+      "badge": "Alternativa 2 Voces Pro",
+      "bestFor": "Podcasters que graban con dos micrófonos XLR, quieren pads de sonido y respaldo en microSD.",
+      "category": "Consola Autónoma de Podcast",
+      "connectivity": "Dual USB-C, 2x XLR/TRS, Bluetooth, microSD, 2x Auriculares",
+      "keySpecHighlight": "76 dB Revolution · Grabación sin ordenador",
+      "priceRange": "480 € – 540 €",
+      "keySpecs": [
+        "Dos previos Revolution de ultra bajo ruido con 76 dB de ganancia",
+        "Grabación multipista directa en tarjeta microSD sin ordenador",
+        "Procesamiento DSP APHEX integrado y 6 pads SMART programables"
+      ],
+      "pros": [
+        "Admite dos locutores presenciales, llamadas Bluetooth y grabación autónoma",
+        "Procesado de voz por hardware sin consumir CPU del ordenador"
+      ],
+      "cons": [
+        "Cuesta más del triple que la Elgato Wave XLR",
+        "Demasiado grande y compleja si siempre grabas solo frente al PC"
+      ],
+      "analysis": "La RødeCaster Duo es el salto lógico si pasas de grabar solo a entrevistar en estudio con dos micrófonos y necesitas independencia del ordenador. Pero si tu formato es individual o entrevistas remotas por internet, la Elgato Wave XLR te da prácticamente la misma reserva de ganancia (75 dB vs 76 dB) por menos de un tercio del precio.",
+      "queryES": "RodeCaster Duo consola podcast",
+      "queryUS": "RodeCaster Duo audio production studio"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diseno-y-ergonomia-wave-xlr",
+      "heading": "Diseño compacto, dial multifunción y placas intercambiables",
+      "level": 2,
+      "paragraphs": [
+        "La Elgato Wave XLR adopta un formato vertical inclinado pensado para vivir junto al teclado o bajo la pantalla sin robar espacio de escritorio. Todas las conexiones —el puerto XLR, la toma USB-C y la salida de auriculares de 3,5 mm— salen por la parte trasera, manteniendo el frontal limpio y sin cables colgando hacia ti.",
+        "En la cara delantera preside una rueda giratoria de gran tamaño rodeada de un anillo LED blanco y azul. Al pulsarla alternas rápidamente entre tres funciones: ajustar la ganancia del micrófono, regular el volumen de tus auriculares o equilibrar la mezcla de monitorización directa (Mic/PC Mix) para oír tu voz sin latencia frente al audio del ordenador."
+      ]
+    },
+    {
+      "id": "previo-75db-y-sm7b",
+      "heading": "Previo de 75 dB: rendimiento real con Shure SM7B y micrófonos dinámicos",
+      "level": 2,
+      "paragraphs": [
+        "El argumento técnico más fuerte de la Wave XLR frente a interfaces clásicas de 150 euros es su previo de hasta 75 dB de ganancia limpia con un ruido equivalente de entrada de -130 dBV. Mientras las interfaces musicales económicas suelen tocar techo entre 55 y 60 dB, aquí tienes reserva de sobra para micrófonos dinámicos duros como el Shure SM7B, el Electro-Voice RE20 o el Røde PodMic.",
+        "En uso real, un SM7B situado a unos 10 cm de la boca alcanza niveles saludables de grabación alrededor del 75 % al 80 % del recorrido en Wave Link, sin necesidad de intercalar un Cloudlifter ni un FetHead. Eso supone un ahorro inmediato de entre 90 y 150 euros en accesorios externos."
+      ],
+      "callout": {
+        "label": "Precaución con el +48V",
+        "text": "La alimentación phantom +48V se activa manteniendo pulsado el dial durante dos segundos; cuenta con encendido suave para proteger micrófonos de condensador y evitar chasquidos."
+      }
+    },
+    {
+      "id": "clipguard-y-mute-capacitivo",
+      "heading": "Clipguard y botón de silencio capacitivo: seguro de vida en directo",
+      "level": 2,
+      "paragraphs": [
+        "En la parte superior del chasis se esconde un sensor capacitivo que silencia el micrófono al instante con un simple toque de dedo, iluminando el anillo frontal en rojo. Al no existir un interruptor mecánico con muelle, jamás se cuela un clic o golpe seco en la pista cuando toses o bebes agua.",
+        "Por debajo funciona Clipguard, una arquitectura de doble ruta de señal heredada de los micrófonos Wave. Si en mitad de una risa o una reacción espontánea superas el techo digital, el circuito desvía el pico a una segunda ruta de menor ganancia en milisegundos, evitando la distorsión áspera típica del recorte digital (clipping)."
+      ]
+    },
+    {
+      "id": "software-wave-link-y-vst",
+      "heading": "Wave Link: enrutamiento de 9 canales y plugins VST en tiempo real",
+      "level": 2,
+      "paragraphs": [
+        "El hardware por sí solo ya es competitivo, pero Wave Link convierte a la Wave XLR en una pequeña consola virtual para Windows y macOS. Te permite separar fuentes —navegador, Discord o Riverside, música de fondo, efectos y tu micrófono— en canales independientes y crear dos mezclas distintas: una para tus auriculares y otra para lo que escucha la audiencia o se graba en OBS.",
+        "Además, soporta plugins de audio VST2 y VST3 directamente sobre la pista del micrófono. Puedes cargar un filtro paso alto, una puerta de ruido y un compresor ligero (como los gratuitos de Elgato Marketplace o FabFilter) para que tu voz salga ya pulida en videollamadas, directos o grabaciones rápidas sin pasar por un DAW pesado."
+      ],
+      "bullets": [
+        "Filtro paso alto seleccionable (80 Hz o 120 Hz) integrado en hardware para cortar vibraciones del brazo.",
+        "Baja latencia de monitorización directa ajustable desde la propia rueda frontal."
+      ]
+    },
+    {
+      "id": "limitaciones-y-para-quien-es",
+      "heading": "Limitaciones reales: cuándo NO deberías comprar la Wave XLR",
+      "level": 2,
+      "paragraphs": [
+        "Ninguna interfaz vale para todo. La Elgato Wave XLR solo tiene una entrada XLR, por lo que queda descartada si grabas entrevistas presenciales con dos micrófonos en la misma habitación. Tampoco dispone de salidas traseras balanceadas (TRS) para conectar altavoces monitores de estudio ni entrada de instrumento Hi-Z para guitarras.",
+        "Igualmente, aunque es compatible con sistemas plug-and-play para tareas básicas, dependes de un ordenador con Windows o macOS para aprovechar Wave Link y los efectos VST; no graba en tarjeta SD de forma autónoma."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Veredicto de compra: ¿Elgato Wave XLR o interfaz tradicional?",
+    "paragraphs": [
+      "Si grabas tu podcast en solitario o haces entrevistas por internet desde el ordenador y quieres usar un micrófono XLR serio —especialmente un dinámico de baja sensibilidad—, la Elgato Wave XLR ofrece la mejor relación entre potencia de previo, ergonomía y control de software por debajo de los 170 euros.",
+      "Solo te conviene mirar alternativas como la Audient iD4 MKII o la Focusrite Scarlett Solo 4th Gen si escuchas tus mezclas por monitores de estudio externos, grabas instrumentos musicales o necesitas dos tomas de auriculares. Y si ya sabes que habrá un segundo invitado presencial en la mesa, da el salto directamente a una interfaz de dos canales como la Focusrite Vocaster Two."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿La Elgato Wave XLR puede mover un Shure SM7B sin Cloudlifter?",
+      "answer": "Sí. Sus 75 dB de ganancia limpia con bajo ruido propio permiten alimentar directamente el Shure SM7B o el Røde PodMic sin necesidad de amplificadores en línea externos."
+    },
+    {
+      "question": "¿Funciona con micrófonos de condensador que necesitan +48V?",
+      "answer": "Sí. Incluye alimentación phantom de +48V activable desde el panel frontal o desde Wave Link, compatible con cualquier micrófono de condensador XLR de estudio."
+    },
+    {
+      "question": "¿Necesito tener Stream Deck para usar la Wave XLR?",
+      "answer": "No. La interfaz funciona de forma independiente con su rueda frontal y el software gratuito Wave Link; Stream Deck solo añade accesos físicos extra si quieres controlar volúmenes o efectos con botones."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-interfaces-audio-podcast",
+    "mejores-consolas-mezcladoras-podcast",
+    "que-es-funcion-loopback-interfaz-audio",
+    "grabacion-multipista-vs-estereo-podcast",
+    "mejores-microfonos-podcast",
+    "mejores-microfonos-inalambricos-solapa-podcast"
+  ]
+}

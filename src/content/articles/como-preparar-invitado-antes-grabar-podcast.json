@@ -1,0 +1,201 @@
+{
+  "id": 128,
+  "slug": "como-preparar-invitado-antes-grabar-podcast",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "microfonos-inalambricos-grabadoras",
+  "title": "Guía para Preparar a tu Invitado Antes de Grabar un Podcast",
+  "metaDescription": "Plantilla de correo y prueba técnica de 3 minutos (auriculares obligatorios, luz frontal, cierre de pestañas) para que cualquier invitado suene bien.",
+  "primaryKeyword": "guia preparar invitado podcast remoto presencial",
+  "secondaryKeywords": [
+    "guia preparar invitado podcast remoto presencial guia",
+    "guia preparar invitado podcast remoto presencial estudio podcast",
+    "microfonos inalambricos grabadoras"
+  ],
+  "searchIntentSummary": "Intención educativa y técnica paso a paso para resolver: guia preparar invitado podcast remoto presencial.",
+  "amazonBrandsModels": [],
+  "gearSpecBadge": {
+    "category": "Protocolo Pre-Grabación (Remoto y Presencial)",
+    "connectivity": "Riverside / Zencastr / Chrome · Estudio XLR",
+    "gainOrResolution": "Prueba técnica de 3 min · Niveles -12 a -6 dBFS",
+    "idealRoom": "Habitaciones silenciosas con cortinas y luz frontal para invitado remoto",
+    "keyAlert": "Prohibido grabar en remoto sin auriculares: el retorno por altavoz arruina la mezcla"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-29",
+  "publishedAt": "2027-01-29",
+  "updatedAt": "2027-01-29",
+  "readTime": "7 min de lectura",
+  "wordCount": 1376,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La mejor forma de asegurar que un invitado suene y luzca profesional sin tener conocimientos técnicos es enviarle un correo breve 48 horas antes con cinco reglas claras (auriculares con cable obligatorios, habitación con tela o cortinas, luz frente a la cara, ordenador enchufado y navegador Chrome limpio) y dedicar los primeros 3 minutos de la llamada a una prueba rápida de nivel y encuadre antes de empezar la entrevista.",
+  "comparisonTable": {
+    "caption": "Diferencias críticas entre preparar a un invitado remoto y a uno presencial",
+    "headers": [
+      "Aspecto a controlar",
+      "Invitado Remoto (Riverside / Zencastr)",
+      "Invitado Presencial en Estudio"
+    ],
+    "rows": [
+      [
+        "Auriculares",
+        "Obligatorios (preferiblemente con cable para evitar latencia)",
+        "Recomendables cerrados para controlar distancia y volumen"
+      ],
+      [
+        "Micrófono",
+        "Usar el mejor micro USB o manos libres con cable disponible",
+        "Ya calibrado en tu interfaz; explicar postura a 10 cm"
+      ],
+      [
+        "Iluminación y cámara",
+        "Ventana o lámpara frente a la cara, cámara a altura de ojos",
+        "Ajustada previamente por ti antes de que llegue"
+      ],
+      [
+        "Interferencias digitales",
+        "Cerrar pestañas, VPN, Dropbox y modo No Molestar",
+        "Móvil en modo avión lejos de cables XLR y transmisores"
+      ],
+      [
+        "Respaldo de seguridad",
+        "Grabación local en navegador + pista local de tu micro",
+        "Grabación multipista en DAW + tarjeta SD si usas consola"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Audio-Technica ATH-M20x",
+      "badge": "Auricular Cerrado para Invitados",
+      "bestFor": "Estudios presenciales que necesitan auriculares cómodos, económicos y sin fugas hacia el micrófono.",
+      "category": "Auriculares de Estudio Cerrados",
+      "connectivity": "Cable 3 m · Jack 3,5 mm + adaptador 6,35 mm",
+      "keySpecHighlight": "Diseño cerrado circumaural · Cero fugas",
+      "priceRange": "48 € – 59 €",
+      "keySpecs": [
+        "Transductores de 40 mm con imanes de neodimio y bobina de aluminio recubierta de cobre",
+        "Diseño cerrado alrededor de la oreja que aísla la señal de retorno",
+        "Cable recto de 3 metros de un solo lado para moverse sin enredos",
+        "Respuesta equilibrada de 15 Hz a 20 kHz con impedancia de 47 ohmios"
+      ],
+      "pros": [
+        "Evitan que el clic o tu voz se filtren desde los auriculares al micrófono del invitado",
+        "Precio muy accesible para equipar un estudio de 2 a 4 sillas"
+      ],
+      "cons": [
+        "El cable largo de 3 metros conviene recogerlo con una brida de velcro sobre la mesa"
+      ],
+      "analysis": "Tener un par de auriculares cerrados como los Audio-Technica ATH-M20x listos en la silla del invitado resuelve dos problemas de golpe: elimina el sangrado de monitorización en micrófonos sensibles y hace que el invitado escuche de inmediato si se aleja demasiado de la cápsula.",
+      "queryES": "Audio-Technica ATH-M20x auriculares estudio",
+      "queryUS": "Audio-Technica ATH-M20x studio headphones"
+    },
+    {
+      "name": "Samson Q2U",
+      "badge": "Kit Recomendable para Invitados Frecuentes",
+      "bestFor": "Colaboradores habituales o invitados clave a los que quieres enviar o recomendar un micro económico infalible.",
+      "category": "Micrófono Dinámico Híbrido USB/XLR",
+      "connectivity": "USB y XLR + salida auriculares 3,5 mm",
+      "keySpecHighlight": "Plug & Play USB · Cápsula dinámica",
+      "priceRange": "65 € – 80 €",
+      "keySpecs": [
+        "Cápsula dinámica cardioide que rechaza el eco de habitaciones domésticas",
+        "Salidas simultáneas USB y XLR con toma directa de auriculares sin latencia",
+        "Incluye cable USB, cable XLR, trípode de mesa y pinza",
+        "Compatible con Windows, macOS e iPad sin instalar drivers"
+      ],
+      "pros": [
+        "Cualquier persona no técnica lo conecta por USB en treinta segundos y suena como en estudio",
+        "Incluye todo lo necesario en la caja para grabar al instante"
+      ],
+      "cons": [
+        "El trípode incluido es bajo: conviene apoyar el micro sobre un par de libros"
+      ],
+      "analysis": "Si grabas temporadas con copresentadores remotos o invitados estratégicos sin equipo propio, enviarles un Samson Q2U transforma por completo la calidad de tu podcast frente al micrófono integrado de un portátil o unos AirPods.",
+      "queryES": "Samson Q2U microfono usb xlr",
+      "queryUS": "Samson Q2U USB XLR dynamic microphone"
+    }
+  ],
+  "sections": [
+    {
+      "id": "correo-previo-48-horas",
+      "heading": "El correo previo de 48 horas (con plantilla lista para copiar)",
+      "level": 2,
+      "paragraphs": [
+        "El 90 % de los desastres técnicos con invitados ocurren porque la persona descubre cinco minutos antes de grabar que necesita auriculares o que su enlace no abre en Safari. Enviar un correo corto y amable dos días antes —y un recordatorio el mismo día— evita tensiones y ahorra media hora de edición posterior.",
+        "Incluye siempre estos cinco puntos con lenguaje claro para no expertos: usar auriculares con cable (aunque sean los del móvil), sentarse en una habitación pequeña con cortinas o alfombra, colocarse frente a una ventana o lámpara (nunca de espaldas a la luz), entrar desde Google Chrome o Edge actualizado en un ordenador enchufado a la corriente, y tener el enlace directo de la sala sin contraseñas."
+      ],
+      "callout": {
+        "label": "Plantilla breve para enviar por email",
+        "text": "«Para que tu voz se escuche genial: 1) Usa auriculares con cable si tienes; 2) Siéntate en un cuarto silencioso con luz delante de la cara; 3) Entra desde Google Chrome en tu ordenador con el cargador conectado y cierra otras pestañas. Nos vemos 5 minutos antes para probar sonido»."
+      }
+    },
+    {
+      "id": "auriculares-y-eco-remoto",
+      "heading": "Auriculares obligatorios y cómo evitar el eco en grabaciones remotas",
+      "level": 2,
+      "paragraphs": [
+        "Si un invitado entra sin auriculares usando los altavoces de su portátil, tu voz saldrá por su altavoz y volverá a entrar por su micrófono. Aunque plataformas como Riverside o Zoom aplican cancelación de eco por software, ese algoritmo recorta frecuencias y provoca cortes metálicos cada vez que ambos os reís o os pisáis al hablar.",
+        "Pide siempre auriculares con cable conectados al ordenador o al micrófono USB. Si el invitado solo tiene auriculares Bluetooth (como AirPods), utilízalos únicamente para escuchar y asegúrate de seleccionar un micrófono externo o el del portátil como entrada de audio, porque el perfil manos libres Bluetooth comprime la voz a calidad telefónica de 16 kHz."
+      ]
+    },
+    {
+      "id": "encuadre-e-iluminacion-60-segundos",
+      "heading": "Encuadre e iluminación en 60 segundos para videopodcast",
+      "level": 2,
+      "paragraphs": [
+        "No hace falta que tu invitado tenga focos de estudio. Basta con pedirle que gire el escritorio para mirar hacia una ventana o que coloque una lámpara de mesa detrás del monitor apuntando hacia su rostro (o rebotada en la pared frontal). Si tiene la ventana detrás, su cara saldrá oscura y la webcam quemará el fondo.",
+        "El segundo ajuste rápido es la altura de la cámara: pídele que coloque dos o tres libros gruesos bajo el portátil para que la lente quede a la altura de sus ojos. Ese simple gesto elimina el plano contrapicado desde el techo y hace que la conversación en vídeo parezca mucho más cercana y profesional."
+      ]
+    },
+    {
+      "id": "prueba-tecnica-de-3-minutos",
+      "heading": "La prueba técnica de 3 minutos antes de pulsar grabar",
+      "level": 2,
+      "paragraphs": [
+        "Reserva los tres primeros minutos de la sesión para validar cuatro puntos antes de charlar sobre el tema del episodio. Pide al invitado que cierre Dropbox, Google Drive, clientes de torrent, notificaciones de WhatsApp Web y cualquier pestaña pesada que pueda provocar tirones de CPU o pitidos durante la grabación.",
+        "Verifica en tu panel que la plataforma está leyendo el micrófono correcto (es muy frecuente que Chrome seleccione por defecto el micro de la webcam en lugar del micro USB), pídele que hable diez segundos con su tono natural para comprobar que no satura y, si grabas en plataforma remota, espera a que la subida de archivos alcance el 100 % al despediros antes de cerrar la pestaña."
+      ],
+      "bullets": [
+        "Confirma que el dispositivo de entrada en Riverside/Zencastr es el micrófono deseado.",
+        "Comprueba que no hay ventiladores, aire acondicionado ni ventanas abiertas.",
+        "Recuerda al invitado no cerrar el navegador hasta que finalice la subida local al terminar."
+      ]
+    },
+    {
+      "id": "preparacion-invitado-presencial",
+      "heading": "Si el invitado viene a tu estudio: los 4 detalles presenciales",
+      "level": 2,
+      "paragraphs": [
+        "Cuando la entrevista es cara a cara, la responsabilidad técnica pasa íntegramente a ti. Ajusta la altura del brazo articulado y la silla antes de que entre, de modo que el micrófono apunte ligeramente hacia la comisura de su boca (a unos 10 cm) para evitar golpes de aire y dejarle ver tu cara sin obstáculos.",
+        "Deja un vaso de agua sin gas a su alcance —el café y las bebidas azucaradas generan chasquidos secos en la boca—, pídele que ponga el móvil en modo avión y lo deje fuera de la mesa (lejos de cables XLR para evitar zumbidos GSM), y explícale en diez segundos que no hace falta acercarse al micro como si fuera un escenario: basta con mantener una postura relajada."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Qué hago si mi invitado remoto no tiene auriculares a mano al empezar?",
+      "answer": "Si es imposible conseguir unos auriculares, pídele que baje el volumen de sus altavoces al mínimo audible, activa la cancelación de eco en la plataforma de grabación y evita interrumpirle mientras habla para que los algoritmos no corten su frase."
+    },
+    {
+      "question": "¿Es mejor grabar en Riverside con el móvil del invitado o con su portátil?",
+      "answer": "Si el portátil tiene una webcam antigua de 480p y muy mal micrófono, usar la aplicación móvil de Riverside o SquadCast con el teléfono apoyado en horizontal frente a una ventana suele ofrecer mejor vídeo 1080p y mejor audio que un ordenador viejo."
+    },
+    {
+      "question": "¿Cómo evito que un invitado presencial se aleje del micrófono durante la charla?",
+      "answer": "Coloca los auriculares cerrados en su cabeza con un retorno cómodo de su propia voz: en cuanto se aparte de la cápsula notará al instante que se escucha más bajo y volverá de forma natural a la distancia correcta."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-microfonos-inalambricos-solapa-podcast",
+    "mejores-grabadoras-portatiles-podcast",
+    "dji-mic-2",
+    "rode-wireless-pro",
+    "mejores-microfonos-podcast",
+    "mejores-interfaces-audio-podcast"
+  ]
+}

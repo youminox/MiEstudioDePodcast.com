@@ -1,0 +1,216 @@
+{
+  "id": 257,
+  "slug": "focusrite-scarlett-solo-vs-audient-id4",
+  "type": "transactional",
+  "transactionalSubtype": "vs-comparison",
+  "cluster": "interfaces-mezcladoras-audio",
+  "title": "Focusrite Scarlett Solo 4ª Gen vs Audient iD4 MKII",
+  "metaDescription": "Duelo de interfaces para 1 creador: ganancia de previos, ruido EIN, salidas de auriculares, Loopback y facilidad de configuración.",
+  "primaryKeyword": "focusrite scarlett solo vs audient id4 mkii",
+  "secondaryKeywords": [
+    "focusrite scarlett solo vs audient id4 mkii amazon",
+    "focusrite scarlett solo vs audient id4 mkii espana",
+    "focusrite scarlett solo vs audient id4 mkii precio",
+    "interfaces mezcladoras audio"
+  ],
+  "searchIntentSummary": "Intención comercial (vs-comparison) orientada a comparar y elegir Focusrite Scarlett Solo 4th Gen, Audient iD4 MKII en Amazon.",
+  "amazonBrandsModels": [
+    "Focusrite Scarlett Solo 4th Gen",
+    "Audient iD4 MKII"
+  ],
+  "gearSpecBadge": {
+    "category": "Comparativa Interfaces 1 Micrófono USB-C",
+    "connectivity": "1x XLR + 1x Instrumento · USB-C · Salida Monitores",
+    "gainOrResolution": "Scarlett Solo: 57 dB · Audient iD4 MKII: 58 dB (EIN -129 dBu)",
+    "idealRoom": "Podcasters en solitario, locutores y streamers de escritorio",
+    "keyAlert": "Ninguna supera los 60 dB: con Shure SM7B ambos modelos agradecen un preamplificador en línea"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-04",
+  "publishedAt": "2027-04-04",
+  "updatedAt": "2027-04-04",
+  "readTime": "8 min de lectura",
+  "wordCount": 1551,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Entre la Focusrite Scarlett Solo 4ª Gen y la Audient iD4 MKII, la Audient iD4 MKII ofrece un previo de consola más silencioso (EIN de -129 dBu), doble salida de auriculares (6,35 mm y 3,5 mm) y rueda ScrollControl, mientras que la Scarlett Solo 4ª Gen gana en facilidad de uso inicial, ganancia con medidores LED visibles y un Loopback muy intuitivo. Para voces exigentes y auriculares de alta impedancia vence Audient; para principiantes que priorizan simplicidad, Focusrite.",
+  "comparisonTable": {
+    "caption": "Focusrite Scarlett Solo 4th Gen frente a Audient iD4 MKII cara a cara",
+    "headers": [
+      "Especificación",
+      "Focusrite Scarlett Solo 4ª Gen",
+      "Audient iD4 MKII"
+    ],
+    "rows": [
+      [
+        "Ganancia de previo XLR",
+        "57 dB",
+        "58 dB"
+      ],
+      [
+        "Ruido propio (EIN)",
+        "-127 dBu",
+        "-129 dBu"
+      ],
+      [
+        "Salidas de auriculares",
+        "1x 6,35 mm",
+        "2x simultáneas (6,35 mm + 3,5 mm)"
+      ],
+      [
+        "Potencia de auriculares",
+        "Buena hasta ~200 ohmios",
+        "Muy alta (mueve 250–600 ohmios sin problema)"
+      ],
+      [
+        "Función Loopback",
+        "Sí (Focusrite Control 2)",
+        "Sí (Audient iD Mixer)"
+      ],
+      [
+        "Modo especial vocal / mezcla",
+        "Modo Air (Presence + Drive)",
+        "ScrollControl + botón Dim/Mute de monitores"
+      ],
+      [
+        "Ubicación del puerto XLR",
+        "Trasero (escritorio limpio)",
+        "Trasero"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Audient iD4 MKII",
+      "badge": "Mejor Calidad de Previo y Auriculares",
+      "bestFor": "Locutores en solitario que usan micrófonos dinámicos o condensadores exigentes y auriculares de 250 ohmios.",
+      "category": "Interfaz de Audio USB-C 2x2",
+      "connectivity": "USB-C, 1x Combo XLR/TRS, 1x JFET Instrumento, Dual Auriculares",
+      "keySpecHighlight": "58 dB ganancia · EIN -129 dBu · Dual Jack auriculares",
+      "priceRange": "135 € – 160 €",
+      "keySpecs": [
+        "Previo de micrófono clase A heredado de las consolas Audient ASP8024-HE con 58 dB de ganancia",
+        "Conversores de 24-bit / 96 kHz con 126 dB de rango dinámico en salida",
+        "Doble toma frontal de auriculares (6,35 mm y 3,5 mm) capaz de mover hasta 600 ohmios",
+        "Mezclador de monitorización directa sin latencia y Loopback integrado"
+      ],
+      "pros": [
+        "Piso de ruido extremadamente bajo (-129 dBu) incluso al subir la ganancia cerca del máximo",
+        "Amplificador de auriculares sobrado para modelos de 250 ohmios como el Beyerdynamic DT 770 Pro",
+        "Rueda principal gigante metálica con modo ScrollControl para manejar parámetros en tu DAW"
+      ],
+      "cons": [
+        "Solo entrega 58 dB: con un Shure SM7B muy alejado sigue necesitando empujar en edición o usar activador",
+        "La medición LED por segmentos es menos visual a distancia que los halos de Focusrite"
+      ],
+      "analysis": "La Audient iD4 MKII destaca por montar exactamente el mismo diseño discreto de previo de micrófono que la marca utiliza en sus mesas de estudio profesionales de gran formato. Al grabar voz hablada con un dinámico exigente como un Røde PodMic o un Electro-Voice RE320, esa diferencia de 2 dB en suelo de ruido respecto a la competencia permite subir más el potenciómetro antes de escuchar silbido. Además, contar con dos conectores de auriculares activos a la vez —uno grande y otro minijack— resulta comodísimo si alternas entre cascos de estudio e IEMs o si alguna vez quieres conectar un segundo par para comprobar el audio.",
+      "queryES": "Audient iD4 MKII interfaz audio",
+      "queryUS": "Audient iD4 MKII audio interface"
+    },
+    {
+      "name": "Focusrite Scarlett Solo 4th Gen",
+      "badge": "Más Sencilla para Empezar",
+      "bestFor": "Creadores que buscan configuración guiada, halos LED anticlip y el modo Air para dar brillo a voces oscuras.",
+      "category": "Interfaz de Audio USB-C 2x2",
+      "connectivity": "USB-C, 1x XLR trasero, 1x Instrumento TRS frontal, 1x Auriculares",
+      "keySpecHighlight": "57 dB ganancia · Modo Air · Easy Start",
+      "priceRange": "125 € – 149 €",
+      "keySpecs": [
+        "Previo de cuarta generación con 57 dB de ganancia y rango dinámico de 120 dB",
+        "Halos de ganancia dinámicos que pasan de verde a ámbar y rojo si saturas",
+        "Botón Air con dos modos (Presence y Harmonic Drive) para realzar frecuencias medias-altas",
+        "Conversión hasta 24-bit / 192 kHz y Loopback estéreo integrado"
+      ],
+      "pros": [
+        "El XLR en la parte trasera deja el frontal limpio para auriculares y guitarra",
+        "Curva de aprendizaje mínima gracias a los halos LED de nivel y al asistente Easy Start",
+        "Modo Air muy útil para dar claridad inmediata a micrófonos dinámicos algo apagados"
+      ],
+      "cons": [
+        "No incluye Auto Gain ni Clip Safe (exclusivos de la Scarlett 2i2 4th Gen hacia arriba)",
+        "Una sola toma de auriculares y menor margen de volumen en auriculares de 250 ohmios"
+      ],
+      "analysis": "En su cuarta generación, Focusrite corrigió el gran punto débil de la Solo clásica: ahora incluye Loopback nativo, separa por fin el control de volumen de los auriculares del volumen de los monitores y mueve el conector XLR a la parte trasera. Aunque la 2i2 añade Auto Gain y 69 dB de ganancia, esta Solo de 4ª generación ofrece 57 dB muy limpios para la mayoría de dinámicos intermedios y condensadores de estudio. Su botón Air aporta un realce musical agradable en voces graves, y sus anillos luminosos alrededor del dial permiten comprobar de reojo si estás picando en rojo mientras grabas vídeo.",
+      "queryES": "Focusrite Scarlett Solo 4th Gen interfaz",
+      "queryUS": "Focusrite Scarlett Solo 4th Gen audio interface"
+    }
+  ],
+  "sections": [
+    {
+      "id": "previos-ganancia-y-ruido",
+      "heading": "Previos, ganancia real y ruido de fondo (EIN)",
+      "level": 2,
+      "paragraphs": [
+        "Sobre el papel ambos modelos están casi empatados en cifra bruta de ganancia: 57 dB en la Focusrite Scarlett Solo 4ª Gen frente a 58 dB en la Audient iD4 MKII. Ninguna alcanza los 69–76 dB de interfaces orientadas específicamente a broadcast como la Vocaster o la RødeCaster Duo, por lo que si piensas usar un Shure SM7B a cierta distancia de la boca necesitarás un activador tipo FetHead o Cloudlifter en cualquiera de las dos.",
+        "Donde la Audient toma ventaja es en el ruido equivalente de entrada (EIN de -129 dBu frente a -127 dBu) y en la estabilidad de su previo discreto en el último tramo del potenciómetro. Con micrófonos dinámicos de sensibilidad media como el Shure MV7X, el Røde PodMic o el Sennheiser e835, la iD4 MKII permite trabajar alrededor del 75–85 % del recorrido con un fondo prácticamente inaudible."
+      ],
+      "callout": {
+        "label": "Matiz importante de gama",
+        "text": "Muchos compradores asumen que la Scarlett Solo 4ª Gen tiene los mismos 69 dB y el Auto Gain de la Scarlett 2i2 4ª Gen. No es así: la Solo conserva previos de 57 dB y prescinde de Auto Gain y Clip Safe."
+      }
+    },
+    {
+      "id": "auriculares-y-monitorizacion",
+      "heading": "Amplificador de auriculares y monitorización directa",
+      "level": 2,
+      "paragraphs": [
+        "Para editar un podcast con precisión necesitas escuchar sin distorsión cualquier clic bucal, respiración o zumbido eléctrico. La Audient iD4 MKII incorpora uno de los mejores amplificadores de auriculares de su segmento: entrega suficiente voltaje para mover auriculares de 250 ohmios como los Beyerdynamic DT 770 Pro o DT 990 Pro con volumen sobrado.",
+        "Además, la Audient ofrece dos salidas simultáneas en el frontal (6,35 mm y 3,5 mm) y un dial físico de mezcla Monitor Mix para equilibrar tu voz directa con el audio del ordenador. La Scarlett Solo 4ª Gen ofrece una sola salida de 6,35 mm con potencia correcta para cascos de 32 a 80 ohmios (como los Audio-Technica ATH-M50x o Sony MDR-7506), y monitorización directa activable por botón sin mezcla gradual física."
+      ]
+    },
+    {
+      "id": "loopback-y-software",
+      "heading": "Loopback para entrevistas remotas, streaming y llamadas",
+      "level": 2,
+      "paragraphs": [
+        "Tanto Focusrite Control 2 como el mezclador Audient iD permiten activar canales virtuales de Loopback para grabar el audio del navegador, música de fondo o llamadas de Discord/Zoom en pistas separadas sin cables físicos adicionales.",
+        "El software de Focusrite resulta algo más visual e inmediato para usuarios que nunca han usado una matriz de enrutamiento, mientras que la aplicación de Audient ofrece un control más cercano a una mesa de estudio tradicional, incluyendo un botón físico iD en la propia interfaz que puedes asignar como Dim (atenuación rápida) o Mute de altavoces."
+      ]
+    },
+    {
+      "id": "construccion-y-ergonomia",
+      "heading": "Ergonomía de escritorio y calidad de construcción",
+      "level": 2,
+      "paragraphs": [
+        "Ambas interfaces presumen de chasis metálico resistente pensado para durar años sobre la mesa. La Audient iD4 MKII tiene formato sobremesa inclinado con todos los diales mirando hacia arriba, muy cómodo para ajustar el volumen maestro con la rueda metálica central sin mover la mano del ratón.",
+        "La Focusrite Scarlett Solo 4ª Gen mantiene el clásico formato rectangular frontal en aluminio anodizado rojo y negro. Al haber trasladado el puerto XLR a la parte trasera en esta cuarta generación, el cable grueso del micrófono ya no estorba por delante, logrando un escritorio mucho más ordenado."
+      ],
+      "bullets": [
+        "Elige Audient iD4 MKII si priorizas dial superior inclinado, doble salida de auriculares y previo ultra silencioso.",
+        "Elige Scarlett Solo 4ª Gen si prefieres ver los anillos LED de nivel en el frontal y te atrae el modo Air."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Veredicto de compra: cuál elegir según tu micrófono y flujo",
+    "paragraphs": [
+      "Si grabas únicamente voz para podcast, YouTube o locución y dudas entre ambas por prácticamente el mismo precio en Amazon, la Audient iD4 MKII es técnicamente superior en tres apartados clave: previo ligeramente más silencioso (-129 dBu), amplificador de auriculares mucho más capaz para modelos de 250 ohmios y doble toma de cascos en el frontal.",
+      "La Focusrite Scarlett Solo 4ª Gen sigue siendo una compra excelente si eres principiante absoluto y valoras la claridad visual de sus halos LED alrededor de la ganancia, si te gusta el color vocal del modo Air o si además grabas guitarra eléctrica con el paquete de plugins incluido. Eso sí, si puedes estirar el presupuesto unos 40–50 euros, recuerda que la Focusrite Vocaster One/Two o la Scarlett 2i2 4th Gen ya ofrecen 69–70 dB de ganancia nativa."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo conectar dos micrófonos a la Scarlett Solo o a la Audient iD4 MKII?",
+      "answer": "No. Ambas cuentan con una sola entrada XLR para micrófono. La segunda entrada es exclusivamente para instrumentos de alta impedancia (guitarra o bajo). Para dos locutores presenciales necesitas la Scarlett 2i2, la Vocaster Two o la Audient iD14 MKII."
+    },
+    {
+      "question": "¿Necesitan alimentación externa de corriente o funcionan solo por USB-C?",
+      "answer": "Ambas se alimentan directamente del puerto USB-C del ordenador (bus-powered), incluso con la alimentación phantom +48V activada para micrófonos de condensador. En la Audient es recomendable usar un puerto USB-C nativo o USB 3.0 para aprovechar toda la potencia de auriculares."
+    },
+    {
+      "question": "¿Cuál mueve mejor un Shure SM7B sin Cloudlifter?",
+      "answer": "Ninguna de las dos alcanza los 65–70 dB ideales para un SM7B si hablas suave. La Audient iD4 MKII aguanta mejor el último tramo de ganancia por su menor ruido (-129 dBu), pero con ambas es aconsejable hablar cerca del micro o añadir un activador en línea."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-interfaces-audio-podcast",
+    "mejores-consolas-mezcladoras-podcast",
+    "que-es-funcion-loopback-interfaz-audio",
+    "grabacion-multipista-vs-estereo-podcast",
+    "mejores-microfonos-podcast",
+    "mejores-microfonos-inalambricos-solapa-podcast"
+  ]
+}

@@ -1,0 +1,206 @@
+{
+  "id": 142,
+  "slug": "configurar-submezclas-auriculares-streaming-podcast",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "interfaces-mezcladoras-audio",
+  "title": "Cómo Configurar Submezclas Independientes para Directo y Estudio",
+  "metaDescription": "Envía una mezcla limpia a tus invitados, otra completa a OBS y graba pistas crudas en paralelo usando matrices de enrutamiento.",
+  "primaryKeyword": "como configurar submezclas audio podcast streaming",
+  "secondaryKeywords": [
+    "como configurar submezclas audio podcast streaming guia",
+    "como configurar submezclas audio podcast streaming estudio podcast",
+    "interfaces mezcladoras audio"
+  ],
+  "searchIntentSummary": "Intención educativa y técnica paso a paso para resolver: como configurar submezclas audio podcast streaming.",
+  "amazonBrandsModels": [],
+  "gearSpecBadge": {
+    "category": "Enrutamiento y Matriz de Audio",
+    "connectivity": "Consolas USB-C, interfaces DSP y mezcladores virtuales",
+    "gainOrResolution": "Submezclas dedicadas: Stream, Auriculares, Chat y Grabación",
+    "idealRoom": "Estudios híbridos con OBS, invitados remotos y 2+ locutores",
+    "keyAlert": "Una matriz mal enrutada provoca bucles de retroalimentación (pitidos o eco)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-05",
+  "publishedAt": "2027-02-05",
+  "updatedAt": "2027-02-05",
+  "readTime": "7 min de lectura",
+  "wordCount": 1318,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Configurar submezclas independientes consiste en usar una matriz de enrutamiento (en hardware como RødeCaster o software como Elgato Wave Link) para crear envíos separados a partir de las mismas fuentes. Así puedes enviar al invitado remoto solo tu voz sin su propio eco, escuchar tú las alertas del directo en los auriculares y grabar pistas limpias sin música para editar el podcast después.",
+  "comparisonTable": {
+    "caption": "Ejemplo práctico de matriz de submezclas para podcast y directo simultáneo",
+    "headers": [
+      "Fuente de audio",
+      "Submezcla Auriculares Host",
+      "Submezcla Directo (OBS)",
+      "Submezcla Invitado (Zoom/Discord)",
+      "Grabación Multipista (DAW)"
+    ],
+    "rows": [
+      [
+        "Micrófono Host (XLR 1)",
+        "Sí (monitor directo)",
+        "Sí (0 dB)",
+        "Sí (0 dB)",
+        "Pista 1 aislada"
+      ],
+      [
+        "Invitado Remoto (Zoom/USB)",
+        "Sí (0 dB)",
+        "Sí (0 dB)",
+        "NO (Mix-Minus)",
+        "Pista 2 aislada"
+      ],
+      [
+        "Música de fondo / Sintonía",
+        "Sí (-18 dB)",
+        "Sí (-15 dB)",
+        "Opcional (solo intro)",
+        "NO (o pista separada)"
+      ],
+      [
+        "Alertas de Twitch / YouTube",
+        "Sí (-10 dB)",
+        "Sí (-8 dB)",
+        "NO (distrae)",
+        "NO (limpia para Spotify)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "RødeCaster Pro II",
+      "badge": "Matriz Hardware Completa",
+      "bestFor": "Estudios de podcast y streaming que quieren submezclas independientes por pantalla táctil sin sobrecargar el PC.",
+      "category": "Consola de Producción Audio",
+      "connectivity": "Dual USB-C, 4x XLR/TRS, Bluetooth, microSD",
+      "keySpecHighlight": "Submezclas por cada salida física y USB",
+      "priceRange": "640 € – 710 €",
+      "keySpecs": [
+        "Cuatro previos Revolution de 76 dB y cuatro salidas de auriculares independientes",
+        "Matriz Custom Routing independiente para cada salida de auriculares, monitores, Bluetooth y USB",
+        "Doble puerto USB-C para separar el audio del sistema y del chat de llamadas",
+        "Grabación multipista directa en tarjeta microSD previa a efectos o posfader"
+      ],
+      "pros": [
+        "Permite que el invitado y el presentador escuchen mezclas de auriculares distintas",
+        "Elimina el eco de llamadas por hardware en un par de toques"
+      ],
+      "cons": [
+        "Inversión elevada si emites tú solo desde un ordenador potente"
+      ],
+      "analysis": "La RødeCaster Pro II resuelve el enrutamiento complejo sin peleas con drivers virtuales. En su menú de salidas puedes activar la mezcla personalizada para cada toma de auriculares, para la emisión USB y para el canal de chat, dejando las pistas de la microSD completamente limpias.",
+      "queryES": "RodeCaster Pro II consola podcast",
+      "queryUS": "RodeCaster Pro II audio production studio"
+    },
+    {
+      "name": "Elgato Wave:3",
+      "badge": "Submezclas por Software",
+      "bestFor": "Creadores individuales que hacen streaming en OBS y quieren separar música, juego, Discord y micrófono gratis.",
+      "category": "Micrófono USB + Mezclador DSP",
+      "connectivity": "USB-C, Auriculares 3,5 mm",
+      "keySpecHighlight": "Incluye software Wave Link de 9 canales",
+      "priceRange": "135 € – 160 €",
+      "keySpecs": [
+        "Cápsula de condensador cardioide con tecnología anti-recorte Clipguard",
+        "Desbloquea el mezclador virtual Elgato Wave Link en Windows y macOS",
+        "Dos buses de salida principales independientes: Monitor Mix y Stream Mix",
+        "Compatible con efectos VST en tiempo real y control mediante Stream Deck"
+      ],
+      "pros": [
+        "Cuesta una fracción que una consola física y ofrece una matriz clarísima",
+        "Puedes mutear música con copyright en el directo sin dejar de escucharla tú"
+      ],
+      "cons": [
+        "Depende del ordenador encendido y está pensado para un solo micrófono USB"
+      ],
+      "analysis": "Si grabas en solitario con OBS o Riverside, el Elgato Wave:3 (o la interfaz Wave XLR) convierte tu pantalla en un estudio modular gracias a Wave Link: ajustas dos deslizadores por cada programa abierto —uno para tus oídos y otro para la audiencia— sin cables físicos extra.",
+      "queryES": "Elgato Wave 3 microfono streaming",
+      "queryUS": "Elgato Wave 3 microphone Wave Link"
+    }
+  ],
+  "sections": [
+    {
+      "id": "que-es-una-submezcla-y-por-que-importa",
+      "heading": "Qué es una submezcla y por qué una única salida maestra arruina tus directos",
+      "level": 2,
+      "paragraphs": [
+        "Cuando empiezas a grabar en ordenador, todo el audio converge en un único bus estéreo de salida: lo que escuchas por tus auriculares es exactamente lo mismo que recibe OBS Studio y lo mismo que se guarda en la pista de vídeo. Ese esquema básico se rompe en cuanto metes música con derechos de autor, alertas de seguidores, llamadas de Discord o un segundo locutor en la sala.",
+        "Una submezcla (o bus auxiliar) es una mezcla paralela hecha a medida para un destino concreto. Con las mismas fuentes de entrada conectadas, creas al menos tres envíos distintos: uno para tus auriculares (Monitor Mix), otro para tu audiencia en directo (Stream Mix) y un tercero sin retorno propio para tus invitados remotos (Mix-Minus)."
+      ]
+    },
+    {
+      "id": "las-cuatro-submezclas-esenciales",
+      "heading": "Las cuatro submezclas esenciales de un estudio híbrido",
+      "level": 2,
+      "paragraphs": [
+        "Para trabajar con comodidad profesional tanto en YouTube Live como en la versión de audio en Spotify, conviene diseñar cuatro destinos diferenciados desde el primer día:",
+        "Primero, tu mezcla de auriculares (Host Mix), donde escuchas tu voz con latencia cero, al invitado remoto a buen volumen y las alertas de chat suavizadas. Segundo, la mezcla de auriculares del invitado presencial o remoto, de la que debes excluir su propia voz (si es remoto, para evitar eco) y cualquier alerta sonora que le desconcentre. Tercero, el bus de directo para OBS, con música de fondo suave y efectos. Y cuarto, las pistas aisladas (ISO) grabadas en seco para editar el podcast sin ruidos de alertas."
+      ]
+    },
+    {
+      "id": "como-configurar-en-software-o-consola",
+      "heading": "Cómo montar el enrutamiento en consola física o en mezclador virtual",
+      "level": 2,
+      "paragraphs": [
+        "El método más estable consiste en usar una consola o interfaz con matriz DSP interna (como RødeCaster Pro II, Duo o Focusrite Vocaster con Loopback). En estos equipos, cada aplicación del ordenador se asigna a un canal virtual distinto (Main USB para sistema/música, Chat USB para Zoom/Discord) y las perillas físicas deciden qué entra en cada salida.",
+        "Si trabajas con un presupuesto ajustado y un micrófono USB o interfaz sencilla, el software Elgato Wave Link (con hardware Elgato) o VoiceMeeter Banana / OBS Application Audio Capture cumplen la misma función creando cables virtuales en Windows o macOS. La regla básica es asignar cada programa a su canal virtual desde la configuración de sonido del sistema operativo para no volver a mezclar jamás el navegador con la llamada."
+      ],
+      "callout": {
+        "label": "Consejo para OBS Studio",
+        "text": "En OBS, silencia el dispositivo 'Audio del escritorio' global y captura cada fuente (navegador, juego, Zoom) mediante submezclas o pistas de audio independientes (Pista 1 para directo, Pista 2 sin música para VOD)."
+      }
+    },
+    {
+      "id": "evitar-bucles-y-eco-mix-minus",
+      "heading": "Cómo evitar el temido bucle de eco y el doble retorno vocal",
+      "level": 2,
+      "paragraphs": [
+        "El error número uno al configurar submezclas por primera vez es crear un bucle de retroalimentación: envías la salida general de tu ordenador de vuelta al canal de entrada de Discord o Zoom. En ese instante, tu invitado se escucha a sí mismo con medio segundo de retraso o se dispara un pitido agudo creciente.",
+        "La solución se llama Mix-Minus (mezcla menos uno). En la submezcla dedicada al programa de llamadas, marca todas las casillas de envío excepto la del propio programa de llamadas. Así tu invitado escuchará tu micrófono e incluso una cortinilla que lances desde la mesa, pero nunca recibirá su propia voz de regreso."
+      ],
+      "bullets": [
+        "Desactiva siempre la monitorización directa de software en tu DAW si ya te estás escuchando por hardware sin latencia.",
+        "Haz una grabación de prueba de 30 segundos hablando por encima de música antes de empezar el directo real.",
+        "Guarda un perfil con la matriz bloqueada una vez que funcione para evitar clics accidentales en medio de un episodio."
+      ]
+    },
+    {
+      "id": "grabar-pistas-limpias-en-paralelo",
+      "heading": "Truco final: grabar audio limpio para Spotify mientras emites con música",
+      "level": 2,
+      "paragraphs": [
+        "Si emites tu videopodcast en Twitch o YouTube usando música de fondo, pero luego quieres subir el episodio a plataformas de podcasting sin música que interrumpa los cortes de edición, las pistas de audio multipista de OBS o la grabación en microSD de tu consola son tu mejor aliado.",
+        "En OBS Studio, ve a Ajustes > Salida > Grabación y activa las Pistas 1, 2 y 3. Envía la mezcla completa con música a la Pista 1 (la del directo), tu micrófono aislado a la Pista 2 y el audio limpio del invitado a la Pista 3. Al terminar el directo tendrás un archivo MKV/MP4 listo para cortar como un podcast de estudio tradicional."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Necesito una mesa de mezclas cara para tener submezclas en OBS?",
+      "answer": "No necesariamente. Desde las últimas versiones de OBS Studio puedes usar la captura de audio por aplicación y asignar distintas pistas para directo y grabación, o usar software gratuito como VoiceMeeter o Wave Link si tienes un micrófono Elgato."
+    },
+    {
+      "question": "¿Por qué me escucho con eco o voz robótica al configurar mis auriculares?",
+      "answer": "Eso ocurre cuando tienes activada la monitorización directa por hardware en la interfaz y, al mismo tiempo, la monitorización de software activada en OBS o en tu DAW. Desactiva una de las dos."
+    },
+    {
+      "question": "¿Cuántos auriculares independientes puedo alimentar con distintas mezclas?",
+      "answer": "Depende del hardware: la Focusrite Vocaster Two ofrece 2 salidas con volumen independiente (misma mezcla), mientras que la RødeCaster Duo (2) y RødeCaster Pro II (4) permiten asignar mezclas personalizadas distintas a cada salida física."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-interfaces-audio-podcast",
+    "mejores-consolas-mezcladoras-podcast",
+    "rodecaster-pro-ii",
+    "focusrite-scarlett-2i2-4th-gen",
+    "mejores-microfonos-podcast",
+    "mejores-microfonos-inalambricos-solapa-podcast"
+  ]
+}

@@ -1,0 +1,272 @@
+{
+  "id": 63,
+  "slug": "shure-mv7x",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "microfonos-podcast",
+  "title": "Shure MV7X: Análisis del Dinámico XLR para Entrevistas",
+  "metaDescription": "Todo sobre el Shure MV7X: la opción XLR pura más equilibrada para estudios de 2 a 4 personas con tecnología de aislamiento de voz Shure.",
+  "primaryKeyword": "shure mv7x analisis opiniones",
+  "secondaryKeywords": [
+    "shure mv7x analisis opiniones amazon",
+    "shure mv7x analisis opiniones espana",
+    "shure mv7x analisis opiniones precio",
+    "microfonos podcast"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product) orientada a comparar y elegir Shure MV7X, Shure MV7+, Røde PodMic en Amazon.",
+  "amazonBrandsModels": [
+    "Shure MV7X",
+    "Shure MV7+",
+    "Røde PodMic",
+    "Audio-Technica AT2040"
+  ],
+  "gearSpecBadge": {
+    "category": "Micrófono Dinámico XLR Puro",
+    "connectivity": "XLR balanceado (sin puerto USB ni auriculares)",
+    "gainOrResolution": "-55 dBV/Pa · Impedancia 252 ohmios · No requiere +48V",
+    "idealRoom": "Mesas de entrevistas de 2 a 4 personas y salas sin tratar",
+    "keyAlert": "Necesita obligatoriamente una interfaz de audio o grabadora con entrada XLR"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2026-12-28",
+  "publishedAt": "2026-12-28",
+  "updatedAt": "2026-12-28",
+  "readTime": "9 min de lectura",
+  "wordCount": 1755,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Shure MV7X es la versión exclusivamente XLR del popular MV7, diseñada para podcasters que ya graban con interfaz de audio o consola multipista. Prescinde del puerto USB, la salida de auriculares y el DSP interno para ofrecer exactamente la misma cápsula dinámica con tecnología Voice Isolation a un precio mucho más competitivo, ideal para equipar mesas de dos a cuatro locutores.",
+  "comparisonTable": {
+    "caption": "Shure MV7X frente a sus tres rivales XLR y mixtos en Amazon",
+    "headers": [
+      "Modelo",
+      "Conectividad",
+      "Sensibilidad / Patrón",
+      "Peso aprox.",
+      "Enfoque principal"
+    ],
+    "rows": [
+      [
+        "Shure MV7X",
+        "Solo XLR",
+        "-55 dBV/Pa · Cardioide",
+        "550 g",
+        "Estudios multipista de 2 a 4 voces con interfaz"
+      ],
+      [
+        "Shure MV7+",
+        "USB-C y XLR",
+        "-55 dBV/Pa · Cardioide + DSP",
+        "573 g",
+        "Creador individual o híbrido con USB directo"
+      ],
+      [
+        "Røde PodMic",
+        "Solo XLR",
+        "-57 dBV/Pa · Cardioide",
+        "937 g",
+        "Construcción ultrapesada económica y sonido brillante"
+      ],
+      [
+        "Audio-Technica AT2040",
+        "Solo XLR",
+        "-53 dBV/Pa · Hipercardioide",
+        "615 g",
+        "Máximo rechazo lateral en mesas muy juntas"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Shure MV7X",
+      "badge": "Producto Analizado",
+      "bestFor": "Estudios de entrevistas de 2 a 4 micrófonos conectados a una interfaz, mezcladora o grabadora portátil.",
+      "category": "Micrófono Dinámico XLR",
+      "connectivity": "XLR",
+      "keySpecHighlight": "-55 dBV/Pa · Voice Isolation Technology",
+      "priceRange": "175 € – 195 €",
+      "keySpecs": [
+        "Cápsula dinámica cardioide con tecnología de aislamiento vocal de Shure",
+        "Respuesta en frecuencia optimizada para voz de 50 Hz a 16 kHz",
+        "Sensibilidad de -55 dBV/Pa (1.78 mV) sin necesidad de alimentación phantom",
+        "Chasis totalmente metálico con yugo integrado y rosca de 5/8\" (adaptador 3/8\" incluido)"
+      ],
+      "pros": [
+        "Ahorra alrededor de 100 euros por micrófono frente al MV7+ sin perder calidad de cápsula XLR",
+        "Su peso contenido (550 g) se sostiene sin problemas en brazos articulados de gama media",
+        "Cero menús ni firmware: enchufar el cable XLR y grabar con fiabilidad total"
+      ],
+      "cons": [
+        "No tiene puerto USB ni monitorización directa en el propio micrófono",
+        "La espuma antiviento de serie es algo justa frente a oclusivas muy fuertes (conviene añadir espuma tipo RK345)"
+      ],
+      "analysis": "El Shure MV7X es una compra sensata para estudios con consola o interfaz multipista. En un podcast de tres o cuatro personas, pagar por convertidores USB y paneles LED en cada micrófono es innecesario cuando todo va a una RødeCaster o un PodTrak P4. Al eliminar la electrónica digital, el MV7X mantiene la acústica limpia de la serie MV7: medios claros, graves controlados y buen rechazo lateral en salas sin tratar, pidiendo además menos ganancia que un SM7B.",
+      "queryES": "Shure MV7X microfono podcast XLR",
+      "queryUS": "Shure MV7X XLR podcast microphone"
+    },
+    {
+      "name": "Shure MV7+",
+      "badge": "Hermano Mayor Híbrido",
+      "bestFor": "Locutores en solitario que graban directamente al portátil por USB-C pero quieren dejar abierta la puerta al XLR.",
+      "category": "Micrófono Dinámico Híbrido",
+      "connectivity": "USB-C y XLR",
+      "keySpecHighlight": "DSP integrado · Panel táctil LED",
+      "priceRange": "275 € – 310 €",
+      "keySpecs": [
+        "Doble salida USB-C y XLR utilizables de forma simultánea",
+        "Procesamiento digital en tiempo real: Auto Level, Denoiser y Popper Stopper",
+        "Salida integrada de auriculares de 3,5 mm con latencia cero",
+        "Panel táctil LED configurable desde la app MOTIV Mix"
+      ],
+      "pros": [
+        "Funciona sin interfaz de audio externa desde el primer día",
+        "El filtro de ruido en tiempo real salva grabaciones en pisos ruidosos"
+      ],
+      "cons": [
+        "Cuesta unos 100 euros más que el MV7X y esas funciones DSP no se aplican a la salida XLR"
+      ],
+      "analysis": "Toda la magia digital del Shure MV7+ (Denoiser, Auto Level y compresor) funciona únicamente por USB-C; su salida XLR entrega una señal dinámica pasiva equivalente a la del MV7X. Si sabes que grabarás siempre por XLR, el MV7X ahorra cerca de un 35 % por unidad sin sacrificar calidad analógica.",
+      "queryES": "Shure MV7+ microfono",
+      "queryUS": "Shure MV7+ podcast microphone"
+    },
+    {
+      "name": "Røde PodMic",
+      "badge": "Alternativa Económica",
+      "bestFor": "Presupuestos ajustados que necesitan varios micrófonos XLR robustos por debajo de 120 euros.",
+      "category": "Micrófono Dinámico XLR",
+      "connectivity": "XLR",
+      "keySpecHighlight": "Rejilla de acero + antipop interno",
+      "priceRange": "99 € – 115 €",
+      "keySpecs": [
+        "Cápsula dinámica cardioide con respuesta de 20 Hz a 20 kHz",
+        "Filtro antipop interno integrado bajo una rejilla de malla de acero",
+        "Montaje basculante interno de 937 gramos de peso total",
+        "Sensibilidad de -57 dBV/Pa que agradece previos de 60 dB o más"
+      ],
+      "pros": [
+        "Cuesta casi la mitad que el MV7X con una construcción metálica tipo tanque",
+        "Excelente rechazo de oclusivas sin necesidad de añadir espumas externas grandes"
+      ],
+      "cons": [
+        "Su peso cercano al kilo dobla brazos articulados económicos",
+        "Sonido ligeramente más fino y brillante en medios-altos, con menos calidez que el Shure"
+      ],
+      "analysis": "El Røde PodMic compite por precio en mesas de cuatro personas, pero exige más ganancia (-57 dBV/Pa), pesa casi el doble y ofrece un perfil más incisivo en medios-altos. El MV7X entrega una voz más equilibrada y natural de serie.",
+      "queryES": "Rode PodMic microfono XLR",
+      "queryUS": "Rode PodMic dynamic podcasting microphone"
+    },
+    {
+      "name": "Audio-Technica AT2040",
+      "badge": "Alternativa Hipercardioide",
+      "bestFor": "Mesas redondas estrechas donde los locutores están muy cerca entre sí y hay riesgo de diafonía.",
+      "category": "Micrófono Dinámico Hipercardioide",
+      "connectivity": "XLR",
+      "keySpecHighlight": "Patrón hipercardioide · -53 dBV/Pa",
+      "priceRange": "99 € – 115 €",
+      "keySpecs": [
+        "Patrón polar hipercardioide muy direccional para aislar voces contiguas",
+        "Suspensión interna antichoque que amortigua golpes sobre el escritorio",
+        "Respuesta en frecuencia de 80 Hz a 16 kHz con filtro natural de subgraves",
+        "Sensibilidad de -53 dBV/Pa fácil de amplificar con interfaces modestas"
+      ],
+      "pros": [
+        "Mayor sensibilidad y precio muy contenido para equipar estudios de bajo presupuesto",
+        "Aislamiento lateral muy agresivo cuando grabas con invitados cerca"
+      ],
+      "cons": [
+        "Al ser hipercardioide exige mantener la boca bien alineada frente al eje o perderás cuerpo",
+        "Incluye rosca trasera fija sin yugo basculante estilo broadcast"
+      ],
+      "analysis": "El Audio-Technica AT2040 destaca cuando dos o tres personas comparten una mesa pequeña sin separación física. Su patrón hipercardioide cierra más el ángulo de captura lateral que el cardioide del MV7X, aunque a cambio castiga más si el invitado gira la cabeza al hablar. Para entrevistas donde los invitados no tienen técnica de micrófono depurada, el Shure MV7X resulta más permisivo y mantiene un timbre más rico en graves.",
+      "queryES": "Audio-Technica AT2040 microfono",
+      "queryUS": "Audio-Technica AT2040 hypercardioid microphone"
+    }
+  ],
+  "sections": [
+    {
+      "id": "filosofia-xlr-pura",
+      "heading": "Por qué un micrófono solo XLR sigue siendo la mejor inversión en estudio",
+      "level": 2,
+      "paragraphs": [
+        "Cuando empiezas un podcast en solitario, el USB parece la vía más rápida. Sin embargo, en el instante en que invitas a una segunda persona a tu mesa, conectar dos micrófonos USB al mismo ordenador genera problemas de sincronización de reloj, conflictos de controladores en Windows o macOS y latencia en los auriculares.",
+        "El Shure MV7X nace precisamente para ese salto de madurez: te da la acústica refinada de la serie MV7 en un formato 100 % analógico y balanceado. Al no depender de puertos USB ni de aplicaciones de escritorio que puedan fallar tras una actualización del sistema operativo, un micrófono XLR bien cuidado dura diez o quince años rindiendo igual desde el primer episodio hasta el número quinientos."
+      ]
+    },
+    {
+      "id": "aislamiento-vocal-entrevistas",
+      "heading": "Tecnología Voice Isolation en mesas de entrevistas y salas sin tratar",
+      "level": 2,
+      "paragraphs": [
+        "Shure bautizó como Voice Isolation Technology a la combinación específica de su cápsula dinámica cardioide, el diseño de la cámara acústica trasera y la respuesta controlada en graves y agudos del MV7X. En la práctica, significa que el micrófono prioriza la fuente sonora situada entre 5 y 12 centímetros delante de la rejilla y cae con rapidez ante ruidos ambientales.",
+        "En una entrevista presencial con dos o cuatro personas alrededor de una mesa de comedor o despacho, esto reduce de forma notable el sangrado (bleed) de la voz del invitado en el canal del anfitrión. Cuanto menos sangrado entra por cada micrófono, más limpio suena el episodio al editar pausas, risas superpuestas o al aplicar puertas de ruido automáticas."
+      ],
+      "callout": {
+        "label": "Consejo de distancia en entrevistas",
+        "text": "Coloca el MV7X a unos 8–10 cm de la boca del invitado, ligeramente ladeado unos 30 grados respecto al eje frontal para evitar golpes de aire en las letras P y B sin necesidad de un antipop externo gigante."
+      }
+    },
+    {
+      "id": "ganancia-y-compatibilidad",
+      "heading": "Requisitos de ganancia: qué interfaz necesitas para mover el Shure MV7X",
+      "level": 2,
+      "paragraphs": [
+        "Con una sensibilidad nominal de -55 dBV/Pa (1.78 mV/Pa) y una impedancia de 252 ohmios, el Shure MV7X es sensiblemente más fácil de alimentar que un Shure SM7B (-59 dBV/Pa). Mientras que el SM7B obliga a exprimir al límite los previos antiguos o comprar un Cloudlifter, el MV7X funciona con soltura con previos de 55 a 60 dB limpios.",
+        "Esto significa que puedes emparejarlo sin amplificadores en línea con equipos tan populares como la Focusrite Scarlett 2i2 (3rd o 4th Gen), Focusrite Vocaster Two, Zoom PodTrak P4, Audient iD14 MKII o RødeCaster Duo. Con una grabadora portátil como la PodTrak P4, cuatro MV7X forman un equipo de entrevistas de nivel profesional por un presupuesto muy razonable."
+      ]
+    },
+    {
+      "id": "construccion-y-antipop",
+      "heading": "Construcción metálica, yugo integrado y el detalle de la espuma antiviento",
+      "level": 2,
+      "paragraphs": [
+        "El cuerpo cilíndrico del MV7X está fabricado en metal fundido con acabado negro mate antirreflejos y pesa 550 gramos. Ese peso intermedio lo hace compatible con casi cualquier pie de sobremesa o brazo articulado estándar, evitando que tengas que invertir en soportes ultrapesados.",
+        "El único punto mejorable de fábrica es su espuma antiviento estándar, algo delgada si hablas muy pegado al estilo radiofónico. Si notas que tus oclusivas golpean ligeramente la cápsula, sustituirla por la espuma más gruesa del Shure SM7B (modelo RK345, compatible por diámetro con una mínima holgura fácil de ajustar) elimina por completo las explosiones de aire y suaviza aún más los agudos."
+      ]
+    },
+    {
+      "id": "para-quien-si-y-no",
+      "heading": "Quién debería comprar el Shure MV7X (y quién debería buscar otra alternativa)",
+      "level": 2,
+      "paragraphs": [
+        "Compra el Shure MV7X si ya dispones de una interfaz de audio o consola multipista y quieres sonido Shure moderno con excelente rechazo de eco por menos de 200 euros, o si estás montando una mesa de 2, 3 o 4 locutores donde la uniformidad tímbrica entre voces es clave.",
+        "Descarta el MV7X si buscas un micrófono para enchufar directamente al puerto USB del portátil sin comprar interfaz (para eso existen el Shure MV6 o el Shure MV7+), o si necesitas un presupuesto mínimo por debajo de 110 euros por canal, terreno donde el Røde PodMic o el Audio-Technica AT2040 cumplen con solvencia."
+      ],
+      "bullets": [
+        "No incluye cable XLR en la caja: recuerda añadir un cable balanceado de calidad al pedido.",
+        "Compatible con cualquier brazo de rosca 5/8\" o 3/8\" gracias al adaptador incluido."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Veredicto de compra: MV7X frente a MV7+ y PodMic",
+    "paragraphs": [
+      "En estudios de dos o más personas, el Shure MV7X ofrece el mejor equilibrio del mercado entre claridad vocal, peso manejable, facilidad de amplificación y precio por canal. Comprar dos MV7X junto a una Focusrite Vocaster Two o un Zoom PodTrak P4 te da un estudio completo con un margen de crecimiento que ningún micrófono USB puede igualar.",
+      "Si grabas únicamente en solitario y quieres evitar la interfaz externa para viajar ligero con el portátil, entonces sí compensa dar el salto al Shure MV7+ o al Shure MV6."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El Shure MV7X necesita alimentación Phantom +48V para funcionar?",
+      "answer": "No. Al ser un micrófono dinámico pasivo, no necesita +48V ni pilas para funcionar. Si tu interfaz tiene el botón +48V encendido para otro micrófono de condensador en la misma mesa, tampoco dañará al MV7X."
+    },
+    {
+      "question": "¿Suena igual la salida XLR del MV7X que la salida XLR del MV7+?",
+      "answer": "Sí, en señal XLR analógica comparten la misma arquitectura de cápsula dinámica cardioide con aislamiento vocal. La diferencia del MV7+ reside en su puerto USB-C y su procesamiento DSP interno."
+    },
+    {
+      "question": "¿Hace falta un Cloudlifter o FetHead para usar el Shure MV7X?",
+      "answer": "En la inmensa mayoría de interfaces modernas (Focusrite, Audient, Røde, Zoom, Universal Audio) no hace falta. Sus -55 dBV/Pa se amplifican de forma limpia sin necesidad de activadores en línea."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-microfonos-podcast",
+    "microfono-dinamico-vs-condensador-podcast",
+    "como-ajustar-ganancia-microfono-podcast",
+    "usb-vs-xlr-microfono-podcast",
+    "mejores-microfonos-inalambricos-solapa-podcast",
+    "mejores-grabadoras-portatiles-podcast"
+  ]
+}

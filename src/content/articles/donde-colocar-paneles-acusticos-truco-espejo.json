@@ -1,0 +1,201 @@
+{
+  "id": 62,
+  "slug": "donde-colocar-paneles-acusticos-truco-espejo",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "acustica-kits-produccion",
+  "title": "Dónde Colocar Paneles Acústicos y Trampas de Graves (Medidas)",
+  "metaDescription": "Usa el truco del espejo para cubrir solo el 20–30% estratégico de paredes y esquinas evitando una habitación acústicamente muerta.",
+  "primaryKeyword": "donde colocar paneles acusticos estudio truco espejo",
+  "secondaryKeywords": [
+    "donde colocar paneles acusticos estudio truco espejo guia",
+    "donde colocar paneles acusticos estudio truco espejo estudio podcast",
+    "acustica kits produccion"
+  ],
+  "searchIntentSummary": "Intención educativa y técnica paso a paso para resolver: donde colocar paneles acusticos estudio truco espejo.",
+  "amazonBrandsModels": [],
+  "gearSpecBadge": {
+    "category": "Guía de Posicionamiento Acústico",
+    "connectivity": "Aplicable a cualquier estudio doméstico o cabina",
+    "gainOrResolution": "Cobertura ideal: 20 % – 30 % de superficie total",
+    "idealRoom": "Habitaciones rectangulares con paredes paralelas lisas",
+    "keyAlert": "Forrar el 100 % de las paredes con espuma fina mata solo los agudos y deja la voz encajonada"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2026-12-27",
+  "publishedAt": "2026-12-27",
+  "updatedAt": "2026-12-27",
+  "readTime": "7 min de lectura",
+  "wordCount": 1338,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para colocar paneles acústicos con precisión, usa el truco del espejo sentado frente al micrófono: desliza un espejo plano por las paredes laterales y trasera a la altura de tus oídos. Donde veas reflejado el micrófono o los monitores hay un punto de primera reflexión. Cubre entre el 20 % y el 30 % de la sala y añade trampas de graves en las esquinas.",
+  "comparisonTable": {
+    "caption": "Mapa de colocación estratégica y espesores recomendados en un estudio de podcast",
+    "headers": [
+      "Zona de la habitación",
+      "Problema acústico que corrige",
+      "Material y grosor mínimo",
+      "Cobertura recomendada"
+    ],
+    "rows": [
+      [
+        "Puntos de primera reflexión laterales",
+        "Eco temprano y coloración en medios-agudos",
+        "Panel de fibra o espuma alta densidad (5–10 cm)",
+        "2 a 4 paneles a la altura de cabeza y pecho"
+      ],
+      [
+        "Pared trasera al locutor",
+        "Rebote directo hacia la parte frontal del cardioide",
+        "Panel absorbente o difusor-absorbente (5–10 cm)",
+        "20 % – 30 % de esa pared detrás de la silla"
+      ],
+      [
+        "Techo sobre la mesa (nube acústica)",
+        "Eco vertical entre suelo duro y techo liso",
+        "Panel rígido suspendido con 5 cm de cámara de aire",
+        "120 × 120 cm sobre el área de grabación"
+      ],
+      [
+        "Esquinas verticales y triedros",
+        "Acumulación de graves (100–250 Hz) y voz boomy",
+        "Trampas de graves triangulares (mínimo 25–30 cm)",
+        "Al menos las 2 esquinas frontales de suelo a techo"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Elgato Wave Panels",
+      "badge": "Paneles Modulares Fáciles",
+      "bestFor": "Tratar puntos de primera reflexión en paredes laterales y traseras sin dañar la pintura.",
+      "category": "Paneles Acústicos de Doble Densidad",
+      "connectivity": "Montaje con tiras 3M Command o tornillos",
+      "keySpecHighlight": "Espuma de doble densidad · Montaje modular hexagonal",
+      "priceRange": "110 € – 125 € (pack 6)",
+      "keySpecs": [
+        "Construcción bicapa diseñada para absorber frecuencias medias y agudas vocales",
+        "Marcos rígidos EasyClick que encajan entre sí reduciendo puntos de fijación",
+        "Incluye tiras adhesivas 3M Command y tornillería para instalación reversible o fija",
+        "Grosor de 47 mm con diseño geométrico discreto para plano de cámara"
+      ],
+      "pros": [
+        "Muy rápidos de colocar en los puntos exactos detectados con el truco del espejo",
+        "No dejan residuos ni exigen pegamento en espray permanente"
+      ],
+      "cons": [
+        "Por su grosor de casi 5 cm no absorben subgraves profundos por debajo de 150 Hz"
+      ],
+      "analysis": "Los Elgato Wave Panels resuelven el principal quebradero de cabeza de los paneles de espuma baratos: su instalación limpia y su densidad real. Al encajar en marcos rígidos, basta fijar uno o dos puntos a la pared para cubrir un área amplia de primera reflexión, ofreciendo además un acabado limpio si grabas vídeo podcast.",
+      "queryES": "Elgato Wave Panels paneles acusticos",
+      "queryUS": "Elgato Wave Panels acoustic treatment"
+    },
+    {
+      "name": "Auralex LENRD Bass Traps",
+      "badge": "Control de Graves en Esquinas",
+      "bestFor": "Eliminar el retumbe grave y la sensación de voz encajonada en habitaciones pequeñas.",
+      "category": "Trampas de Graves de Esquina",
+      "connectivity": "Colocación en esquinas de 90 grados",
+      "keySpecHighlight": "Bloques triangulares de 30 × 30 × 61 cm",
+      "priceRange": "190 € – 240 € (pack 4)",
+      "keySpecs": [
+        "Perfil triangular diseñado para encajar en encuentros pared-pared o pared-techo",
+        "Espuma acústica de célula abierta de alta densidad para bajas frecuencias",
+        "Cuatro módulos de 61 cm que cubren 2,44 metros de esquina continua",
+        "Reduce picos de presión en graves medios entre 80 Hz y 250 Hz"
+      ],
+      "pros": [
+        "Aportan una mejora inmediata en claridad vocal dentro de cuartos cuadrados o pequeños",
+        "No ocupan espacio útil en el centro de la pared donde van estanterías o cuadros"
+      ],
+      "cons": [
+        "Precio superior al de la espuma piramidal convencional"
+      ],
+      "analysis": "Colocar paneles finos en las paredes sin atender las esquinas deja intacto el retumbe grave de la habitación. Las trampas triangulares como las Auralex LENRD atacan justo los vértices donde se acumula la presión acústica de las ondas largas, limpiando el cuerpo de la voz sin necesidad de abusar de la ecualización.",
+      "queryES": "Auralex LENRD trampas de graves",
+      "queryUS": "Auralex LENRD bass traps"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-no-forrar-todo",
+      "heading": "Por qué cubrir entre el 20 % y el 30 % supera a forrar toda la habitación",
+      "level": 2,
+      "paragraphs": [
+        "Un error frecuente al montar un estudio doméstico es pegar espuma fina de 2 o 3 cm por todas las paredes. Ese espesor solo absorbe agudos (por encima de 1.500 Hz) y deja intactos los medios-graves que rebotan en la sala.",
+        "El resultado de cubrir el 100 % con material delgado es una habitación opaca y retumbante. En cambio, tratar entre el 20 % y el 30 % estratégico con paneles de 5 a 10 cm controla los rebotes molestos manteniendo una sala natural."
+      ]
+    },
+    {
+      "id": "truco-del-espejo-paso-a-paso",
+      "heading": "El truco del espejo paso a paso para localizar tus primeros rebotes",
+      "level": 2,
+      "paragraphs": [
+        "Las ondas sonoras medias y altas se comportan de forma muy similar a los rayos de luz al chocar contra una superficie lisa: el ángulo de incidencia es igual al ángulo de reflexión. Por eso un simple espejo de mano te permite ver exactamente dónde rebota tu voz antes de volver al micrófono o dónde rebotan los altavoces hacia tus oídos.",
+        "Siéntate en tu posición habitual de grabación frente al escritorio, con la espalda recta y a la altura normal a la que miras la cámara o el monitor. Pide a un ayudante que apoye el espejo plano contra la pared lateral izquierda a la altura de tus oídos (aproximadamente entre 110 y 125 cm del suelo) y que lo vaya deslizando despacio desde la zona del monitor hacia atrás."
+      ],
+      "bullets": [
+        "Marca con cinta de pintor el punto exacto donde veas reflejado el micrófono o el altavoz en el espejo.",
+        "Repite la operación en la pared lateral derecha y en la pared frontal detrás de los monitores.",
+        "Si tienes una mesa con varias voces, haz la prueba mirando también desde la silla del invitado."
+      ]
+    },
+    {
+      "id": "pared-trasera-y-cardioide",
+      "heading": "La pared detrás de tu espalda: el punto crítico del micrófono cardioide",
+      "level": 2,
+      "paragraphs": [
+        "Si utilizas un micrófono cardioide o supercardioide como el Shure SM7B o el Røde PodMic, su cápsula rechaza bastante bien los sonidos que llegan justo por detrás del micrófono (la pared frente a tu cara), pero apunta directamente hacia tu boca y, por extensión, hacia la pared que queda detrás de tu espalda.",
+        "Cuando hablas hacia el micrófono, parte de tu voz pasa por los lados de tu cabeza, viaja hasta la pared trasera y vuelve de frente hacia la parte más sensible de la cápsula. Colocar dos o tres paneles absorbentes justo detrás de tu silla (cubriendo una franja centrada a la altura de los hombros y la cabeza) reduce drásticamente el eco de sala en la grabación."
+      ],
+      "callout": {
+        "label": "Truco del separador de aire",
+        "text": "Si montas paneles rígidos de lana de roca o fibra en bastidor, separarlos 3 o 5 centímetros de la pared mediante tacos multiplica su absorción en frecuencias graves-medias sin gastar más material."
+      }
+    },
+    {
+      "id": "trampas-de-graves-esquinas",
+      "heading": "Dónde colocar trampas de graves y por qué las esquinas mandan",
+      "level": 2,
+      "paragraphs": [
+        "Las ondas de baja frecuencia (entre 80 Hz y 250 Hz, donde vive el cuerpo y el posible retumbe de la voz masculina y femenina) miden varios metros de longitud y no se detienen con un panel plano de 5 centímetros. Todas esas ondas terminan acumulando su máxima presión en los puntos donde se juntan dos paredes o dos paredes y el techo (esquinas triedras).",
+        "Por esa razón, las trampas de graves deben ir siempre en las esquinas verticales, empezando por las dos esquinas frontales detrás de tu escritorio y, si el presupuesto lo permite, subiendo desde el suelo hasta el techo. Si no puedes cubrir toda la altura, prioriza las esquinas superiores donde la pared se une con el techo, ya que rara vez hay muebles ahí."
+      ]
+    },
+    {
+      "id": "medidas-y-techo",
+      "heading": "Medidas prácticas de altura, techo y errores que arruinan la acústica",
+      "level": 2,
+      "paragraphs": [
+        "El centro geométrico de tus paneles laterales y traseros debe quedar a unos 120 cm del suelo al grabar sentado, cubriendo entre 80 y 170 cm de altura. Con suelo duro y techo liso, el eco vertical persistirá aunque trates las paredes.",
+        "Combina una alfombra gruesa bajo la silla con una nube acústica en el techo sobre el micrófono para romper el paralelismo entre suelo y techo."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Sirve pegar hueveras de cartón en los puntos del espejo?",
+      "answer": "No. Las hueveras de cartón tienen una densidad y espesor insuficientes para absorber frecuencias vocales; apenas dispersan agudos muy altos y suponen un riesgo inflamable innecesario."
+    },
+    {
+      "question": "¿Cuántos paneles necesito para una habitación de 10 metros cuadrados?",
+      "answer": "Para podcast hablado en una sala de unos 3 × 3,5 metros suelen bastar entre 6 y 8 paneles de 60 × 60 cm (o 50 × 50 cm) repartidos en los primeros rebotes y pared trasera, más 2 trampas de graves en esquinas y una alfombra."
+    },
+    {
+      "question": "¿Debo poner paneles detrás del micrófono o detrás de mí?",
+      "answer": "La prioridad número uno es detrás de tu espalda (hacia donde apunta la cápsula del micro) y en las paredes laterales a tu izquierda y derecha. La pared frente a tu cara es secundaria con micrófonos cardioides."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-kits-completos-estudio-podcast",
+    "mejores-paneles-acusticos-estudio-podcast",
+    "trampas-graves-paneles-madera-acusticos",
+    "kits-podcast-2-personas-amazon",
+    "mejores-microfonos-podcast",
+    "mejores-microfonos-inalambricos-solapa-podcast"
+  ]
+}

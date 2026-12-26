@@ -1,0 +1,199 @@
+{
+  "id": 158,
+  "slug": "corregir-desincronizacion-audio-video-obs",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "camaras-capturadoras-videopodcast",
+  "title": "Cómo Corregir la Desincronización Audio-Vídeo en OBS Studio",
+  "metaDescription": "Mide el retardo exacto de tu capturadora HDMI (60–140 ms) y configura el Sync Offset en OBS para una sincronía labial perfecta.",
+  "primaryKeyword": "corregir retraso audio video obs offset ms",
+  "secondaryKeywords": [
+    "corregir retraso audio video obs offset ms guia",
+    "corregir retraso audio video obs offset ms estudio podcast",
+    "camaras capturadoras videopodcast"
+  ],
+  "searchIntentSummary": "Intención educativa y técnica paso a paso para resolver: corregir retraso audio video obs offset ms.",
+  "amazonBrandsModels": [],
+  "gearSpecBadge": {
+    "category": "Sincronización AV en OBS Studio",
+    "connectivity": "Cámara HDMI + Capturadora USB + Interfaz XLR/USB",
+    "gainOrResolution": "Retardo típico: 60–140 ms en capturadoras · 20–45 ms en webcams",
+    "idealRoom": "Setups de videopodcast en directo o grabación multicámara en OBS",
+    "keyAlert": "Si el audio llega antes que el labio, el Sync Offset debe ser positivo (+ms)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-13",
+  "publishedAt": "2027-02-13",
+  "updatedAt": "2027-02-13",
+  "readTime": "6 min de lectura",
+  "wordCount": 1241,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Cuando grabas videopodcast en OBS Studio con un micrófono conectado por interfaz USB/XLR y una cámara conectada por capturadora HDMI, el sonido suele llegar entre 60 y 140 milisegundos antes que la imagen porque la señal de vídeo tarda más en procesarse. Para corregirlo de forma definitiva, graba una palmada frente a cámara, mide los milisegundos de diferencia en un editor de vídeo e introduce ese valor positivo en Propiedades de audio avanzadas > Desfase de sincronización (ms).",
+  "comparisonTable": {
+    "caption": "Retardos habituales de vídeo y valor orientativo de Sync Offset en OBS",
+    "headers": [
+      "Fuente de vídeo en OBS",
+      "Latencia típica de imagen",
+      "Offset inicial sugerido en audio",
+      "Causa principal del retardo"
+    ],
+    "rows": [
+      [
+        "Capturadora HDMI USB 3.0 (Elgato Cam Link 4K)",
+        "40 – 80 ms",
+        "+50 a +80 ms",
+        "Procesamiento HDMI de cámara + búfer USB"
+      ],
+      [
+        "Capturadora HDMI USB 2.0 económica",
+        "100 – 180 ms",
+        "+110 a +160 ms",
+        "Compresión MJPEG intensa y ancho de banda limitado"
+      ],
+      [
+        "Webcam 1080p/4K USB directa",
+        "25 – 60 ms",
+        "+30 a +55 ms",
+        "Exposición automática en poca luz y códec USB"
+      ],
+      [
+        "Cámara por Wi-Fi / NDI / Camo inalámbrico",
+        "150 – 350 ms",
+        "+160 a +300 ms",
+        "Codificación de red y búfer de transmisión"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Elgato Cam Link 4K",
+      "badge": "Capturadora Baja Latencia",
+      "bestFor": "Conectar cámaras Sony, Canon o Fujifilm por HDMI con retardo mínimo y estable en OBS.",
+      "category": "Capturadora HDMI USB 3.0",
+      "connectivity": "Entrada HDMI · Salida USB 3.0 Tipo A",
+      "keySpecHighlight": "4K30 / 1080p60 sin comprimir · ~50 ms latencia",
+      "priceRange": "95 € – 120 €",
+      "keySpecs": [
+        "Captura señal HDMI limpia hasta 4K a 30 fps o 1080p a 60 fps",
+        "Latencia ultrabaja y constante por USB 3.0 sin oscilaciones aleatorias",
+        "Plug-and-play en Windows y macOS dentro de OBS Studio"
+      ],
+      "pros": [
+        "El desfase de sincronización permanece fijo entre grabaciones",
+        "Evita la compresión agresiva de los adaptadores USB 2.0 baratos"
+      ],
+      "cons": [
+        "No incluye bucle HDMI pasante (passthrough) para monitor externo"
+      ],
+      "analysis": "Una capturadora estable es el primer paso para que el Sync Offset de OBS funcione siempre igual. Con modelos USB 3.0 como Cam Link 4K la latencia ronda los 50–70 ms y no varía a mitad de episodio, a diferencia de las capturadoras genéricas USB 2.0 que acumulan deriva progresiva.",
+      "queryES": "Elgato Cam Link 4K capturadora HDMI",
+      "queryUS": "Elgato Cam Link 4K HDMI capture card"
+    },
+    {
+      "name": "UGREEN Capturadora HDMI 4K USB 3.0",
+      "badge": "Alternativa Económica Estable",
+      "bestFor": "Setups de videopodcast 1080p60 que buscan latencia predecible con presupuesto contenido.",
+      "category": "Capturadora HDMI USB 3.0",
+      "connectivity": "Entrada HDMI · USB-C / USB-A 3.0",
+      "keySpecHighlight": "1080p60 fluido · Chip USB 3.0 estable",
+      "priceRange": "25 € – 40 €",
+      "keySpecs": [
+        "Entrada 4K y captura real a 1080p60 por interfaz USB 3.0",
+        "Carcasa de aluminio para disipar calor en episodios largos",
+        "Compatible con OBS Studio en Windows, Mac y Linux"
+      ],
+      "pros": [
+        "Precio muy accesible sin caer en la inestabilidad de modelos USB 2.0",
+        "Incluye adaptador dual USB-A y USB-C"
+      ],
+      "cons": [
+        "Presenta unos 20–30 ms más de retardo que una Elgato Cam Link 4K"
+      ],
+      "analysis": "Para quien empieza en videopodcast con una cámara mirrorless y necesita corregir el offset una sola vez en OBS, esta capturadora USB 3.0 mantiene el retardo constante alrededor de 80–100 ms sin perder fotogramas en grabaciones de una hora.",
+      "queryES": "UGREEN capturadora HDMI USB 3.0 1080p60",
+      "queryUS": "UGREEN HDMI capture card USB 3.0"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-se-desincronizan",
+      "heading": "Por qué el micrófono llega antes que la cámara en OBS Studio",
+      "level": 2,
+      "paragraphs": [
+        "El audio de un micrófono USB o de una interfaz XLR apenas necesita procesamiento: viaja al ordenador en 5 o 10 milisegundos. En cambio, el vídeo de una cámara mirrorless recorre un camino mucho más lento: el sensor lee el fotograma, el procesador de la cámara lo convierte a HDMI, la capturadora lo empaqueta por USB y OBS lo decodifica para mostrarlo en el lienzo.",
+        "Ese trayecto añade habitualmente entre 60 y 140 milisegundos de retraso visual. Como resultado, el espectador escucha la sílaba antes de ver que tus labios se abren, una sensación sutil pero muy molesta que resta profesionalidad a cualquier videopodcast."
+      ]
+    },
+    {
+      "id": "metodo-palmada-medicion-exacta",
+      "heading": "Cómo medir el retardo exacto con el método de la palmada",
+      "level": 2,
+      "paragraphs": [
+        "Adivinar el desfase a ojo mirando la vista previa de OBS suele fallar por 20 o 30 milisegundos. La forma infalible de medirlo es grabar un clip de prueba de 10 segundos en OBS en las mismas condiciones reales de iluminación y resolución en las que grabas tu programa.",
+        "Sitúate frente a la cámara, da tres palmadas secas y bien visibles separadas por dos segundos cada una, y detén la grabación. Abre ese archivo MP4 o MKV en DaVinci Resolve, Premiere Pro, CapCut o Avidemux y haz zoom máximo en la línea de tiempo hasta ver los fotogramas individuales y la forma de onda del audio."
+      ],
+      "bullets": [
+        "Localiza el fotograma exacto en el que ambas palmas de la mano se tocan por primera vez.",
+        "Observa dónde empieza el pico vertical de la palmada en la pista de audio: casi siempre estará a la izquierda (antes) del impacto visual.",
+        "Cuenta cuántos fotogramas separan el pico de audio del fotograma del choque y multiplica según tu tasa de cuadros: a 30 fps cada fotograma equivale a 33,3 ms; a 60 fps cada fotograma equivale a 16,6 ms."
+      ],
+      "callout": {
+        "label": "Ejemplo rápido de cálculo",
+        "text": "Si grabas a 30 fps y el pico de audio aparece 3 fotogramas antes de que tus manos se toquen, tu retardo exacto es 3 × 33,3 ms = 100 ms."
+      }
+    },
+    {
+      "id": "configurar-sync-offset-obs",
+      "heading": "Dónde introducir el Sync Offset en OBS y qué signo usar",
+      "level": 2,
+      "paragraphs": [
+        "Una vez calculados los milisegundos, ve al panel Mezclador de audio en OBS Studio, haz clic en el icono de los tres puntos o el engranaje junto a tu pista de micrófono y selecciona Propiedades de audio avanzadas. Allí verás la columna Desfase de sincronización (ms).",
+        "Si el audio llega antes que el vídeo (el caso habitual del 95 % de estudios), introduce un número positivo (por ejemplo, 100 ms) para retrasar el micrófono hasta que coincida con la imagen. Si por el contrario usas filtros pesados de vídeo o el audio por alguna razón llega después que la imagen, introduce un valor negativo (por ejemplo, -50 ms), aunque en ocasiones es más estable añadir un filtro de Retardo de vídeo (Asíncrono) sobre la fuente de cámara."
+      ]
+    },
+    {
+      "id": "evitar-deriva-progresiva",
+      "heading": "Cómo evitar que el audio se desajuste poco a poco en episodios largos",
+      "level": 2,
+      "paragraphs": [
+        "Un problema distinto al offset fijo es la deriva (drift): empiezas sincronizado y a los 40 minutos el audio se adelanta o atrasa por desajustes de reloj o ahorro de energía.",
+        "Comprueba que Windows o macOS, tu interfaz de audio y OBS (Ajustes > Audio > Frecuencia de muestreo) trabajen exactamente a 48 kHz. Además, desmarca 'Usar marcas de tiempo del dispositivo' en la fuente de vídeo si notas saltos y desactiva la suspensión selectiva USB."
+      ]
+    },
+    {
+      "id": "checklist-iluminacion-y-uso-de-bucle",
+      "heading": "Factores ocultos: velocidad de obturación y uso de cámara como fuente única",
+      "level": 2,
+      "paragraphs": [
+        "En habitaciones oscuras, muchas webcams en automático bajan la obturación a 1/15 s, duplicando la latencia entre sesiones y arruinando el Sync Offset calibrado. Bloquea siempre la exposición y fija el obturador en 1/50 s (25 fps) o 1/60 s (30 fps).",
+        "Nunca captures el micrófono a través de la cámara mientras grabas otro micro en OBS: quédate con una sola fuente maestra y silencia el audio HDMI de la capturadora para evitar ecos dobles."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué cambia la sincronización en OBS si cambio la resolución de 1080p a 4K?",
+      "answer": "Porque la capturadora y el procesador de la cámara tardan más milisegundos en escalar y transferir cuadros en 4K que en 1080p. Cada vez que cambies de resolución o FPS en la cámara, repite la prueba de la palmada."
+    },
+    {
+      "question": "¿Es mejor retrasar el audio con Sync Offset o retrasar la cámara?",
+      "answer": "Es mucho más ligero y estable retrasar el audio mediante Sync Offset en Propiedades de audio avanzadas. Retrasar el vídeo consume memoria RAM adicional al almacenar fotogramas sin comprimir en búfer."
+    },
+    {
+      "question": "¿El Sync Offset de OBS se aplica también a la grabación local o solo al directo?",
+      "answer": "Se aplica exactamente igual tanto a la transmisión en directo como a la grabación local en MP4 o MKV, y queda horneado en el archivo final sin necesidad de reajustarlo al editar."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-camaras-videopodcast-4k",
+    "mejores-webcams-4k-podcast-streaming",
+    "mejores-capturadoras-video-hdmi-videopodcast",
+    "sony-zv-e10-ii",
+    "mejores-microfonos-podcast",
+    "mejores-microfonos-inalambricos-solapa-podcast"
+  ]
+}

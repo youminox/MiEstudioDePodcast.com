@@ -1,0 +1,255 @@
+{
+  "id": 193,
+  "slug": "amaran-60d-s",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "iluminacion-estudio-podcast",
+  "title": "Amaran 60d S: Análisis Foco COB Compacto 65W Luz Día",
+  "metaDescription": "Reseña del Amaran 60d S: potencia sorprendente en un cuerpo ligero de 675 g con montura Bowens, opción a batería NP-F y máxima fidelidad de piel.",
+  "primaryKeyword": "amaran 60d s analisis opiniones",
+  "secondaryKeywords": [
+    "amaran 60d s analisis opiniones amazon",
+    "amaran 60d s analisis opiniones espana",
+    "amaran 60d s analisis opiniones precio",
+    "iluminacion estudio podcast"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product) orientada a comparar y elegir Amaran 60d S, Amaran 100x S, Godox ML60II Bi en Amazon.",
+  "amazonBrandsModels": [
+    "Amaran 60d S",
+    "Amaran 100x S",
+    "Godox ML60II Bi",
+    "Godox SL60IID"
+  ],
+  "gearSpecBadge": {
+    "category": "Foco LED COB Compacto Luz Día (5600K)",
+    "connectivity": "App Sidus Link Bluetooth · Corriente AC + Batería NP-F / V-Mount",
+    "gainOrResolution": "65W salida · CRI 96+ / TLCI 99 / SSI (D56) 86",
+    "idealRoom": "Escritorios pequeños, estudios portátiles y sets de 1–2 personas",
+    "keyAlert": "Temperatura fija a 5600K; para ajustar calidez sin geles necesitas el 60x S"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-03",
+  "publishedAt": "2027-03-03",
+  "updatedAt": "2027-03-03",
+  "readTime": "8 min de lectura",
+  "wordCount": 1648,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Amaran 60d S es uno de los focos LED COB más eficientes para videopodcast en habitaciones pequeñas o medianas: pesa apenas 675 gramos, ofrece montura Bowens estándar para softboxes grandes y entrega 65W reales con un espectro de color mejorado (SSI 86) que reproduce la piel con naturalidad sin dominantes verdes ni magentas. Además, puede funcionar con dos baterías NP-F para grabar fuera del estudio.",
+  "comparisonTable": {
+    "caption": "Amaran 60d S frente a sus rivales directos en Amazon",
+    "headers": [
+      "Modelo",
+      "Potencia / Temperatura",
+      "Montura modificadores",
+      "Alimentación portátil",
+      "Peso aprox."
+    ],
+    "rows": [
+      [
+        "Amaran 60d S",
+        "65W · Fija 5600K",
+        "Bowens estándar",
+        "Sí (2x NP-F o D-Tap)",
+        "675 g"
+      ],
+      [
+        "Amaran 100x S",
+        "100W · Bicolor 2700K–6500K",
+        "Bowens estándar",
+        "Sí (solo D-Tap 48V)",
+        "1,42 kg"
+      ],
+      [
+        "Godox ML60II Bi",
+        "70W · Bicolor 2800K–6500K",
+        "Godox Mount (adaptador Bowens aparte)",
+        "Sí (2x NP-F con accesorio AK-B02)",
+        "526 g"
+      ],
+      [
+        "Godox SL60IID",
+        "70W · Fija 5600K",
+        "Bowens estándar",
+        "No (solo corriente AC)",
+        "1,43 kg"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Amaran 60d S",
+      "badge": "Producto Analizado",
+      "bestFor": "Creadores de videopodcast y YouTube que buscan calidad de color Aputure en un foco ligero para mesa o mochila.",
+      "category": "Foco COB Luz Día",
+      "connectivity": "Bluetooth (Sidus Link), toma DC 19V",
+      "keySpecHighlight": "65W · SSI (D56) 86 · Montura Bowens",
+      "priceRange": "185 € – 215 €",
+      "keySpecs": [
+        "Chipset LED dual-blue mejorado de la serie S con CRI ≥ 96, TLCI ≥ 99 y SSI (D56) de 86",
+        "Cuerpo compacto de 11,7 x 11,1 x 11,1 cm y 675 gramos de peso",
+        "Montura Bowens de tamaño completo compatible con softboxes parabólicos de 45 a 90 cm",
+        "Incluye adaptador dual para baterías Sony NP-F en la caja junto al cable de corriente"
+      ],
+      "pros": [
+        "Fidelidad cromática sobresaliente en tonos de piel frente a focos baratos",
+        "Casi la mitad de peso y tamaño que un COB tradicional de 60W",
+        "Silencioso en uso normal y controlable desde el móvil con Sidus Link"
+      ],
+      "cons": [
+        "Luz fija a 5600K (no es bicolor; exige el Amaran 60x S si quieres cambiar a cálido)",
+        "La carcasa es de policarbonato reforzado, no metálica; requiere cuidado con softboxes muy pesados"
+      ],
+      "analysis": "La generación S de Amaran corrigió el punto débil de muchos LED económicos: la continuidad espectral en los rojos y verdes. Con un SSI (Spectral Similarity Index) de 86 frente a luz día, el Amaran 60d S hace que los rostros en cámara no necesiten correcciones agresivas de tinte en DaVinci Resolve o Premiere. Su gran ventaja práctica frente a focos de formato clásico como el Godox SL60IID es la combinación de tamaño diminuto, montura Bowens directa sin adaptadores extra y placa incluida para dos baterías NP-F. En un escritorio apretado puedes montarlo en una pinza robusta o un brazo de sobremesa sin que venza el soporte, y si sales a grabar una entrevista a una oficina externa cabe en cualquier mochila junto a un softbox plegable.",
+      "queryES": "Amaran 60d S foco led",
+      "queryUS": "Amaran 60d S LED video light"
+    },
+    {
+      "name": "Amaran 100x S",
+      "badge": "Más Potencia y Bicolor",
+      "bestFor": "Estudios fijos con ventanas luminosas o grabaciones de dos personas con softbox grande de 85–90 cm.",
+      "category": "Foco COB Bicolor",
+      "connectivity": "Bluetooth (Sidus Link), entrada DC 48V",
+      "keySpecHighlight": "100W · 2700K–6500K · Bowens",
+      "priceRange": "245 € – 285 €",
+      "keySpecs": [
+        "Potencia de 100W con ajuste bicolor continuo de 2700K a 6500K",
+        "Misma tecnología espectral serie S con SSI (Tungsten) 89 y SSI (D56) 87",
+        "Montura Bowens con brazo basculante robusto para modificadores grandes"
+      ],
+      "pros": [
+        "Permite igualar el color de lámparas cálidas de la habitación en segundos",
+        "Mayor reserva de potencia si colocas el foco a más de 1,5 metros"
+      ],
+      "cons": [
+        "Más voluminoso y pesado (1,42 kg), pensado para trípode de suelo",
+        "No incluye adaptador de baterías NP-F; exige baterías V-Mount de 48V aparte"
+      ],
+      "analysis": "Si tu estudio es fijo y no vas a mover el foco de la habitación, el Amaran 100x S te da un 50 % más de potencia bruta y versatilidad bicolor por unos 60 euros adicionales. En cambio, si valoras la portabilidad o tienes poco espacio detrás del escritorio, el 60d S es mucho más cómodo de montar y transportar.",
+      "queryES": "Amaran 100x S foco led bicolor",
+      "queryUS": "Amaran 100x S bi-color LED light"
+    },
+    {
+      "name": "Godox ML60II Bi",
+      "badge": "Alternativa Ultraligera Bicolor",
+      "bestFor": "Creadores nómadas que priorizan el mínimo peso en mochila y temperatura bicolor.",
+      "category": "Foco COB Compacto Bicolor",
+      "connectivity": "App Godox Light Bluetooth",
+      "keySpecHighlight": "70W · 2800K–6500K · 526 g",
+      "priceRange": "185 € – 220 €",
+      "keySpecs": [
+        "Cuerpo compacto de solo 526 gramos con rango bicolor de 2800K a 6500K",
+        "Montura propietaria Godox Mount (más compacta, pero requiere adaptador para Bowens)",
+        "Compatible con empuñadura de batería NP-F o V-Mount según kit"
+      ],
+      "pros": [
+        "Incluye ajuste bicolor en el mismo rango de precio que el 60d S",
+        "Extremadamente compacto si usas modificadores Godox plegables"
+      ],
+      "cons": [
+        "No tiene montura Bowens nativa; usar softboxes estándar añade volumen y coste de adaptador"
+      ],
+      "analysis": "El Godox ML60II Bi compite directamente en portabilidad y añade ajuste bicolor, pero sacrifica la montura Bowens nativa. Si ya tienes softboxes Bowens en el estudio o quieres comprar modificadores universales baratos en Amazon, el Amaran 60d S resulta más práctico.",
+      "queryES": "Godox ML60II Bi foco led",
+      "queryUS": "Godox ML60II Bi LED light"
+    },
+    {
+      "name": "Godox SL60IID",
+      "badge": "Alternativa Económica Fija",
+      "bestFor": "Presupuestos ajustados que solo graban en estudio fijo enchufado a la pared.",
+      "category": "Foco COB Estudio 5600K",
+      "connectivity": "App Godox Light, mando 2.4G opcional",
+      "keySpecHighlight": "70W · 5600K · Montura Bowens",
+      "priceRange": "135 € – 160 €",
+      "keySpecs": [
+        "Potencia de 70W a temperatura fija de 5600K",
+        "Chasis clásico alargado con montura Bowens metálica",
+        "Funcionamiento únicamente mediante cable de corriente AC"
+      ],
+      "pros": [
+        "Más barato y con construcción robusta para dejarlo fijo en un pie de estudio",
+        "Ventilador bastante más silencioso que la primera generación SL60W"
+      ],
+      "cons": [
+        "Sin opción de baterías y bastante más pesado y voluminoso que el Amaran 60d S"
+      ],
+      "analysis": "El Godox SL60IID cumple muy bien si buscas gastar lo menos posible en un foco fijo de 5600K, pero el Amaran 60d S ofrece mejor fidelidad espectral en pieles, la mitad de tamaño, alimentación por baterías NP-F y el ecosistema Sidus Link.",
+      "queryES": "Godox SL60IID foco led estudio",
+      "queryUS": "Godox SL60IID LED video light"
+    }
+  ],
+  "sections": [
+    {
+      "id": "tamano-construccion-bowens",
+      "heading": "Tamaño de bolsillo con montura Bowens real",
+      "level": 2,
+      "paragraphs": [
+        "Lo primero que sorprende al sacar el Amaran 60d S de su maletín rígido de transporte es su factor de forma cúbico de apenas 11 centímetros de lado y 675 gramos. Otros focos de 60W o 70W ocupan el doble de largo y obligan a usar trípodes de suelo pesados para no volcar hacia adelante.",
+        "Pese a su tamaño, incorpora una montura Bowens estándar completa. Esto te permite acoplar el hiperreflector incluido (que multiplica la intensidad bruta hasta superar los 37.800 lux a 1 metro) o cualquier softbox octogonal de 45 a 65 cm como el Amaran Light Dome Mini SE sin necesidad de anillos adaptadores propietarios."
+      ],
+      "callout": {
+        "label": "Precaución de montaje",
+        "text": "Aunque admite montura Bowens universal, la carcasa y el soporte de inclinación son de policarbonato. Si montas un softbox grande de 90 cm, sujeta el conjunto con un trípode firme y evita apretar en exceso el bloqueo plástico."
+      }
+    },
+    {
+      "id": "calidad-espectral-serie-s",
+      "heading": "Qué cambia en la serie S: fidelidad de piel y SSI",
+      "level": 2,
+      "paragraphs": [
+        "Muchos usuarios miran únicamente el índice CRI para juzgar un foco LED, pero dos luces con CRI 95 pueden dar tonos de piel muy distintos en cámara. La serie S de Amaran (sucesora del 60d original) rediseñó el chipset LED para mejorar la puntuación SSI (Spectral Similarity Index) hasta 86 frente a luz natural D56.",
+        "En un videopodcast donde el plano medio del rostro ocupa la mitad de la pantalla durante una hora, esa mejora se nota en que las mejillas conservan su calidez natural, no aparece un matiz verdoso en las sombras y puedes mezclar el foco con luz que entra por una ventana sin pelearte con los deslizadores de tinte en edición."
+      ]
+    },
+    {
+      "id": "potencia-ruido-ventilador",
+      "heading": "Potencia real en un estudio de podcast y ruido del ventilador",
+      "level": 2,
+      "paragraphs": [
+        "Para iluminar a una o dos personas sentadas a un metro del softbox, 65W con luz día fija sobran en el 90 % de los casos. De hecho, grabando en cámara a f/2.8 e ISO 400–800, lo habitual es trabajar con el Amaran 60d S entre el 25 % y el 50 % de potencia, dejando margen de sobra si usas doble tela difusora y rejilla honeycomb.",
+        "En ese rango de potencia media, el sistema de refrigeración activa mantiene un zumbido muy discreto. Si colocas un micrófono dinámico a 10 cm de la boca y el foco a un metro fuera de eje, el ventilador queda completamente por debajo del suelo de ruido habitual de una habitación."
+      ]
+    },
+    {
+      "id": "alimentacion-npf-y-sidus-link",
+      "heading": "Baterías NP-F incluidas y control desde Sidus Link",
+      "level": 2,
+      "paragraphs": [
+        "Mientras otros fabricantes venden aparte las placas de batería, la caja del Amaran 60d S incluye el adaptador dual para baterías Sony NP-F (como las NP-F970) que se acopla al lateral o al pie del trípode. Con un par de baterías grandes puedes grabar más de una hora al 100 % o más de dos horas al 50 % sin depender de enchufes.",
+        "La integración con la app Sidus Link por Bluetooth redondea el flujo de trabajo para quien graba solo: una vez sentado frente al micrófono, ajustas el brillo exacto en incrementos del 1 % desde el móvil mirando el monitor de la cámara sin levantarte de la silla."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Veredicto de compra: ¿Amaran 60d S, 60x S o 100x S?",
+    "paragraphs": [
+      "Elige el Amaran 60d S si tu prioridad es la máxima potencia por euro en un formato ultracompacto y grabas con luz día neutra (5600K) o en entornos con ventanas. Al concentrar todos sus diodos en 5600K, entrega más lux brutos que su hermano bicolor (el 60x S) al mismo porcentaje de brillo.",
+      "Si en tu habitación tienes lámparas cálidas que no puedes apagar y necesitas igualar su tono amarillo (3200K–4500K), te compensa subir al Amaran 60x S o dar el salto al Amaran 100x S si el estudio es fijo y amplio. En cualquier caso, añade al carrito un softbox compacto Bowens de 45 o 60 cm con rejilla: usar el foco desnudo con el reflector metálico produce sombras duras poco favorecedoras para podcast."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El Amaran 60d S incluye trípode o softbox en la caja?",
+      "answer": "No. Incluye el foco, el hiperreflector Bowens, la fuente de alimentación AC, el adaptador para dos baterías NP-F, un adaptador de rosca 1/4-20 para trípode y un maletín rígido de transporte. El pie de estudio y el softbox se compran aparte."
+    },
+    {
+      "question": "¿Hace ruido el ventilador del Amaran 60d S cerca del micrófono?",
+      "answer": "El ventilador es audible si pegas la oreja a 20 cm al 100 % de potencia, pero a un metro de distancia y trabajando entre el 20 % y el 60 % de brillo es prácticamente inaudible con micrófonos dinámicos de podcast."
+    },
+    {
+      "question": "¿Qué diferencia hay entre el Amaran 60d original y el 60d S?",
+      "answer": "La versión S actualiza el chipset LED para lograr una reproducción de color y tonos de piel mucho más precisa (SSI D56 de 86 frente a 72 del modelo anterior), manteniendo el mismo tamaño, potencia de 65W y accesorios."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-kits-iluminacion-led-videopodcast",
+    "esquema-iluminacion-3-puntos-videopodcast",
+    "como-iluminar-videopodcast-sin-reflejos-gafas",
+    "como-disenar-decorar-fondo-estudio-podcast",
+    "mejores-microfonos-podcast",
+    "mejores-microfonos-inalambricos-solapa-podcast"
+  ]
+}

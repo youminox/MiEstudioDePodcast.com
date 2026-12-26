@@ -1,0 +1,190 @@
+{
+  "id": 256,
+  "slug": "iluminacion-minimalista-un-solo-foco-reflector",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "iluminacion-estudio-podcast",
+  "title": "Iluminación Pro con 1 Solo Foco y 1 Reflector (Set Compacto)",
+  "metaDescription": "Cómo rebotar tu luz principal en una cartulina blanca o reflector 5 en 1 para conseguir un relleno cinematográfico gastando la mitad.",
+  "primaryKeyword": "como iluminar estudio con una sola luz reflector",
+  "secondaryKeywords": [
+    "como iluminar estudio con una sola luz reflector guia",
+    "como iluminar estudio con una sola luz reflector estudio podcast",
+    "iluminacion estudio podcast"
+  ],
+  "searchIntentSummary": "Intención educativa y técnica paso a paso para resolver: como iluminar estudio con una sola luz reflector.",
+  "amazonBrandsModels": [],
+  "gearSpecBadge": {
+    "category": "Esquema Key + Bounce (1 Luz + Reflector)",
+    "connectivity": "Foco LED o COB + Reflector Plegable o Cartulina",
+    "gainOrResolution": "Contraste 2:1 o 3:1 · CRI > 95 recomendado",
+    "idealRoom": "Habitaciones pequeñas, escritorios pegados a la pared y setups portátiles",
+    "keyAlert": "Un reflector plateado cerca de la cara crea reflejos duros; usa blanco mate para piel natural"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-03",
+  "publishedAt": "2027-04-03",
+  "updatedAt": "2027-04-03",
+  "readTime": "6 min de lectura",
+  "wordCount": 1181,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para iluminar un estudio de videopodcast con un solo foco, coloca la luz principal (key light) a 45 grados lateral y ligeramente por encima del nivel de los ojos, y sitúa un reflector blanco mate o cartulina pluma en el lado opuesto a unos 50–70 cm de tu rostro. De este modo la propia luz principal rebota y rellena las sombras de manera orgánica sin comprar un segundo foco.",
+  "comparisonTable": {
+    "caption": "Superficies de rebote más efectivas para un esquema de iluminación con un solo foco",
+    "headers": [
+      "Superficie reflectante",
+      "Calidad de la luz devuelta",
+      "Ratio de contraste típico",
+      "Mejor uso en videopodcast"
+    ],
+    "rows": [
+      [
+        "Cartulina pluma / Porexpan blanco mate",
+        "Muy suave, neutra y sin dominante de color",
+        "3:1 (volumen equilibrado)",
+        "Estudios fijos con presupuesto mínimo"
+      ],
+      [
+        "Reflector 5 en 1 (cara blanca)",
+        "Suave y envolvente, fácil de plegar",
+        "3:1 a 4:1 según distancia",
+        "Grabaciones en casa que se montan y desmontan"
+      ],
+      [
+        "Reflector 5 en 1 (cara plateada)",
+        "Más intensa, especular y con contraste marcado",
+        "2:1 (relleno fuerte)",
+        "Focos poco potentes o habitaciones muy amplias"
+      ],
+      [
+        "Pared blanca cercana",
+        "Extremadamente difusa pero menos controlable",
+        "4:1 o superior",
+        "Escritorios pegados a una pared lateral clara"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Amaran 60d S",
+      "badge": "Foco Principal Compacto",
+      "bestFor": "Creadores que buscan un foco COB silencioso y potente capaz de llenar un softbox y alimentar un reflector.",
+      "category": "Foco LED COB Bowens",
+      "connectivity": "Corriente AC / Baterías NP-F / App Sidus Link",
+      "keySpecHighlight": "65W reales · CRI 96+ · Ventilador silencioso",
+      "priceRange": "175 € – 205 €",
+      "keySpecs": [
+        "Potencia de 65W con salida equilibrada a 5600K (luz día)",
+        "Montura Bowens universal para softboxes de 45 a 85 cm",
+        "Índice de reproducción cromática CRI 96+ y TLCI 99 para tonos de piel fieles"
+      ],
+      "pros": [
+        "Suficiente potencia para perder luz en un difusor y aún así rebotar en un reflector",
+        "Tamaño diminuto ideal para brazos de escritorio o pies ligeros"
+      ],
+      "cons": [
+        "No incluye el softbox en la caja estándar; hay que sumarlo aparte"
+      ],
+      "analysis": "Cuando trabajas con una sola fuente de luz y un reflector pasivo, necesitas un mínimo de reserva luminosa porque el rebote absorbe parte de la energía. El Amaran 60d S entrega potencia de sobra para trabajar al 30–40 % con un softbox de 60 cm y mantener el estudio en completo silencio.",
+      "queryES": "Amaran 60d S foco LED Bowens",
+      "queryUS": "Amaran 60d S COB LED light"
+    },
+    {
+      "name": "Neewer Reflector 5 en 1 (80 cm o 110 cm)",
+      "badge": "Reflector Recomendado",
+      "bestFor": "Añadir luz de relleno, difuminar ventanas o bloquear reflejos en un solo accesorio plegable.",
+      "category": "Reflector Plegable Multi-Superficie",
+      "connectivity": "Pinza de soporte o brazo articulado opcional",
+      "keySpecHighlight": "5 superficies (blanco, plata, oro, negro, difusor)",
+      "priceRange": "20 € – 35 €",
+      "keySpecs": [
+        "Funda reversible con caras blanca, plateada, dorada y negra sobre núcleo traslúcido",
+        "Se pliega a un tercio de su diámetro en funda con cremallera",
+        "Diámetro de 80 cm ideal para planos medios de busto en escritorio"
+      ],
+      "pros": [
+        "Cuesta una fracción de lo que vale un segundo foco LED con trípode",
+        "La cara negra sirve como bandera negativa para añadir drama si quieres más contraste"
+      ],
+      "cons": [
+        "Necesita una pinza con brazo o apoyar en una silla si grabas solo"
+      ],
+      "analysis": "Un reflector circular de 80 cm es el complemento más rentable en iluminación para podcast. La cara blanca rellena el lado en sombra con suavidad cinematográfica, mientras que el disco interior traslúcido puede hacer de difusor improvisado delante de una ventana.",
+      "queryES": "Neewer reflector 5 en 1 80cm fotografia",
+      "queryUS": "Neewer 5 in 1 collapsible reflector 32 inch"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-una-luz-supera-a-dos",
+      "heading": "Por qué un solo foco bien colocado supera a dos luces frontales",
+      "level": 2,
+      "paragraphs": [
+        "Muchos estudios domésticos empiezan comprando dos paneles LED baratos para colocarlos a ambos lados del monitor apuntando de frente al locutor. El resultado suele ser una imagen plana, sin profundidad, con dobles brillos en las gafas y sombras cruzadas poco favorecedoras detrás de la cabeza.",
+        "La iluminación cinematográfica clásica parte de una sola fuente dominante que define la dirección de la luz y modela los rasgos faciales. Al sustituir el segundo foco activo por un reflector pasivo, mantienes una única dirección clara en los brillos de los ojos (catchlights) y conservas un degradado natural entre la mejilla iluminada y el lado en sombra."
+      ]
+    },
+    {
+      "id": "posicionamiento-paso-a-paso",
+      "heading": "Colocación exacta paso a paso: ángulo, altura y distancia",
+      "level": 2,
+      "paragraphs": [
+        "Empieza situando tu foco principal con softbox o difusor a unos 45 grados respecto al eje entre tu silla y la cámara, y entre 20 y 40 cm por encima de la línea de tus ojos, inclinado ligeramente hacia abajo. Si dibujas un triángulo de luz suave bajo el ojo opuesto al foco (iluminación Rembrandt), estás en el punto dulce.",
+        "A continuación, coloca el reflector blanco justo fuera del encuadre en el lado contrario al foco, formando un ángulo aproximado de 45 grados para recoger el haz del key light y devolverlo hacia la mejilla en sombra. Acércalo a 50 cm si buscas un acabado limpio y comercial, o aléjalo a más de un metro si prefieres sombras más marcadas."
+      ],
+      "callout": {
+        "label": "Regla de la distancia",
+        "text": "Cuanto más cerca esté el reflector de tu rostro, más suave y envolvente será el relleno; a partir de 1,2 metros una superficie blanca mate apenas aporta retorno visible."
+      }
+    },
+    {
+      "id": "elegir-superficie-rebote",
+      "heading": "Blanco mate, plata o pared cercana: qué superficie elegir",
+      "level": 2,
+      "paragraphs": [
+        "La cara blanca mate (o una simple plancha de cartón pluma de papelería) es la opción más segura para grabar conversaciones largas. Devuelve la misma temperatura de color que emite tu foco y produce una transición gradual sin zonas quemadas en la piel.",
+        "Reserva la cara plateada solo cuando tu foco principal sea poco potente —por ejemplo un aro de luz o un panel LED pequeño— o cuando el espacio te obligue a dejar el reflector lejos. Evita la cara dorada en videopodcast salvo que busques un efecto atardecer muy específico, ya que suele teñir la piel de tonos anaranjados difíciles de corregir junto al tono neutro del foco principal."
+      ],
+      "bullets": [
+        "Blanco mate o cartulina: aspecto natural, cero brillos metálicos, ideal para gafas.",
+        "Plata: devuelve hasta un paso más de luz, útil con focos débiles o salas grandes.",
+        "Negro (negative fill): absorbe la luz que rebota en paredes blancas para dar contraste editorial."
+      ]
+    },
+    {
+      "id": "errores-frecuentes-escritorio",
+      "heading": "Tres errores habituales al iluminar con foco y reflector",
+      "level": 2,
+      "paragraphs": [
+        "El primer error es usar un reflector pequeño y poner el foco demasiado frontal: si la luz principal ya ilumina ambos lados de la cara, el reflector no tiene sombras que rescatar y pierde su función. Gira el foco un poco más hacia el lateral hasta ver sombra definida en la sien opuesta y entonces introduce el rebote.",
+        "El segundo fallo consiste en colocar el reflector demasiado bajo, por debajo del pecho, lo que genera un relleno antinatural desde abajo. Mantenlo a la altura del rostro y ligeramente inclinado hacia arriba solo lo justo para suavizar ojeras. Por último, vigila las paredes de color: rebotar un foco en una pared amarilla o verde teñirá tu cara de ese color en cámara."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Sirve una cartulina blanca o un parasol de coche como reflector?",
+      "answer": "Sí. Una lámina de cartón pluma blanco de 70x100 cm apoyada en el borde de la mesa o en un estante funciona exactamente igual que un reflector profesional blanco mate y cuesta menos de 10 euros."
+    },
+    {
+      "question": "¿Qué tamaño de reflector necesito para un plano medio de podcast?",
+      "answer": "Para un plano de pecho y cabeza en escritorio, un diámetro de 80 cm es el equilibrio perfecto. Los de 60 cm se quedan cortos si te mueves al hablar y los de 110 cm resultan incómodos en habitaciones estrechas."
+    },
+    {
+      "question": "¿Cómo sujeto el reflector si grabo completamente solo?",
+      "answer": "Puedes usar una pinza específica para reflectores acoplada a un pie de micrófono barato o a un brazo articulado de mesa. Si buscas cero gasto extra, apóyalo en el respaldo de una silla auxiliar o sobre una estantería lateral."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-kits-iluminacion-led-videopodcast",
+    "elgato-key-light",
+    "amaran-100x-s",
+    "amaran-60d-s-vs-godox-sl60iid",
+    "mejores-microfonos-podcast",
+    "mejores-microfonos-inalambricos-solapa-podcast"
+  ]
+}

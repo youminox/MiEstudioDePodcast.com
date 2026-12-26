@@ -1,0 +1,198 @@
+{
+  "id": 50,
+  "slug": "configurar-camara-videopodcast-obturacion-iso-fps",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "camaras-capturadoras-videopodcast",
+  "title": "Cómo Configurar tu Cámara para Videopodcast (Regla 180°, ISO)",
+  "metaDescription": "Ajustes manuales exactos de velocidad de obturación (1/50 o 1/60), apertura f/1.8–f/2.8, 24 vs 30 fps e ISO base para un look profesional.",
+  "primaryKeyword": "como configurar camara videopodcast 24fps 30fps iso",
+  "secondaryKeywords": [
+    "como configurar camara videopodcast 24fps 30fps iso guia",
+    "como configurar camara videopodcast 24fps 30fps iso estudio podcast",
+    "camaras capturadoras videopodcast"
+  ],
+  "searchIntentSummary": "Intención educativa y técnica paso a paso para resolver: como configurar camara videopodcast 24fps 30fps iso.",
+  "amazonBrandsModels": [],
+  "gearSpecBadge": {
+    "category": "Exposición Manual de Vídeo",
+    "connectivity": "Modo Vídeo Manual (M) en Mirrorless y DSLR",
+    "gainOrResolution": "24/25 fps (1/50 s) o 30 fps (1/60 s) · f/1.8–f/2.8 · ISO Base",
+    "idealRoom": "Estudio interior con iluminación LED continua controlada",
+    "keyAlert": "Nunca dejes el balance de blancos ni el ISO en automático: provocan cambios de tono en medio de la charla"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-26",
+  "publishedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "readTime": "6 min de lectura",
+  "wordCount": 1222,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para lograr un aspecto profesional en tu videopodcast, pon la cámara en modo Vídeo Manual (M). Elige 24 o 25 fps con obturación a 1/50 s (o 30 fps con 1/60 s según la regla de 180 grados), abre el diafragma entre f/1.8 y f/2.8, fija el ISO en su valor base y bloquea el balance de blancos en Kelvin.",
+  "comparisonTable": {
+    "caption": "Tabla de referencia rápida para exposición manual en videopodcast",
+    "headers": [
+      "Tasa de fotogramas",
+      "Obturación (Regla 180°)",
+      "Red eléctrica compatible",
+      "Sensación visual y uso"
+    ],
+    "rows": [
+      [
+        "24 fps (23,976)",
+        "1/50 s (o 1/48 s en cine)",
+        "60 Hz (América) / LED sin parpadeo",
+        "Desenfoque de movimiento cinematográfico; estándar narrativo"
+      ],
+      [
+        "25 fps (PAL)",
+        "1/50 s exacto",
+        "50 Hz (España, Europa, Argentina)",
+        "Elimina el parpadeo de bombillas domésticas europeas"
+      ],
+      [
+        "30 fps (29,97)",
+        "1/60 s exacto",
+        "60 Hz (EE. UU., México, Colombia)",
+        "Movimiento más fluido; ideal si mezclas capturas de pantalla"
+      ],
+      [
+        "50 / 60 fps",
+        "1/100 s o 1/125 s",
+        "Según región (50/60 Hz)",
+        "Solo recomendable para tutoriales rápidos o cámara lenta"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Sony ZV-E10 II",
+      "badge": "Cámara Podcast APS-C",
+      "bestFor": "Creadores que buscan enfoque continuo al ojo, Dual Base ISO y color S-Cinetone listo sin etalonaje.",
+      "category": "Cámara Mirrorless APS-C",
+      "connectivity": "Micro HDMI 4K60 · USB-C 5 Gbps · Entrada Mic 3,5 mm",
+      "keySpecHighlight": "Sensor 26 MP · 4K 10-bit 4:2:2 · S-Cinetone",
+      "priceRange": "1.050 € – 1.150 €",
+      "keySpecs": [
+        "Sensor CMOS Exmor R APS-C con lectura rápida sin efecto gelatina",
+        "Grabación interna y salida 4K hasta 60 fps en 10 bits 4:2:2",
+        "Batería NP-FZ100 de alta capacidad para sesiones largas"
+      ],
+      "pros": [
+        "El perfil S-Cinetone entrega tonos de piel naturales sin editar color",
+        "Seguimiento ocular fiable incluso con gestos rápidos frente al micro"
+      ],
+      "cons": [
+        "Utiliza conector Micro HDMI, que conviene asegurar con pinza"
+      ],
+      "analysis": "Su sensor de 26 MP permite trabajar en modo manual a 24 o 30 fps manteniendo ruido mínimo en sombras a ISO 800, y su menú simplificado agiliza el bloqueo de obturación y balance de blancos en Kelvin.",
+      "queryES": "Sony ZV-E10 II camara",
+      "queryUS": "Sony ZV-E10 II camera"
+    },
+    {
+      "name": "Sigma 16mm f/1.4 DC DN Contemporary",
+      "badge": "Óptica Luminosa Estudio",
+      "bestFor": "Planos medios o generales en escritorios pequeños con desenfoque marcado y poca luz.",
+      "category": "Objetivo Gran Angular Fijo",
+      "connectivity": "Montura Sony E / Canon RF-S / L-Mount",
+      "keySpecHighlight": "f/1.4 · Equivalente 24 mm en APS-C",
+      "priceRange": "390 € – 440 €",
+      "keySpecs": [
+        "Apertura máxima f/1.4 que deja pasar cuatro veces más luz que un f/2.8",
+        "Distancia mínima de enfoque de 25 cm para mesas compactas",
+        "Motor paso a paso silencioso ideal para micrófonos cercanos"
+      ],
+      "pros": [
+        "Permite mantener el ISO en su valor base con luces LED moderadas",
+        "Separa claramente al locutor del fondo incluso en habitaciones pequeñas"
+      ],
+      "cons": [
+        "Es algo voluminoso frente a un objetivo pancake"
+      ],
+      "analysis": "En un estudio doméstico donde la cámara está a menos de un metro del invitado, un 16 mm f/1.4 en sensor APS-C ofrece un encuadre amplio sin tener que subir el ISO ni forzar la potencia de los focos.",
+      "queryES": "Sigma 16mm f1.4 DC DN Sony E",
+      "queryUS": "Sigma 16mm f1.4 DC DN Sony E"
+    }
+  ],
+  "sections": [
+    {
+      "id": "regla-180-grados",
+      "heading": "La regla de los 180 grados: por qué 1/50 s y 1/60 s son innegociables",
+      "level": 2,
+      "paragraphs": [
+        "En fotografía cambias la velocidad de obturación para congelar el movimiento, pero en vídeo esa velocidad debe permanecer fija en el doble de tus fotogramas por segundo. Si grabas a 24 o 25 fps, fija la obturación en 1/50 s; si grabas a 30 fps, fíjala en 1/60 s.",
+        "Cuando dejas la obturación en automático, en cuanto enciendes una luz potente la cámara sube a 1/500 s. El resultado es un movimiento nervioso y robótico al gesticular con las manos. Mantener el ratio 1:2 reproduce el desenfoque de movimiento natural al que está acostumbrado el ojo humano en el cine y la televisión."
+      ]
+    },
+    {
+      "id": "24fps-vs-30fps-y-parpadeo",
+      "heading": "Elegir entre 24, 25 y 30 fps sin sufrir parpadeo eléctrico",
+      "level": 2,
+      "paragraphs": [
+        "La elección entre 24/25 fps y 30 fps depende tanto de la estética como de la frecuencia eléctrica de tu país. En España y gran parte de Europa y el Cono Sur la red funciona a 50 Hz, por lo que usar 25 fps a 1/50 s evita bandas horizontales oscuras si tienes lámparas domésticas encendidas.",
+        "En México, Estados Unidos, Colombia o Centroamérica la red es de 60 Hz, lo que convierte a 30 fps con 1/60 s (o 24 fps con focos LED de estudio libres de parpadeo) en la opción más segura. Si en tus episodios muestras mucho vídeo de ordenador o pantallas de móvil, 30 fps ofrece transiciones más limpias."
+      ]
+    },
+    {
+      "id": "apertura-profundidad-campo",
+      "heading": "Apertura f/1.8 a f/2.8: desenfoque sin perder el foco en los ojos",
+      "level": 2,
+      "paragraphs": [
+        "Abrir el diafragma al máximo (f/1.4) resulta muy tentador para borrar el fondo, pero reduce la zona nítida a unos pocos centímetros. Si te inclinas hacia delante para reírte o acercarte al micrófono, tus ojos saldrán desenfocados mientras tus orejas quedan nítidas.",
+        "El punto dulce para videopodcast sentado suele situarse entre f/2.0 y f/2.8 en sensores APS-C o Micro Cuatro Tercios, y entre f/2.8 y f/4.0 en sensores Full Frame. Así conservas un fondo suavemente desenfocado, máxima nitidez óptica del objetivo y margen suficiente para moverte con naturalidad."
+      ],
+      "callout": {
+        "label": "Enfoque continuo vs manual",
+        "text": "Si grabas solo, activa el AF-C con detección al ojo en velocidad media. Si grabas una mesa fija con dos cámaras estáticas, enfoca manualmente a la distancia de la silla y desactiva el AF para evitar pulsaciones."
+      }
+    },
+    {
+      "id": "iso-base-y-dual-native",
+      "heading": "ISO base y Dual Native ISO: cómo evitar el grano digital",
+      "level": 2,
+      "paragraphs": [
+        "Con la obturación bloqueada por la regla de los 180 grados y la apertura fijada por el encuadre, el ISO es el último ajuste que debes tocar. Empieza siempre en el ISO nativo base de tu cámara (habitualmente ISO 100 o 160 en perfiles estándar) y ajusta la potencia física de tus focos hasta que el exposímetro o cebra indique buena exposición.",
+        "Muchas cámaras modernas cuentan con Dual Native ISO (por ejemplo, un segundo circuito limpio en ISO 800 o ISO 12800 en Sony o Panasonic). Si tu sala es oscura, saltar directamente al segundo ISO base limpio suele generar menos ruido cromático que forzar un ISO intermedio como 640."
+      ]
+    },
+    {
+      "id": "balance-blancos-y-perfil-color",
+      "heading": "Balance de blancos en Kelvin y perfil de color directo a cámara",
+      "level": 2,
+      "paragraphs": [
+        "El balance de blancos automático (AWB) es el enemigo silencioso de las charlas largas: si te pones una camiseta azul o cambias de diapositiva en el monitor, la cámara recalcula el color y la piel pasa de rosada a verdosa en mitad de una frase.",
+        "Fija el balance de blancos manualmente en grados Kelvin coincidiendo con tus focos (normalmente 5600K para luz día o 4500K si buscas calidez). En cuanto al perfil de imagen, si quieres publicar rápido sin etalonar en DaVinci Resolve, elige un perfil Rec.709 suave como S-Cinetone, Canon Neutral o Natural, evitando perfiles Log de 8 bits que rompen los degradados de la piel."
+      ],
+      "bullets": [
+        "Activa las cebras al 70–75 % para verificar que la frente y mejillas no quemen las luces altas.",
+        "Desactiva la reducción de ruido larga y el optimizador dinámico para mantener contraste constante."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué mi vídeo se ve con rayas oscuras moviéndose por la pantalla?",
+      "answer": "Es el efecto banding provocado por la falta de sincronización entre tu velocidad de obturación y la frecuencia eléctrica de las luces LED baratas o fluorescentes. Ajusta la obturación a 1/50 s (zonas de 50 Hz) o 1/60 s (zonas de 60 Hz) o cambia a focos de estudio flicker-free."
+    },
+    {
+      "question": "¿Conviene grabar un videopodcast en S-Log3 o V-Log?",
+      "answer": "Solo si tu cámara graba en 10 bits 4:2:2 y dedicas tiempo a etalonar cada episodio. Para la mayoría de podcasters semanales, un perfil directo como S-Cinetone o Estándar con contraste suavizado ahorra horas de edición y luce excelente."
+    },
+    {
+      "question": "¿Qué hago si tengo demasiada luz con f/1.8 y 1/50 s?",
+      "answer": "Baja primero la intensidad del foco LED o aléjalo. Si grabas junto a una ventana con sol directo y el ISO ya está en su mínimo, coloca un filtro de densidad neutra (ND) variable en el objetivo o cierra el diafragma a f/2.8."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-camaras-videopodcast-4k",
+    "mejores-webcams-4k-podcast-streaming",
+    "mejores-capturadoras-video-hdmi-videopodcast",
+    "sony-zv-e10-ii",
+    "mejores-microfonos-podcast",
+    "mejores-microfonos-inalambricos-solapa-podcast"
+  ]
+}

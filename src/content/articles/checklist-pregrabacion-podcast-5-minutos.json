@@ -1,0 +1,224 @@
+{
+  "id": 280,
+  "slug": "checklist-pregrabacion-podcast-5-minutos",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "microfonos-inalambricos-grabadoras",
+  "title": "Checklist Pre-Grabación de 5 Minutos para No Perder Episodios",
+  "metaDescription": "Lista verificable de 12 puntos críticos (baterías, microSD, entrada seleccionada, niveles, modo avión y copia de seguridad) antes de pulsar REC.",
+  "primaryKeyword": "checklist antes de grabar un podcast",
+  "secondaryKeywords": [
+    "checklist antes de grabar un podcast guia",
+    "checklist antes de grabar un podcast estudio podcast",
+    "microfonos inalambricos grabadoras"
+  ],
+  "searchIntentSummary": "Intención educativa y técnica paso a paso para resolver: checklist antes de grabar un podcast.",
+  "amazonBrandsModels": [],
+  "gearSpecBadge": {
+    "category": "Protocolo de Producción y Control de Calidad",
+    "connectivity": "Aplica a grabadoras SD, interfaces USB-C e inalámbricos",
+    "gainOrResolution": "24-bit / 48 kHz · Picos entre -12 y -6 dBFS",
+    "idealRoom": "Cualquier estudio fijo, set de exteriores o entrevista remota",
+    "keyAlert": "El 80 % de los episodios perdidos ocurren por elegir el micro del portátil o no formatear la SD"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-15",
+  "publishedAt": "2027-04-15",
+  "updatedAt": "2027-04-15",
+  "readTime": "6 min de lectura",
+  "wordCount": 1221,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Antes de pulsar el botón de grabar en un podcast necesitas ejecutar una revisión secuencial de cinco minutos dividida en doce puntos: comprobar carga eléctrica y espacio libre en tarjeta microSD, verificar que el software usa tu interfaz XLR y no el micrófono interno del portátil, ajustar la ganancia con picos entre -12 y -6 dBFS, activar el modo avión y validar una prueba real de diez segundos con auriculares.",
+  "comparisonTable": {
+    "caption": "Checklist pre-grabación de 12 puntos críticos en 5 minutos",
+    "headers": [
+      "Fase",
+      "Punto de verificación",
+      "Objetivo / Valor seguro"
+    ],
+    "rows": [
+      [
+        "1. Energía",
+        "Baterías o alimentación USB-C",
+        "Mínimo 70 % de carga o conectado a corriente estable"
+      ],
+      [
+        "1. Energía",
+        "Tarjetas SD / microSD",
+        "Formateada desde la grabadora con > 4 horas libres"
+      ],
+      [
+        "2. Señal",
+        "Dispositivo de entrada en OS/DAW",
+        "Interfaz o receptor seleccionado (nunca micro interno)"
+      ],
+      [
+        "2. Señal",
+        "Frecuencia y profundidad",
+        "48 kHz / 24-bit (o 32-bit flotante si el equipo lo soporta)"
+      ],
+      [
+        "2. Señal",
+        "Alimentación Phantom +48V",
+        "Activa en condensadores y activadores; apagada en dinámicos"
+      ],
+      [
+        "2. Señal",
+        "Ganancia por canal",
+        "Picos vocales entre -12 dBFS y -6 dBFS hablando fuerte"
+      ],
+      [
+        "3. Entorno",
+        "Modo avión y notificaciones",
+        "Móviles en avión; WhatsApp/Slack cerrados en el ordenador"
+      ],
+      [
+        "3. Entorno",
+        "Ruido térmico y mecánico",
+        "Aire acondicionado apagado, ventanas cerradas, sillas estables"
+      ],
+      [
+        "3. Entorno",
+        "Colocación del micrófono",
+        "8–12 cm de distancia, ángulo de 45 grados y antipop firme"
+      ],
+      [
+        "4. Control",
+        "Monitorización en auriculares",
+        "Escucha directa sin eco ni latencia en todos los locutores"
+      ],
+      [
+        "4. Control",
+        "Grabación de respaldo",
+        "Pista secundaria local, grabadora SD o archivo en la nube"
+      ],
+      [
+        "4. Control",
+        "Clip de prueba de 10 segundos",
+        "Grabar, detener y reproducir para confirmar audio limpio"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Zoom H6essential",
+      "badge": "Respaldo 32-Bit Flotante",
+      "bestFor": "Podcasters que buscan una grabadora autónoma de respaldo imposible de saturar por picos de volumen.",
+      "category": "Grabadora Multipista Portátil",
+      "connectivity": "4x XLR/TRS, USB-C, microSDXC",
+      "keySpecHighlight": "32-bit float · 4 entradas XLR/TRS",
+      "priceRange": "295 € – 340 €",
+      "keySpecs": [
+        "Grabación en coma flotante de 32 bits que recupera voces gritadas o susurradas",
+        "Cuatro entradas combo XLR/TRS con bloqueo y alimentación phantom +48V",
+        "Funciona simultáneamente como interfaz USB-C y grabadora en microSD"
+      ],
+      "pros": [
+        "Elimina el riesgo de clipping digital si un invitado se ríe o grita de golpe",
+        "Sirve como copia de seguridad física independiente del ordenador"
+      ],
+      "cons": [
+        "Requiere tarjeta microSD rápida y pilas AA de calidad o batería externa USB-C"
+      ],
+      "analysis": "Contar con una grabadora como la Zoom H6essential convierte el paso de respaldo en algo automático: aunque el ordenador se reinicie a mitad de entrevista, la tarjeta microSD conserva todas las pistas en 32 bits flotantes.",
+      "queryES": "Zoom H6essential grabadora multipista",
+      "queryUS": "Zoom H6essential 32-bit float recorder"
+    },
+    {
+      "name": "SanDisk Extreme PRO microSDXC 128 GB",
+      "badge": "Almacenamiento Fiable",
+      "bestFor": "Grabadoras portátiles, consolas RødeCaster y transmisores inalámbricos que graban pistas WAV.",
+      "category": "Tarjeta de Memoria UHS-I V30",
+      "connectivity": "microSDXC con adaptador SD",
+      "keySpecHighlight": "V30 / U3 · Hasta 200 MB/s lectura",
+      "priceRange": "20 € – 28 €",
+      "keySpecs": [
+        "Velocidad sostenida de escritura clase V30 apta para multipista WAV sin cortes",
+        "Capacidad de 128 GB suficiente para decenas de horas en 24-bit / 48 kHz",
+        "Incluye adaptador SD para grabadoras de tamaño completo"
+      ],
+      "pros": [
+        "Evita errores de escritura lenta al grabar cuatro o seis pistas simultáneas",
+        "Resistente a golpes y cambios térmicos en rodajes fuera del estudio"
+      ],
+      "cons": [
+        "Conviene formatearla siempre desde el menú de la propia grabadora antes de cada sesión"
+      ],
+      "analysis": "Muchos fallos de grabación multipista se deben a tarjetas lentas o fragmentadas. Una microSD V30 dedicada en exclusiva al estudio elimina los bloqueos de búfer cuando grabas varios canales a la vez.",
+      "queryES": "SanDisk Extreme PRO microSDXC 128GB V30",
+      "queryUS": "SanDisk Extreme PRO 128GB microSDXC V30"
+    }
+  ],
+  "sections": [
+    {
+      "id": "fase-1-energia-y-almacenamiento",
+      "heading": "Minuto 1: Energía estable y tarjetas formateadas desde el equipo",
+      "level": 2,
+      "paragraphs": [
+        "El primer minuto de tu rutina debe blindar los dos elementos que apagan una grabación sin previo aviso: la electricidad y la memoria. Si grabas con portátil, conéctalo al cargador antes de empezar; en modo ahorro de energía algunos sistemas reducen la entrega eléctrica de los puertos USB y provocan chasquidos en la interfaz.",
+        "En grabadoras portátiles o transmisores inalámbricos, nunca confíes en el porcentaje restante del día anterior ni borres archivos antiguos desde el ordenador. Formatea la tarjeta microSD directamente desde el menú de la grabadora o consola para reconstruir la tabla de archivos y asegurar que tienes espacio para al menos cuatro horas de audio WAV."
+      ],
+      "bullets": [
+        "Lleva siempre un cable USB-C corto conectado a una batería externa (power bank) si grabas con pilas AA.",
+        "Comprueba que el interruptor Hold de tu grabadora no esté bloqueado antes de pulsar REC, o desactívalo justo después de empezar."
+      ]
+    },
+    {
+      "id": "fase-2-ruta-de-senal-y-ganancia",
+      "heading": "Minuto 2 y 3: Ruta de señal, 48 kHz y ajuste real de ganancia",
+      "level": 2,
+      "paragraphs": [
+        "El error más repetido en podcasting consiste en grabar un episodio entero con el micrófono integrado del portátil porque el sistema operativo cambió la entrada tras una actualización o al conectar unos auriculares Bluetooth. Abre tanto los ajustes de sonido del sistema como las preferencias de tu DAW o plataforma remota (Riverside, Zencastr, OBS) y confirma por nombre exacto tu interfaz o micrófono.",
+        "Verifica la frecuencia de muestreo en 48 kHz y 24 bits, estándar audiovisual que evita desincronizaciones si luego editas vídeo. Después, pide a cada participante que hable con su tono más animado y ajusta el potenciómetro de ganancia hasta que los picos máximos rocen entre -12 dBFS y -6 dBFS, dejando margen de seguridad para risas repentinas."
+      ],
+      "callout": {
+        "label": "Regla del silbido y +48V",
+        "text": "Comprueba que la alimentación phantom +48V esté encendida solo en canales con micrófonos de condensador o preamplificadores en línea, y apagada en dinámicos pasivos."
+      }
+    },
+    {
+      "id": "fase-3-entorno-y-interferencias",
+      "heading": "Minuto 4: Silencio electromagnético, modo avión y posición del micro",
+      "level": 2,
+      "paragraphs": [
+        "Las interferencias de telefonía móvil (ese zumbido rítmico de datos GSM/4G) y las notificaciones de mensajería arruinan tomas perfectas. Pon todos los teléfonos de la mesa en modo avión, o al menos silencia por completo vibración y sonido y aléjalos medio metro de los cables XLR y receptores inalámbricos.",
+        "Dedica treinta segundos a escuchar la habitación en silencio absoluto con los auriculares puestos al volumen de trabajo: detectarás al instante si quedó encendido un ventilador, el compresor del aire acondicionado o una ventana entreabierta. Por último, confirma que cada locutor mantiene el micrófono a unos 8–12 cm de la boca, ligeramente ladeado a 45 grados para suavizar las consonantes explosivas."
+      ]
+    },
+    {
+      "id": "fase-4-respaldo-y-prueba-de-10-segundos",
+      "heading": "Minuto 5: Copia de seguridad y prueba obligatoria de 10 segundos",
+      "level": 2,
+      "paragraphs": [
+        "Ningún sistema es infalible. Si grabas una entrevista remota en la nube, activa una pista local paralela en Audacity, Reaper o QuickTime con tu propio micrófono. Si grabas en estudio presencial con ordenador, inserta una tarjeta SD en tu consola si dispone de ella o coloca una grabadora portátil captando la sala como último salvavidas.",
+        "El paso final es innegociable: pulsa grabar durante diez segundos mientras cada persona dice su nombre y cuenta hasta cinco, detén la grabación y reprodúcela por los auriculares. Escuchar esa breve toma confirma de forma empírica que el archivo se escribe bien, que no hay ruido eléctrico y que todas las pistas están activas."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué conviene grabar a 48 kHz en lugar de 44,1 kHz?",
+      "answer": "48 kHz es el estándar nativo de cámaras, editores de vídeo y plataformas como YouTube o Spotify Video. Grabar a 48 kHz evita conversiones de muestreo y posibles desfases progresivos entre audio e imagen en episodios largos."
+    },
+    {
+      "question": "¿Qué hago si mi invitado habla mucho más bajo durante la grabación que en la prueba?",
+      "answer": "Nunca pidas que grite de golpe ni subas la ganancia bruscamente si ya estás en niveles seguros de -18 dBFS a 24 bits; la relación señal-ruido a 24 bits permite levantar varios decibelios en edición sin degradar la voz."
+    },
+    {
+      "question": "¿Sirve el mismo cable USB-C de carga del móvil para conectar la interfaz?",
+      "answer": "No siempre. Muchos cables incluidos con cargadores solo llevan hilos de alimentación y carecen de líneas de datos rápidas. Usa siempre el cable USB-C certificado incluido con tu interfaz o uno específico de transferencia de datos."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-microfonos-inalambricos-solapa-podcast",
+    "mejores-grabadoras-portatiles-podcast",
+    "dji-mic-2",
+    "rode-wireless-pro",
+    "mejores-microfonos-podcast",
+    "mejores-interfaces-audio-podcast"
+  ]
+}

@@ -1,0 +1,198 @@
+{
+  "id": 55,
+  "slug": "como-colocar-brazo-microfono-sin-tapar-cara",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "brazos-tripodes-accesorios",
+  "title": "Cómo Colocar el Brazo del Micrófono sin Tapar tu Cara",
+  "metaDescription": "Comparativa de ángulos inferior (Low Profile), lateral a 45° y superior para mantener la cápsula a 8 cm sin invadir el encuadre.",
+  "primaryKeyword": "como colocar brazo microfono no tape cara",
+  "secondaryKeywords": [
+    "como colocar brazo microfono no tape cara guia",
+    "como colocar brazo microfono no tape cara estudio podcast",
+    "brazos tripodes accesorios"
+  ],
+  "searchIntentSummary": "Intención educativa y técnica paso a paso para resolver: como colocar brazo microfono no tape cara.",
+  "amazonBrandsModels": [],
+  "gearSpecBadge": {
+    "category": "Ergonomía y Posicionamiento de Cápsula",
+    "connectivity": "Rosca estándar 5/8\" y 3/8\"",
+    "gainOrResolution": "Distancia boca-cápsula: 8–12 cm · Ángulo lateral 45°",
+    "idealRoom": "Cualquier escritorio con cámara frontal a la altura de ojos",
+    "keyAlert": "Nunca coloques un micrófono frontal recto entre tu boca y la lente"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-26",
+  "publishedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "readTime": "7 min de lectura",
+  "wordCount": 1264,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para colocar el brazo del micrófono sin tapar tu cara, monta un brazo de perfil bajo (Low Profile) que discurra por debajo del borde inferior del monitor y sitúe la cápsula a 8–12 cm de la comisura de tu boca con un ángulo lateral de 45 grados. Así mantienes la voz limpia, evitas oclusivas y dejas tu rostro completamente despejado.",
+  "comparisonTable": {
+    "caption": "Comparativa de ángulos y tipos de brazo para videopodcast",
+    "headers": [
+      "Posición del brazo",
+      "Visibilidad en cámara",
+      "Distancia a la boca",
+      "Ventaja principal"
+    ],
+    "rows": [
+      [
+        "Inferior (Low Profile)",
+        "Casi invisible; solo asoma la cápsula abajo",
+        "8–12 cm",
+        "No tapa la cara ni la pantalla principal"
+      ],
+      [
+        "Lateral a 45° (brazo estándar)",
+        "Entra por un lateral inferior del plano",
+        "10–14 cm",
+        "Permite micrófonos pesados tipo SM7B"
+      ],
+      [
+        "Superior (estilo radio)",
+        "Cruza por arriba y ocupa parte del fondo",
+        "8–10 cm",
+        "Deja toda la mesa libre para notas o teclado"
+      ],
+      [
+        "Tipo Boom fuera de plano",
+        "100 % invisible en cámara",
+        "25–40 cm",
+        "Estética de cine, pero exige sala muy tratada"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Elgato Wave Mic Arm LP",
+      "badge": "Estándar Low Profile",
+      "bestFor": "Creadores de videopodcast y streaming que quieren que el brazo desaparezca por debajo de la línea de los hombros.",
+      "category": "Brazo Articulado de Perfil Bajo",
+      "connectivity": "Roscas 1/4\", 3/8\" y 5/8\" + canaleta magnética",
+      "keySpecHighlight": "Alcance horizontal 74 cm · Carga máxima 2 kg",
+      "priceRange": "95 € – 109 €",
+      "keySpecs": [
+        "Diseño horizontal que pasa por debajo de los monitores sin bloquear la vista",
+        "Canaleta integrada con tapas magnéticas para ocultar cable XLR o USB",
+        "Rótula esférica de 360° con giro fluido y bloqueo firme"
+      ],
+      "pros": [
+        "Despeja por completo el rostro, los ojos y el cuello en cámara",
+        "Soporta micrófonos pesados de broadcast sin ceder con el tiempo"
+      ],
+      "cons": [
+        "Requiere algo de espacio libre en el lateral o trasera del escritorio para pivotar"
+      ],
+      "analysis": "Su geometría baja resuelve el conflicto clásico entre calidad de audio y encuadre: puedes mantener una cápsula dinámica a cuatro dedos de la boca sin que una barra metálica cruce por delante de tu pecho o tu monitor.",
+      "queryES": "Elgato Wave Mic Arm LP brazo microfono",
+      "queryUS": "Elgato Wave Mic Arm LP"
+    },
+    {
+      "name": "Røde PSA1+",
+      "badge": "Brazo Estudio Silencioso",
+      "bestFor": "Mesas con dos invitados o estudios que prefieren un brazo clásico silencioso con gran alcance vertical.",
+      "category": "Brazo Articulado Paralelogramo",
+      "connectivity": "Roscas 3/8\" y 5/8\" + soporte de goma",
+      "keySpecHighlight": "Alcance 94 cm · Muelles internos amortiguados",
+      "priceRange": "115 € – 135 €",
+      "keySpecs": [
+        "Estructura de paralelogramo totalmente amortiguada en neopreno",
+        "Movimiento silencioso sin chirridos metálicos en plena grabación",
+        "Capacidad para micrófonos desde 94 g hasta 1,2 kg"
+      ],
+      "pros": [
+        "Se ajusta con una mano sin necesidad de apretar palomillas en directo",
+        "Excelente aislamiento frente a vibraciones del escritorio"
+      ],
+      "cons": [
+        "Por su altura superior, si lo colocas frente a ti invadirá más plano que un Low Profile"
+      ],
+      "analysis": "Si grabas con brazo tradicional desde un lateral de la mesa, el PSA1+ ofrece la estabilidad necesaria para dejar el micrófono inclinado a la altura del mentón sin que tape tu boca.",
+      "queryES": "Rode PSA1+ brazo microfono estudio",
+      "queryUS": "Rode PSA1+ studio boom arm"
+    }
+  ],
+  "sections": [
+    {
+      "id": "regla-45-grados-comisura",
+      "heading": "La técnica de los 45 grados: audio limpio y rostro despejado",
+      "level": 2,
+      "paragraphs": [
+        "El instinto natural al colocar un micrófono es apuntarlo directo desde el centro hacia la boca, justo en línea con la cámara. Ese error no solo tapa tu barbilla y tus labios en vídeo, sino que empeora el sonido: al hablar de frente, las consonantes explosivas (P, B, T) golpean de lleno la membrana y generan golpes de aire graves.",
+        "La solución profesional consiste en desplazar el micrófono unos 30 o 45 grados hacia un lateral, a la altura de la comisura de los labios o ligeramente por debajo del mentón. Desde ese ángulo, la cápsula sigue a unos 8–12 cm de la fuente sonora —manteniendo todo el cuerpo vocal y el rechazo de eco—, pero la corriente de aire pasa de largo sin saturar y tu cara queda libre para la lente."
+      ],
+      "callout": {
+        "label": "Referencia de distancia rápida",
+        "text": "Coloca la mano abierta entre tu boca y la rejilla del micrófono: la distancia ideal equivale aproximadamente al ancho de cuatro dedos juntos (8–10 cm)."
+      }
+    },
+    {
+      "id": "brazo-low-profile-vs-estandar",
+      "heading": "Brazo Low Profile frente a brazo articulado tradicional",
+      "level": 2,
+      "paragraphs": [
+        "Los brazos clásicos de tijera suben desde el borde de la mesa por encima de la pantalla y descienden hacia tu cara. Aunque son muy cómodos en radio, en videopodcast obligan a elegir entre tapar parte del fondo o tener una estructura cruzando en diagonal por la esquina superior del encuadre.",
+        "Un brazo de perfil bajo (Low Profile) invierte el recorrido: se ancla en el lateral o en la parte trasera del tablero, avanza paralelo a la superficie pasando por debajo del monitor y solo eleva su tramo final unos centímetros hasta la altura de tu pecho. En cámara apenas asoma la cabeza del micrófono en el borde inferior."
+      ]
+    },
+    {
+      "id": "anclaje-mesa-vibraciones",
+      "heading": "Dónde anclar la pinza para no captar golpes de teclado ni ratón",
+      "level": 2,
+      "paragraphs": [
+        "La ubicación de la mordaza en la mesa influye tanto en el encuadre como en el ruido mecánico. Si anclas el brazo justo frente a ti o pegado a donde apoyas los codos, cada tecleo o golpe accidental en el tablero viajará por el tubo metálico hasta la cápsula en forma de retumbo grave (entre 40 y 100 Hz).",
+        "Instala la pinza en el lateral contrario a tu mano dominante del ratón, o en una mesa auxiliar independiente si tu escritorio es ligero y resuena mucho. Añade siempre una montura antivibratoria (shock mount) si usas un micrófono de condensador o un dinámico sin suspensión interna, y activa el filtro paso alto a 80 Hz en tu interfaz o software."
+      ],
+      "bullets": [
+        "Evita apretar la mordaza sobre bordes de cristal hueco o tableros de cartón nido de abeja sin taco de madera.",
+        "Deja holgura en el cable XLR junto a la rótula para que no tire del micrófono al girar la cabeza."
+      ]
+    },
+    {
+      "id": "diferencia-dinamico-condensador-encuadre",
+      "heading": "Cómo cambia la colocación según el tipo de micrófono",
+      "level": 2,
+      "paragraphs": [
+        "No todos los micrófonos admiten el mismo margen visual. Un modelo dinámico de dirección frontal (como el Shure SM7B o el Røde PodMic) debe apuntar hacia tu boca desde abajo hacia arriba o en diagonal lateral; nunca de lado, porque perderías agudos y presencia.",
+        "Por el contrario, un micrófono de condensador de diafragma grande o un micrófono de cañón corto (shotgun) en sala tratada permite bajarlo o alejarlo hasta 20–30 cm fuera del plano si subes ligeramente la ganancia. Si grabas en una habitación sin paneles acústicos, no sacrifiques la cercanía: es mejor que se vea la parte superior del micrófono en la esquina inferior del vídeo que ofrecer un audio con eco de baño."
+      ]
+    },
+    {
+      "id": "ajuste-camara-y-monitor",
+      "heading": "Coordinar altura de cámara, monitor y línea de mirada",
+      "level": 2,
+      "paragraphs": [
+        "Una vez fijado el brazo, siéntate en tu postura real de grabación —no erguido de forma artificial— y ajusta la altura de la cámara exactamente a la línea de tus ojos. Si la lente está demasiado baja, el micrófono parecerá más grande y tapará tu cuello; si está ligeramente por encima de la horizontal mirando hacia abajo unos 3 grados, el micrófono queda visualmente separado de tu rostro.",
+        "Comprueba también que el cuerpo del micrófono no tape la parte inferior de tu monitor principal ni el teleprompter. Haz una grabación de prueba de 30 segundos moviendo las manos y girando el torso como harías en una entrevista real para verificar que nunca chocas con la espuma antipop."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Se ve poco profesional que aparezca el micrófono en el vídeo?",
+      "answer": "Al contrario: en formato podcast y YouTube, ver una parte del micrófono en la esquina inferior refuerza la estética de estudio profesional. Lo único que debes evitar es que tape tus ojos, tu boca o parte de tu expresión facial."
+    },
+    {
+      "question": "¿Puedo poner el micrófono boca abajo colgando desde arriba?",
+      "answer": "Sí, es una técnica clásica de estudio. Si lo cuelgas desde arriba inclinándolo hacia tu boca, asegúrate de que la rótula esté bien apretada y que no cruce por delante de tu cara ni proyecte sombras sobre tu frente."
+    },
+    {
+      "question": "¿A qué distancia debo colocar el filtro antipop?",
+      "answer": "Sitúalo entre 3 y 5 centímetros por delante de la rejilla del micrófono, dejando otros 6 a 8 centímetros entre el filtro y tu boca. Si usas un ángulo lateral de 45 grados, a menudo basta con la espuma antiviento integrada."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-brazos-articulados-microfono-podcast",
+    "mejores-tripodes-soportes-camara-podcast",
+    "elgato-stream-deck-plus",
+    "elgato-wave-mic-arm-lp",
+    "mejores-microfonos-podcast",
+    "mejores-microfonos-inalambricos-solapa-podcast"
+  ]
+}

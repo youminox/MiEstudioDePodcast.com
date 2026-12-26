@@ -1,0 +1,269 @@
+{
+  "id": 69,
+  "slug": "rode-podmic",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "microfonos-podcast",
+  "title": "Røde PodMic: Análisis, Ganancia XLR y Opiniones Reales",
+  "metaDescription": "Análisis técnico del Røde PodMic XLR: chasis metálico indestructible, filtro antipop integrado, qué interfaz necesita y frente a qué rivales gana.",
+  "primaryKeyword": "rode podmic analisis opiniones",
+  "secondaryKeywords": [
+    "rode podmic analisis opiniones amazon",
+    "rode podmic analisis opiniones espana",
+    "rode podmic analisis opiniones precio",
+    "microfonos podcast"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product) orientada a comparar y elegir Røde PodMic, Røde PodMic USB, Shure MV7X en Amazon.",
+  "amazonBrandsModels": [
+    "Røde PodMic",
+    "Røde PodMic USB",
+    "Shure MV7X",
+    "Elgato Wave DX"
+  ],
+  "gearSpecBadge": {
+    "category": "Micrófono Dinámico Broadcast XLR",
+    "connectivity": "XLR 3 pines balanceado (pasivo, sin +48V)",
+    "gainOrResolution": "-57 dBV/Pa · 20 Hz – 20 kHz · ~58–62 dB ganancia recomendada",
+    "idealRoom": "Escritorios fijos con brazo articulado robusto y salas sin tratar",
+    "keyAlert": "Pesa 937 g y tiene baja sensibilidad (-57 dBV/Pa); exige brazo firme e interfaz con buenos previos"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2026-12-31",
+  "publishedAt": "2026-12-31",
+  "updatedAt": "2026-12-31",
+  "readTime": "8 min de lectura",
+  "wordCount": 1636,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Røde PodMic es uno de los micrófonos XLR dinámicos más rentables en torno a los 100 euros gracias a su construcción íntegramente metálica, su filtro antipop interno de doble capa y su estética broadcast lista para cámara. Su único requisito serio es contar con un brazo articulado resistente (pesa 937 g) y una interfaz con al menos 58–60 dB de ganancia limpia.",
+  "comparisonTable": {
+    "caption": "Røde PodMic frente a sus tres rivales directos en Amazon",
+    "headers": [
+      "Modelo",
+      "Conexión",
+      "Sensibilidad / Peso",
+      "Antipop incluido",
+      "Enfoque principal"
+    ],
+    "rows": [
+      [
+        "Røde PodMic",
+        "Solo XLR",
+        "-57 dBV/Pa · 937 g",
+        "Sí (interno)",
+        "Mejor relación estética/robustez por ~100 €"
+      ],
+      [
+        "Røde PodMic USB",
+        "XLR + USB-C",
+        "-57 dBV/Pa · 900 g",
+        "Sí (interno + espuma)",
+        "Versión híbrida con DSP APHEX y previo integrado"
+      ],
+      [
+        "Shure MV7X",
+        "Solo XLR",
+        "-55 dBV/Pa · 550 g",
+        "Sí (espuma frontal)",
+        "Sonido más cálido estilo SM7B y menor peso"
+      ],
+      [
+        "Elgato Wave DX",
+        "Solo XLR",
+        "-52 dBV/Pa · 440 g",
+        "Sí (interno)",
+        "Más sensibilidad y ligereza para brazos económicos"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Røde PodMic",
+      "badge": "Producto Analizado",
+      "bestFor": "Creadores con interfaz XLR que buscan estética profesional en vídeo y cuerpo metálico por ~100 €.",
+      "category": "Micrófono Dinámico Broadcast",
+      "connectivity": "XLR (3 pines)",
+      "keySpecHighlight": "-57 dBV/Pa · 937 g acero/latón · Antipop interno",
+      "priceRange": "99 € – 115 €",
+      "keySpecs": [
+        "Cápsula dinámica cardioide optimizada para voz hablada (20 Hz – 20 kHz)",
+        "Sensibilidad de -57 dBV/Pa (1,6 mV) e impedancia de salida de 320 ohmios",
+        "Filtro antipop interno y suspensión interna para atenuar golpes en mesa",
+        "Horquilla giratoria integrada con doble rosca de 5/8\" y 3/8\""
+      ],
+      "pros": [
+        "Construcción sólida de latón y acero inoxidable que supera con creces su precio",
+        "Imagen limpia en cámara sin necesidad de pantallas antipop voluminosas",
+        "Rechaza con eficacia teclados mecánicos y reverberación doméstica"
+      ],
+      "cons": [
+        "Pesa casi un kilo y hace ceder los brazos articulados baratos con muelles finos",
+        "Baja sensibilidad (-57 dBV/Pa): sufre si tu interfaz genera silbido por encima del 75 %"
+      ],
+      "analysis": "El Røde PodMic cambió la gama de entrada ofreciendo por cien euros un chasis de latón y acero de 937 gramos con horquilla integrada muy fluida. En sonido apuesta por un perfil articulado en medios-altos para destacar la voz sin apenas ecualización. Su único punto crítico es la baja sensibilidad (-57 dBV/Pa), que exige previos limpios con buena reserva de ganancia.",
+      "queryES": "Rode PodMic microfono dinamico XLR",
+      "queryUS": "Rode PodMic dynamic podcasting microphone"
+    },
+    {
+      "name": "Røde PodMic USB",
+      "badge": "Alternativa Híbrida USB + XLR",
+      "bestFor": "Quienes no tienen interfaz de audio o quieren procesamiento APHEX integrado por USB-C.",
+      "category": "Micrófono Dinámico Dual",
+      "connectivity": "USB-C y XLR",
+      "keySpecHighlight": "USB-C + XLR · DSP APHEX · Salida auriculares",
+      "priceRange": "199 € – 225 €",
+      "keySpecs": [
+        "Misma cápsula dinámica cardioide en modo XLR y previo Revolution por USB-C",
+        "Procesamiento digital APHEX (compresor, puerta de ruido, Aural Exciter, Big Bottom)",
+        "Salida de auriculares de 3,5 mm con monitorización sin latencia y dial de volumen",
+        "Incluye filtro antiviento de espuma WS14 a juego en la caja"
+      ],
+      "pros": [
+        "Elimina la necesidad de interfaz externa al grabar directo al ordenador o móvil",
+        "El modo USB ofrece sonido procesado listo para publicar en directo"
+      ],
+      "cons": [
+        "Cuesta prácticamente el doble que el Røde PodMic XLR estándar",
+        "Si ya tienes una buena interfaz XLR, pagas un previo interno que no usarás"
+      ],
+      "analysis": "El Røde PodMic USB resuelve la falta de puerto USB y la dependencia de previos potentes sumando electrónica Revolution y DSP APHEX. Para estudios individuales desde cero compensa, pero en mesas multipista con interfaz externa el PodMic XLR clásico resulta mucho más económico.",
+      "queryES": "Rode PodMic USB microfono podcast",
+      "queryUS": "Rode PodMic USB versatile dynamic broadcast microphone"
+    },
+    {
+      "name": "Shure MV7X",
+      "badge": "Alternativa Sonido Cálido",
+      "bestFor": "Voces agudas o sibilantes que prefieren el carácter clásico y algo más redondo de Shure.",
+      "category": "Micrófono Dinámico XLR",
+      "connectivity": "XLR (3 pines)",
+      "keySpecHighlight": "-55 dBV/Pa · Tecnología Voice Isolation",
+      "priceRange": "175 € – 195 €",
+      "keySpecs": [
+        "Cápsula dinámica cardioide derivada de la arquitectura acústica de la serie MV7/SM7",
+        "Sensibilidad de -55 dBV/Pa y respuesta en frecuencia de 50 Hz a 16 kHz",
+        "Cuerpo de aluminio de 550 gramos con horquilla metálica integrada",
+        "Espuma antiviento frontal de alta densidad incluida"
+      ],
+      "pros": [
+        "Agudos más suaves y menos sibilantes que el Røde PodMic en voces brillantes",
+        "Pesa casi 400 gramos menos, compatible con casi cualquier brazo articulado"
+      ],
+      "cons": [
+        "Cuesta entre 70 y 85 euros más que el PodMic estándar",
+        "La espuma frontal acumula polvo con el tiempo y sobresale más en plano"
+      ],
+      "analysis": "El Shure MV7X es el rival directo para quien quiere acercarse a la firma sonora del SM7B sin pagar 400 euros. Frente al PodMic suaviza las eses, ofrece medios-graves más redondos y pesa casi 400 gramos menos.",
+      "queryES": "Shure MV7X microfono podcast XLR",
+      "queryUS": "Shure MV7X XLR podcast microphone"
+    },
+    {
+      "name": "Elgato Wave DX",
+      "badge": "Alternativa Ligera y Sensible",
+      "bestFor": "Streamers y podcasters con brazos articulados ligeros o interfaces con poca ganancia.",
+      "category": "Micrófono Dinámico XLR",
+      "connectivity": "XLR (3 pines)",
+      "keySpecHighlight": "-52 dBV/Pa · 440 g · Logotipo giratorio",
+      "priceRange": "99 € – 119 €",
+      "keySpecs": [
+        "Cápsula dinámica cardioide desarrollada junto a Lewitt con sensibilidad de -52 dBV/Pa",
+        "Peso contenido de 440 gramos con soporte monomando giratorio",
+        "Filtro antipop interno de espuma acústica bicapa",
+        "Logotipo magnético desmontable para orientar el micro desde cualquier ángulo"
+      ],
+      "pros": [
+        "5 dB más sensible que el Røde PodMic: exige menos esfuerzo a la interfaz",
+        "Pesa menos de la mitad, ideal para brazos económicos o pinzas de escritorio"
+      ],
+      "cons": [
+        "Aislamiento mecánico frente a golpes en la mesa algo inferior al bloque de Røde",
+        "Respuesta algo más neutra y delgada si te alejas más de 10 cm"
+      ],
+      "analysis": "El Elgato Wave DX cuesta igual que el Røde PodMic pero pesa menos de la mitad (440 g) y entrega 5 dB extra de sensibilidad. Si tienes interfaz modesta o brazo ligero, te ahorrará problemas de ganancia y descuelgues.",
+      "queryES": "Elgato Wave DX microfono XLR",
+      "queryUS": "Elgato Wave DX dynamic XLR microphone"
+    }
+  ],
+  "sections": [
+    {
+      "id": "construccion-y-ergonomia",
+      "heading": "Construcción blindada, peso real y compatibilidad con brazos",
+      "level": 2,
+      "paragraphs": [
+        "Nada más sacar el Røde PodMic de la caja queda claro por qué se ha convertido en un clásico de escritorio: su carcasa cilíndrica de latón macizo y rejilla de acero inoxidable pesa 937 gramos. No hay plásticos crujientes ni holguras; transmite la sensación de una herramienta profesional hecha para durar décadas.",
+        "Ese peso tiene una contrapartida práctica que conviene prever antes de comprar: los brazos articulados baratos de muelles expuestos suelen ceder o vibrar bajo casi un kilo de masa. Para sostener el PodMic en su sitio sin que cabecee necesitas un brazo de perfil bajo o de muelle interno firme, como el Røde PSA1+, el Elgato Wave Mic Arm LP o modelos equivalentes capaces de aguantar al menos 1,2 kg."
+      ]
+    },
+    {
+      "id": "perfil-sonoro-y-antipop",
+      "heading": "Cómo suena el Røde PodMic y qué tal rinde su antipop interno",
+      "level": 2,
+      "paragraphs": [
+        "A nivel sonoro, el Røde PodMic está afinado específicamente para la voz hablada. Presenta un recorte suave en las frecuencias subgraves más problemáticas, unos medios firmes y un ligero realce de presencia en torno a los 4–7 kHz que hace que la locución suene nítida y comprensible incluso en altavoces pequeños de móvil.",
+        "Su filtro antipop interno de doble rejilla controla bastante bien las oclusivas suaves si hablas a unos 10–12 centímetros y ligeramente descentrado. Sin embargo, si tienes una dicción muy explosiva o grabas a cuatro dedos de la cápsula, añadir una espuma Røde WS14 (unos 15 €) elimina por completo cualquier golpe de aire en letras P y B y suaviza un punto ese brillo característico."
+      ],
+      "callout": {
+        "label": "Nota acústica importante",
+        "text": "En habitaciones muy vacías con paredes lisas detrás, ese realce en medios-agudos del PodMic puede acentuar un poco las consonantes sibilantes; orientar el micrófono a 30 grados respecto a la boca lo corrige al instante."
+      }
+    },
+    {
+      "id": "requisitos-de-ganancia-xlr",
+      "heading": "Ganancia XLR necesaria: cuándo basta tu interfaz y cuándo no",
+      "level": 2,
+      "paragraphs": [
+        "El dato técnico más comentado del Røde PodMic es su sensibilidad de -57 dBV/Pa. Está prácticamente al nivel del Shure SM7B (-59 dBV/Pa), lo que significa que pide bastante empuje eléctrico del previo para entregar un nivel sano entre -12 y -6 dBFS.",
+        "Con interfaces modernas que ofrecen entre 58 y 76 dB de ganancia limpia —como Focusrite Scarlett 4th Gen (69 dB), Focusrite Vocaster (70 dB), Audient iD4 MKII (58 dB) o RødeCaster Duo/Pro II (76 dB)— el PodMic funciona directo sin amplificadores intermedios. Si usas una interfaz antigua de 48–50 dB que mete siseo al final del potenciómetro, entonces sí notarás la mejora de intercalar un activador en línea de +20/+25 dB o elegir el Elgato Wave DX."
+      ]
+    },
+    {
+      "id": "suspension-y-ruido-teclado",
+      "heading": "Aislamiento de mesa, suspensión interna y rechazo al teclado",
+      "level": 2,
+      "paragraphs": [
+        "La cápsula del PodMic flota dentro de una suspensión interna diseñada para amortiguar vibraciones de baja frecuencia. Si lo montas en un buen brazo sujeto al tablero del escritorio, los clics del ratón y el tecleo suave quedan muy por debajo de la voz principal gracias a su patrón cardioide cerrado.",
+        "No obstante, si apoyas el micrófono sobre un pie corto rígido directamente encima de la misma mesa donde golpeas un teclado mecánico de interruptores azules, ningún soporte interno hace milagros: la vibración sólida viajará por el mástil. Un brazo articulado separado o una base con goma desacopladora marca mucha diferencia."
+      ]
+    },
+    {
+      "id": "veredicto-podmic-vs-competencia",
+      "heading": "Cuándo elegir el Røde PodMic frente al PodMic USB o el MV7X",
+      "level": 2,
+      "paragraphs": [
+        "El Røde PodMic XLR sigue siendo el rey si ya tienes interfaz con buenos previos (o montas estudio multipista) y buscas presencia en cámara por ~100 euros por canal.",
+        "Si grabas solo sin interfaz, sube al PodMic USB; si tu brazo es ligero o tu voz muy sibilante, valora el Elgato Wave DX o el Shure MV7X."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Configuración recomendada para exprimir el Røde PodMic",
+    "paragraphs": [
+      "Al presupuestar tu compra en Amazon, ten en cuenta que el Røde PodMic no incluye cable XLR ni brazo de escritorio. Combínalo con un cable XLR corto de buena apantallamiento y un brazo articulado robusto capaz de sostener 1 kg sin ceder.",
+      "En tu interfaz de audio, ajusta la ganancia hablando en tu tono habitual hasta que los picos fuertes rocen los -10 dBFS, activa un filtro paso alto a 80 Hz en edición si notas retumbe de habitación y añade una compresión suave de 3:1 para nivelar la charla."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El Røde PodMic necesita alimentación Phantom +48V?",
+      "answer": "No. Al ser un micrófono dinámico pasivo, funciona sin +48V. Solo deberías activar +48V si conectas entre el micrófono y la interfaz un preamplificador en línea como un FetHead o Cloudlifter."
+    },
+    {
+      "question": "¿Sirve una Focusrite Scarlett Solo 3ª o 4ª Generación para mover el PodMic?",
+      "answer": "La Scarlett 4ª Gen incluye 69 dB de ganancia y lo mueve con soltura total. La 3ª Gen llega a 56 dB: sirve si hablas a 8–10 cm del micrófono con el dial al 85–90 %, aunque deja menos margen para voces muy suaves."
+    },
+    {
+      "question": "¿Qué diferencia real hay entre el Røde PodMic normal y el PodMic USB?",
+      "answer": "El PodMic normal es solo XLR analógico y cuesta la mitad. El PodMic USB mantiene el puerto XLR pero suma USB-C, salida de auriculares, previo interno potente, procesamiento APHEX y filtro de espuma incluido."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-microfonos-podcast",
+    "microfono-dinamico-vs-condensador-podcast",
+    "como-ajustar-ganancia-microfono-podcast",
+    "usb-vs-xlr-microfono-podcast",
+    "mejores-microfonos-inalambricos-solapa-podcast",
+    "mejores-grabadoras-portatiles-podcast"
+  ]
+}

@@ -1,0 +1,195 @@
+{
+  "id": 154,
+  "slug": "por-que-usar-auriculares-grabar-podcast-sidetone",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "auriculares-monitorizacion",
+  "title": "Por Qué Debes Escucharte con Auriculares al Grabar (Sidetone)",
+  "metaDescription": "Cómo la monitorización en directo corrige automáticamente la distancia al micrófono, detecta golpes o zumbidos al instante y regula tu tono.",
+  "primaryKeyword": "por que usar auriculares al grabar podcast",
+  "secondaryKeywords": [
+    "por que usar auriculares al grabar podcast guia",
+    "por que usar auriculares al grabar podcast estudio podcast",
+    "auriculares monitorizacion"
+  ],
+  "searchIntentSummary": "Intención educativa y técnica paso a paso para resolver: por que usar auriculares al grabar podcast.",
+  "amazonBrandsModels": [],
+  "gearSpecBadge": {
+    "category": "Monitorización Vocal y Sidetone",
+    "connectivity": "Salida de auriculares 3,5 mm / 6,35 mm en interfaz o micro USB",
+    "gainOrResolution": "Latencia < 2 ms en monitorización directa por hardware",
+    "idealRoom": "Cualquier estudio de podcast presencial o remoto",
+    "keyAlert": "Nunca uses auriculares abiertos al grabar: el audio se cuela en el micrófono"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-11",
+  "publishedAt": "2027-02-11",
+  "updatedAt": "2027-02-11",
+  "readTime": "6 min de lectura",
+  "wordCount": 1221,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Usar auriculares cerrados con monitorización en directo (sidetone) mientras grabas un podcast evita la mayoría de errores técnicos antes de que ocurran. Al oír tu propia voz tal como la capta el micrófono en tiempo real, mantienes la distancia constante sin pensarlo, detectas al segundo zumbidos eléctricos, roces o saturación y evitas que el audio de invitados remotos se cuele por los altavoces.",
+  "comparisonTable": {
+    "caption": "Monitorización directa por hardware vs monitorización por software (DAW)",
+    "headers": [
+      "Tipo de monitorización",
+      "Latencia",
+      "Sensación al hablar",
+      "Cuándo usarla"
+    ],
+    "rows": [
+      [
+        "Directa por hardware (Sidetone / Zero-Latency)",
+        "< 1 ms – 2 ms",
+        "Natural, como oír tu propia voz sin eco",
+        "Siempre recomendada al grabar podcast o locución"
+      ],
+      [
+        "Por software (vía DAW / OBS con buffer)",
+        "10 ms – 45 ms",
+        "Efecto eco o retardo que traba el habla",
+        "Evitar salvo con interfaces DSP de latencia ultrabaja"
+      ],
+      [
+        "Sin auriculares (solo altavoces o a oído)",
+        "N/A",
+        "Sin referencia real de lo que entra al archivo",
+        "Solo si el invitado rechaza cascos y grabas en local"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Beyerdynamic DT 770 PRO (80 Ohm)",
+      "badge": "Estándar de Radio Cerrado",
+      "bestFor": "Sesiones largas de podcast y locución donde necesitas aislamiento total y comodidad durante horas.",
+      "category": "Auriculares Cerrados de Estudio",
+      "connectivity": "Cable fijo 3 m · Jack 3,5 mm + adaptador 6,35 mm",
+      "keySpecHighlight": "Almohadillas de terciopelo · Aislamiento cerrado",
+      "priceRange": "135 € – 155 €",
+      "keySpecs": [
+        "Diseño circumaural cerrado que impide que el retorno de voz o sintonías se filtre al micrófono",
+        "Almohadillas blandas de terciopelo reemplazables pensadas para jornadas de estudio",
+        "Versión de 80 Ohm equilibrada para interfaces de podcast y consolas como RødeCaster o Vocaster"
+      ],
+      "pros": [
+        "Muy cómodos incluso si llevas gafas durante episodios de dos horas",
+        "Aislamiento fiable con micrófonos de condensador sensibles"
+      ],
+      "cons": [
+        "El cable recto de 3 metros no es desmontable"
+      ],
+      "analysis": "En emisoras de radio y estudios profesionales de podcast, el DT 770 PRO es prácticamente un uniforme de trabajo. Su diseño cerrado contiene el sonido dentro de la copa para que nunca reaparezca en la pista del micrófono, mientras que su respuesta detallada deja al descubierto ruidos de boca, roces de camisa o zumbidos graves antes de acabar la toma.",
+      "queryES": "Beyerdynamic DT 770 PRO 80 Ohm auriculares",
+      "queryUS": "Beyerdynamic DT 770 PRO 80 Ohm closed-back headphones"
+    },
+    {
+      "name": "Audio-Technica ATH-M50x",
+      "badge": "Cerrados Plegables y Versátiles",
+      "bestFor": "Creadores que combinan grabación en escritorio, edición y desplazamientos con cable desmontable.",
+      "category": "Auriculares de Monitorización Cerrados",
+      "connectivity": "Cables desmontables (espiral, 3 m y 1,2 m) · 3,5 mm / 6,35 mm",
+      "keySpecHighlight": "38 Ohm fáciles de mover · Plegables",
+      "priceRange": "139 € – 165 €",
+      "keySpecs": [
+        "Transductores de 45 mm con sellado cerrado muy firme y baja impedancia de 38 Ohm",
+        "Copas giratorias a 90 grados para monitorizar con un oído libre si lo prefieres",
+        "Incluye tres cables intercambiables con bloqueo de bayoneta"
+      ],
+      "pros": [
+        "Suenan con volumen alto incluso en grabadoras portátiles pequeñas o salidas USB",
+        "Se pliegan por completo para transportarlos en mochila"
+      ],
+      "cons": [
+        "Las almohadillas de polipiel generan algo más de calor en sesiones largas que el terciopelo"
+      ],
+      "analysis": "Si grabas tanto en estudio como fuera de casa o usas micrófonos USB con salida de auriculares modesta, los ATH-M50x ofrecen una impedancia baja de 38 Ohm que responde con solvencia en cualquier toma. Además, poder girar una copa permite a los invitados primerizos escuchar un oído al aire si les agobia el aislamiento total.",
+      "queryES": "Audio-Technica ATH-M50x auriculares estudio",
+      "queryUS": "Audio-Technica ATH-M50x studio monitor headphones"
+    }
+  ],
+  "sections": [
+    {
+      "id": "que-es-el-sidetone",
+      "heading": "Qué es el sidetone o monitorización directa y por qué cambia tu forma de hablar",
+      "level": 2,
+      "paragraphs": [
+        "Cuando hablas sin auriculares, escuchas tu propia voz principalmente a través de la vibración de los huesos del cráneo, un sonido mucho más grave y estable que el que recoge una cápsula de micrófono a diez centímetros. El sidetone (o monitorización directa) consiste en devolver la señal del micrófono a tus auriculares en tiempo real, con una latencia inferior a dos milisegundos.",
+        "Al recibir ese retorno exacto, tu cerebro ajusta de manera inconsciente la técnica vocal. Si giras la cabeza hacia el ordenador para leer unas notas y te sales del eje cardioide, notas al instante que tu voz pierde cuerpo y vuelves a colocarte frente al filtro antipop sin que nadie tenga que avisarte por señas."
+      ]
+    },
+    {
+      "id": "errores-que-detectas-en-directo",
+      "heading": "Cinco fallos catastróficos que solo detectas si llevas auriculares puestos",
+      "level": 2,
+      "paragraphs": [
+        "Grabar a ciegas sin cascos es la causa número uno de episodios perdidos o imposibles de salvar en edición. Con monitorización activa identificas estos problemas en los primeros cinco segundos de prueba:",
+        "En lugar de descubrir después de una hora de entrevista que el invitado golpeaba la mesa con la rodilla o que el cable estaba flojo, paras diez segundos, lo corriges y salvas el capítulo."
+      ],
+      "bullets": [
+        "Saturación y oclusivas: oyes de inmediato si las letras P y B golpean la membrana y puedes girar el micro 30 grados.",
+        "Ruidos ambientales ocultos: el ventilador del portátil, un aire acondicionado lejano o el zumbido de un cargador barato saltan al oído en cuanto te pones cascos cerrados.",
+        "Golpes mecánicos y roces: descubres al momento si el invitado tamborilea con un bolígrafo o roza una pulsera contra la mesa.",
+        "Niveles descompensados: notas si hablas demasiado bajo respecto a la sintonía o si tu invitado está mucho más lejos de su micrófono.",
+        "Fallas de cable o desconexión USB: si un conector hace falso contacto o el sistema cambia de dispositivo de entrada, te enteras al segundo."
+      ]
+    },
+    {
+      "id": "efecto-lombard-y-entrevistas-remotas",
+      "heading": "Regulación de volumen, ritmo vocal y entrevistas remotas sin eco",
+      "level": 2,
+      "paragraphs": [
+        "Un efecto psicológico habitual al ponerse auriculares cerrados es el miedo a sonar demasiado alto o demasiado bajo. Si subes el volumen de tus auriculares un poco más de lo normal, tiendes a proyectar menos la voz y a hablar con un tono más íntimo y relajado; si lo bajas ligeramente, tiendes a proyectar con más energía. Con dos episodios de práctica encuentras tu punto exacto de comodidad.",
+        "En entrevistas remotas por Riverside, Zoom o Discord, los auriculares dejan de ser una recomendación para volverse obligatorios. Si escuchas a tu invitado por los altavoces del escritorio, su voz vuelve a entrar por tu micrófono con retraso, generando eco molesto o forzando a los algoritmos de cancelación a recortar y volver metálica tu propia voz."
+      ],
+      "callout": {
+        "label": "Regla para invitados primerizos",
+        "text": "Si un invitado siente incomodidad al oírse con los dos oídos tapados, déjale quitar una copa hacia atrás (solo un oído cubierto) o baja su retorno de sidetone, pero mantén los auriculares puestos para evitar retorno de altavoces."
+      }
+    },
+    {
+      "id": "latencia-hardware-vs-software",
+      "heading": "Por qué nunca debes monitorizar a través del DAW si hay retardo",
+      "level": 2,
+      "paragraphs": [
+        "Si escuchas tu voz por auriculares y notas un eco que te hace trabarte, estás usando monitorización por software en Audacity, GarageBand o OBS. La latencia de ida y vuelta (15 a 40 ms) confunde al cerebro.",
+        "Activa siempre la monitorización directa por hardware (botón Direct Monitor de la interfaz o jack del micrófono USB), que devuelve tu voz con retardo casi nulo."
+      ]
+    },
+    {
+      "id": "auriculares-cerrados-vs-abiertos",
+      "heading": "Por qué usar auriculares cerrados o IEM y evitar los abiertos",
+      "level": 2,
+      "paragraphs": [
+        "Los auriculares abiertos filtran el sonido hacia fuera y el micrófono lo recoge como un eco agudo encima de tu pista.",
+        "Usa siempre auriculares cerrados circumaurales o monitores intraaurales (IEM) con buen sellado, que además resultan discretos en videopodcast."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo usar auriculares Bluetooth como AirPods para monitorizar al grabar?",
+      "answer": "No es recomendable para escucharte a ti mismo (sidetone), porque el protocolo Bluetooth introduce entre 100 y 200 milisegundos de latencia que hacen imposible hablar con fluidez. Además, en llamadas no permiten audio estéreo de alta calidad mientras el micro está activo."
+    },
+    {
+      "question": "¿Qué hago si mi invitado insiste en que le distrae oír su propia voz?",
+      "answer": "En una interfaz o consola con mezclador interno, puedes mutear su propio canal en su mezcla de auriculares dejando que escuche solo al presentador y las llamadas, o bien sugerirle que deje una oreja descubierta."
+    },
+    {
+      "question": "¿A qué volumen conviene ajustar los auriculares al grabar?",
+      "answer": "A un nivel conversacional cómodo, nunca al máximo. Un volumen excesivo provoca fatiga auditiva en media hora y aumenta el riesgo de que el sonido se filtre hacia micrófonos de condensador muy sensibles."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-auriculares-estudio-podcast",
+    "audio-technica-ath-m50x",
+    "beyerdynamic-dt-770-pro",
+    "audio-technica-ath-m50x-vs-beyerdynamic-dt-770-pro",
+    "mejores-microfonos-podcast",
+    "mejores-microfonos-inalambricos-solapa-podcast"
+  ]
+}

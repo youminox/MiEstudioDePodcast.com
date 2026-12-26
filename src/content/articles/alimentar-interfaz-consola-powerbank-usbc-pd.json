@@ -1,0 +1,204 @@
+{
+  "id": 184,
+  "slug": "alimentar-interfaz-consola-powerbank-usbc-pd",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "interfaces-mezcladoras-audio",
+  "title": "Cómo Alimentar tu Consola o Interfaz con Powerbank USB-C PD",
+  "metaDescription": "Requisitos exactos de voltaje (5V, 9V, 12V o 15V Power Delivery) para grabar con RødeCaster, Scarlett o PodTrak sin enchufe.",
+  "primaryKeyword": "alimentar consola podcast bateria externa powerbank",
+  "secondaryKeywords": [
+    "alimentar consola podcast bateria externa powerbank guia",
+    "alimentar consola podcast bateria externa powerbank estudio podcast",
+    "interfaces mezcladoras audio"
+  ],
+  "searchIntentSummary": "Intención educativa y técnica paso a paso para resolver: alimentar consola podcast bateria externa powerbank.",
+  "amazonBrandsModels": [],
+  "gearSpecBadge": {
+    "category": "Alimentación Portátil USB-C PD",
+    "connectivity": "USB-C Power Delivery 3.0 · Cable E-Marker 100W",
+    "gainOrResolution": "Perfiles 5V/3A · 9V/3A · 12V/3A · 15V/2A",
+    "idealRoom": "Grabaciones en exteriores, eventos, hoteles o cortes eléctricos",
+    "keyAlert": "Una powerbank de móvil estándar (5V) no encenderá una RødeCaster Pro II"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-26",
+  "publishedAt": "2027-02-26",
+  "updatedAt": "2027-02-26",
+  "readTime": "6 min de lectura",
+  "wordCount": 1236,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para alimentar una consola o interfaz de podcast con una batería externa sin enchufe necesitas que el powerbank sea compatible con USB Power Delivery (PD) y entregue exactamente el perfil de voltaje que pide el fabricante: 5V/3A para interfaces ligeras como la Scarlett 2i2 o Zoom PodTrak P4, 12V/2,5A para la RødeCaster Duo y 15V/2A (30W reales) para la RødeCaster Pro II. Usar un cargador convencional de 5V provocará reinicios, ruidos o que ni siquiera encienda.",
+  "comparisonTable": {
+    "caption": "Requisitos de voltaje y potencia USB-C PD por equipo de podcast",
+    "headers": [
+      "Equipo de audio",
+      "Voltaje / Amperaje requerido",
+      "Potencia mínima PD",
+      "Cable o adaptador necesario"
+    ],
+    "rows": [
+      [
+        "RødeCaster Pro II",
+        "15V / 2A (30W)",
+        "Powerbank PD de 45W–65W mínimo",
+        "USB-C a USB-C con chip E-Marker"
+      ],
+      [
+        "RødeCaster Duo",
+        "12V / 2,5A o 15V / 2A (30W)",
+        "Powerbank PD de 30W–45W mínimo",
+        "USB-C a USB-C certificado PD"
+      ],
+      [
+        "Zoom PodTrak P4",
+        "5V / 1A (5W)",
+        "Cualquier powerbank 5V estable",
+        "USB-A o USB-C a puerto DC/USB-C"
+      ],
+      [
+        "Focusrite Scarlett 2i2 4th Gen",
+        "5V / 1,5A (7,5W)",
+        "Powerbank 5V/3A o puerto PD 15W+",
+        "USB-C a puerto 5V DC trasero"
+      ],
+      [
+        "Zoom PodTrak P8",
+        "12V DC (con adaptador AD-14)",
+        "Powerbank PD con salida 12V",
+        "Cable trigger USB-C PD a 12V DC"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Anker 737 Power Bank (PowerCore 24K)",
+      "badge": "Referencia Fiable PD 3.1",
+      "bestFor": "Alimentar consolas exigentes como RødeCaster Pro II o Duo durante sesiones largas de 3 a 5 horas.",
+      "category": "Batería Externa USB-C PD",
+      "connectivity": "2x USB-C PD (hasta 140W) · 1x USB-A",
+      "keySpecHighlight": "24.000 mAh · Pantalla de vatios en tiempo real",
+      "priceRange": "95 € – 130 €",
+      "keySpecs": [
+        "Capacidad de 24.000 mAh (86,4 Wh, apta para equipaje de mano en avión)",
+        "Entrega perfiles completos 5V, 9V, 12V, 15V y 20V con protocolo USB PD 3.1",
+        "Pantalla digital que muestra el consumo exacto en vatios y horas restantes"
+      ],
+      "pros": [
+        "Permite comprobar al instante a qué voltaje y vatios negocia la consola",
+        "Mantiene alimentación estable aunque actives +48V en cuatro micrófonos"
+      ],
+      "cons": [
+        "Pesa algo más de 600 gramos y requiere cargador rápido para recargarse en una hora"
+      ],
+      "analysis": "Su pantalla integrada resulta muy útil en grabaciones fuera del estudio porque confirma en segundos cuántos vatios consume la consola y la autonomía restante.",
+      "queryES": "Anker 737 Power Bank 24000mAh USB C PD",
+      "queryUS": "Anker 737 Power Bank PowerCore 24K"
+    },
+    {
+      "name": "UGREEN Nexode Power Bank 100W 20000mAh",
+      "badge": "Equilibrio Precio / Potencia",
+      "bestFor": "Grabar con RødeCaster Duo, interfaces Focusrite y alimentar una cámara o receptor inalámbrico a la vez.",
+      "category": "Batería Externa USB-C PD",
+      "connectivity": "2x USB-C PD (100W + 30W) · 1x USB-A",
+      "keySpecHighlight": "20.000 mAh · Perfiles 12V y 15V estables",
+      "priceRange": "60 € – 80 €",
+      "keySpecs": [
+        "Capacidad de 20.000 mAh con soporte nativo para 5V, 9V, 12V, 15V y 20V",
+        "Puerto USB-C1 de hasta 100W y puerto secundario de 30W independientes",
+        "Protección térmica y contra sobretensiones para electrónica de audio sensible"
+      ],
+      "pros": [
+        "Soporta el perfil de 15V/3A y 12V/3A que exigen las consolas modernas",
+        "Precio muy contenido frente a baterías de cine o estaciones de energía"
+      ],
+      "cons": [
+        "Al conectar un segundo dispositivo en el otro puerto puede reiniciar brevemente la negociación PD"
+      ],
+      "analysis": "Una opción práctica para mochilas ligeras de videopodcast: mueve una RødeCaster Duo con dos dinámicos y deja un segundo puerto libre para el móvil.",
+      "queryES": "UGREEN Nexode Power Bank 100W 20000mAh",
+      "queryUS": "UGREEN 100W 20000mAh Power Bank USB C"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-no-vale-cualquier-powerbank",
+      "heading": "Por qué una batería de móvil normal no enciende tu consola",
+      "level": 2,
+      "paragraphs": [
+        "Muchas personas conectan una batería externa antigua de 5V/2A al puerto de corriente de su RødeCaster Pro II y ven que la pantalla parpadea o ni siquiera arranca. Esto ocurre porque los puertos USB tradicionales solo entregan 5 voltios, mientras que las consolas con pantalla táctil, DSP y cuatro previos con phantom +48V necesitan 12 o 15 voltios para operar.",
+        "El estándar USB-C Power Delivery (PD) resuelve esto mediante una negociación digital: cuando enchufas el cable, la consola pregunta al powerbank qué voltajes tiene disponibles y solicita el perfil exacto de 15V o 12V. Si la batería no incluye ese escalón de voltaje en su chip controlador, la consola rechaza el encendido para proteger sus circuitos."
+      ]
+    },
+    {
+      "id": "regla-12v-y-15v-power-delivery",
+      "heading": "La trampa de los 12V y 15V: cómo leer la etiqueta trasera",
+      "level": 2,
+      "paragraphs": [
+        "Antes de comprar una batería externa para grabar en exteriores, da la vuelta al powerbank y lee la letra pequeña de las especificaciones de salida (Output). Algunos modelos modernos de carga rápida para móviles solo listan 5V, 9V y 20V, saltándose los 12V o los 15V que utilizan equipos de audio como Røde o Zoom.",
+        "Para ir sobre seguro, busca una batería que especifique explícitamente 12V/2,5A (o 3A) y 15V/2A (o 3A) en su puerto USB-C principal, con una potencia total igual o superior a 45W o 65W. Tener margen de vatios evita que el regulador interno del powerbank trabaje al límite y genere ruido eléctrico audible en los previos."
+      ],
+      "callout": {
+        "label": "Cuidado al conectar un segundo cable",
+        "text": "En la mayoría de powerbanks multipuerto, si enchufas un móvil mientras la consola está grabando, la batería corta la corriente durante 1 o 2 segundos para repartir vatios. Alimenta siempre la consola con una batería dedicada o conecta todo antes de pulsar REC."
+      }
+    },
+    {
+      "id": "cables-usb-c-y-cables-trigger-dc",
+      "heading": "Cables USB-C E-Marker y cables trigger PD a barril DC",
+      "level": 2,
+      "paragraphs": [
+        "El cable importa tanto como la batería. Para consolas alimentadas directamente por USB-C como la RødeCaster Duo o Pro II, utiliza un cable USB-C a USB-C certificado para 60W o 100W con chip E-Marker. Los cables baratos pensados solo para transferir datos o cargar auriculares suelen provocar caídas de tensión.",
+        "¿Qué pasa si tu equipo no tiene entrada de corriente USB-C sino un conector redondo clásico de 12V DC, como una mezcladora analógica o la Zoom PodTrak P8? En ese caso existen cables adaptadores llamados 'USB-C PD Trigger 12V' (con punta de barril 5,5 x 2,1 mm o 2,5 mm, verificando siempre la polaridad centro-positivo). Estos cables engañan al powerbank pidiéndole 12V fijos y los entregan por el conector redondo."
+      ]
+    },
+    {
+      "id": "calculo-autonomia-real",
+      "heading": "Cuántas horas reales dura una batería de 20.000 mAh grabando",
+      "level": 2,
+      "paragraphs": [
+        "Los miliamperios hora (mAh) anunciados en la caja se miden a 3,7V internos de las celdas, no a los 15V que pide tu consola. Para calcular la autonomía real debes fijarte en los vatios-hora (Wh). Una batería de 20.000 mAh equivale a unos 74 Wh; descontando un 15 % de pérdida por conversión térmica, dispones de unos 62 Wh útiles.",
+        "Una RødeCaster Duo con dos micrófonos dinámicos y brillo de pantalla al 50 % consume alrededor de 12W a 15W, lo que te dará entre 4 y 5 horas continuas de grabación. Si activas phantom +48V en cuatro micrófonos de condensador en una Pro II (unos 22W–25W), la autonomía bajará a unas 2,5 horas."
+      ],
+      "bullets": [
+        "Baja el brillo de la pantalla táctil al mínimo legible en interiores.",
+        "Desactiva Bluetooth y Wi-Fi si no los usas durante la grabación.",
+        "Lleva pilas AA de respaldo si trabajas con una Zoom PodTrak P4."
+      ]
+    },
+    {
+      "id": "ruido-electrico-y-bucle-de-masa",
+      "heading": "Ventaja extra: adiós al zumbido de tierra en locales",
+      "level": 2,
+      "paragraphs": [
+        "Grabar con powerbank USB-C PD no solo te libera de buscar enchufes en ferias o cafeterías; también elimina de raíz los bucles de masa (hum de 50/60 Hz) provocados por instalaciones eléctricas antiguas o regletas mal puestas a tierra. Si notas zumbido al conectar tu interfaz con el portátil enchufado a la pared, pasar a batería limpia la señal al instante."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo alimentar una Focusrite Scarlett 2i2 4th Gen desde un powerbank sin ordenador?",
+      "answer": "Sí. La Scarlett 2i2 de 4.ª generación incluye un puerto USB-C trasero exclusivo marcado como 5V DC para usarla con un cargador o powerbank de 5V/1,5A mientras envías el audio por el puerto principal hacia un iPad o teléfono."
+    },
+    {
+      "question": "¿Se dañará mi RødeCaster si conecto un powerbank de 65W o 100W?",
+      "answer": "No. En USB Power Delivery los vatios del powerbank indican el máximo que puede ofrecer, no lo que empuja a la fuerza. La consola negociará únicamente los 15V y hasta 2A que necesita."
+    },
+    {
+      "question": "¿Qué capacidad máxima de powerbank puedo subir a un avión?",
+      "answer": "La normativa aérea internacional permite llevar en el equipaje de mano baterías externas de hasta 100 Wh (equivalente a unos 27.000 mAh) sin pedir autorización especial. Nunca las factures en la maleta de bodega."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-interfaces-audio-podcast",
+    "mejores-consolas-mezcladoras-podcast",
+    "rodecaster-pro-ii",
+    "focusrite-scarlett-2i2-4th-gen",
+    "mejores-microfonos-podcast",
+    "mejores-microfonos-inalambricos-solapa-podcast"
+  ]
+}

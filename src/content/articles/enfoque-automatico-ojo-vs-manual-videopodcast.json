@@ -1,0 +1,175 @@
+{
+  "id": 146,
+  "slug": "enfoque-automatico-ojo-vs-manual-videopodcast",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "camaras-capturadoras-videopodcast",
+  "title": "Enfoque Automático al Ojo vs Enfoque Manual en Videopodcast",
+  "metaDescription": "Cómo ajustar la velocidad de transición AF para evitar el efecto bombeo cuando mueves las manos frente a la cámara.",
+  "primaryKeyword": "enfoque automatico vs manual videopodcast",
+  "secondaryKeywords": [
+    "enfoque automatico vs manual videopodcast guia",
+    "enfoque automatico vs manual videopodcast estudio podcast",
+    "camaras capturadoras videopodcast"
+  ],
+  "searchIntentSummary": "Intención educativa y técnica paso a paso para resolver: enfoque automatico vs manual videopodcast.",
+  "amazonBrandsModels": [],
+  "gearSpecBadge": {
+    "category": "Configuración Óptica y Autofoco en Vídeo",
+    "connectivity": "Aplicable a cámaras mirrorless Sony, Canon, Fujifilm y Panasonic",
+    "gainOrResolution": "AF-C con Eye AF suave · Manual en f/2.8–f/4 con Focus Peaking",
+    "idealRoom": "Videopodcasts en escritorio fijo o planos de entrevista",
+    "keyAlert": "Una velocidad de transición AF rápida provoca efecto bombeo si gesticulas cerca del objetivo"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-07",
+  "publishedAt": "2027-02-07",
+  "updatedAt": "2027-02-07",
+  "readTime": "6 min de lectura",
+  "wordCount": 1102,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El enfoque automático al ojo (Eye AF en AF-C) es la mejor opción si grabas en solitario, te inclinas hacia adelante o muestras productos a cámara, siempre que bajes la velocidad de transición y la sensibilidad de seguimiento para evitar saltos. En cambio, el enfoque manual (MF) gana en planos fijos de dos personas o mesas de tertulia donde nadie cambia de silla y quieres eliminar por completo el riesgo de bombeo óptico.",
+  "comparisonTable": {
+    "caption": "Enfoque Automático al Ojo (AF-C) vs Enfoque Manual (MF) en videopodcast",
+    "headers": [
+      "Criterio",
+      "Eye AF Continuo (AF-C)",
+      "Enfoque Manual (MF)"
+    ],
+    "rows": [
+      [
+        "Movimiento del locutor",
+        "Sigue el ojo si te acercas o recuestas",
+        "Requiere mantener la distancia al plano focal"
+      ],
+      [
+        "Gesticulación con manos",
+        "Puede saltar a la mano si la sensibilidad es alta",
+        "Inmune a manos, tazas o micrófonos cruzando"
+      ],
+      [
+        "Planos con 2 o más personas",
+        "Puede dudar entre un rostro y otro",
+        "Fija la nitidez exacta en ambos con f/4"
+      ],
+      [
+        "Apertura segura",
+        "Permite f/1.4 – f/2.0 con fondo muy desenfocado",
+        "Recomendable f/2.8 – f/4 para ganar margen"
+      ],
+      [
+        "Tiempo de ajuste previo",
+        "Inmediato al sentarte",
+        "20 segundos con Focus Peaking o carta de enfoque"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Sony ZV-E10 II",
+      "badge": "Referencia Eye AF Vídeo",
+      "bestFor": "Creadores en solitario y canales de YouTube que necesitan seguimiento ocular fiable y ajuste fino de transición AF.",
+      "category": "Cámara Mirrorless APS-C 4K",
+      "connectivity": "HDMI micro, USB-C UVC, Montura Sony E",
+      "keySpecHighlight": "759 puntos AF · Eye AF tiempo real · Product Showcase",
+      "priceRange": "1.050 € – 1.150 €",
+      "keySpecs": [
+        "Sensor APS-C Exmor R de 26 MP con grabación 4K hasta 60p sin recorte excesivo",
+        "Enfoque automático híbrido con reconocimiento ocular humano en tiempo real",
+        "Ajuste independiente de Velocidad de transición AF (1–7) y Sensibilidad de cambio AF (1–5)"
+      ],
+      "pros": [
+        "Permite frenar el autofoco en menú para que las transiciones sean orgánicas y sin saltos",
+        "Modo Product Showcase dedicado si muestras cajas o micrófonos a cámara"
+      ],
+      "cons": [
+        "La estabilización activa recorta ligeramente el encuadre en mano (irrelevante en trípode)"
+      ],
+      "analysis": "La Sony ZV-E10 II ejemplifica por qué el autofoco moderno es utilizable en estudio: además de clavar el ojo, te deja configurar exactamente cuán lento y cuán reacio debe ser el motor a cambiar de sujeto cuando mueves las manos.",
+      "queryES": "Sony ZV-E10 II camara videopodcast",
+      "queryUS": "Sony ZV-E10 II mirrorless camera"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-funciona-eye-af-y-manos",
+      "heading": "Cómo funciona el Eye AF continuo y por qué las manos lo sabotean",
+      "level": 2,
+      "paragraphs": [
+        "Las cámaras mirrorless actuales emplean algoritmos de detección facial y ocular que rastrean el iris de quien habla decenas de veces por segundo. Mientras tu cara domina el encuadre, el resultado parece mágico: puedes recostarte en la silla o acercarte al micrófono sin perder nitidez en los ojos.",
+        "El problema aparece cuando gesticulas con energía hacia el objetivo, levantas una hoja de guion o sostienes una taza delante de la cara. Si el algoritmo pierde la referencia ocular durante medio segundo, el motor de enfoque busca el objeto de mayor contraste en primer plano —tus dedos o el filtro antipop— generando ese molesto efecto bombeo (focus breathing) que distrae al espectador."
+      ]
+    },
+    {
+      "id": "ajustar-velocidad-transicion-af",
+      "heading": "Velocidad de transición y sensibilidad AF: los dos ajustes que lo arreglan",
+      "level": 2,
+      "paragraphs": [
+        "Casi todas las cámaras modernas de Sony, Canon o Fujifilm incluyen dos parámetros ocultos en el menú de vídeo que vienen demasiado agresivos de fábrica. Ajustarlos transforma un autofoco nervioso en un enfoque cinematográfico estable:",
+        "Por un lado está la Velocidad de transición AF (AF Transition Speed), que controla lo rápido que viaja el foco de un punto a otro. Bájala a un nivel lento o medio-lento (por ejemplo, nivel 2 o 3 sobre 7 en Sony). Por otro lado está la Sensibilidad de cambio de sujeto AF (AF Subject Shift Sensitivity), que decide cuánto tiempo espera la cámara antes de abandonar tus ojos si algo pasa por delante: configúrala en modo «bloqueado» o sensibilidad baja (1 o 2 sobre 5)."
+      ],
+      "callout": {
+        "label": "Configuración de estudio recomendada",
+        "text": "Desactiva el modo «Product Showcase» salvo que vayas a enseñar objetos a cámara de forma intencionada; si lo dejas encendido durante una charla normal, la cámara enfocará tu mano cada vez que señales algo."
+      }
+    },
+    {
+      "id": "cuando-gana-enfoque-manual",
+      "heading": "Cuándo gana el enfoque manual y cómo clavarlo con Focus Peaking",
+      "level": 2,
+      "paragraphs": [
+        "Si grabas una entrevista con dos personas en un plano general o tienes una cámara secundaria fija apuntando a una mesa, el enfoque manual es superior al automático. En planos múltiples, el Eye AF suele dudar sobre a quién enfocar cuando el invitado gira la cabeza o el anfitrión asiente.",
+        "Para clavar el foco manual sin depender de un ayudante, activa el Focus Peaking (resaltado de bordes enfocados en color rojo o amarillo en la pantalla abatible) y usa el botón de lupa digital antes de grabar. Si colocas un objeto de referencia sobre tu silla o marcas una línea en la mesa, solo tienes que enfocar una vez y olvidarte durante todo el episodio."
+      ]
+    },
+    {
+      "id": "apertura-diafragma-margen-seguridad",
+      "heading": "Apertura de diafragma: por qué f/2.8 o f/4 salva más tomas que f/1.4",
+      "level": 2,
+      "paragraphs": [
+        "El deseo de conseguir un fondo ultra desenfocado lleva a muchos creadores a grabar a f/1.4 o f/1.8. A un metro de distancia con un objetivo de 35 mm o 50 mm, la profundidad de campo a f/1.4 mide apenas dos o tres centímetros: basta con inclinarse ligeramente hacia atrás para que las orejas queden nítidas y los ojos borrosos.",
+        "Cerrar el diafragma a f/2.8 o f/4 amplía el colchón de nitidez a unos diez o quince centímetros, mantiene un desenfoque de fondo muy agradable si separas la silla de la pared trasera, y da un margen de seguridad enorme tanto si trabajas en enfoque manual como en Eye AF."
+      ]
+    },
+    {
+      "id": "elegir-segun-tu-formato",
+      "heading": "Qué modo elegir según el formato de tu videopodcast",
+      "level": 2,
+      "paragraphs": [
+        "No existe un ganador absoluto; la elección correcta depende de cuántas personas aparecen en el plano y de cuánto te mueves durante la grabación.",
+        "Usa esta guía directa para configurar tus cámaras:"
+      ],
+      "bullets": [
+        "Podcaster en solitario dinámico o mostrando productos: Eye AF continuo con transición lenta y sensibilidad baja.",
+        "Cámara frontal fija en escritorio sin apenas movimiento: Enfoque manual a f/2.8 o Eye AF bloqueado en tu rostro.",
+        "Mesa de tertulia o entrevista a dos en plano abierto: Enfoque manual a f/4 enfocado entre ambos locutores."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué mi cámara enfoca el micrófono en lugar de mis ojos?",
+      "answer": "Ocurre cuando el brazo del micrófono cruza cerca del centro del encuadre y tienes activada una zona AF amplia o el modo de prioridad a primer plano. Cambia a Eye AF con detección de rostro y reduce la sensibilidad de cambio de sujeto."
+    },
+    {
+      "question": "¿Las gafas con cristales gruesos confunden al enfoque automático al ojo?",
+      "answer": "Los reflejos fuertes de aros de luz frontales sobre las gafas pueden tapar la pupila y hacer que el Eye AF enfoque la montura. Coloca la luz principal a 45 grados en altura para eliminar el reflejo directo."
+    },
+    {
+      "question": "¿Sirve el enfoque automático en objetivos antiguos adaptados?",
+      "answer": "Por lo general no en vídeo continuo: los adaptadores mecánicos suelen hacer ruido audible para el micrófono y provocan saltos bruscos de enfoque. Si usas ópticas vintage, trabaja siempre en enfoque manual."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-camaras-videopodcast-4k",
+    "mejores-webcams-4k-podcast-streaming",
+    "mejores-capturadoras-video-hdmi-videopodcast",
+    "sony-zv-e10-ii",
+    "mejores-microfonos-podcast",
+    "mejores-microfonos-inalambricos-solapa-podcast"
+  ]
+}

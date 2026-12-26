@@ -1,0 +1,206 @@
+{
+  "id": 74,
+  "slug": "flujo-edicion-rapida-episodio-podcast-1-hora",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "acustica-kits-produccion",
+  "title": "Flujo de Edición Rápida: Edita tu Podcast en Menos de 1 Hora",
+  "metaDescription": "Plantillas de proyecto con cadena vocal guardada, atajos Ripple Delete, truncado de silencios y exportación automatizada.",
+  "primaryKeyword": "como editar podcast rapido flujo trabajo",
+  "secondaryKeywords": [
+    "como editar podcast rapido flujo trabajo guia",
+    "como editar podcast rapido flujo trabajo estudio podcast",
+    "acustica kits produccion"
+  ],
+  "searchIntentSummary": "Intención educativa y técnica paso a paso para resolver: como editar podcast rapido flujo trabajo.",
+  "amazonBrandsModels": [],
+  "gearSpecBadge": {
+    "category": "Flujo de Postproducción Ágil",
+    "connectivity": "Compatible con Reaper, Audition, Audacity y Logic",
+    "gainOrResolution": "Objetivo de exportación: -16 LUFS estéreo / -19 LUFS mono",
+    "idealRoom": "Episodios conversacionales de 30 a 60 minutos",
+    "keyAlert": "Evita editar palabra por palabra antes de aplicar la cadena de efectos"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-02",
+  "publishedAt": "2027-01-02",
+  "updatedAt": "2027-01-02",
+  "readTime": "6 min de lectura",
+  "wordCount": 1184,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para editar un episodio de podcast de una hora en menos de 60 minutos, trabaja sobre una plantilla de proyecto con la cadena vocal ya guardada, trunca los silencios largos automáticamente al inicio y limpia los errores en una sola pasada usando atajos de Ripple Delete. Deja la exportación automatizada con un preset fijo a -16 LUFS estéreo.",
+  "comparisonTable": {
+    "caption": "Desglose de tiempos para editar un episodio de 45–60 minutos en menos de una hora",
+    "headers": [
+      "Fase del flujo",
+      "Acción / Herramienta clave",
+      "Tiempo objetivo",
+      "Tiempo en flujo manual"
+    ],
+    "rows": [
+      [
+        "1. Importación en plantilla",
+        "Proyecto base con pistas, intro/outro y cadena FX",
+        "3 min",
+        "20 min"
+      ],
+      [
+        "2. Truncado de silencios",
+        "Strip Silence / Truncate Silence (umbral -35 dB)",
+        "4 min",
+        "25 min"
+      ],
+      [
+        "3. Limpieza en 1 pasada",
+        "Escucha a 1.3x–1.5x + Ripple Delete de errores",
+        "35 min",
+        "90+ min"
+      ],
+      [
+        "4. Nivelación y LUFS",
+        "Loudness Match entre pistas + limitador -1 dBTP",
+        "5 min",
+        "20 min"
+      ],
+      [
+        "5. Render y etiquetado",
+        "Preset MP3 192 kbps + WAV máster + ID3",
+        "3 min",
+        "10 min"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Sony MDR-7506",
+      "badge": "Estándar de Edición",
+      "bestFor": "Detectar clics bucales, cortes bruscos y sibilancias durante sesiones largas de edición.",
+      "category": "Auriculares Cerrados de Estudio",
+      "connectivity": "Cableado Jack 3,5 mm + adaptador 6,35 mm",
+      "keySpecHighlight": "Respuesta analítica en medios · Aislamiento cerrado",
+      "priceRange": "95 € – 120 €",
+      "keySpecs": [
+        "Transductores de neodimio de 40 mm con respuesta de 10 Hz a 20 kHz",
+        "Diseño cerrado circumaural que aísla del ruido de la habitación",
+        "Cable en espiral de 3 metros con conector dorado adaptable",
+        "Estructura plegable muy ligera (230 g) con repuestos económicos de almohadillas"
+      ],
+      "pros": [
+        "Exponen al instante ediciones mal cruzadas, respiración forzada o ruido de fondo",
+        "Durabilidad contrastada durante años de uso diario en radio y podcast"
+      ],
+      "cons": [
+        "Su perfil brillante puede fatigar tras muchas horas si escuchas a volumen alto"
+      ],
+      "analysis": "Editar rápido exige confiar en lo que escuchas a velocidad 1.4x. Los Sony MDR-7506 destacan en medios-agudos justo donde viven las consonantes, los ruidos de boca y los fallos de corte, permitiéndote aprobar una transición a la primera sin tener que repetir el tramo.",
+      "queryES": "Sony MDR-7506 auriculares estudio",
+      "queryUS": "Sony MDR-7506 studio monitor headphones"
+    },
+    {
+      "name": "Elgato Stream Deck MK.2",
+      "badge": "Acelerador de Atajos",
+      "bestFor": "Ejecutar macros de Ripple Delete, marcadores, zoom y exportación en Reaper o Audition con un dedo.",
+      "category": "Controlador Programable USB",
+      "connectivity": "USB-C desmontable",
+      "keySpecHighlight": "15 teclas LCD · Perfiles por aplicación",
+      "priceRange": "135 € – 160 €",
+      "keySpecs": [
+        "15 teclas LCD personalizables con iconos y acciones múltiples en cadena",
+        "Cambio automático de perfil al abrir Reaper, Audition, Premiere o DaVinci",
+        "Soporte de escritorio inclinado desmontable y cable USB-C",
+        "Compatible con macros de teclado, scripts y control de volumen"
+      ],
+      "pros": [
+        "Convierte combinaciones de tres teclas (cortar, unir y fundido) en una sola pulsación",
+        "Reduce la fatiga de muñeca con el ratón en episodios largos"
+      ],
+      "cons": [
+        "No sustituye aprender los atajos base de tu DAW, sino que los agiliza"
+      ],
+      "analysis": "Cuando editas cuatro episodios al mes, ahorrar dos segundos en cada corte suma horas al año. Configurar un botón dedicado para dividir, aplicar Ripple Delete y hacer un crossfade automático de 20 ms acelera la pasada de limpieza de forma notable.",
+      "queryES": "Elgato Stream Deck MK.2",
+      "queryUS": "Elgato Stream Deck MK.2"
+    }
+  ],
+  "sections": [
+    {
+      "id": "plantilla-proyecto-y-cadena-vocal",
+      "heading": "1. Empieza con una plantilla de proyecto y cadena vocal fija",
+      "level": 2,
+      "paragraphs": [
+        "El mayor ladrón de tiempo en postproducción es crear pistas, buscar la sintonía de entrada y volver a ajustar el ecualizador y el compresor en cada episodio. Dedica una tarde a construir una plantilla maestra en tu DAW (Reaper, Adobe Audition, Logic Pro o Audacity) y guárdala como solo lectura.",
+        "Esa plantilla debe incluir pistas preconfiguradas para Anfitrión e Invitado con su cadena de efectos ya insertada (filtro paso alto a 80 Hz, ecualización correctiva suave, compresor 3:1 y de-esser), además de la pista de música con el nivel ya equilibrado y la cortinilla de cierre lista para arrastrar."
+      ]
+    },
+    {
+      "id": "limpieza-automatica-y-truncado-silencios",
+      "heading": "2. Trunca silencios largos antes de escuchar un solo segundo",
+      "level": 2,
+      "paragraphs": [
+        "Antes de pulsar Play, selecciona las pistas de voz y ejecuta la herramienta de truncado automático de silencios (Truncate Silence en Audacity, Strip Silence en Logic/Pro Tools o Dynamic Split en Reaper). Configúrala para detectar pausas superiores a 0,9 segundos por debajo de -35 dB y comprimirlas a 0,35 segundos.",
+        "En una charla de una hora, este paso dura menos de un minuto y suele recortar entre 4 y 7 minutos de pausas muertas, titubeos entre preguntas y tiempos de carga de pantalla, dejando intacto el ritmo natural de la conversación."
+      ],
+      "callout": {
+        "label": "Regla de naturalidad",
+        "text": "Nunca comprimas los silencios por debajo de 0,25 segundos ni borres todas las respiraciones; si eliminas cada pausa entre frases, el diálogo sonará acelerado y agotador."
+      }
+    },
+    {
+      "id": "edicion-destructiva-con-ripple-delete",
+      "heading": "3. Haz una única pasada de escucha a 1.3x con Ripple Delete",
+      "level": 2,
+      "paragraphs": [
+        "La regla de oro para bajar de la hora es prohibirse dar dos pasadas completas al episodio. Activa la reproducción a velocidad 1.3x o 1.4x (sin alterar el tono) y mantén una mano en el ratón y la otra en los atajos de teclado.",
+        "Cuando detectes un error, una tos o una repetición de frase, selecciona el bloque y usa Ripple Delete (en modo Ripple Editing All Tracks): esto borra el fragmento y desliza automáticamente todas las pistas posteriores hacia la izquierda sin dejar huecos. Si durante la grabación anotaste los minutos exactos de los fallos grandes con un marcador, ve directo a ellos primero."
+      ],
+      "bullets": [
+        "Usa crossfades automáticos de 15–25 ms en cada corte para evitar clics digitales.",
+        "No persigas cada muletilla aislada ('eh', 'este'): elimina solo las que rompen la fluidez."
+      ]
+    },
+    {
+      "id": "mezcla-rapida-y-niveles-lufs",
+      "heading": "4. Iguala volúmenes entre locutores y apunta a -16 LUFS",
+      "level": 2,
+      "paragraphs": [
+        "Si un invitado habló más bajo que tú, no automatices el volumen frase a frase a mano salvo que haya saltos extremos. Utiliza una herramienta de nivelación automática de sonoridad (Match Loudness en Audition, SWS Loudness en Reaper o TriLeveler/LoudMax) para igualar ambas pistas alrededor de -20 LUFS antes del bus maestro.",
+        "En el canal máster coloca un limitador transparente con techo real (True Peak) a -1,0 dBTP y verifica que la sonoridad integrada del episodio completo quede cerca de -16 LUFS si exportas en estéreo, o -19 LUFS si tu podcast es mono."
+      ]
+    },
+    {
+      "id": "exportacion-automatizada-y-control-calidad",
+      "heading": "5. Exportación por lotes y verificación rápida en 3 minutos",
+      "level": 2,
+      "paragraphs": [
+        "Guarda un preset de exportación con tus metadatos fijos (nombre del programa, autor, año y carátula) para generar en un clic el MP3 final a 192 kbps CBR (o 128 kbps si es mono) y una copia WAV de archivo.",
+        "Mientras se sube el episodio a tu plataforma de hosting, escucha únicamente los primeros 30 segundos, las transiciones hacia la música y el final del episodio para confirmar que no quedó ninguna pista silenciada por error."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Es mejor editar un podcast en mono o en estéreo?",
+      "answer": "Si el podcast es solo voz hablada sin diseño sonoro panoramizado ni música estéreo compleja, exportar en mono a -19 LUFS reduce el peso del archivo a la mitad con la misma calidad vocal. Si usas sintonías estéreo o panoramizas ligeramente a los locutores, exporta en estéreo a -16 LUFS."
+    },
+    {
+      "question": "¿Qué DAW permite editar episodios de podcast más rápido?",
+      "answer": "Reaper y Adobe Audition suelen ser los más rápidos para flujos clásicos por su modo Ripple Editing, sus acciones personalizadas y la potencia de sus herramientas de sonoridad. Descript también acelera mucho si prefieres borrar texto en pantalla, aunque exige suscripción mensual."
+    },
+    {
+      "question": "¿Conviene usar puerta de ruido agresiva para ahorrar edición en pistas cruzadas?",
+      "answer": "Es mejor evitar puertas de ruido bruscas porque cortan las consonantes suaves al final de las palabras. Si grabas con dos micrófonos en la misma sala, un expansor suave de 6 a 9 dB suena mucho más natural y evita el efecto de corte seco."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-kits-completos-estudio-podcast",
+    "mejores-paneles-acusticos-estudio-podcast",
+    "trampas-graves-paneles-madera-acusticos",
+    "kits-podcast-2-personas-amazon",
+    "mejores-microfonos-podcast",
+    "mejores-microfonos-inalambricos-solapa-podcast"
+  ]
+}

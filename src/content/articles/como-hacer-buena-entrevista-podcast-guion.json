@@ -1,0 +1,198 @@
+{
+  "id": 186,
+  "slug": "como-hacer-buena-entrevista-podcast-guion",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "microfonos-inalambricos-grabadoras",
+  "title": "Cómo Preparar y Conducir una Entrevista de Podcast Memorable",
+  "metaDescription": "Investigación previa, arte de la escucha activa, repreguntas abiertas y cómo gestionar silencios para que la conversación fluya natural.",
+  "primaryKeyword": "como preparar entrevista podcast preguntas",
+  "secondaryKeywords": [
+    "como preparar entrevista podcast preguntas guia",
+    "como preparar entrevista podcast preguntas estudio podcast",
+    "microfonos inalambricos grabadoras"
+  ],
+  "searchIntentSummary": "Intención educativa y técnica paso a paso para resolver: como preparar entrevista podcast preguntas.",
+  "amazonBrandsModels": [],
+  "gearSpecBadge": {
+    "category": "Guía Editorial y Producción de Entrevistas",
+    "connectivity": "Aplicable a grabaciones presenciales y remotas",
+    "gainOrResolution": "Estructura en 3 actos · Guion flexible de 6–8 bloques",
+    "idealRoom": "Conversación relajada de 35 a 75 minutos sin interrupciones",
+    "keyAlert": "Nunca envíes un cuestionario rígido de 20 preguntas cerradas"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-27",
+  "publishedAt": "2027-02-27",
+  "updatedAt": "2027-02-27",
+  "readTime": "6 min de lectura",
+  "wordCount": 1190,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Una gran entrevista de podcast no nace de leer una lista larga de preguntas, sino de investigar al invitado para encontrar ángulos poco contados, estructurar un guion flexible de 5 a 7 bloques temáticos y practicar la escucha activa. Dejar dos segundos de silencio tras una respuesta profunda y lanzar repreguntas abiertas ('¿cómo sentiste ese momento?', '¿qué habría pasado si...') convierte un interrogatorio predecible en una conversación memorable.",
+  "comparisonTable": {
+    "caption": "Diferencia entre un interrogatorio rígido y una entrevista conversacional",
+    "headers": [
+      "Fase de la entrevista",
+      "Enfoque rígido (a evitar)",
+      "Enfoque conversacional (recomendado)"
+    ],
+    "rows": [
+      [
+        "Preparación previa",
+        "Copiar la biografía de LinkedIn o Wikipedia",
+        "Escuchar 2 entrevistas previas para no repetir lo obvio"
+      ],
+      [
+        "Estructura del guion",
+        "20 preguntas numeradas leídas en orden estricto",
+        "Mapa de 5–7 temas clave con 1 pregunta disparadora cada uno"
+      ],
+      [
+        "Durante la respuesta",
+        "Pensar en la siguiente pregunta de la hoja",
+        "Escuchar de verdad y repreguntar sobre un detalle concreto"
+      ],
+      [
+        "Gestión de silencios",
+        "Llenar cada pausa con 'sí, claro, qué interesante'",
+        "Esperar 2 segundos para que el invitado matice o confiese algo más"
+      ],
+      [
+        "Cierre del episodio",
+        "Preguntar '¿algo más que quieras añadir?'",
+        "Última pregunta reflexiva o personal que resuma su aprendizaje"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "DJI Mic 2 (2 TX + 1 RX + Estuche)",
+      "badge": "Aliado en Entrevistas Presenciales",
+      "bestFor": "Grabar entrevistas cara a cara fuera del estudio sin cables ni mesas de mezclas voluminosas.",
+      "category": "Sistema Inalámbrico de Solapa",
+      "connectivity": "USB-C, Lightning, TRS 3,5 mm · Grabación interna 32-bit float",
+      "keySpecHighlight": "32-bit float interno · 14 horas de respaldo",
+      "priceRange": "320 € – 360 €",
+      "keySpecs": [
+        "Dos transmisores con micrófono integrado y grabación interna de seguridad en 32-bit float",
+        "Cancelación inteligente de ruido ambiental con un clic para cafeterías o eventos",
+        "Alcance estable y autonomía de hasta 18 horas con el estuche de carga"
+      ],
+      "pros": [
+        "Los 32 bits flotantes evitan que una carcajada inesperada del invitado sature el audio",
+        "Se coloca en la solapa en diez segundos sin intimidar al entrevistado con un brazo de estudio"
+      ],
+      "cons": [
+        "En salas con mucho eco capta algo más de ambiente que un micrófono dinámico de mano"
+      ],
+      "analysis": "Cuando entrevistas a alguien que no está acostumbrado a un estudio, quitarle un micrófono enorme delante de la cara ayuda a que se relaje y hable con naturalidad. El DJI Mic 2 graba pistas separadas de seguridad dentro de cada transmisor, liberándote de estar pendiente de los niveles para poder concentrarte al 100 % en la conversación.",
+      "queryES": "DJI Mic 2 microfono inalambrico",
+      "queryUS": "DJI Mic 2 wireless microphone system"
+    },
+    {
+      "name": "Zoom PodTrak P4",
+      "badge": "Estudio Portátil para Mesas",
+      "bestFor": "Entrevistas con micrófonos dinámicos XLR en oficinas, ferias o salas de hotel con hasta 4 voces.",
+      "category": "Grabadora Multipista Portátil",
+      "connectivity": "4x XLR, 4x Auriculares, TRRS, SDHC",
+      "keySpecHighlight": "Multipista en SD · Funciona con pilas AA",
+      "priceRange": "155 € – 190 €",
+      "keySpecs": [
+        "Cuatro entradas XLR independientes con grabación multipista directa en tarjeta SD",
+        "Cuatro salidas de auriculares con volumen individual para anfitrión e invitados",
+        "Botón físico de silencio y pads para lanzar introducciones"
+      ],
+      "pros": [
+        "Permite grabar con total fiabilidad sin depender de portátiles ni conexiones Wi-Fi",
+        "Cada voz queda en su propia pista WAV para limpiar interrupciones en edición"
+      ],
+      "cons": [
+        "Graba a 16-bit / 44,1 kHz, por lo que conviene calibrar bien la ganancia antes de empezar"
+      ],
+      "analysis": "Si tu formato exige micrófonos dinámicos de mano o mesa para aislar el ruido de una oficina, el Zoom PodTrak P4 te da cuatro pistas independientes en un cuerpo del tamaño de un libro pequeño.",
+      "queryES": "Zoom PodTrak P4 grabadora podcast",
+      "queryUS": "Zoom PodTrak P4 podcast recorder"
+    }
+  ],
+  "sections": [
+    {
+      "id": "investigacion-previa-sin-cliches",
+      "heading": "Investigación previa: cómo evitar las preguntas que ya respondió diez veces",
+      "level": 2,
+      "paragraphs": [
+        "Si invitas a una persona con cierta trayectoria pública, lo peor que puedes hacer es abrir el episodio pidiéndole que cuente su biografía desde el principio. Tanto el invitado como tu audiencia se aburrirán en los primeros tres minutos.",
+        "Dedica 45 minutos antes de redactar el guion a escuchar o leer sus dos últimas apariciones en otros medios. Apunta qué anécdotas ya ha contado de memoria y busca los huecos sin explorar: un fracaso poco conocido, una decisión contraintuitiva o el contexto humano detrás de un logro técnico."
+      ]
+    },
+    {
+      "id": "guion-por-bloques-no-cuestionario",
+      "heading": "Guion por bloques temáticos en lugar de lista cerrada de preguntas",
+      "level": 2,
+      "paragraphs": [
+        "Un cuestionario rígido de veinte preguntas convierte al presentador en un lector nervioso que mira más el papel que los ojos de su invitado. En su lugar, diseña un mapa visual de una sola página dividido en cinco o seis bloques temáticos con una transición lógica.",
+        "Cada bloque debe contener únicamente el tema central, un dato de contexto verificado y una pregunta disparadora abierta. Si el invitado ya responde al bloque tres mientras hablaba del uno, tacha el bloque tres con naturalidad y sigue el hilo emocional de la charla."
+      ],
+      "callout": {
+        "label": "Pre-entrevista de 5 minutos",
+        "text": "Antes de pulsar grabar, explica al invitado el tono del programa, confirma si hay algún tema personal que prefiera no tocar y pídele que trate la charla como un café entre colegas."
+      }
+    },
+    {
+      "id": "escucha-activa-y-repreguntas",
+      "heading": "Escucha activa y el poder de las repreguntas abiertas",
+      "level": 2,
+      "paragraphs": [
+        "Las mejores respuestas casi nunca salen de la primera pregunta, sino de la segunda o la tercera. Cuando un invitado suelta una frase llamativa como 'ese año estuvimos a punto de cerrar la empresa', muchos podcasters novatos responden '¡qué fuerte!' y pasan al siguiente punto del guion.",
+        "Frena ahí. Pregunta exactamente: '¿qué pasó por tu cabeza la mañana en que viste los números en rojo?' o '¿cómo se lo comunicaste a tu equipo?'. Las preguntas que empiezan por 'cómo', 'qué sentiste' o 'cuéntame aquella escena' invitan a narrar historias concretas en lugar de dar titulares genéricos."
+      ],
+      "bullets": [
+        "Evita preguntas cerradas que se respondan con un simple 'sí' o 'no'.",
+        "No hagas preguntas dobles o triples seguidas; el invitado solo recordará la última y perderás el matiz de la primera.",
+        "Sustituye los 'mmh', 'claro' y 'totalmente' mientras el otro habla por asentimientos silenciosos con la cabeza para mantener limpia su pista de audio."
+      ]
+    },
+    {
+      "id": "gestionar-silencios-y-ritmo",
+      "heading": "Cómo usar los silencios para conseguir respuestas más honestas",
+      "level": 2,
+      "paragraphs": [
+        "El miedo al silencio en radio o podcast suele llevar a interrumpir al invitado justo cuando está ordenando una idea compleja. Si tras terminar una respuesta mantienes contacto visual y esperas un par de segundos sin hablar, la mayoría de las personas sienten el impulso natural de añadir la parte más sincera o reflexiva de su pensamiento.",
+        "Si el silencio resulta demasiado largo en la versión final, siempre puedes recortarlo en medio segundo durante la edición, pero esa frase adicional que obtuviste gracias a la pausa no la habrías conseguido de ningún otro modo."
+      ]
+    },
+    {
+      "id": "cierre-memorable",
+      "heading": "El cierre: deja una última idea que resuene al terminar el episodio",
+      "level": 2,
+      "paragraphs": [
+        "Evita cerrar con el clásico '¿quieres añadir algo más o decir dónde encontrarte?' como único remate, porque suele enfriar el ritmo emocional construido durante cuarenta minutos. Reserva el último minuto para una pregunta distintiva de tu programa o un resumen breve de lo aprendido, y deja los enlaces y redes sociales para una despedida ágil de diez segundos."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Debo enviar las preguntas exactas al invitado antes de grabar?",
+      "answer": "No conviene enviar un cuestionario palabra por palabra, porque muchos invitados preparan respuestas ensayadas que suenan robóticas. Es mucho mejor enviar un esquema con los 4 o 5 grandes bloques temáticos que vais a tratar."
+    },
+    {
+      "question": "¿Cuánto debe durar una entrevista de podcast?",
+      "answer": "No hay una duración mágica, pero entre 35 y 60 minutos suele funcionar muy bien si el ritmo se mantiene vivo. Es preferible cortar a los 40 minutos cuando la energía está arriba que alargar una charla agotada hasta la hora y media."
+    },
+    {
+      "question": "¿Qué hago si el invitado da respuestas muy cortas o monosilábicas?",
+      "answer": "Pídele ejemplos concretos ('¿me puedes poner un caso real de tu día a día donde ocurra eso?') y valida su respuesta con curiosidad genuina antes de repreguntar por el porqué de su postura."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-microfonos-inalambricos-solapa-podcast",
+    "mejores-grabadoras-portatiles-podcast",
+    "dji-mic-2",
+    "rode-wireless-pro",
+    "mejores-microfonos-podcast",
+    "mejores-interfaces-audio-podcast"
+  ]
+}

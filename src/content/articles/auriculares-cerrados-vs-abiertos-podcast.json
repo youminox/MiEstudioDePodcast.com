@@ -1,0 +1,203 @@
+{
+  "id": 47,
+  "slug": "auriculares-cerrados-vs-abiertos-podcast",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "auriculares-monitorizacion",
+  "title": "Auriculares Cerrados vs Abiertos: Cuál Usar al Grabar y Editar",
+  "metaDescription": "Por qué grabar con auriculares abiertos arruina la pista del micrófono por fugas de sonido y cuándo sí ayudan en mezcla y masterización.",
+  "primaryKeyword": "auriculares cerrados vs abiertos para podcast",
+  "secondaryKeywords": [
+    "auriculares cerrados vs abiertos para podcast guia",
+    "auriculares cerrados vs abiertos para podcast estudio podcast",
+    "auriculares monitorizacion"
+  ],
+  "searchIntentSummary": "Intención educativa y técnica paso a paso para resolver: auriculares cerrados vs abiertos para podcast.",
+  "amazonBrandsModels": [],
+  "gearSpecBadge": {
+    "category": "Acústica de Monitorización",
+    "connectivity": "Cableados de estudio (baja latencia en grabación)",
+    "gainOrResolution": "Aislamiento cerrado: -15 a -20 dB · Abierto: ~0 dB",
+    "idealRoom": "Cerrados para grabar en cualquier sala · Abiertos para editar en silencio",
+    "keyAlert": "Nunca grabes frente a un micrófono con auriculares abiertos: la fuga sonora genera eco en la pista"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-26",
+  "publishedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "readTime": "6 min de lectura",
+  "wordCount": 1173,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Los auriculares cerrados sellan la copa trasera para aislar del ruido exterior y evitar que el sonido se escape hacia el micrófono, por lo que son obligatorios durante la grabación. Los auriculares abiertos tienen rejillas perforadas que dejan pasar el aire: ofrecen una escena sonora más natural y menos fatiga para editar y mezclar durante horas, pero son inutilizables frente a un micro activo.",
+  "comparisonTable": {
+    "caption": "Diferencias prácticas entre auriculares cerrados y abiertos en producción de podcast",
+    "headers": [
+      "Criterio acústico",
+      "Auriculares Cerrados (Closed-Back)",
+      "Auriculares Abiertos (Open-Back)"
+    ],
+    "rows": [
+      [
+        "Construcción de la copa",
+        "Carcasa trasera sellada herméticamente",
+        "Rejilla metálica o perforada abierta al aire"
+      ],
+      [
+        "Fuga de sonido al micrófono",
+        "Mínima: segura para grabar con micros sensibles",
+        "Muy alta: se cuela el audio como un pequeño altavoz"
+      ],
+      [
+        "Aislamiento del ruido externo",
+        "Alto (15 a 20 dB de atenuación pasiva)",
+        "Nulo: escuchas el PC, la calle y a quien entre al cuarto"
+      ],
+      [
+        "Escena sonora y naturalidad",
+        "Más íntima y centrada dentro de la cabeza",
+        "Amplia y aireada, similar a escuchar monitores de sala"
+      ],
+      [
+        "Fatiga auditiva en sesiones largas",
+        "Mayor por calor y presión acústica interna",
+        "Muy baja: orejas ventiladas y menor presión"
+      ],
+      [
+        "Fase recomendada",
+        "Grabación de voces y edición en entornos ruidosos",
+        "Edición, mezcla y masterización en sala silenciosa"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Sony MDR-7506",
+      "badge": "Estándar Cerrado de Grabación",
+      "bestFor": "Locutores y entrevistadores que necesitan detectar cualquier ruido de boca y evitar fugas hacia el micrófono.",
+      "category": "Auriculares Cerrados Broadcast",
+      "connectivity": "Cable rizado · Jack 3,5 mm + rosca 6,35 mm",
+      "keySpecHighlight": "63 Ω · Diseño cerrado plegable",
+      "priceRange": "95 € – 115 €",
+      "keySpecs": [
+        "Diseño cerrado supra-circumaural con transductores de neodimio de 40 mm",
+        "Impedancia de 63 Ohmios compatible tanto con consolas como con grabadoras portátiles",
+        "Realce analítico en medios-agudos que expone al instante clics, sibilancias y roces"
+      ],
+      "pros": [
+        "Sella muy bien frente al micrófono incluso cuando escuchas a un invitado remoto a buen volumen",
+        "Ligero y plegable para llevar en cualquier mochila de grabación"
+      ],
+      "cons": [
+        "Sus almohadillas originales de vinilo se desgastan tras un par de años y dan calor"
+      ],
+      "analysis": "Lleva décadas en estudios de radio y televisión porque su cierre lateral protege la pista grabada y su perfil sonoro desvela defectos vocales antes de terminar la toma.",
+      "queryES": "Sony MDR-7506 auriculares estudio",
+      "queryUS": "Sony MDR-7506 studio headphones"
+    },
+    {
+      "name": "Sennheiser HD 560S",
+      "badge": "Referencia Abierta de Edición",
+      "bestFor": "Editores que pasan 3 o 4 horas montando episodios, ecualizando voces y ajustando música en una habitación tranquila.",
+      "category": "Auriculares Abiertos Analíticos",
+      "connectivity": "Cable 1,8 m / 3 m · Jack 3,5 mm / 6,35 mm",
+      "keySpecHighlight": "120 Ω · 110 dB/V · Respuesta lineal",
+      "priceRange": "155 € – 190 €",
+      "keySpecs": [
+        "Arquitectura circumaural abierta con transductores angulados para escena natural",
+        "Impedancia de 120 Ohmios con alta sensibilidad (110 dB/V) fácil de mover en interfaces USB",
+        "Almohadillas de terciopelo transpirables con presión repartida para jornadas largas"
+      ],
+      "pros": [
+        "Cero sensación de oído tapado o fatiga tras varias horas editando diálogos",
+        "Curva tonal muy plana que permite juzgar graves y compresión con precisión de estudio"
+      ],
+      "cons": [
+        "Deja escapar todo el sonido hacia fuera: inutilizable mientras el micrófono está abierto"
+      ],
+      "analysis": "Muestra el propósito real de unos auriculares abiertos en podcasting: cuando ya cerraste el micrófono y toca limpiar respiraciones, equilibrar sintonías y masterizar, la ventilación acústica mantiene el oído fresco y honesto.",
+      "queryES": "Sennheiser HD 560S auriculares abiertos",
+      "queryUS": "Sennheiser HD 560S open back headphones"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diseno-acustico-sellado-vs-ventilado",
+      "heading": "Diseño acústico: cámaras selladas frente a rejillas ventiladas",
+      "level": 2,
+      "paragraphs": [
+        "La diferencia entre un auricular cerrado y uno abierto no es estética, sino puramente acústica. En un modelo cerrado, la parte posterior del altavoz queda encerrada dentro de una copa rígida y sellada contra tu cabeza mediante almohadillas densas. Toda la energía sonora queda atrapada entre el transductor y tu tímpano.",
+        "En un auricular abierto, la parte trasera de la cápsula está cubierta únicamente por una rejilla metálica o tela acústicamente transparente. Las ondas sonoras traseras del diafragma escapan libremente hacia la habitación, evitando que reboten dentro de la copa y generen resonancias artificiales."
+      ]
+    },
+    {
+      "id": "enemigo-invisible-bleed-grabacion",
+      "heading": "El enemigo invisible en grabación: bleed de claqueta, música e invitados remotos",
+      "level": 2,
+      "paragraphs": [
+        "Mientras grabas con un micrófono a 10 o 15 centímetros de tu boca, el transductor está captando cualquier vibración del aire cercana. Si llevas auriculares abiertos escuchando a un invitado de Zoom o una base musical de fondo, ese sonido atraviesa las rejillas y entra directo al micrófono.",
+        "El resultado se conoce como bleed o fuga sonora. En la grabación quedará un eco metálico y agudo de la voz del invitado superpuesto a tu propia pista. Cuando intentes editar o silenciar pausas en multipista, ese retorno se cortará de golpe de forma antinatural. Por eso los auriculares abiertos están vetados frente a micrófonos abiertos."
+      ],
+      "callout": {
+        "label": "Truco en estudio con gafas",
+        "text": "Incluso con auriculares cerrados, las patillas gruesas de las gafas rompen el sello de la almohadilla y dejan escapar agudos hacia un condensador cercano. Baja un punto el volumen de monitorización si grabas con montura ancha."
+      }
+    },
+    {
+      "id": "fatiga-auditiva-precision-edicion",
+      "heading": "Fatiga auditiva y precisión estéreo durante sesiones largas de edición",
+      "level": 2,
+      "paragraphs": [
+        "Si los cerrados ganan por goleada al grabar, el escenario se invierte cuando termina la entrevista y te sientas a editar tres horas de audio. En una cámara cerrada, la presión acústica constante y el calor acumulado fatigan el oído mucho más rápido, llevándote a tomar malas decisiones de ecualización tras la primera hora.",
+        "Los auriculares abiertos ventilan el oído y permiten que las ondas se disipen de forma natural. La sensación espacial se asemeja mucho más a escuchar unos monitores de estudio en una sala tratada, ayudando a detectar con facilidad excesos de compresión, sibilancias hirientes o desajustes entre música y voz."
+      ]
+    },
+    {
+      "id": "graves-efecto-proximidad-cerrados",
+      "heading": "Respuesta de graves y efecto de presión interna en auriculares cerrados",
+      "level": 2,
+      "paragraphs": [
+        "El sellado hermético de los auriculares cerrados refuerza de forma natural las frecuencias subgraves y graves. Eso resulta agradable para escuchar música comercial, pero puede engañarte al masterizar un podcast: si crees que la voz ya tiene suficiente cuerpo porque el auricular cerrado enfatiza los 100 Hz, es probable que en unos altavoces normales suene delgada.",
+        "Los modelos abiertos suelen presentar una caída más natural y controlada en el extremo grave, sin resonancias de caja cerrada. Al quitar esa coloración de la cámara, escuchas con mayor fidelidad el equilibrio real entre el cuerpo vocal (120–250 Hz) y la presencia (2–5 kHz)."
+      ]
+    },
+    {
+      "id": "estrategia-practica-que-comprar-primero",
+      "heading": "Estrategia práctica: qué comprar primero si solo puedes tener un par",
+      "level": 2,
+      "paragraphs": [
+        "La regla de oro del equipamiento de podcasting es tajante si tu presupuesto inicial alcanza únicamente para un auricular:"
+      ],
+      "bullets": [
+        "Compra primero unos auriculares cerrados neutros (como DT 770 PRO, ATH-M50x o MDR-7506): sirven tanto para grabar sin fugas como para editar con total solvencia aprendiendo su respuesta.",
+        "Añade unos auriculares abiertos más adelante solo si editas o mezclas en una habitación silenciosa y pasas más de 10 horas semanales frente al DAW.",
+        "Descarta los modelos semiabiertos para grabar cerca de condensadores: siguen dejando escapar demasiadas frecuencias altas cuando el invitado habla fuerte."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo grabar un podcast con auriculares abiertos si bajo mucho el volumen?",
+      "answer": "Solo en casos muy concretos con micrófonos dinámicos muy pegados y sin apenas volumen en los cascos, pero en cuanto un invitado remoto hable con energía o suene una sintonía, el micrófono captará las frecuencias agudas de la fuga."
+    },
+    {
+      "question": "¿Por qué me sudan y cansan más los auriculares cerrados que los abiertos?",
+      "answer": "Para lograr aislamiento, los cerrados ejercen mayor presión lateral con la diadema y suelen usar almohadillas de polipiel sintética que no transpiran, reteniendo calor y presión de aire sobre el tímpano."
+    },
+    {
+      "question": "¿Sirven los auriculares intraurales (IEM) de cable como alternativa a los cerrados?",
+      "answer": "Sí. Unos IEM bien ajustados con puntas de silicona o espuma ofrecen incluso más aislamiento que unos cerrados de diadema, cero fugas al micrófono y no salen en cámara si grabas videopodcast."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-auriculares-estudio-podcast",
+    "audio-technica-ath-m50x",
+    "beyerdynamic-dt-770-pro",
+    "audio-technica-ath-m50x-vs-beyerdynamic-dt-770-pro",
+    "mejores-microfonos-podcast",
+    "mejores-microfonos-inalambricos-solapa-podcast"
+  ]
+}

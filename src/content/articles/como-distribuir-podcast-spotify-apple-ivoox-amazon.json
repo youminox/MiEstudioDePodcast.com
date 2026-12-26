@@ -1,0 +1,205 @@
+{
+  "id": 84,
+  "slug": "como-distribuir-podcast-spotify-apple-ivoox-amazon",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "acustica-kits-produccion",
+  "title": "Cómo Distribuir tu Podcast en Spotify, Apple, Amazon e Ivoox",
+  "metaDescription": "Guía completa para conectar tu feed RSS una sola vez y aparecer automáticamente en todos los directorios de España y Latinoamérica.",
+  "primaryKeyword": "como subir podcast spotify apple podcasts ivoox",
+  "secondaryKeywords": [
+    "como subir podcast spotify apple podcasts ivoox guia",
+    "como subir podcast spotify apple podcasts ivoox estudio podcast",
+    "acustica kits produccion"
+  ],
+  "searchIntentSummary": "Intención educativa y técnica paso a paso para resolver: como subir podcast spotify apple podcasts ivoox.",
+  "amazonBrandsModels": [],
+  "gearSpecBadge": {
+    "category": "Guía de Distribución Multidirectorio",
+    "connectivity": "Feed RSS 2.0 · Apple Connect · Spotify · iVoox",
+    "gainOrResolution": "Portada 3000×3000 px JPG/PNG · MP3",
+    "idealRoom": "Cualquier flujo tras exportar el episodio 0 o tráiler",
+    "keyAlert": "Envía el feed RSS manualmente a cada plataforma; no dependas de envíos automáticos opacos"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-07",
+  "publishedAt": "2027-01-07",
+  "updatedAt": "2027-01-07",
+  "readTime": "6 min de lectura",
+  "wordCount": 1188,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para distribuir tu podcast en Spotify, Apple Podcasts, Amazon Music e iVoox solo debes subir tus episodios a un único hosting y copiar la URL de tu feed RSS una sola vez en el portal de creadores de cada directorio. Una vez validado el feed con un episodio piloto o tráiler publicado, cada nuevo capítulo aparecerá automáticamente en todas las aplicaciones.",
+  "comparisonTable": {
+    "caption": "Requisitos y tiempos de aprobación en los principales directorios de podcast",
+    "headers": [
+      "Directorio",
+      "Panel de envío",
+      "Tiempo de aprobación",
+      "Requisito o detalle clave"
+    ],
+    "rows": [
+      [
+        "Spotify",
+        "Spotify for Creators",
+        "Inmediato a 24 horas",
+        "Verificación por código enviado al email del feed RSS"
+      ],
+      [
+        "Apple Podcasts",
+        "Apple Podcasts Connect",
+        "1 a 5 días laborables",
+        "Portada 3000×3000 px obligatoria y Apple ID verificado"
+      ],
+      [
+        "iVoox",
+        "Panel de Podcasters iVoox",
+        "24 a 72 horas",
+        "Elegir importar por RSS (no subida manual) para mantener sincronía"
+      ],
+      [
+        "Amazon Music / Audible",
+        "Amazon Music for Podcasters",
+        "24 a 48 horas",
+        "Confirmación por enlace en el correo del propietario del RSS"
+      ],
+      [
+        "Pocket Casts / Overcast",
+        "Automático vía Apple o web",
+        "24 a 72 horas",
+        "Muchas apps indexan el directorio público de Apple Podcasts"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "FIFINE K688",
+      "badge": "Inicio Rápido USB/XLR",
+      "bestFor": "Creadores que lanzan su primer podcast y buscan voz limpia con araña antivibración sin comprar interfaz.",
+      "category": "Micrófono Dinámico Dual",
+      "connectivity": "USB-C y XLR",
+      "keySpecHighlight": "USB-C + XLR · Araña incluida",
+      "priceRange": "75 € – 90 €",
+      "keySpecs": [
+        "Cápsula dinámica cardioide con buen rechazo de eco doméstico",
+        "Salida USB-C lista para grabar y salida XLR para ampliar el estudio",
+        "Incluye araña antivibración metálica y filtro de espuma"
+      ],
+      "pros": [
+        "Permite grabar el episodio piloto desde el primer día con calidad sólida",
+        "Precio muy contenido por debajo de 90 euros"
+      ],
+      "cons": [
+        "Requiere brazo articulado o pie de mesa aparte"
+      ],
+      "analysis": "Al lanzar un podcast en todos los directorios, la consistencia semanal importa más que el equipo caro. El FIFINE K688 ofrece un audio limpio y directo para grabar tus primeros episodios sin complicar el flujo técnico.",
+      "queryES": "FIFINE K688 microfono podcast",
+      "queryUS": "FIFINE K688 dynamic microphone"
+    },
+    {
+      "name": "Focusrite Vocaster One",
+      "badge": "Interfaz Sencilla 1 Voz",
+      "bestFor": "Locutores en solitario que ya tienen micro XLR y buscan 70 dB de ganancia con botón Enhance.",
+      "category": "Interfaz Podcast USB-C",
+      "connectivity": "USB-C, 1x XLR, TRRS, Salida Cámara",
+      "keySpecHighlight": "70 dB ganancia · Auto Gain",
+      "priceRange": "99 € – 129 €",
+      "keySpecs": [
+        "Previo de micrófono con 70 dB de ganancia limpia y alimentación +48V",
+        "Auto Gain en 10 segundos y cuatro preajustes vocales Enhance",
+        "Entrada TRRS para llamadas y Loopback estéreo para sintonías"
+      ],
+      "pros": [
+        "Mueve cualquier micrófono dinámico exigente sin amplificadores externos",
+        "Botón físico de silencio y flujo de trabajo rapidísimo"
+      ],
+      "cons": [
+        "Solo cuenta con una entrada XLR para un locutor presencial"
+      ],
+      "analysis": "Para podcasts en solitario con micrófono XLR, la Focusrite Vocaster One ajusta la ganancia en diez segundos y deja la voz lista para exportar y distribuir en tu feed RSS.",
+      "queryES": "Focusrite Vocaster One interfaz podcast",
+      "queryUS": "Focusrite Vocaster One audio interface"
+    }
+  ],
+  "sections": [
+    {
+      "id": "requisitos-previos-antes-de-enviar-rss",
+      "heading": "Requisitos técnicos obligatorios antes de enviar tu feed RSS",
+      "level": 2,
+      "paragraphs": [
+        "Los directorios rechazan un feed RSS vacío. Antes de abrir cuentas en Spotify o Apple Podcasts, debes publicar al menos un episodio piloto o un tráiler de presentación de 1 a 3 minutos en tu hosting de audio. Así el feed contiene ya un archivo MP3 válido que las plataformas pueden comprobar.",
+        "Revisa también tres datos clave en la configuración de tu hosting: una carátula cuadrada exactamente entre 1400×1400 y 3000×3000 píxeles (en formato JPG o PNG RGB, peso inferior a 500 KB recomendado), un correo electrónico real y accesible en la etiqueta de propietario del RSS (lo usarán para enviarte códigos de verificación) y una categoría principal bien elegida."
+      ]
+    },
+    {
+      "id": "alta-en-spotify-y-apple-podcasts",
+      "heading": "Cómo dar de alta tu podcast en Spotify for Creators y Apple Podcasts Connect",
+      "level": 2,
+      "paragraphs": [
+        "En Spotify for Creators, elige la opción Ya tengo un podcast y pega la URL de tu feed RSS. Spotify enviará un código de seis dígitos al correo electrónico configurado en tu feed; en cuanto lo introduzcas y selecciones país e idioma, el programa suele aparecer publicado en menos de 24 horas.",
+        "Para Apple Podcasts Connect necesitas un Apple ID con método de pago o verificación de dos factores activa. Entra en Podcasts Connect, pulsa el botón + para añadir un programa nuevo, selecciona Añadir un programa con una fuente RSS y pega tu enlace. Apple revisa de forma semiautomática que la portada cumpla las medidas, que el servidor soporte descargas por rango de bytes y que no haya contenido prohibido, tardando entre 24 horas y cinco días laborables."
+      ],
+      "callout": {
+        "label": "Truco de validación",
+        "text": "Si tu hosting es Spotify for Creators y quieres publicar en Apple, copia la URL del feed RSS desde Ajustes > Disponibilidad del podcast antes de ir a Apple Podcasts Connect."
+      }
+    },
+    {
+      "id": "alta-en-ivoox-y-amazon-music",
+      "heading": "Publicar en iVoox y Amazon Music: particularidades para España y Latinoamérica",
+      "level": 2,
+      "paragraphs": [
+        "iVoox sigue siendo una puerta de entrada clave en España y gran parte de Latinoamérica. Al dar de alta tu programa en iVoox, asegúrate de seleccionar la opción de importar o sincronizar mediante feed RSS externo. Si subes el archivo MP3 a mano en lugar de conectar el RSS, romperás la unificación de estadísticas y tendrás que publicar por duplicado cada semana.",
+        "En Amazon Music for Podcasters el proceso dura dos minutos: pegas tu feed RSS, confirmas el país principal y haces clic en el enlace de verificación que llega al correo del feed. Automáticamente tu programa queda disponible tanto en Amazon Music como en los altavoces Echo con Alexa."
+      ]
+    },
+    {
+      "id": "como-funciona-sincronizacion-automatica",
+      "heading": "Cómo funciona la sincronización automática tras publicar cada nuevo episodio",
+      "level": 2,
+      "paragraphs": [
+        "Una vez aprobado tu programa en cada directorio, no vuelves a tocar ninguno de esos paneles para subir episodios. Tu rutina semanal se reduce a exportar el MP3, subirlo únicamente a tu hosting principal y pulsar publicar o programar.",
+        "Spotify suele detectar el nuevo capítulo en 15 a 60 minutos, mientras que Apple Podcasts puede tardar entre una y cuatro horas en refrescar la caché. Además, docenas de reproductores independientes como Pocket Casts, Overcast o Castro toman su catálogo directamente de Apple Podcasts, por lo que aparecerás en ellos sin hacer ningún trámite adicional."
+      ]
+    },
+    {
+      "id": "errores-comunes-rechazo-directorios",
+      "heading": "Errores frecuentes que provocan rechazos en Apple Podcasts o duplicados en Spotify",
+      "level": 2,
+      "paragraphs": [
+        "El error más habitual es activar la distribución automática desde el panel del hosting y, al mismo tiempo, subir el mismo programa manualmente en Spotify o iVoox: eso genera dos fichas duplicadas con los mismos episodios y divide tus seguidores a la mitad.",
+        "También es frecuente recibir rechazos en Apple Podcasts por usar portadas de 1080×1080 píxeles (por debajo del mínimo de 1400 px), incluir palabras como podcast gratis o promoción comercial dentro del campo de autor, o dejar el correo de verificación oculto por privacidad en el XML."
+      ],
+      "bullets": [
+        "Utiliza siempre una portada limpia de 3000×3000 px en formato JPG.",
+        "Verifica que tu correo aparezca visible en el feed RSS durante el proceso de alta.",
+        "Centraliza las subidas en un solo hosting y evita duplicar fichas en directorios."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Tengo que subir el archivo MP3 manualmente a Spotify, Apple e iVoox cada semana?",
+      "answer": "No. Solo subes el audio a tu hosting principal. Una vez conectado el feed RSS en cada directorio, todos descargan y muestran los nuevos episodios automáticamente."
+    },
+    {
+      "question": "¿Cuánto tarda en aparecer mi podcast en Apple Podcasts y Spotify tras enviarlo?",
+      "answer": "Spotify suele aprobar y mostrar el feed en menos de 24 horas. Apple Podcasts tarda habitualmente entre 1 y 5 días laborables en la primera revisión."
+    },
+    {
+      "question": "¿Qué pasa si ya tenía cuenta en iVoox y subía audios a mano antes de usar un feed RSS?",
+      "answer": "Puedes contactar con el soporte de iVoox o configurar desde su panel la sincronización RSS sobre el programa existente para evitar crear un podcast duplicado y perder tus suscriptores previos."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-kits-completos-estudio-podcast",
+    "mejores-paneles-acusticos-estudio-podcast",
+    "trampas-graves-paneles-madera-acusticos",
+    "kits-podcast-2-personas-amazon",
+    "mejores-microfonos-podcast",
+    "mejores-microfonos-inalambricos-solapa-podcast"
+  ]
+}

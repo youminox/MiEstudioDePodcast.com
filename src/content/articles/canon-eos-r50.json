@@ -1,0 +1,256 @@
+{
+  "id": 109,
+  "slug": "canon-eos-r50",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "camaras-capturadoras-videopodcast",
+  "title": "Canon EOS R50: Análisis Dual Pixel 4K para Videopodcast",
+  "metaDescription": "Analizamos la Canon EOS R50: ciencia de color Canon directa sin editar, 4K sobremuestreado desde 6K, modo webcam UVC USB-C y límites térmicos.",
+  "primaryKeyword": "canon eos r50 analisis videopodcast",
+  "secondaryKeywords": [
+    "canon eos r50 analisis videopodcast amazon",
+    "canon eos r50 analisis videopodcast espana",
+    "canon eos r50 analisis videopodcast precio",
+    "camaras capturadoras videopodcast"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product) orientada a comparar y elegir Canon EOS R50, Sony ZV-E10, Sony ZV-E10 II en Amazon.",
+  "amazonBrandsModels": [
+    "Canon EOS R50",
+    "Sony ZV-E10",
+    "Sony ZV-E10 II",
+    "Canon EOS R10"
+  ],
+  "gearSpecBadge": {
+    "category": "Cámara Mirrorless APS-C 4K",
+    "connectivity": "USB-C (UVC Webcam) · Micro HDMI · Entrada Mic 3,5 mm",
+    "gainOrResolution": "4K 30p sobremuestreado 6K · Dual Pixel CMOS AF II",
+    "idealRoom": "Sets de videopodcast de 30–60 minutos con buena iluminación",
+    "keyAlert": "No incluye salida de auriculares para monitorizar audio y usa batería LP-E17 pequeña"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-20",
+  "publishedAt": "2027-01-20",
+  "updatedAt": "2027-01-20",
+  "readTime": "8 min de lectura",
+  "wordCount": 1581,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La Canon EOS R50 es una de las cámaras más agradecidas para videopodcast cuando buscas tonos de piel naturales directos de cámara sin etalonar color en edición. Graba 4K a 30 fps sobremuestreado desde 6K con cero recorte, ofrece enfoque Dual Pixel II infalible y funciona como webcam por USB-C sin capturadora, aunque carece de salida de auriculares y su límite térmico en 4K ronda los 50–60 minutos en salas cálidas.",
+  "comparisonTable": {
+    "caption": "Canon EOS R50 frente a sus tres rivales directas para videopodcast en Amazon",
+    "headers": [
+      "Cámara",
+      "Sensor y 4K",
+      "Modo Webcam USB-C",
+      "Auriculares / Mic",
+      "Límite térmico 4K 30p"
+    ],
+    "rows": [
+      [
+        "Canon EOS R50",
+        "APS-C 24 MP · 4K 30p (de 6K) sin recorte",
+        "Sí (UVC nativo 1080p)",
+        "Solo entrada Mic 3,5 mm",
+        "~50–60 min (límite clip 1 h)"
+      ],
+      [
+        "Sony ZV-E10",
+        "APS-C 24 MP · 4K 30p (ligero recorte)",
+        "Sí (UVC 720p/1080p)",
+        "Mic 3,5 mm + Auriculares",
+        "~45–60 min según temperatura"
+      ],
+      [
+        "Sony ZV-E10 II",
+        "APS-C 26 MP · 4K 60p 10-bit 4:2:2",
+        "Sí (UVC hasta 4K)",
+        "Mic 3,5 mm + Auriculares",
+        "Excelente aguante con batería FZ100"
+      ],
+      [
+        "Canon EOS R10",
+        "APS-C 24 MP · 4K 30p / 4K 60p (recorte)",
+        "Requiere EOS Webcam Utility",
+        "Solo entrada Mic 3,5 mm",
+        "Mayor cuerpo y disipación (hasta 2 h)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Canon EOS R50",
+      "badge": "Producto Analizado",
+      "bestFor": "Creadores de videopodcast que quieren pieles naturales sin editar color, enfoque rápido y conexión USB-C sencilla.",
+      "category": "Cámara Mirrorless APS-C",
+      "connectivity": "USB-C (UVC/UAC), Micro HDMI limpio, Entrada Mic 3,5 mm, Wi-Fi/Bluetooth",
+      "keySpecHighlight": "4K 30p de 6K · Dual Pixel AF II · Color Canon",
+      "priceRange": "690 € – 790 € (con objetivo 18-45 mm)",
+      "keySpecs": [
+        "Sensor APS-C de 24,2 MP con vídeo 4K 30p sobremuestreado desde todo el ancho 6K",
+        "Enfoque automático Dual Pixel CMOS AF II con detección de ojos y seguimiento en todo el encuadre",
+        "Modo webcam UVC/UAC plug-and-play por USB-C sin instalar software adicional",
+        "Pantalla totalmente abatible táctil y zapata multifunción compatible con micros digitales Canon/Tascam"
+      ],
+      "pros": [
+        "Ciencia de color Canon lista para publicar en YouTube sin tocar curvas ni LUTs",
+        "Enfoque instantáneo y suave si muestras productos o libros frente al micrófono",
+        "Salida HDMI limpia en 4K para usar con capturadoras tipo Cam Link 4K o ATEM Mini"
+      ],
+      "cons": [
+        "No tiene conector de auriculares para revisar el audio en la propia cámara",
+        "La batería LP-E17 dura unos 65 minutos en 4K; conviene usar batería falsa USB-C"
+      ],
+      "analysis": "Para un estudio doméstico donde grabas solo o con un invitado y no quieres pasar horas corrigiendo tonos verdosos o pieles magenta en DaVinci Resolve, la Canon EOS R50 juega con enorme ventaja. Su 4K sobremuestreado desde 6K ofrece una nitidez espectacular en plano medio y no recorta el ángulo de visión de tu objetivo como ocurre en modelos más antiguos. Además, poder conectarla por un simple cable USB-C a OBS como webcam UVC permite empezar a emitir desde el primer día y añadir una capturadora HDMI 4K más adelante si necesitas máxima resolución en directo.",
+      "queryES": "Canon EOS R50 videopodcast",
+      "queryUS": "Canon EOS R50 mirrorless camera"
+    },
+    {
+      "name": "Sony ZV-E10",
+      "badge": "Más Objetivos Económicos",
+      "bestFor": "Quienes buscan el mayor catálogo de lentes luminosas baratas (Sigma, Viltrox, Tamron) por menos de 700 €.",
+      "category": "Cámara Mirrorless APS-C Vlog",
+      "connectivity": "USB-C (UVC), Micro HDMI, Entrada Mic 3,5 mm, Salida Auriculares",
+      "keySpecHighlight": "Montura Sony E · Incluye salida auriculares",
+      "priceRange": "590 € – 680 €",
+      "keySpecs": [
+        "Sensor APS-C de 24,2 MP con grabación 4K hasta 30p y perfiles S-Log3",
+        "Montura Sony E con acceso a decenas de objetivos f/1.4 y f/1.8 económicos",
+        "Incluye tanto entrada de micrófono como salida de auriculares dedicada"
+      ],
+      "pros": [
+        "Permite monitorizar el audio directamente en la cámara con auriculares",
+        "Ecosistema de ópticas de terceros mucho más amplio y barato que Canon RF-S"
+      ],
+      "cons": [
+        "En 4K 30p aplica un ligero recorte (1,23x) y presenta mayor rolling shutter",
+        "Los colores directos de fábrica suelen requerir pequeños ajustes frente a Canon"
+      ],
+      "analysis": "La Sony ZV-E10 original sigue siendo la gran competidora por precio gracias al ecosistema de lentes Sony E como el Sigma 16mm f/1.4. Sin embargo, la Canon EOS R50 la supera en nitidez 4K sin recorte, velocidad de interfaz táctil y tono de piel directo sin editar.",
+      "queryES": "Sony ZV-E10 camara",
+      "queryUS": "Sony ZV-E10 mirrorless camera"
+    },
+    {
+      "name": "Sony ZV-E10 II",
+      "badge": "Superior para Largas Sesiones",
+      "bestFor": "Estudios que graban episodios de más de 90 minutos seguidos en 4K o editan color profesional en 10 bits.",
+      "category": "Cámara Mirrorless APS-C Avanzada",
+      "connectivity": "USB-C (UVC 4K), Micro HDMI, Mic 3,5 mm, Auriculares",
+      "keySpecHighlight": "4K 60p 10-bit 4:2:2 · Batería grande FZ100",
+      "priceRange": "950 € – 1.090 €",
+      "keySpecs": [
+        "Sensor retroiluminado de 26 MP heredado de la FX30 con lectura rápida",
+        "Grabación interna en 10-bit 4:2:2 y 4K hasta 60 fps",
+        "Batería de alta capacidad NP-FZ100 con gran autonomía continua"
+      ],
+      "pros": [
+        "Batería mucho más duradera y mejor estabilidad térmica en episodios largos",
+        "Archivo de vídeo de 10 bits muy superior si aplicas etalonaje avanzado"
+      ],
+      "cons": [
+        "Cuesta alrededor de 300 euros más que la Canon EOS R50"
+      ],
+      "analysis": "Si tu presupuesto alcanza los mil euros y grabas tertulias de dos horas seguidas sin cortes, la ZV-E10 II justifica su sobrecoste por la batería NP-FZ100 y los 10 bits. En episodios estándar de 30–50 minutos, la Canon EOS R50 ofrece resultados visuales casi indistinguibles ahorrando bastante dinero.",
+      "queryES": "Sony ZV-E10 II",
+      "queryUS": "Sony ZV-E10 II mirrorless camera"
+    },
+    {
+      "name": "Canon EOS R10",
+      "badge": "Hermana Mayor Canon",
+      "bestFor": "Usuarios de Canon que necesitan grabaciones continuas más largas y mejores diales manuales.",
+      "category": "Cámara Mirrorless APS-C",
+      "connectivity": "USB-C, Micro HDMI, Entrada Mic 3,5 mm",
+      "keySpecHighlight": "Chasis más grande · Menos calentamiento",
+      "priceRange": "890 € – 990 €",
+      "keySpecs": [
+        "Cuerpo más grande con mejor disipación térmica y doble dial físico de exposición",
+        "Grabación 4K 30p sobremuestreada de 6K y 4K 60p con recorte",
+        "Límite de grabación continua ampliado hasta 2 horas por clip"
+      ],
+      "pros": [
+        "Aguanta sesiones de grabación continua mucho más largas sin avisos de temperatura",
+        "Ergonomía superior si también haces fotografía profesional"
+      ],
+      "cons": [
+        "No tiene modo UVC webcam nativo plug-and-play sin instalar software",
+        "Misma batería pequeña LP-E17 que la R50"
+      ],
+      "analysis": "La EOS R10 comparte sensor y calidad de imagen 4K 30p con la R50, pero su cuerpo mayor disipa mejor el calor. Pierde la comodidad del UVC directo por USB-C, por lo que en escritorio compacto con capturadora HDMI la R50 suele ser mejor compra calidad-precio.",
+      "queryES": "Canon EOS R10",
+      "queryUS": "Canon EOS R10 mirrorless camera"
+    }
+  ],
+  "sections": [
+    {
+      "id": "calidad-4k-y-ciencia-color-canon",
+      "heading": "4K sobremuestreado desde 6K y por qué importa la ciencia de color",
+      "level": 2,
+      "paragraphs": [
+        "La mayoría de podcasters que dan el salto a cámara no quieren convertirse en coloristas de cine; quieren encender los focos, pulsar grabar y que su cara se vea natural en YouTube. Aquí es donde la Canon EOS R50 brilla frente a alternativas más baratas: sus perfiles estándar y tonos de piel resultan equilibrados desde el primer fotograma.",
+        "En resolución, su modo 4K a 24, 25 o 30 fps utiliza toda la anchura del sensor APS-C (6K) y reduce la imagen a 4K. Eso elimina el recorte molesto en habitaciones pequeñas y entrega un nivel de detalle en ojos, ropa y micrófono muy superior al 4K reescalado de webcams o cámaras antiguas."
+      ]
+    },
+    {
+      "id": "dual-pixel-ii-y-objetivos",
+      "heading": "Enfoque Dual Pixel II y el objetivo ideal para tu mesa",
+      "level": 2,
+      "paragraphs": [
+        "El sistema Dual Pixel CMOS AF II de Canon engancha el ojo del locutor al instante y no busca el foco atrás y adelante si te inclinas hacia el micrófono o levantas un producto frente a la lente. Incluso en modo de demostración de producto (Close-up Demos), cambia suavemente al objeto y vuelve a tu cara cuando lo retiras.",
+        "El objetivo de kit RF-S 18-45mm f/4.5-6.3 IS STM sirve para empezar si tienes buena luz LED, pero su apertura cerrada apenas difumina el fondo. Cuando quieras ese desenfoque profesional de estudio, añadir un Canon RF 24mm f/1.8 o el compacto RF 16mm f/2.8 (o un Sigma 18-50mm f/2.8 RF) transforma por completo el plano."
+      ]
+    },
+    {
+      "id": "uvc-usb-c-vs-capturadora-hdmi",
+      "heading": "Modo webcam USB-C (UVC) frente a usar capturadora HDMI",
+      "level": 2,
+      "paragraphs": [
+        "A diferencia de cámaras Canon anteriores que exigían software propietario limitado a 576p, la EOS R50 incluye protocolo estándar UVC/UAC por USB-C. La enchufas a un Mac o PC y aparece al momento en OBS Studio, Riverside o Zoom a 1080p 30 fps sin instalar nada.",
+        "Si necesitas emitir o grabar directamente en 4K en el ordenador o mezclar varias cámaras, utiliza su salida Micro HDMI limpia (activando la opción de pantalla limpia en el menú) conectada a una capturadora HDMI 4K como la Elgato Cam Link 4K."
+      ]
+    },
+    {
+      "id": "limites-termicos-bateria-y-audio",
+      "heading": "Límites térmicos, batería LP-E17 y ausencia de auriculares",
+      "level": 2,
+      "paragraphs": [
+        "Conviene conocer sus tres limitaciones antes de comprarla para evitar sorpresas en mitad de una entrevista. Primero, utiliza la batería pequeña LP-E17, que rinde alrededor de una hora grabando 4K en tarjeta SD; para un estudio fijo es casi obligatorio comprar un acoplador de corriente continua (batería falsa USB-C o AC) por unos 25–30 euros.",
+        "Segundo, la cámara tiene un límite de grabación interna en tarjeta de 1 hora por archivo y puede avisar por temperatura tras 50–60 minutos continuos en 4K 30p en verano si no abres la pantalla lateral para disipar calor. Tercero, carece de toma de auriculares, algo secundario en videopodcast porque siempre monitorizas el audio desde tu interfaz XLR o consola."
+      ],
+      "callout": {
+        "label": "Truco contra el calor",
+        "text": "Si usas la Canon EOS R50 conectada por HDMI a una capturadora sin grabar simultáneamente en la tarjeta SD interna y dejas la pantalla abatible abierta hacia fuera, el calentamiento cae drásticamente."
+      }
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Configuración recomendada de Canon EOS R50 para videopodcast",
+    "paragraphs": [
+      "Si grabas episodios de 30 a 55 minutos en una habitación con temperatura normal, la Canon EOS R50 en kit con el 18-45mm es una puerta de entrada comodísima por debajo de 800 euros. Añade una batería falsa conectada a enchufe y sincroniza el audio entrando por línea desde tu interfaz o grabando aparte en multipista.",
+      "Si tus entrevistas suelen durar dos horas sin pausas o quieres aprovechar el gigantesco catálogo de objetivos luminosos económicos de Sigma y Viltrox desde el primer día, estira el presupuesto hacia la Sony ZV-E10 II o valora la Canon EOS R10 con capturadora HDMI."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿La Canon EOS R50 sirve como webcam sin capturadora?",
+      "answer": "Sí. Incorpora modo UVC/UAC nativo por USB-C que entrega vídeo 1080p a 30 fps directamente en OBS, Zoom, Riverside o Teams sin drivers adicionales."
+    },
+    {
+      "question": "¿Se apaga por sobrecalentamiento grabando un videopodcast en 4K?",
+      "answer": "En interiores frescos aguanta clips de 50 a 60 minutos en 4K 30p. Si grabas en 1080p o envías la señal por HDMI a una capturadora sin grabar en tarjeta SD, puede funcionar durante horas sin apagarse."
+    },
+    {
+      "question": "¿Se puede cargar por USB-C mientras graba?",
+      "answer": "Para alimentarla de forma continua mientras grabas necesitas un cargador USB-C Power Delivery (PD) compatible o, de forma más fiable, un adaptador de batería falsa DR-E18 conectado a corriente."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-camaras-videopodcast-4k",
+    "mejores-webcams-4k-podcast-streaming",
+    "mejores-capturadoras-video-hdmi-videopodcast",
+    "como-configurar-obs-studio-videopodcast",
+    "mejores-microfonos-podcast",
+    "mejores-microfonos-inalambricos-solapa-podcast"
+  ]
+}

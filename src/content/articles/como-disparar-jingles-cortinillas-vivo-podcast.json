@@ -1,0 +1,163 @@
+{
+  "id": 170,
+  "slug": "como-disparar-jingles-cortinillas-vivo-podcast",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "interfaces-mezcladoras-audio",
+  "title": "Cómo Disparar Intros, Cortinillas y Efectos en Vivo sin Editar",
+  "metaDescription": "Flujo de trabajo con pads de consola, Stream Deck o soundboards de software para producir episodios casi listos para publicar.",
+  "primaryKeyword": "como poner musica efectos vivo podcast",
+  "secondaryKeywords": [
+    "como poner musica efectos vivo podcast guia",
+    "como poner musica efectos vivo podcast estudio podcast",
+    "interfaces mezcladoras audio"
+  ],
+  "searchIntentSummary": "Intención educativa y técnica paso a paso para resolver: como poner musica efectos vivo podcast.",
+  "amazonBrandsModels": [],
+  "gearSpecBadge": {
+    "category": "Flujo de Producción en Directo (Soundboard)",
+    "connectivity": "Pads de consola · USB MIDI / Stream Deck · Loopback virtual",
+    "gainOrResolution": "Normalización recomendada: -16 a -18 LUFS (música) · -14 LUFS (voz)",
+    "idealRoom": "Grabación en directo o estilo 'live-to-tape' para ahorrar horas de edición",
+    "keyAlert": "Sin enrutamiento Loopback o Mix-Minus, tus invitados remotos no oirán la música o sufrirán eco"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-19",
+  "publishedAt": "2027-02-19",
+  "updatedAt": "2027-02-19",
+  "readTime": "6 min de lectura",
+  "wordCount": 1098,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para disparar intros, cortinillas y efectos en vivo sin depender de la edición posterior necesitas dos piezas: un disparador físico o de software (pads de una consola como RødeCaster, un Elgato Stream Deck o un soundboard virtual como Farrago/Voicemeeter) y un enrutamiento de audio con Loopback o canal dedicado para que la música entre en la grabación y llegue a tus invitados sin generar eco.",
+  "comparisonTable": {
+    "caption": "Tres métodos para lanzar jingles y efectos en directo según tu equipo",
+    "headers": [
+      "Método",
+      "Hardware / Software necesario",
+      "Facilidad de envío a invitados remotos",
+      "Grabación multipista separada",
+      "Coste aproximado"
+    ],
+    "rows": [
+      [
+        "Consola con pads físicos",
+        "RødeCaster Pro II / Duo, Tascam Mixcast 4, Zoom PodTrak P4",
+        "Automática (Mix-Minus integrado por canal)",
+        "Sí (pista dedicada de pads en SD o USB)",
+        "160 € – 690 €"
+      ],
+      [
+        "Controlador + Soundboard en PC",
+        "Elgato Stream Deck + Wave Link / Soundpad / Farrago (Mac)",
+        "Requiere canal virtual o interfaz con Loopback",
+        "Solo si grabas en DAW multicanal o OBS por pistas",
+        "80 € – 170 € (más interfaz)"
+      ],
+      [
+        "Móvil o tablet por cable / Bluetooth",
+        "App de soundboard conectada a entrada TRRS o línea de interfaz",
+        "Fácil si tu interfaz tiene entrada auxiliar o Bluetooth",
+        "Sí, en el canal estéreo auxiliar de la interfaz",
+        "0 € – 25 € (cable)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Elgato Stream Deck MK.2",
+      "badge": "Controlador Modular",
+      "bestFor": "Creadores que ya tienen interfaz USB tradicional y quieren 15 botones LCD para jingles y escenas.",
+      "category": "Controlador USB de Escritorio",
+      "connectivity": "USB-C a PC o Mac",
+      "keySpecHighlight": "15 teclas LCD programables · Wave Link / Soundpad",
+      "priceRange": "135 € – 160 €",
+      "keySpecs": [
+        "Quince teclas con pantalla LCD personalizable mediante iconos y carpetas",
+        "Disparo nativo de clips WAV/MP3 con modo reproducción única, bucle o fade-out",
+        "Integración directa con OBS Studio, Wave Link, Voicemeeter y Soundpad"
+      ],
+      "pros": [
+        "Sirve tanto para lanzar cortinillas como para cambiar escenas en videopodcast",
+        "Etiquetas visuales claras para no equivocarte de efecto en directo"
+      ],
+      "cons": [
+        "No procesa audio por sí mismo: depende del ordenador y de tu interfaz"
+      ],
+      "analysis": "Si ya trabajas con una interfaz de estudio como una Focusrite Scarlett o Audient iD, el Stream Deck convierte tu escritorio en un estudio de radio visual sin tener que cambiar de interfaz.",
+      "queryES": "Elgato Stream Deck MK2",
+      "queryUS": "Elgato Stream Deck MK.2"
+    }
+  ],
+  "sections": [
+    {
+      "id": "preparar-archivos-audio-antes-de-grabar",
+      "heading": "Paso 1: prepara y normaliza tus cortinillas antes del directo",
+      "level": 2,
+      "paragraphs": [
+        "El error más común al lanzar música en vivo es que la sintonía de entrada suene el doble de fuerte que tu voz y te obligue a bajar el volumen a toda prisa. Antes de cargar cualquier archivo en un pad o soundboard, pasa todas tus intros, ráfagas y efectos por un editor como Audacity o Reaper.",
+        "Exporta los clips en formato WAV de 48 kHz y 24 bits (o MP3 a 320 kbps si tu software lo exige) y normalízalos a un volumen coherente: la música de fondo (bed) debería situarse entre -24 y -28 dBFS para no tapar la locución, mientras que una cortinilla breve de transición funciona bien alrededor de -16 dBFS."
+      ],
+      "bullets": [
+        "Recorta el silencio inicial de cada archivo para que el disparo sea instantáneo al pulsar el botón.",
+        "Prepara dos versiones de tu sintonía: una versión corta (8–12 segundos) y un loop instrumental suave para hablar encima."
+      ]
+    },
+    {
+      "id": "tres-formas-disparar-jingles",
+      "heading": "Paso 2: elige tu sistema de disparo (hardware, software o móvil)",
+      "level": 2,
+      "paragraphs": [
+        "La vía más fiable es una consola de podcast con pads físicos dedicados (como la RødeCaster Duo/Pro II, Tascam Mixcast 4 o Zoom PodTrak P4). Los sonidos viven dentro de la tarjeta microSD del aparato, responden en milisegundos aunque el ordenador se quede colgado y disponen de botones físicos para silenciar o hacer fade-out.",
+        "Si grabas con una interfaz estándar sin pads, la alternativa más cómoda es combinar un Stream Deck (o incluso el teclado numérico) con una aplicación de soundboard como Farrago en macOS, Elgato Wave Link o Soundpad en Windows. Como solución de emergencia con coste cero, puedes conectar un iPad o móvil antiguo con una app de botonera a la entrada de línea o Bluetooth de tu mezcladora."
+      ]
+    },
+    {
+      "id": "enrutamiento-loopback-y-mix-minus",
+      "heading": "Paso 3: cómo evitar el eco con invitados remotos (Loopback y Mix-Minus)",
+      "level": 2,
+      "paragraphs": [
+        "Disparar un jingle cuando estás solo en casa es sencillo; el problema llega cuando entrevistas a alguien por Riverside, Zoom o Discord. Si envías toda la salida de tu ordenador al invitado, él escuchará su propia voz con retardo. Si no le envías la pista del soundboard, hablará encima de tu cortinilla porque no sabe que está sonando.",
+        "La solución se llama Mix-Minus (mezcla menos uno). En consolas de podcast ya viene configurada por defecto en el canal USB de llamadas y Bluetooth: el invitado oye tu micrófono y tus pads, pero nunca su propia voz. Si usas un soundboard de software en PC o Mac junto a una interfaz con Loopback (como Focusrite Vocaster, Scarlett 4th Gen o Audient Evo), debes asignar el soundboard a un canal virtual de reproducción que se mezcle con tu micrófono hacia Discord/Zoom, manteniendo la salida de Discord fuera de esa mezcla de retorno."
+      ],
+      "callout": {
+        "label": "Regla de oro para grabación multipista",
+        "text": "Configura tu DAW u OBS para grabar tu micrófono en la pista 1, al invitado en la pista 2 y el soundboard en la pista 3. Así, si lanzas un efecto fuera de tiempo, podrás moverlo o borrarlo en 10 segundos sin arruinar tu voz."
+      }
+    },
+    {
+      "id": "tecnica-ducking-y-ritmo-radiofonico",
+      "heading": "Paso 4: ducking automático y ritmo de transición en directo",
+      "level": 2,
+      "paragraphs": [
+        "En la radio profesional, la música baja suavemente cuando el locutor empieza a hablar sin que nadie tenga que mover un fader. Ese efecto se llama ducking (compresión sidechain) y permite hablar sobre la sintonía inicial con total claridad.",
+        "Consolas como la RødeCaster Pro II permiten activar el ducking automático directamente en la configuración de pads. Si usas OBS Studio o un DAW en directo, puedes replicarlo añadiendo un filtro de Compresor en la pista de música/soundboard y seleccionando tu micrófono en la casilla de 'Fuente de atenuación (Sidechain/Ducking)' con un umbral suave y una liberación de unos 400 milisegundos."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo usar un teclado MIDI económico para disparar cortinillas en lugar de un Stream Deck?",
+      "answer": "Sí. Controladores MIDI de pads como el Akai LPD8 o Korg nanoPAD2 funcionan muy bien junto a programas que aceptan mapeo MIDI (como Reaper, Ableton Live o Farrago), aunque no tienen pantallitas con el nombre de cada efecto."
+    },
+    {
+      "question": "¿Por qué mis invitados de Zoom no escuchan los efectos que lanzo desde el ordenador?",
+      "answer": "Porque Zoom o Discord capturan por defecto solo la entrada física de tu micrófono (Canal 1). Para que oigan tus efectos debes enrutar el audio del soundboard mediante una interfaz con Loopback o un mezclador virtual como VoiceMeeter o Loopback (macOS)."
+    },
+    {
+      "question": "¿Conviene grabar en modo 'live-to-tape' sin editar nada después?",
+      "answer": "Grabar en vivo ahorra entre el 70 % y el 80 % del tiempo de postproducción, pero siempre conviene guardar una copia multipista en paralelo por si un efecto entra demasiado alto o hay que cortar una tos."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-interfaces-audio-podcast",
+    "mejores-consolas-mezcladoras-podcast",
+    "rodecaster-pro-ii",
+    "focusrite-scarlett-2i2-4th-gen",
+    "mejores-microfonos-podcast",
+    "mejores-microfonos-inalambricos-solapa-podcast"
+  ]
+}

@@ -1,0 +1,297 @@
+{
+  "id": 163,
+  "slug": "interfaces-audio-2-entradas-xlr-podcast",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "interfaces-mezcladoras-audio",
+  "title": "Mejores Interfaces de Audio de 2 Entradas XLR para Dúos",
+  "metaDescription": "Las mejores interfaces compactas para grabar 2 micrófonos en pistas separadas: Focusrite Scarlett 2i2 4ª Gen, Vocaster Two, Audient iD14 y UA Volt 276.",
+  "primaryKeyword": "interfaces audio 2 entradas xlr podcast",
+  "secondaryKeywords": [
+    "interfaces audio 2 entradas xlr podcast amazon",
+    "interfaces audio 2 entradas xlr podcast espana",
+    "interfaces audio 2 entradas xlr podcast precio",
+    "interfaces mezcladoras audio"
+  ],
+  "searchIntentSummary": "Intención comercial (product-type) orientada a comparar y elegir Focusrite Scarlett 2i2 4th Gen, Focusrite Vocaster Two, Audient iD14 MKII en Amazon.",
+  "amazonBrandsModels": [
+    "Focusrite Scarlett 2i2 4th Gen",
+    "Focusrite Vocaster Two",
+    "Audient iD14 MKII",
+    "Universal Audio Volt 276",
+    "SSL 2+ MKII"
+  ],
+  "gearSpecBadge": {
+    "category": "Interfaces USB-C de 2 Canales XLR",
+    "connectivity": "2x XLR/TRS · USB-C · 1 o 2 Salidas Auriculares",
+    "gainOrResolution": "55–70 dB ganancia · 24-bit / 48–192 kHz",
+    "idealRoom": "Estudios de 2 locutores presenciales con ordenador",
+    "keyAlert": "Si usas dos dinámicos duros sin previo extra, prioriza 64–70 dB de ganancia y doble toma de auriculares"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-16",
+  "publishedAt": "2027-02-16",
+  "updatedAt": "2027-02-16",
+  "readTime": "8 min de lectura",
+  "wordCount": 1524,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para grabar un podcast de dos personas en pistas independientes, la Focusrite Vocaster Two es la opción más práctica por sus 70 dB de ganancia, doble salida de auriculares y Bluetooth con Mix-Minus. Si también grabas música o instrumentos, la Focusrite Scarlett 2i2 4th Gen o la SSL 2+ MKII ofrecen conversores superiores y mayor margen de estudio.",
+  "comparisonTable": {
+    "caption": "Comparativa de las mejores interfaces de 2 entradas XLR para podcast en pareja",
+    "headers": [
+      "Modelo",
+      "Ganancia máxima",
+      "Salidas de auriculares",
+      "Loopback / Extras clave",
+      "Perfil ideal"
+    ],
+    "rows": [
+      [
+        "Focusrite Vocaster Two",
+        "70 dB",
+        "2 independientes",
+        "Loopback, Bluetooth Mix-Minus, Auto Gain",
+        "Podcast puro de 2 voces y videopodcast"
+      ],
+      [
+        "Focusrite Scarlett 2i2 4th Gen",
+        "69 dB",
+        "1 (requiere divisor)",
+        "Loopback, Auto Gain, Clip Safe, Modo Air",
+        "Podcast + música o locución con 1 escucha"
+      ],
+      [
+        "SSL 2+ MKII",
+        "64 dB",
+        "2 independientes",
+        "Loopback, circuito analógico Legacy 4K, 32-bit",
+        "Dúos que buscan carácter analógico sin divisor"
+      ],
+      [
+        "Audient iD14 MKII",
+        "58 dB",
+        "2 (mismo bus, 6,35 + 3,5 mm)",
+        "Loopback, entrada óptica ADAT (hasta 10 canales)",
+        "Estudio ampliable con previos de consola"
+      ],
+      [
+        "Universal Audio Volt 276",
+        "55 dB",
+        "1 (requiere divisor)",
+        "Compresor analógico 1176 y modo Vintage",
+        "Voces que quieren compresión hardware al grabar"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Focusrite Vocaster Two",
+      "badge": "Mejor para Podcast Puro",
+      "bestFor": "Dúos de locutores que quieren enchufar dos micrófonos dinámicos, dos auriculares y olvidarse de accesorios extra.",
+      "category": "Interfaz Podcast USB-C",
+      "connectivity": "USB-C, 2x XLR, Bluetooth, TRRS, Salida Cámara 3,5 mm",
+      "keySpecHighlight": "70 dB de ganancia · 2 auriculares independientes",
+      "priceRange": "150 € – 200 €",
+      "keySpecs": [
+        "Previos con 70 dB de ganancia limpia y +48V global",
+        "Doble salida de auriculares independiente",
+        "Bluetooth Mix-Minus y salida dedicada para cámara",
+        "Mute físico por canal, Auto Gain y modo Enhance"
+      ],
+      "pros": [
+        "Mueve el Shure SM7B o Røde PodMic sin activador en línea",
+        "Resuelve retorno dual y llamadas sin accesorios"
+      ],
+      "cons": [
+        "Limitada a 24-bit / 48 kHz y sin entradas Hi-Z",
+        "Chasis plástico frente al aluminio de estudio"
+      ],
+      "analysis": "La Vocaster Two resuelve los tres cuellos de botella de cualquier dúo: ganancia para dinámicos exigentes, segunda toma de auriculares y llamadas sin eco. Con 70 dB reales por canal y dos controles independientes para casco, ahorra divisores y previos externos.",
+      "queryES": "Focusrite Vocaster Two interfaz podcast",
+      "queryUS": "Focusrite Vocaster Two podcast audio interface"
+    },
+    {
+      "name": "Focusrite Scarlett 2i2 4th Gen",
+      "badge": "Más Polivalente",
+      "bestFor": "Creadores que alternan entrevistas en pareja con grabación de instrumentos, canto o diseño sonoro.",
+      "category": "Interfaz de Estudio USB-C",
+      "connectivity": "USB-C, 2x XLR traseros, 2x Hi-Z/Línea frontales, 1x Auriculares",
+      "keySpecHighlight": "69 dB de ganancia · Conversión 24-bit / 192 kHz",
+      "priceRange": "185 € – 215 €",
+      "keySpecs": [
+        "Previos de 4ª gen con 69 dB de ganancia y 120 dB de rango dinámico",
+        "Auto Gain y sistema Clip Safe antidesbordamiento",
+        "Modo Air con realce armónico estilo consola ISA",
+        "Loopback estéreo y chasis metálico con XLR traseros"
+      ],
+      "pros": [
+        "69 dB sobrados para casi cualquier dinámico del mercado",
+        "Clip Safe protege frente a subidas bruscas de volumen"
+      ],
+      "cons": [
+        "Una sola salida de auriculares: requiere divisor para dos personas",
+        "Sin mute físico por canal ni Bluetooth"
+      ],
+      "analysis": "En su cuarta generación, Focusrite subió la ganancia útil de 56 a 69 dB, convirtiendo la Scarlett 2i2 en una opción muy seria para dinámicos sin Cloudlifter. Su único peaje en dúo es tener una sola salida de auriculares, fácilmente resoluble con un mini amplificador como el Behringer HA400.",
+      "queryES": "Focusrite Scarlett 2i2 4th Gen interfaz audio",
+      "queryUS": "Focusrite Scarlett 2i2 4th Gen audio interface"
+    },
+    {
+      "name": "SSL 2+ MKII",
+      "badge": "Mejor Sonido Analógico",
+      "bestFor": "Dúos exigentes que buscan previos musicales, 32 bits y dos salidas de auriculares en chasis robusto.",
+      "category": "Interfaz de Estudio USB-C",
+      "connectivity": "USB-C, 2x Combo XLR/TRS, 2x Auriculares, MIDI, Salidas RCA/TRS",
+      "keySpecHighlight": "64 dB de ganancia · Botón Legacy 4K",
+      "priceRange": "275 € – 320 €",
+      "keySpecs": [
+        "Previos SSL con 64 dB de ganancia y EIN de -130,5 dBu",
+        "Conversión 32-bit / 192 kHz y filtro paso alto por canal",
+        "Doble salida de auriculares de alta corriente",
+        "Circuito analógico Legacy 4K estilo consola SSL 4000"
+      ],
+      "pros": [
+        "Dos salidas de auriculares capaces de mover cascos de 250 Ω",
+        "Legacy 4K aporta presencia inmediata sin plugins"
+      ],
+      "cons": [
+        "Precio superior a las interfaces de iniciación",
+        "64 dB algo justos con un SM7B y voces muy suaves"
+      ],
+      "analysis": "La segunda generación de la SSL 2+ mejora la ganancia hasta 64 dB y añade filtro paso alto físico para cortar retumbes de mesa. Para un estudio de dos voces frente al ordenador, sus dos salidas de auriculares potentes y el modo 4K la sitúan un peldaño arriba en musicalidad.",
+      "queryES": "SSL 2+ MKII interfaz audio",
+      "queryUS": "Solid State Logic SSL 2+ MKII audio interface"
+    },
+    {
+      "name": "Audient iD14 MKII",
+      "badge": "Mejor Estudio Ampliable",
+      "bestFor": "Productores que empiezan con 2 micrófonos hoy pero quieren crecer a 8 o 10 entradas en el futuro.",
+      "category": "Interfaz de Estudio USB-C",
+      "connectivity": "USB-C, 2x Combo XLR/TRS, Entrada Óptica ADAT, 2x Auriculares",
+      "keySpecHighlight": "58 dB Clase A · Ampliable por ADAT",
+      "priceRange": "220 € – 255 €",
+      "keySpecs": [
+        "Previos Audient Clase A con 58 dB de ganancia",
+        "Entrada óptica ADAT para añadir hasta 8 canales extra",
+        "Doble toma frontal de auriculares sobre el mismo bus",
+        "Rueda iD ScrollControl y mezclador con Loopback"
+      ],
+      "pros": [
+        "Conversión DAC de 126 dB y previos limpios de consola",
+        "Expansión ADAT real para crecer a mesas de 4–8 micros"
+      ],
+      "cons": [
+        "58 dB exigen booster con dinámicos duros",
+        "Ambas tomas de auriculares comparten volumen"
+      ],
+      "analysis": "La Audient iD14 MKII brilla si planeas ampliar tu estudio: su entrada ADAT permite conectar un previo de 8 canales y pasar de 2 a 10 micrófonos sin cambiar de interfaz. Sus previos son muy neutros, aunque sus 58 dB rinden mejor con condensadores o dinámicos sensibles.",
+      "queryES": "Audient iD14 MKII interfaz audio",
+      "queryUS": "Audient iD14 MKII audio interface"
+    },
+    {
+      "name": "Universal Audio Volt 276",
+      "badge": "Compresión Hardware",
+      "bestFor": "Locutores que quieren grabar la voz ya nivelada y con carácter vintage antes de entrar al ordenador.",
+      "category": "Interfaz de Estudio USB-C",
+      "connectivity": "USB-C, 2x Combo XLR/TRS, 1x Auriculares, MIDI",
+      "keySpecHighlight": "55 dB · Compresor analógico 1176 integrado",
+      "priceRange": "250 € – 295 €",
+      "keySpecs": [
+        "Compresor analógico 76 basado en el limitador UA 1176",
+        "Modo Vintage Mic Preamp estilo consola a válvulas 610",
+        "Medición LED superior y chasis en acero con madera",
+        "Compatible con macOS, Windows, iPad y iPhone"
+      ],
+      "pros": [
+        "El compresor en modo Vocal controla picos desde la toma",
+        "Estética de escritorio cuidada y controles directos"
+      ],
+      "cons": [
+        "55 dB obligan a usar booster con dinámicos pasivos duros",
+        "Una sola salida de auriculares y sin Loopback hardware"
+      ],
+      "analysis": "La Volt 276 destaca por su compresor analógico real con tres preajustes (Vocal, Guitar, Fast) y modo Vintage. Si odias pasar horas nivelando dinámicas en edición, el modo Vocal entrega una señal homogénea desde la grabación, aunque conviene usarla con micros de sensibilidad media o un activador en línea.",
+      "queryES": "Universal Audio Volt 276 interfaz",
+      "queryUS": "Universal Audio Volt 276 audio interface"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-dos-entradas-xlr",
+      "heading": "Por qué una interfaz de 2 entradas XLR supera a dos micrófonos USB",
+      "level": 2,
+      "paragraphs": [
+        "Conectar dos micrófonos USB al mismo ordenador suele provocar desincronización de reloj digital, conflictos de drivers y latencia. Una interfaz de 2 entradas XLR unifica ambos micros bajo un mismo reloj y entrega dos pistas mono independientes en tu DAW.",
+        "Grabar en pistas separadas permite aplicar ecualización, puerta de ruido y compresión distinta a cada voz, además de silenciar toses o ruidos de un locutor mientras el otro habla."
+      ]
+    },
+    {
+      "id": "ganancia-previos-microfonos-dinamicos",
+      "heading": "La cifra crítica: cuántos dB de ganancia necesitas según tu micrófono",
+      "level": 2,
+      "paragraphs": [
+        "No todas las interfaces de 2 entradas mueven por igual los micrófonos dinámicos de podcast. Modelos como el Shure SM7B (-59 dBV) o el Røde PodMic (-57 dBV) entregan señal baja y exigen entre 58 y 65 dB de ganancia limpia para sonar con cuerpo sin introducir siseo.",
+        "Con una interfaz de 55–58 dB (Volt 276 o Audient iD14 MKII) necesitarás un activador en línea como el FetHead o Cloudlifter CL-1 para mover un SM7B; con la Vocaster Two (70 dB) o la Scarlett 2i2 4th Gen (69 dB) te ahorras ese gasto extra."
+      ],
+      "callout": {
+        "label": "Regla rápida de ganancia",
+        "text": "Busca al menos 64 dB de ganancia si vas a conectar micrófonos dinámicos pasivos de broadcast directamente por XLR sin activadores externos."
+      }
+    },
+    {
+      "id": "salidas-auriculares-y-monitorizacion",
+      "heading": "El detalle olvidado: salidas de auriculares para dos personas",
+      "level": 2,
+      "paragraphs": [
+        "Monitorizar con auriculares cerrados evita que alguien se aleje del micrófono o que la señal sature durante una risa. Sin embargo, muchas interfaces musicales de 2 entradas incluyen una única toma de auriculares.",
+        "En modelos de una sola salida (Scarlett 2i2 4th Gen o Volt 276) necesitarás un mini amplificador de 4 salidas (~25 €) para que ambos locutores escuchen con volumen propio. La Focusrite Vocaster Two y la SSL 2+ MKII ya integran dos salidas independientes."
+      ]
+    },
+    {
+      "id": "loopback-y-llamadas-remotas",
+      "heading": "Loopback, llamadas telefónicas y grabación de invitados remotos",
+      "level": 2,
+      "paragraphs": [
+        "Si lanzas cortinillas desde el navegador, comentas vídeos o conectas a un invitado por teléfono, revisa el enrutamiento interno de la interfaz.",
+        "La función Loopback (Vocaster Two, Scarlett 2i2 4th Gen, SSL 2+ MKII y Audient iD14 MKII) captura el audio del ordenador como una pista más. La Vocaster Two suma además Bluetooth con Mix-Minus automático para llamadas sin eco."
+      ],
+      "bullets": [
+        "Graba siempre en pistas mono separadas (Input 1 e Input 2), nunca en estéreo.",
+        "En Riverside o Zencastr, activa el modo multicanal para aislar cada voz."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué interfaz de 2 entradas XLR elegir según tu estudio",
+    "paragraphs": [
+      "Para podcast hablado o videopodcast de dos personas, la Focusrite Vocaster Two es la compra más directa: 70 dB de ganancia, doble auricular, Bluetooth y salida a cámara sin accesorios extra.",
+      "Si alternas podcast con instrumentos, elige la Scarlett 2i2 4th Gen (añadiendo un distribuidor de auriculares) o la SSL 2+ MKII por sus dos salidas de cascos y color analógico. Deja la Audient iD14 MKII para estudios que quieran ampliar canales vía ADAT."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo conectar un micrófono de condensador y otro dinámico a la vez en estas interfaces?",
+      "answer": "Sí, aunque debes tener en cuenta si la alimentación phantom (+48V) es global o por canal. Los micrófonos dinámicos modernos con cable XLR balanceado ignoran los +48V sin dañarse, pero si usas un micrófono de cinta pasivo antiguo conviene una interfaz con +48V independiente por canal como la SSL 2+ MKII."
+    },
+    {
+      "question": "¿Las interfaces de 2 entradas XLR graban en tarjeta SD sin ordenador?",
+      "answer": "No. Las cinco interfaces analizadas aquí funcionan conectadas por USB-C a un ordenador o tablet compatible. Si necesitas grabar dos o cuatro micrófonos de forma autónoma sin portátil, necesitas una grabadora o consola portátil como el Zoom PodTrak P4 o la RødeCaster Duo."
+    },
+    {
+      "question": "¿Qué cables necesito además de la interfaz para empezar a grabar un dúo?",
+      "answer": "Necesitarás dos cables XLR macho-hembra balanceados (uno por micrófono), dos pares de auriculares cerrados y, en caso de elegir una interfaz con una sola salida de cascos, un cable divisor estéreo o un mini amplificador de auriculares."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-interfaces-audio-podcast",
+    "mejores-consolas-mezcladoras-podcast",
+    "que-es-funcion-loopback-interfaz-audio",
+    "grabacion-multipista-vs-estereo-podcast",
+    "mejores-microfonos-podcast",
+    "mejores-microfonos-inalambricos-solapa-podcast"
+  ]
+}

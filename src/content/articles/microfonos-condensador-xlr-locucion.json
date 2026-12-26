@@ -1,0 +1,284 @@
+{
+  "id": 155,
+  "slug": "microfonos-condensador-xlr-locucion",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "microfonos-podcast",
+  "title": "Mejores Micrófonos de Condensador XLR para Locución y Voz",
+  "metaDescription": "Los condensadores de gran diafragma con menor ruido propio para estudios acondicionados: Røde NT1 5ª Gen, AT2020, Lewitt LCT 440 Pure y Neumann TLM 102.",
+  "primaryKeyword": "mejores microfonos condensador locucion voz",
+  "secondaryKeywords": [
+    "mejores microfonos condensador locucion voz amazon",
+    "mejores microfonos condensador locucion voz espana",
+    "mejores microfonos condensador locucion voz precio",
+    "microfonos podcast"
+  ],
+  "searchIntentSummary": "Intención comercial (product-type) orientada a comparar y elegir Røde NT1 5th Generation, Audio-Technica AT2020, Lewitt LCT 440 Pure en Amazon.",
+  "amazonBrandsModels": [
+    "Røde NT1 5th Generation",
+    "Audio-Technica AT2020",
+    "Lewitt LCT 440 Pure",
+    "Neumann TLM 102",
+    "Røde NT1 Signature"
+  ],
+  "gearSpecBadge": {
+    "category": "Micrófonos de Condensador Gran Diafragma (XLR)",
+    "connectivity": "XLR balanceado (+48V Phantom obligatorio) · USB-C adicional en NT1 5th Gen",
+    "gainOrResolution": "Ruido propio desde 4 dBA · Sensibilidad -32 a -27 dBV/Pa",
+    "idealRoom": "Cabinas de locución, dormitorios tratados con paneles/cortinas y estudios silenciosos",
+    "keyAlert": "Sin absorción acústica básica en paredes, amplifican el eco de la habitación"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-12",
+  "publishedAt": "2027-02-12",
+  "updatedAt": "2027-02-12",
+  "readTime": "9 min de lectura",
+  "wordCount": 1727,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para locución profesional, doblaje y podcasts grabados en salas acondicionadas, el Røde NT1 5th Generation (o el Røde NT1 Signature si solo necesitas XLR) ofrece el mejor equilibrio por sus 4 dBA de ruido propio y sonido neutro. El Audio-Technica AT2020 sigue siendo la puerta de entrada más fiable por debajo de 110 euros, mientras que el Lewitt LCT 440 Pure aporta un brillo moderno ideal para voces en off comerciales y el Neumann TLM 102 es la referencia compacta de gama alta.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica de condensadores XLR para locución y voz hablada",
+    "headers": [
+      "Modelo",
+      "Ruido propio (dBA)",
+      "Perfil vocal",
+      "Accesorios incluidos",
+      "Gama / Uso"
+    ],
+    "rows": [
+      [
+        "Røde NT1 5th Generation",
+        "4 dBA",
+        "Neutro, sedoso, muy silencioso",
+        "Araña SM6 + antipop + cable XLR + USB-C",
+        "Mejor global híbrido XLR + 32-bit USB"
+      ],
+      [
+        "Røde NT1 Signature",
+        "4 dBA",
+        "Idéntico al 5th Gen (solo XLR)",
+        "Araña SM6 + antipop + cable XLR",
+        "Mejor valor puro en estudio XLR"
+      ],
+      [
+        "Lewitt LCT 440 Pure",
+        "7 dBA",
+        "Moderno, presente y brillante",
+        "Araña, antipop magnético, funda y espuma",
+        "Locución publicitaria, YouTube y voz pop"
+      ],
+      [
+        "Audio-Technica AT2020",
+        "20 dBA",
+        "Claro con ligero realce en agudos",
+        "Pinza rígida de pie y bolsa",
+        "Mejor condensador económico de inicio"
+      ],
+      [
+        "Neumann TLM 102",
+        "12 dBA",
+        "Cuerpo firme y agudos refinados (+6 kHz)",
+        "Pinza de montaje rígida",
+        "Estudio profesional de doblaje y audiolibros"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Røde NT1 5th Generation",
+      "badge": "Mejor Global XLR + USB-C",
+      "bestFor": "Locutores de audiolibros, voz en off y podcasts en solitario que valoran el silencio absoluto de fondo.",
+      "category": "Condensador Gran Diafragma Dual",
+      "connectivity": "XLR (+48V) y USB-C (32-bit float)",
+      "keySpecHighlight": "4 dBA ruido propio · Cápsula HF6 de 1\"",
+      "priceRange": "235 € – 270 €",
+      "keySpecs": [
+        "Cápsula de condensador verdadero de 1 pulgada HF6 con patrón polar cardioide",
+        "Ruido propio ultrabajo de 4 dBA, prácticamente inaudible incluso al comprimir fuerte la voz",
+        "Salida dual patente Dual Connect: XLR estándar (+48V) y USB-C con 32 bits flotantes y DSP interno",
+        "Incluye montaje antivibratorio SM6, filtro antipop metálico y cables de serie"
+      ],
+      "pros": [
+        "Nivel de ruido electrónico líder en su rango de precio: ideal para narración íntima",
+        "El kit de la caja ya incluye araña y antipop de calidad sin gastar dinero extra"
+      ],
+      "cons": [
+        "Su perfil es muy neutro y honesto: exige una habitación con algo de tratamiento acústico"
+      ],
+      "analysis": "El Røde NT1 de quinta generación resuelve de un plumazo dos dudas frecuentes al montar cabina: ofrece una cápsula XLR clásica con unos espectaculares 4 dBA de ruido propio y añade una salida USB-C de 32 bits flotantes por si algún día grabas de viaje sin interfaz. Para locución de audiolibros o documentales donde hay pausas largas y luego aplicas compresión y limitación para cumplir estándares LUFS, esa ausencia de silbido electrónico marca la diferencia frente a modelos económicos.",
+      "queryES": "Rode NT1 5th Generation microfono condensador",
+      "queryUS": "Rode NT1 5th Generation condenser microphone"
+    },
+    {
+      "name": "Røde NT1 Signature Series",
+      "badge": "Mejor Relación Calidad-Precio XLR",
+      "bestFor": "Estudios que ya tienen interfaz XLR y quieren exactamente la cápsula del NT1 ahorrando dinero.",
+      "category": "Condensador Gran Diafragma XLR",
+      "connectivity": "XLR 3 pines (+48V)",
+      "keySpecHighlight": "4 dBA ruido propio · Solo XLR · 10 años garantía",
+      "priceRange": "155 € – 185 €",
+      "keySpecs": [
+        "Misma cápsula HF6 de 1 pulgada y circuitería analógica de 4 dBA que el NT1 5th Gen",
+        "Salida exclusivamente XLR balanceada con alimentación phantom +48V",
+        "Viene en caja con araña SM6, antipop integrado y cable XLR de 6 metros"
+      ],
+      "pros": [
+        "Cuesta bastante menos que el 5th Gen manteniendo idéntico sonido por XLR",
+        "Paquete completo listo para colgar del brazo articulado desde el primer día"
+      ],
+      "cons": [
+        "Sin puerto USB-C ni procesamiento DSP interno"
+      ],
+      "analysis": "Si ya trabajas con una interfaz XLR como la Focusrite Scarlett, Audient iD4 o Vocaster, no tiene sentido pagar de más por la electrónica USB del 5th Gen. El NT1 Signature te entrega exactamente el mismo sonido cálido, limpio y de 4 dBA de ruido propio, con la misma araña SM6 y antipop incluidos, por unos 70 euros menos.",
+      "queryES": "Rode NT1 Signature microfono XLR",
+      "queryUS": "Rode NT1 Signature Series condenser microphone"
+    },
+    {
+      "name": "Lewitt LCT 440 Pure",
+      "badge": "Mejor Brillo para Voz en Off",
+      "bestFor": "Locutores comerciales, YouTubers y creadores que buscan una voz adelantada y lista para mezclar sin apenas EQ.",
+      "category": "Condensador Gran Diafragma XLR",
+      "connectivity": "XLR 3 pines (+48V)",
+      "keySpecHighlight": "7 dBA ruido propio · Antipop magnético incluido",
+      "priceRange": "255 € – 289 €",
+      "keySpecs": [
+        "Cápsula de condensador verdadero de 1 pulgada con respuesta muy rápida a transitorios",
+        "Ruido propio muy bajo de 7 dBA y presión sonora máxima de 140 dB SPL",
+        "Cuerpo metálico compacto e incluye araña amortiguadora, antipop magnético y antiviento"
+      ],
+      "pros": [
+        "Realce sutil en frecuencias medias-altas que hace destacar la voz sobre música de fondo",
+        "Su filtro antipop magnético se acopla sin estorbar la lectura de guion"
+      ],
+      "cons": [
+        "En voces naturalmente muy sibilantes puede requerir un toque de de-esser en edición"
+      ],
+      "analysis": "Diseñado en Austria, el Lewitt LCT 440 Pure se ha ganado un hueco fijo en estudios de locución publicitaria y canales de ensayo en YouTube. Frente a la neutralidad del Røde NT1, el Lewitt aporta una presencia aérea moderna que hace que la dicción suene nítida y cercana incluso cuando hay música debajo. Su tamaño compacto también ayuda a que no tape la cara si grabas vídeo.",
+      "queryES": "Lewitt LCT 440 Pure microfono condensador",
+      "queryUS": "Lewitt LCT 440 Pure condenser microphone"
+    },
+    {
+      "name": "Audio-Technica AT2020",
+      "badge": "Mejor Condensador Económico",
+      "bestFor": "Presupuestos ajustados que quieren dar el salto a XLR con un clásico probado y resistente.",
+      "category": "Condensador Diafragma Medio XLR",
+      "connectivity": "XLR 3 pines (+48V)",
+      "keySpecHighlight": "Diafragma 16 mm · Precio contenido",
+      "priceRange": "89 € – 109 €",
+      "keySpecs": [
+        "Cápsula de condensador electret permanente de 16 mm (diafragma medio) con patrón cardioide",
+        "Respuesta de frecuencia de 20 Hz a 20 kHz y rango dinámico de 124 dB",
+        "Construcción metálica robusta pensada para durar años en escritorio"
+      ],
+      "pros": [
+        "Precio imbatible para iniciarse en locución XLR con claridad real",
+        "Menos propenso a resonancias graves excesivas en mesas pequeñas"
+      ],
+      "cons": [
+        "Ruido propio de 20 dBA (notablemente superior al NT1 o Lewitt si grabas voces muy bajas)",
+        "No incluye suspensión araña ni filtro antipop en la caja básica"
+      ],
+      "analysis": "El Audio-Technica AT2020 es el condensador XLR de entrada más vendido de la historia por mérito propio: cuesta alrededor de 95 euros, resiste el uso diario y ofrece una articulación clara que supera de largo a cualquier micro barato de pack. Eso sí, al tener un diafragma de 16 mm y 20 dBA de ruido propio, conviene hablar a una distancia firme de 15 cm y sumar aparte un antipop económico.",
+      "queryES": "Audio-Technica AT2020 microfono XLR",
+      "queryUS": "Audio-Technica AT2020 cardioid condenser microphone"
+    },
+    {
+      "name": "Neumann TLM 102",
+      "badge": "Referencia Pro Compacta",
+      "bestFor": "Estudios profesionales de doblaje, locución comercial y podcast de autor con cabina tratada.",
+      "category": "Condensador Estudio Gama Alta",
+      "connectivity": "XLR 3 pines (+48V)",
+      "keySpecHighlight": "12 dBA · Realce suave +6 kHz · Construcción alemana",
+      "priceRange": "620 € – 699 €",
+      "keySpecs": [
+        "Cápsula cardioide de gran diafragma sin transformador (TLM) con respuesta muy lineal hasta 6 kHz",
+        "Leve realce de presencia por encima de 6 kHz que aporta aire sedoso sin estridencias",
+        "Soporta hasta 144 dB SPL y protege la cápsula con rejilla antipop interna integrada"
+      ],
+      "pros": [
+        "Autoridad y cuerpo vocal inconfundibles con sibilancias muy controladas",
+        "Tamaño sorprendentemente compacto que despeja el ángulo visual del guion o cámara"
+      ],
+      "cons": [
+        "Precio elevado y la caja básica solo trae pinza rígida (la araña EA 4 se vende aparte)"
+      ],
+      "analysis": "El Neumann TLM 102 lleva el carácter de estudio grande de la marca alemana a un cuerpo pequeño perfecto para cabinas domésticas de alto nivel. A diferencia de condensadores baratos que exageran los agudos hasta volver la voz áspera, el TLM 102 mantiene unos medios graves sólidos y abre el brillo justo en la zona de presencia para que la locución encaje en cualquier mezcla profesional sin esfuerzo.",
+      "queryES": "Neumann TLM 102 microfono condensador",
+      "queryUS": "Neumann TLM 102 studio condenser microphone"
+    }
+  ],
+  "sections": [
+    {
+      "id": "ruido-propio-y-sensibilidad",
+      "heading": "Por qué el ruido propio (dBA) importa más en locución que en música",
+      "level": 2,
+      "paragraphs": [
+        "Cuando grabas una guitarra eléctrica o una batería, el volumen de la fuente tapa cualquier ruido electrónico del micrófono. En locución de audiolibros, podcast narrativo o voz en off ocurre justo lo contrario: hay pausas constantes entre frases, respiraciones suaves y posteriormente aplicas compresión y normalización hasta -16 LUFS o -14 LUFS.",
+        "Cada decibelio que subes en el compresor levanta también el suelo de ruido del micrófono. Un condensador con 4 a 7 dBA de ruido propio (como el Røde NT1 o el Lewitt LCT 440 Pure) permanece completamente negro en los silencios, mientras que un modelo económico de 20 dBA puede dejar un ligero siseo perceptible si hablas en tono íntimo."
+      ]
+    },
+    {
+      "id": "acustica-necesaria-para-condensador",
+      "heading": "Qué tratamiento acústico mínimo necesita un condensador XLR",
+      "level": 2,
+      "paragraphs": [
+        "Un micrófono de condensador de gran diafragma entrega unos 20 a 25 dB más de señal que un dinámico como el Shure SM7B. Esa sensibilidad es maravillosa para capturar matices, pero también recoge con fidelidad el rebote de las paredes de tu despacho.",
+        "Antes de invertir en un condensador de 250 euros, asegúrate de cubrir las reflexiones primeras: coloca cortinas gruesas en las ventanas, una alfombra bajo la silla y paneles absorbentes (de lana de roca o espuma acústica de al menos 5 cm de espesor, no planchas finas decorativas) justo detrás de ti y frente a ti."
+      ],
+      "callout": {
+        "label": "Posición óptima en locución",
+        "text": "Coloca el condensador a 15–22 cm de la boca, ligeramente descentrado unos 20 grados respecto al eje frontal y siempre detrás de un filtro antipop de malla doble para frenar oclusivas sin perder agudos."
+      }
+    },
+    {
+      "id": "requisitos-interfaz-y-48v",
+      "heading": "Alimentación Phantom +48V y qué interfaz necesitas para moverlos",
+      "level": 2,
+      "paragraphs": [
+        "Todos los condensadores XLR necesitan +48V de alimentación phantom. A cambio, casi cualquier interfaz moderna (Scarlett Solo 4th Gen, Audient iD4 o Volt 1) los mueve con soltura sin previos de 70 dB.",
+        "Conecta siempre el cable XLR antes de activar +48V y desactívalo antes de desenchufar para evitar chasquidos."
+      ]
+    },
+    {
+      "id": "accesorios-imprescindibles",
+      "heading": "Suspensión araña, antipop y brazo articulado",
+      "level": 2,
+      "paragraphs": [
+        "La misma sensibilidad que da vida a la voz hace que un condensador transmita cada golpe del teclado o vibración de la mesa por el soporte rígido. Por eso conviene usar siempre una suspensión elástica (araña) —ya incluida en los Røde NT1 y en el Lewitt LCT 440 Pure— montada en un brazo articulado robusto que soporte entre 500 g y 1 kg sin ceder."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir tu condensador XLR según tu presupuesto y sala",
+    "paragraphs": [
+      "Si cuentas con unos 160–260 euros y una habitación medianamente acondicionada, la elección está entre el Røde NT1 Signature (sonido neutro, cero ruido propio, solo XLR) y el Lewitt LCT 440 Pure (más brillante y adelantado para locución comercial y YouTube). El Røde NT1 5th Gen merece el sobrecoste solo si quieres la red de seguridad de su conexión USB-C de 32 bits flotantes.",
+      "Por debajo de 110 euros, el Audio-Technica AT2020 sigue siendo la apuesta segura para empezar en XLR. Y si vives de la locución profesional en una cabina dedicada, el Neumann TLM 102 ofrece un equilibrio tonal difícil de igualar."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuál es la diferencia real entre el Røde NT1 5th Gen y el NT1 Signature?",
+      "answer": "Acústicamente comparten la misma cápsula HF6 y el mismo ruido propio de 4 dBA. La diferencia es que el 5th Gen añade salida USB-C con grabación en 32-bit float y DSP interno, mientras que el Signature es exclusivamente XLR y más económico."
+    },
+    {
+      "question": "¿Puedo usar un micrófono de condensador XLR si grabo en un salón con eco?",
+      "answer": "Puedes usarlo si hablas muy cerca con filtro antipop y bajas la ganancia, pero sonará con reverberación ambiental. En habitaciones sin tratar suele rendir mejor un micrófono dinámico como el Shure MV7+ o el Røde PodMic."
+    },
+    {
+      "question": "¿Necesito un Cloudlifter para un micrófono de condensador?",
+      "answer": "No. De hecho, los activadores en línea como el Cloudlifter están pensados para micrófonos dinámicos o de cinta pasivos y bloquean el paso de los +48V hacia un condensador, impidiendo que funcione."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-microfonos-podcast",
+    "microfono-dinamico-vs-condensador-podcast",
+    "como-ajustar-ganancia-microfono-podcast",
+    "usb-vs-xlr-microfono-podcast",
+    "mejores-microfonos-inalambricos-solapa-podcast",
+    "mejores-grabadoras-portatiles-podcast"
+  ]
+}

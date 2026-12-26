@@ -1,0 +1,196 @@
+{
+  "id": 206,
+  "slug": "cambio-camara-automatico-por-voz-videopodcast",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "camaras-capturadoras-videopodcast",
+  "title": "Cambio de Cámara Automático por Voz en Videopodcast",
+  "metaDescription": "Automatiza el montaje multicámara en directo (Advanced Scene Switcher) o en postproducción (AutoPod, DaVinci) usando las pistas de cada micro.",
+  "primaryKeyword": "cambio camara automatico por voz videopodcast obs",
+  "secondaryKeywords": [
+    "cambio camara automatico por voz videopodcast obs guia",
+    "cambio camara automatico por voz videopodcast obs estudio podcast",
+    "camaras capturadoras videopodcast"
+  ],
+  "searchIntentSummary": "Intención educativa y técnica paso a paso para resolver: cambio camara automatico por voz videopodcast obs.",
+  "amazonBrandsModels": [],
+  "gearSpecBadge": {
+    "category": "Realización Multicámara Automatizada",
+    "connectivity": "Pistas de audio separadas por locutor + Capturadoras HDMI / USB",
+    "gainOrResolution": "Retardo de conmutación recomendado: 400–800 ms · Duración mínima de plano: 2–3 s",
+    "idealRoom": "Mesas de videopodcast de 2 a 4 cámaras con micrófonos dinámicos aislados",
+    "keyAlert": "Sin pistas de micrófono independientes (o sin puerta de ruido), el sistema cambia de cámara de forma errática"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-09",
+  "publishedAt": "2027-03-09",
+  "updatedAt": "2027-03-09",
+  "readTime": "6 min de lectura",
+  "wordCount": 1229,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para automatizar el cambio de cámara según quién esté hablando en un videopodcast necesitas que cada micrófono entre como una pista de audio independiente (mediante una interfaz multipista o consola como RødeCaster). En directo o grabación instantánea, la solución gratuita más fiable es OBS Studio con el plugin Advanced Scene Switcher usando condiciones de volumen con temporizador; en postproducción, herramientas como AutoPod (Premiere Pro) o los editores multicámara por audio de DaVinci Resolve ofrecen un montaje mucho más pulido y sin errores cuando dos personas se ríen a la vez.",
+  "comparisonTable": {
+    "caption": "Opciones principales para automatizar el cambio de cámara por voz",
+    "headers": [
+      "Método / Herramienta",
+      "Flujo de trabajo",
+      "Coste",
+      "Ventaja principal",
+      "Limitación clave"
+    ],
+    "rows": [
+      [
+        "OBS + Advanced Scene Switcher",
+        "En directo / grabación lista",
+        "Gratis (Open Source)",
+        "Cero edición posterior en vídeos largos",
+        "No puede anticipar quién va a hablar"
+      ],
+      [
+        "AutoPod (Premiere Pro)",
+        "Postproducción automática",
+        "Suscripción mensual",
+        "Cortes limpios, plano general en diálogos cruzados",
+        "Requiere Adobe Premiere Pro"
+      ],
+      [
+        "DaVinci Resolve + scripts / Cut Page",
+        "Postproducción semiautomática",
+        "Gratis / Studio",
+        "Sincronización por onda y edición rápida",
+        "La automatización por voz exige plugin o macro"
+      ],
+      [
+        "ATEM Mini + Companion / Macros",
+        "Hardware dedicado en directo",
+        "Hardware ATEM",
+        "Estabilidad total fuera del PC",
+        "Configuración técnica más avanzada"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Blackmagic Design ATEM Mini Pro",
+      "badge": "Estándar Multicámara HDMI",
+      "bestFor": "Estudios de videopodcast con 2 a 4 cámaras HDMI que quieren grabar o emitir sin sobrecargar el ordenador.",
+      "category": "Mezclador de Vídeo HDMI 4 Canales",
+      "connectivity": "4x HDMI In, HDMI Out, USB-C Webcam, Ethernet, 2x Audio 3,5 mm",
+      "keySpecHighlight": "4 entradas HDMI · Grabación directa en disco USB",
+      "priceRange": "295 € – 340 €",
+      "keySpecs": [
+        "Cuatro entradas HDMI con reescalado automático para mezclar cámaras distintas",
+        "Salida USB-C reconocida como webcam por OBS, Zoom o Riverside",
+        "Grabación directa en formato H.264 a pendrive o SSD por USB-C",
+        "Control mediante software ATEM Control y automatización vía Bitfocus Companion"
+      ],
+      "pros": [
+        "Evita conectar cuatro capturadoras USB distintas al mismo bus del ordenador",
+        "Permite conmutar cámaras manualmente o mediante disparadores externos por red"
+      ],
+      "cons": [
+        "La versión Mini Pro graba la mezcla ya cortada; para grabar las 4 cámaras por separado necesitas la versión ISO"
+      ],
+      "analysis": "Cuando pasas de una webcam a dos o tres cámaras mirrorless HDMI, el cuello de botella suele ser el ancho de banda USB del ordenador. El ATEM Mini Pro concentra hasta cuatro cámaras en un solo equipo estable y permite tanto la realización en vivo como la automatización mediante software en red.",
+      "queryES": "Blackmagic ATEM Mini Pro",
+      "queryUS": "Blackmagic Design ATEM Mini Pro"
+    },
+    {
+      "name": "Elgato Cam Link 4K",
+      "badge": "Capturadora Directa OBS",
+      "bestFor": "Conectar una o dos cámaras HDMI directamente a OBS Studio para usar Advanced Scene Switcher.",
+      "category": "Capturadora HDMI a USB 3.0",
+      "connectivity": "HDMI In (hasta 4K30 / 1080p60), USB 3.0",
+      "keySpecHighlight": "Baja latencia · Plug & Play en Windows y Mac",
+      "priceRange": "110 € – 130 €",
+      "keySpecs": [
+        "Captura señal limpia HDMI de cámaras Sony, Canon, Panasonic o Fujifilm hasta 4K30",
+        "Latencia ultrabaja ideal para sincronizar con audio en OBS Studio",
+        "Compatible de forma nativa con macOS, Windows y OBS sin drivers complejos",
+        "Tamaño compacto tipo memoria USB con cable extensor incluido"
+      ],
+      "pros": [
+        "Cada cámara entra como fuente independiente en OBS para crear escenas con Advanced Scene Switcher",
+        "Muy fiable para sesiones continuas de varias horas"
+      ],
+      "cons": [
+        "Solo admite una cámara por unidad (dos cámaras requieren dos puertos USB en controladores distintos)"
+      ],
+      "analysis": "Si vas a delegar el cambio de cámara automático por voz en OBS Studio y Advanced Scene Switcher, necesitas que cada cámara entre como fuente de vídeo independiente en tus escenas. Elgato Cam Link 4K es la forma más directa y limpia de meter cada cámara mirrorless al ordenador.",
+      "queryES": "Elgato Cam Link 4K capturadora",
+      "queryUS": "Elgato Cam Link 4K"
+    }
+  ],
+  "sections": [
+    {
+      "id": "requisito-pistas-separadas",
+      "heading": "El requisito previo obligatorio: pistas de audio aisladas por locutor",
+      "level": 2,
+      "paragraphs": [
+        "Ningún software puede saber quién está hablando si todos los micrófonos entran mezclados en una única pista estéreo. El punto de partida imprescindible es contar con una interfaz o consola multipista (como Focusrite Vocaster Two, RødeCaster Duo/Pro II o Zoom PodTrak P4) que envíe al ordenador un canal independiente para el Micrófono A, otro para el Micrófono B y así sucesivamente.",
+        "Además, conviene usar micrófonos dinámicos cardioides situados cerca de cada boca y activar una puerta de ruido (Noise Gate) suave en cada pista. Si la voz del invitado A se cuela con fuerza en el micrófono B, el sistema detectará actividad en ambos canales y cambiará de plano al locutor equivocado."
+      ]
+    },
+    {
+      "id": "obs-advanced-scene-switcher",
+      "heading": "En directo con OBS: cómo configurar Advanced Scene Switcher por voz",
+      "level": 2,
+      "paragraphs": [
+        "El plugin gratuito Advanced Scene Switcher convierte OBS Studio en un realizador automático mediante reglas de tipo Macro. Primero crea tus escenas: Plano General (todas las cámaras o plano abierto), Cámara Host y Cámara Invitado, y añade cada pista de micrófono como fuente de audio separada.",
+        "Después abre Herramientas > Advanced Scene Switcher, entra en la pestaña Macro y crea una regla por cada locutor: como condición selecciona Audio > Nivel de salida de audio del Micrófono Host por encima de un umbral (por ejemplo, -32 dB) mantenido durante al menos 400 milisegundos, y como acción selecciona Cambiar escena a Cámara Host."
+      ],
+      "callout": {
+        "label": "Evita el efecto ping-pong",
+        "text": "Añade siempre una condición de tiempo mínimo en la escena actual (Cooldown de 2,5 o 3 segundos) y un umbral sostenido de 400–600 ms. Así una tos, un suspiro o un 'ajá' corto no dispararán cambios frenéticos de cámara."
+      }
+    },
+    {
+      "id": "postproduccion-autopod-y-davinci",
+      "heading": "En postproducción: AutoPod en Premiere Pro y flujos en DaVinci Resolve",
+      "level": 2,
+      "paragraphs": [
+        "Grabar cada cámara por separado (en su propia tarjeta SD o mediante un ATEM Mini Pro ISO) y automatizar el montaje después ofrece resultados muy superiores al directo. El motivo es físico: un editor en postproducción puede mirar la forma de onda hacia delante, cortar décimas de segundo antes de que empiece la frase y evitar planos de transición incómodos.",
+        "En Adobe Premiere Pro, la extensión de pago AutoPod analiza todas las pistas de audio y corta la secuencia multicámara en segundos, permitiendo definir qué frecuencia de cortes prefieres y cuándo insertar el plano general si hablan dos o más personas a la vez. En DaVinci Resolve, tras sincronizar las cámaras por onda en una línea multicámara, puedes acelerar el proceso revisando las formas de onda o usando herramientas externas de análisis XML."
+      ]
+    },
+    {
+      "id": "reglas-plano-general-seguridad",
+      "heading": "Cuándo debe entrar el plano general para que el montaje parezca humano",
+      "level": 2,
+      "paragraphs": [
+        "Un montaje que salta exclusivamente entre primer plano A y primer plano B acaba cansando al espectador cuando los locutores se pisan o bromean al unísono. Tanto en OBS como en editores automáticos, configura una regla adicional para el plano abierto.",
+        "Si ambos micrófonos superan el umbral de voz simultáneamente durante más de 1,5 segundos (risa compartida o debate animado), o si hay un silencio de transición prolongado, haz que el sistema salte al Plano General. Ese respiro visual aporta ritmo televisivo y oculta cualquier microdesfase entre cámaras."
+      ],
+      "bullets": [
+        "Mantén todas las cámaras a la misma frecuencia de fotogramas (25 fps o 30 fps) y velocidad de obturación (1/50 o 1/60).",
+        "Iguala el balance de blancos manualmente en Kelvin en todas las cámaras para que el color de la piel no cambie en cada corte."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo hacer cambio automático de cámara por voz con dos micrófonos USB en OBS?",
+      "answer": "Sí. Siempre que Windows o macOS reconozcan ambos micrófonos como dispositivos de audio distintos y los añadas en fuentes separadas dentro de OBS, Advanced Scene Switcher puede leer el volumen de cada uno de forma independiente."
+    },
+    {
+      "question": "¿Es mejor automatizar el cambio en OBS en directo o editar después con AutoPod?",
+      "answer": "Si emites en streaming o quieres publicar episodios largos el mismo día sin editar vídeo, OBS con Advanced Scene Switcher ahorra horas. Si buscas la máxima calidad visual tipo programa profesional, grabar las cámaras aparte y usar montaje en postproducción da cortes mucho más limpios."
+    },
+    {
+      "question": "¿Qué hago si mi cámara Sony o Canon se apaga tras 30 minutos grabando en estudio?",
+      "answer": "Desactiva el apagado automático por temperatura en el menú poniéndolo en Alto y alimenta la cámara con una batería falsa (Dummy Battery) conectada a corriente o USB-C Power Delivery."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-camaras-videopodcast-4k",
+    "mejores-webcams-4k-podcast-streaming",
+    "mejores-capturadoras-video-hdmi-videopodcast",
+    "sony-zv-e10-ii",
+    "mejores-microfonos-podcast",
+    "mejores-microfonos-inalambricos-solapa-podcast"
+  ]
+}

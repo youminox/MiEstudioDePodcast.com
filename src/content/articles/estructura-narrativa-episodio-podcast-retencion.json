@@ -1,0 +1,198 @@
+{
+  "id": 148,
+  "slug": "estructura-narrativa-episodio-podcast-retencion",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "acustica-kits-produccion",
+  "title": "Estructura de un Episodio de Podcast que Retiene desde el Segundo 1",
+  "metaDescription": "Cómo construir un gancho (cold open) de 20 segundos, eliminar intros eternas de música y cerrar con llamadas a la acción naturales.",
+  "primaryKeyword": "estructura episodio podcast retener audiencia",
+  "secondaryKeywords": [
+    "estructura episodio podcast retener audiencia guia",
+    "estructura episodio podcast retener audiencia estudio podcast",
+    "acustica kits produccion"
+  ],
+  "searchIntentSummary": "Intención educativa y técnica paso a paso para resolver: estructura episodio podcast retener audiencia.",
+  "amazonBrandsModels": [],
+  "gearSpecBadge": {
+    "category": "Guión, Ritmo y Retención de Audiencia",
+    "connectivity": "Aplicable a Spotify for Creators, Apple Podcasts y YouTube",
+    "gainOrResolution": "Cold Open ≤ 25 s · Sintonía ≤ 6 s · Bloques de 8–12 min",
+    "idealRoom": "Podcasts de entrevistas, monólogos educativos y mesas de debate",
+    "keyAlert": "Más del 25 % de los oyentes nuevos abandona en los primeros 60 segundos si pones una intro larga"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-08",
+  "publishedAt": "2027-02-08",
+  "updatedAt": "2027-02-08",
+  "readTime": "7 min de lectura",
+  "wordCount": 1323,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La estructura que más audiencia retiene en un podcast moderno arranca en el segundo uno con un Cold Open de 15 a 25 segundos (la frase más potente de la entrevista o la promesa concreta del episodio), seguido de una sintonía breve de 4 a 6 segundos, un desarrollo dividido en bloques temáticos con cambios de ritmo cada 10 minutos y un cierre ágil sin despedidas eternas ni múltiples llamadas a la acción.",
+  "comparisonTable": {
+    "caption": "Estructura clásica de radio vs estructura moderna de alta retención",
+    "headers": [
+      "Fase del episodio",
+      "Modelo tradicional (baja retención)",
+      "Modelo moderno (alta retención)"
+    ],
+    "rows": [
+      [
+        "Segundos 0:00 – 0:25",
+        "Música de entrada de 35 s + saludos genéricos",
+        "Cold Open directo con conflicto, dato o clip viral"
+      ],
+      [
+        "Presentación",
+        "Biografía completa del invitado leída de Wikipedia",
+        "Por qué importa lo que vas a escuchar hoy (15 s)"
+      ],
+      [
+        "Cuerpo del episodio",
+        "Charla lineal sin transiciones ni capítulos",
+        "3 o 4 bloques claros con preguntas ancla y resúmenes"
+      ],
+      [
+        "Pausa / Patrocinio",
+        "Corte brusco de 3 minutos en mitad de una frase",
+        "Integración en transición natural entre bloques"
+      ],
+      [
+        "Cierre y CTA",
+        "«Bueno, pues ya vamos terminando...» + 5 peticiones",
+        "Conclusión clave + 1 única llamada a la acción directa"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Elgato Prompter",
+      "badge": "Cold Open Directo a Cámara",
+      "bestFor": "Creadores de videopodcast que quieren clavar el gancho inicial de 20 segundos y las transiciones mirando fijo al objetivo.",
+      "category": "Teleprompter USB-C con Pantalla Integrada",
+      "connectivity": "USB-C (DisplayLink) · Anillos adaptadores 49–82 mm incluidos",
+      "keySpecHighlight": "Pantalla 9\" integrada · Compatible con cámaras y webcams",
+      "priceRange": "275 € – 300 €",
+      "keySpecs": [
+        "Pantalla integrada de 9 pulgadas sin necesidad de tablet o smartphone adicional",
+        "Cristal divisor de haz que permite mantener contacto visual directo con la lente",
+        "Incluye anillos adaptadores para objetivos DSLR/mirrorless y soporte para webcams"
+      ],
+      "pros": [
+        "Mejora al instante la retención en los primeros 30 segundos al evitar titubeos y muletillas",
+        "Sirve también para ver las notas de bloques o la ventana de invitados remotos a la altura de los ojos"
+      ],
+      "cons": [
+        "Requiere un trípode o brazo robusto que soporte el peso conjunto de cámara y prompter"
+      ],
+      "analysis": "Cuando un episodio arranca con dudas o mirando hacia abajo a unos folios, la audiencia desconecta en segundos. El Elgato Prompter te permite leer el Cold Open, las preguntas ancla de cada bloque y tu única llamada a la acción final manteniendo contacto visual natural con el espectador.",
+      "queryES": "Elgato Prompter teleprompter",
+      "queryUS": "Elgato Prompter"
+    },
+    {
+      "name": "Shure MV7+",
+      "badge": "Voz Consistente de Principio a Fin",
+      "bestFor": "Podcasters de entrevistas y monólogos que buscan nivel constante y cero fatiga vocal desde el segundo 1.",
+      "category": "Micrófono Dinámico Híbrido USB-C / XLR",
+      "connectivity": "USB-C (DSP integrado) y XLR analógico",
+      "keySpecHighlight": "Auto Level Mode · Reductor de ruido en tiempo real",
+      "priceRange": "290 € – 320 €",
+      "keySpecs": [
+        "Salida dual USB-C y XLR para grabar directo en ordenador o en interfaz profesional",
+        "Modo Auto Level mejorado que ajusta la ganancia dinámicamente según distancia y volumen",
+        "Filtro antipop digital integrado y panel táctil LED para silenciar al instante"
+      ],
+      "pros": [
+        "Mantiene un volumen uniforme entre el gancho inicial y el cierre sin picos molestos",
+        "Rechaza eficazmente el eco de habitaciones sin tratar para evitar abandonos por mal audio"
+      ],
+      "cons": [
+        "Las funciones DSP avanzadas requieren conectarlo por USB-C con la app MOTIV Mix"
+      ],
+      "analysis": "Un guion bien estructurado pierde fuerza si la voz suena lejana o cambia de volumen en mitad del episodio. El Shure MV7+ combina cápsula dinámica focalizada con nivelación automática en tiempo real por USB-C, asegurando una escucha cómoda que sostiene la curva de retención.",
+      "queryES": "Shure MV7+ microfono podcast",
+      "queryUS": "Shure MV7+ podcast microphone"
+    }
+  ],
+  "sections": [
+    {
+      "id": "cold-open-20-segundos",
+      "heading": "El Cold Open de 20 segundos: cómo enganchar antes de presentarte",
+      "level": 2,
+      "paragraphs": [
+        "Cuando un oyente nuevo pulsa reproducir en Spotify o YouTube, te concede unos veinte segundos de margen antes de decidir si vuelve atrás. Empezar diciendo «Hola a todos, bienvenidos al episodio 42, hoy hace frío en Madrid y antes de nada recuerda suscribirte» desperdicia justo el tramo más valioso de tu curva de retención.",
+        "Un Cold Open eficaz entrega valor o tensión narrativa en el primer segundo. En entrevistas, extrae de la grabación un fragmento de 15 a 20 segundos donde el invitado revele una anécdota sorprendente, un error caro o una opinión contraintuitiva, cortando justo antes de la respuesta completa. En podcasts en solitario, abre planteando el problema exacto que vas a resolver hoy y qué va a ganar quien se quede hasta el final."
+      ],
+      "bullets": [
+        "Fórmula Gancho de Problema: «La mayoría ajusta mal su micrófono por este detalle; hoy te muestro cómo corregirlo en dos minutos.»",
+        "Fórmula Clip de Entrevista: arranca en mitad de una afirmación fuerte del invitado y corta hacia la sintonía."
+      ]
+    },
+    {
+      "id": "eliminar-intros-largas-musica",
+      "heading": "Por qué las intros musicales de 45 segundos hunden tus métricas",
+      "level": 2,
+      "paragraphs": [
+        "Muchos creadores heredan de la radio FM la costumbre de encargar una sintonía épica de medio minuto con locución grabada en off. En la radio tradicional el oyente ya estaba sintonizado en el coche; en plataformas bajo demanda, el botón de avanzar 15 segundos —o cerrar el episodio— está a un toque de pulgar.",
+        "Reduce tu música de entrada a un golpe sonoro (stinger) de 3 a 6 segundos justo después del Cold Open, o déjala sonar muy suave por debajo de tu bienvenida rápida mientras presentas al invitado en dos frases. Quien escucha cada semana ya sabe cómo se llama tu programa; no necesita oír la misma cabecera de 40 segundos cincuenta veces al año."
+      ]
+    },
+    {
+      "id": "arquitectura-bloques-y-ritmo",
+      "heading": "Arquitectura del bloque central: capítulos, preguntas ancla y pausas",
+      "level": 2,
+      "paragraphs": [
+        "Incluso una conversación brillante pierde oyentes en el minuto 20 si se vuelve monótona. Dividir el guion en tres o cuatro bloques temáticos definidos (y marcarlos con capítulos en YouTube y RSS) da sensación de avance constante.",
+        "Para sostener la atención en episodios de 40 a 60 minutos, introduce cambios de patrón cada 8 o 12 minutos: pasa de una pregunta abierta a un caso práctico concreto, resume en diez segundos lo que acabáis de concluir antes de abrir el siguiente bloque, o lanza una pregunta rápida de «mito o realidad»."
+      ],
+      "callout": {
+        "label": "Regla de edición invisible",
+        "text": "Elimina sin piedad los primeros cinco minutos de charla de calentamiento («qué tal el tráfico», «qué bien se escucha tu micro»). Arranca directamente en el tema prometido en el título del episodio."
+      }
+    },
+    {
+      "id": "cierre-sin-avisar-y-cta-unica",
+      "heading": "Cómo cerrar el episodio antes de que la audiencia se desconecte",
+      "level": 2,
+      "paragraphs": [
+        "El error más común al despedirse es anunciar el final con antelación: en cuanto dices «bueno, para ir terminando...» o «y ya con esto vamos cerrando», entre un 20 % y un 35 % de la audiencia pulsa pausa y salta al siguiente podcast porque asume que ya no habrá contenido nuevo.",
+        "Mantén el valor hasta la última pregunta —por ejemplo, una recomendación práctica o la lección más importante del invitado—, haz una síntesis breve de cierre y lanza una única llamada a la acción (CTA) específica. Pedir a la vez que se suscriban, comenten, valoren con cinco estrellas, entren en Patreon y te sigan en tres redes sociales diluye el mensaje y consigue que no hagan ninguna."
+      ]
+    },
+    {
+      "id": "leer-graficas-retencion",
+      "heading": "Cómo leer tus gráficas de retención en Spotify y YouTube para mejorar",
+      "level": 2,
+      "paragraphs": [
+        "No necesitas adivinar qué funciona: tanto Spotify for Creators como YouTube Studio muestran segundo a segundo dónde abandona la gente tu episodio. Revisa los últimos cinco capítulos buscando dos señales claras.",
+        "Si la curva cae en picado antes del minuto 1:30, tu título prometió algo que tu inicio tardó demasiado en entregar o tu sintonía es excesiva. Si ves caídas bruscas en mitad del episodio, revisa qué estaba ocurriendo en ese minuto exacto: suele coincidir con una digresión larga, un chiste interno sin contexto o un bloque sin ritmo que conviene podar en el montaje del siguiente episodio."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuál es la duración ideal de un episodio de podcast para tener buena retención?",
+      "answer": "No hay una duración mágica universal: un episodio denso de 22 minutos puede retener peor que una entrevista ágil de 55 minutos. Lo que manda es la densidad de valor por minuto y el contexto de escucha (trayectos diarios suelen rondar 25–45 minutos)."
+    },
+    {
+      "question": "¿Debo poner la publicidad o patrocinio justo al principio del episodio?",
+      "answer": "Si el anuncio es largo (45–60 s) y lo pones en el segundo cero, perderás a muchos oyentes nuevos. Funciona mucho mejor colocar primero un Cold Open de 20 segundos, luego una mención breve o dejar el bloque patrocinado hacia el minuto 12–15 entre dos bloques temáticos."
+    },
+    {
+      "question": "¿Cuántos segundos debe durar la música de introducción como máximo?",
+      "answer": "Entre 3 y 7 segundos si suena sola, o hasta 12 segundos si hablas encima de ella con volumen reducido (ducking) para presentar el tema del día."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-kits-completos-estudio-podcast",
+    "mejores-paneles-acusticos-estudio-podcast",
+    "trampas-graves-paneles-madera-acusticos",
+    "kits-podcast-2-personas-amazon",
+    "mejores-microfonos-podcast",
+    "mejores-microfonos-inalambricos-solapa-podcast"
+  ]
+}

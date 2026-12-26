@@ -1,0 +1,201 @@
+{
+  "id": 278,
+  "slug": "orden-cadena-filtros-voz-dsp-vst-podcast",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "microfonos-podcast",
+  "title": "Orden Exacto de la Cadena de Procesamiento Vocal (DSP y VST)",
+  "metaDescription": "En qué secuencia aplicar filtro paso alto, supresión de ruido, ecualización sustractiva, de-esser, compresor y limitador en vivo o en edición.",
+  "primaryKeyword": "orden cadena efectos voz podcast",
+  "secondaryKeywords": [
+    "orden cadena efectos voz podcast guia",
+    "orden cadena efectos voz podcast estudio podcast",
+    "microfonos podcast"
+  ],
+  "searchIntentSummary": "Intención educativa y técnica paso a paso para resolver: orden cadena efectos voz podcast.",
+  "amazonBrandsModels": [],
+  "gearSpecBadge": {
+    "category": "Procesamiento Vocal y Mezcla de Voz",
+    "connectivity": "Aplicable a DAW (Reaper, Audition), OBS y consolas DSP",
+    "gainOrResolution": "Objetivo final: -16 LUFS estéreo / -19 LUFS mono · -1 dBTP",
+    "idealRoom": "Cualquier flujo de podcast hablado o videopodcast",
+    "keyAlert": "Comprimir antes de limpiar graves y ruido amplifica el zumbido de sala"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-14",
+  "publishedAt": "2027-04-14",
+  "updatedAt": "2027-04-14",
+  "readTime": "6 min de lectura",
+  "wordCount": 1135,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El orden correcto de una cadena de procesamiento vocal para podcast es: 1) Filtro paso alto (80–90 Hz), 2) Reducción de ruido o puerta suave, 3) Ecualización sustractiva (limpiar resonancias), 4) De-esser, 5) Compresor (ratio 3:1 o 4:1), 6) Ecualización aditiva opcional y 7) Limitador final a -1,5 dBTP para alcanzar -16 LUFS sin distorsión.",
+  "comparisonTable": {
+    "caption": "Secuencia estándar de efectos vocales (DSP en vivo y VST en edición)",
+    "headers": [
+      "Orden",
+      "Procesador / Filtro",
+      "Ajuste típico de partida",
+      "Por qué va en esta posición"
+    ],
+    "rows": [
+      [
+        "1º",
+        "Filtro Paso Alto (HPF)",
+        "Corte 80–90 Hz (12–18 dB/oct)",
+        "Elimina golpes de mesa y aire antes de que disparen el compresor"
+      ],
+      [
+        "2º",
+        "Supresor de ruido / Gate",
+        "Atenuación suave (6–12 dB)",
+        "Limpia ventiladores o siseo antes de amplificarlos"
+      ],
+      [
+        "3º",
+        "EQ Sustractiva",
+        "-2 a -4 dB en 200–400 Hz si hay barro",
+        "Quita frecuencias nasales o de caja antes de comprimir"
+      ],
+      [
+        "4º",
+        "De-Esser",
+        "Banda 5–8 kHz (-3 a -5 dB)",
+        "Controla eses afiladas para que no engañen al compresor"
+      ],
+      [
+        "5º",
+        "Compresor",
+        "Ratio 3:1 · Ataque 10 ms · Relajo 80 ms",
+        "Nivela palabras suaves y picos de volumen"
+      ],
+      [
+        "6º",
+        "Limitador / Normalizador",
+        "Techo -1,5 dBTP · -16 LUFS",
+        "Garantiza volumen estándar en Spotify/YouTube sin clipping"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "RødeCaster Pro II",
+      "badge": "Procesamiento DSP en Hardware",
+      "bestFor": "Podcasters que quieren la cadena APHEX completa (HPF, De-esser, Compresor, Exciter) aplicada en tiempo real sin PC.",
+      "category": "Consola con DSP Integrado",
+      "connectivity": "4x XLR/TRS, Dual USB-C, Bluetooth, microSD",
+      "keySpecHighlight": "Previos 76 dB · Procesamiento APHEX por canal",
+      "priceRange": "650 € – 720 €",
+      "keySpecs": [
+        "Cadena DSP completa por canal con filtro paso alto, puerta de ruido, de-esser y compresor",
+        "Emulación Aural Exciter y Big Bottom para presencia de radio",
+        "Permite grabar la pista procesada y la señal limpia sin efectos a la vez"
+      ],
+      "pros": [
+        "Ahorra horas de postproducción aplicando el orden correcto en hardware",
+        "Latencia prácticamente nula al monitorizar con auriculares"
+      ],
+      "cons": [
+        "Inversión elevada si grabas una sola voz frente al ordenador"
+      ],
+      "analysis": "La RødeCaster Pro II ejecuta exactamente esta secuencia lógica en sus chips DSP internos, permitiéndote salir con sonido listo para publicar desde la tarjeta microSD o por USB-C hacia OBS.",
+      "queryES": "RodeCaster Pro II consola podcast",
+      "queryUS": "RodeCaster Pro II audio production studio"
+    },
+    {
+      "name": "iZotope RX Elements",
+      "badge": "Limpieza Quirúrgica VST",
+      "bestFor": "Editar entrevistas grabadas en salas ruidosas o con ecos y clics bucales que el DSP en vivo no resuelve.",
+      "category": "Suite de Plugins VST/AU",
+      "connectivity": "Plugin para Reaper, Audition, Logic, Premiere y DaVinci",
+      "keySpecHighlight": "Voice De-noise · De-click · De-hum",
+      "priceRange": "99 € – 130 €",
+      "keySpecs": [
+        "Módulo Voice De-noise optimizado específicamente para voz hablada",
+        "De-click y De-plosive para limpiar chasquidos de boca y golpes de P",
+        "Compatible con formato VST3, AU y AAX en cualquier editor"
+      ],
+      "pros": [
+        "Limpia ruido de fondo sin dejar ese sonido metálico robótico de filtros baratos",
+        "Funciona tanto en directo (baja latencia) como en postproducción"
+      ],
+      "cons": [
+        "No incluye De-reverb avanzado en la edición Elements (solo en Standard)"
+      ],
+      "analysis": "Colocar Voice De-noise al principio de tu cadena VST (justo tras el filtro paso alto) limpia la señal antes de comprimirla, logrando que el compresor trabaje solo sobre tu voz.",
+      "queryES": "iZotope RX Elements software audio",
+      "queryUS": "iZotope RX Elements audio repair software"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-importa-el-orden",
+      "heading": "Por qué cambiar el orden de los plugins estropea el sonido",
+      "level": 2,
+      "paragraphs": [
+        "En procesamiento de audio digital, cada módulo actúa sobre el resultado del módulo anterior. Si colocas un compresor antes de un filtro paso alto o de un reductor de ruido, el compresor detectará los golpes subgraves en la mesa o el zumbido del aire acondicionado y reducirá el volumen de tu voz cada vez que aparezcan, o levantará el ruido de fondo durante las pausas.",
+        "La regla general de la ingeniería de mezcla es sencilla: primero limpia y resta lo que sobra (graves inútiles, ruido, resonancias y eses agresivas), y solo después nivela y realza la señal limpia."
+      ]
+    },
+    {
+      "id": "fase-1-limpieza-hpf-y-ruido",
+      "heading": "Paso 1 y 2: Filtro paso alto y supresión de ruido antes de todo",
+      "level": 2,
+      "paragraphs": [
+        "Empieza siempre con un filtro paso alto (High-Pass Filter) situado entre 80 Hz y 90 Hz. La voz humana hablada apenas contiene información útil por debajo de esa frecuencia, pero ahí viven las vibraciones del tráfico, los roces en el pie de micro y las oclusivas suaves de las letras P y B.",
+        "Justo después aplica la reducción de ruido o una puerta de ruido (Noise Gate) conservadora. Si grabas en un cuarto silencioso no abuses de la puerta de ruido: en lugar de cortar a silencio absoluto (-infinito), configura un rango de atenuación de -10 dB para que las respiraciones suenen naturales y no haya cortes bruscos entre frases."
+      ]
+    },
+    {
+      "id": "fase-2-eq-sustractiva-y-deesser",
+      "heading": "Paso 3 y 4: Ecualización sustractiva y control de sibilancias",
+      "level": 2,
+      "paragraphs": [
+        "Con la base limpia, inserta un ecualizador paramétrico para atenuar ligeramente las frecuencias problemáticas de tu habitación o de tu micrófono. En habitaciones pequeñas sin tratar suele acumularse un tono acartonado o hueco entre 200 Hz y 350 Hz; bajar 2 o 3 dB con una campana media despeja la voz al instante.",
+        "A continuación coloca un De-Esser apuntando entre 5 kHz y 8 kHz. Al domar las eses antes de comprimir, evitas que el compresor se dispare con cada sílaba sibilante o que la compresión posterior dispare aún más el brillo molesto."
+      ],
+      "callout": {
+        "label": "Matiz para DSP en directo",
+        "text": "En OBS o en interfaces como Wave Link / Vocaster Hub, mantén los ajustes del compresor y del reductor de ruido suaves durante la grabación; siempre puedes afinar más en edición, pero no puedes deshacer un corte agresivo ya grabado."
+      }
+    },
+    {
+      "id": "fase-3-compresor-y-limitador",
+      "heading": "Paso 5 y 6: Compresión vocal y limitador final a -16 LUFS",
+      "level": 2,
+      "paragraphs": [
+        "El compresor reduce la diferencia entre tus palabras más suaves y tus frases más enérgicas. Para podcast hablado funciona muy bien un ratio de 3:1 a 4:1, ataque rápido-medio (10–15 ms) para dejar pasar el golpe natural de las consonantes, y relajación entre 70 y 100 ms, buscando una reducción de ganancia de 3 a 6 dB en los picos.",
+        "Si necesitas algo más de brillo o cuerpo tras comprimir, puedes añadir una segunda ecualización suave (aditiva) de +1,5 dB en 3–5 kHz para claridad. Por último, cierra la cadena en el bus máster con un limitador real (True Peak Limiter) con techo en -1,5 dBTP y ajusta la ganancia de salida hasta situar la sonoridad integrada en -16 LUFS para estéreo (o -19 LUFS si exportas en mono)."
+      ],
+      "bullets": [
+        "Apple Podcasts, Spotify y YouTube reproducen cómodamente alrededor de -16 LUFS / -14 LUFS.",
+        "No superes los -1,0 dBTP de pico real para evitar distorsión al convertir a MP3 o AAC."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Es mejor aplicar esta cadena en vivo por DSP o después en el editor?",
+      "answer": "Si haces directos o quieres publicar rápido sin editar, el DSP en vivo (RødeCaster, Wave Link, OBS) es ideal con ajustes moderados. Si grabas entrevistas importantes para editar con calma, graba la señal limpia y aplica los plugins VST en postproducción para tener control total."
+    },
+    {
+      "question": "¿Puedo usar un solo ecualizador en lugar de dos (uno antes y otro después del compresor)?",
+      "answer": "Sí. Si tu voz y tu sala ya suenan equilibradas, basta con un único ecualizador antes del compresor para el filtro paso alto y una pequeña limpieza de graves medios."
+    },
+    {
+      "question": "¿Por qué mi voz suena metálica al activar el supresor de ruido en OBS?",
+      "answer": "Ocurre cuando la reducción de ruido es demasiado agresiva o cuando el plugin intenta eliminar eco de pared además de ruido constante. Baja la intensidad de supresión o usa un micrófono dinámico más cerca de la boca."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-microfonos-podcast",
+    "shure-sm7b",
+    "shure-mv7-plus",
+    "rode-podmic-usb",
+    "mejores-microfonos-inalambricos-solapa-podcast",
+    "mejores-grabadoras-portatiles-podcast"
+  ]
+}

@@ -1,0 +1,212 @@
+{
+  "id": 275,
+  "slug": "sony-alpha-a6400-vs-sony-zv-e10",
+  "type": "transactional",
+  "transactionalSubtype": "vs-comparison",
+  "cluster": "camaras-capturadoras-videopodcast",
+  "title": "Sony Alpha A6400 vs Sony ZV-E10 para Videopodcast",
+  "metaDescription": "Cuerpo sellado con visor electrónico y mejor disipación térmica de la A6400 frente a pantalla abatible lateral y USB-C de la ZV-E10.",
+  "primaryKeyword": "sony a6400 vs sony zv e10",
+  "secondaryKeywords": [
+    "sony a6400 vs sony zv e10 amazon",
+    "sony a6400 vs sony zv e10 espana",
+    "sony a6400 vs sony zv e10 precio",
+    "camaras capturadoras videopodcast"
+  ],
+  "searchIntentSummary": "Intención comercial (vs-comparison) orientada a comparar y elegir Sony Alpha A6400, Sony ZV-E10 en Amazon.",
+  "amazonBrandsModels": [
+    "Sony Alpha A6400",
+    "Sony ZV-E10"
+  ],
+  "gearSpecBadge": {
+    "category": "Comparativa Cámaras APS-C Montura E",
+    "connectivity": "Micro HDMI · Entrada Mic 3,5 mm · USB",
+    "gainOrResolution": "4K 30p (sobremuestreo 6K) · Sin límite de grabación",
+    "idealRoom": "Estudios de videopodcast 4K con planos fijos largos",
+    "keyAlert": "La A6400 usa micro-USB antiguo; la ZV-E10 incluye USB-C con UVC directo"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-13",
+  "publishedAt": "2027-04-13",
+  "updatedAt": "2027-04-13",
+  "readTime": "7 min de lectura",
+  "wordCount": 1350,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Ambas cámaras comparten el mismo sensor APS-C de 24,2 MP y ofrecen idéntica calidad de imagen 4K en videopodcast. La Sony ZV-E10 es mejor compra para la mayoría de estudios gracias a su pantalla abatible lateral, puerto USB-C con transmisión directa sin capturadora, menor precio y toma de auriculares; la Sony Alpha A6400 solo compensa si necesitas visor electrónico para fotografía o cuerpo de magnesio sellado.",
+  "comparisonTable": {
+    "caption": "Sony Alpha A6400 frente a Sony ZV-E10 en entorno de videopodcast",
+    "headers": [
+      "Característica",
+      "Sony Alpha A6400",
+      "Sony ZV-E10 (Mark I)"
+    ],
+    "rows": [
+      [
+        "Sensor y calidad 4K",
+        "APS-C 24,2 MP · 4K 30p (sin recorte a 24p)",
+        "APS-C 24,2 MP · 4K 30p (idéntico)"
+      ],
+      [
+        "Pantalla trasera",
+        "Abatible hacia arriba 180° (choca con micrófonos en zapata)",
+        "Articulada lateralmente 180° (libre de obstáculos)"
+      ],
+      [
+        "Puerto de datos / webcam",
+        "Micro-USB (exige capturadora HDMI)",
+        "USB-C (webcam UVC directa 720p/1080p o HDMI limpio)"
+      ],
+      [
+        "Salida de auriculares",
+        "No tiene",
+        "Sí (Jack 3,5 mm para monitorizar audio)"
+      ],
+      [
+        "Visor electrónico (EVF)",
+        "Sí (OLED 2,36M puntos)",
+        "No"
+      ],
+      [
+        "Construcción y sellado",
+        "Aleación de magnesio sellada",
+        "Policarbonato ligero sin sellado"
+      ],
+      [
+        "Precio aproximado (solo cuerpo)",
+        "800 € – 920 €",
+        "620 € – 720 €"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Sony ZV-E10",
+      "badge": "Mejor Relación Calidad-Precio para Vídeo",
+      "bestFor": "Creadores de videopodcast en estudio fijo que se graban solos y buscan pantalla lateral, USB-C y ahorro para invertir en una buena óptica.",
+      "category": "Cámara Mirrorless APS-C Vídeo",
+      "connectivity": "USB-C, Micro HDMI limpio, Mic 3,5 mm, Auriculares 3,5 mm",
+      "keySpecHighlight": "Pantalla lateral · USB-C · Salida auriculares",
+      "priceRange": "650 € – 750 € (con kit 16-50 mm)",
+      "keySpecs": [
+        "Sensor CMOS Exmor APS-C de 24,2 MP con grabación 4K a 24/25/30 fps sin límite de 29 minutos",
+        "Pantalla totalmente articulada lateral para encuadrarte solo sin tapar la zapata superior",
+        "Puerto USB-C compatible con alimentación continua y webcam directa sin capturadora",
+        "Luz tally frontal roja que confirma visualmente cuándo está grabando"
+      ],
+      "pros": [
+        "Pantalla lateral comodísima cuando colocas un receptor inalámbrico o luz en la zapata",
+        "Más barata que la A6400, liberando presupuesto para un objetivo luminoso Sigma 16mm o 30mm f/1.4",
+        "Incluye luz roja frontal de grabación y salida de auriculares para verificar audio"
+      ],
+      "cons": [
+        "Sin visor electrónico para fotografía a pleno sol",
+        "Efecto rolling shutter marcado en 4K si haces paneos rápidos (en trípode fijo no afecta)"
+      ],
+      "analysis": "Para un estudio de videopodcast sobre trípode, la Sony ZV-E10 corrige todos los pequeños incordios ergonómicos de la A6400. Poder desplegar la pantalla hacia un lado te permite ver tu encuadre desde el sillón aunque tengas un receptor Røde Wireless montado arriba, y la luz tally roja en el frontal te evita la pesadilla de hablar 45 minutos sin haber pulsado Rec. Además, conserva la montura E para usar los mismos objetivos luminosos de cine o retrato que las cámaras superiores de Sony.",
+      "queryES": "Sony ZV-E10 camara mirrorless vlog",
+      "queryUS": "Sony ZV-E10 mirrorless camera"
+    },
+    {
+      "name": "Sony Alpha A6400",
+      "badge": "Mejor Cuerpo Híbrido Foto/Vídeo",
+      "bestFor": "Creadores que combinan videopodcast en estudio con fotografía en exteriores o graban sesiones muy largas en habitaciones calurosas.",
+      "category": "Cámara Mirrorless Híbrida APS-C",
+      "connectivity": "Micro HDMI limpio, Micro-USB, Entrada Mic 3,5 mm",
+      "keySpecHighlight": "Cuerpo magnesio · Visor OLED · Mejor disipación",
+      "priceRange": "850 € – 980 € (con kit 16-50 mm)",
+      "keySpecs": [
+        "Sensor APS-C de 24,2 MP con sobremuestreo 6K a 4K muy nítido y sin límite de tiempo",
+        "Chasis de aleación de magnesio resistente al polvo y la humedad",
+        "Visor electrónico OLED de 2,36 millones de puntos para fotografía exterior",
+        "Enfoque automático Real-time Eye AF fiable en entrevistas de varias personas"
+      ],
+      "pros": [
+        "Disipación térmica ligeramente más estable en grabaciones continuas de más de 90 minutos en 4K",
+        "Cuerpo metálico muy duradero y visor electrónico para hacer fotos de portadas y eventos",
+        "Menor tendencia al recalentamiento si configuras la temperatura de apagado en Alta"
+      ],
+      "cons": [
+        "La pantalla abatible hacia arriba choca con micrófonos o receptores en la zapata superior",
+        "Usa conector Micro-USB antiguo y carece de salida de auriculares"
+      ],
+      "analysis": "La Sony Alpha A6400 sigue siendo una referencia histórica porque su cuerpo de aleación de magnesio aguanta mejor el calor en grabaciones largas de 4K y porque permite usarla como cámara fotográfica seria gracias a su visor electrónico. Sin embargo, dentro de un estudio de podcast donde la cámara vive fija en un trípode y se conecta al ordenador o a una capturadora HDMI, su pantalla superior y la ausencia de USB-C y auriculares la hacen menos práctica que la ZV-E10.",
+      "queryES": "Sony Alpha A6400 camara mirrorless",
+      "queryUS": "Sony Alpha a6400 mirrorless camera"
+    }
+  ],
+  "sections": [
+    {
+      "id": "calidad-imagen-4k-y-enfoque",
+      "heading": "Calidad de imagen 4K y autoenfoque: empate técnico en estudio",
+      "level": 2,
+      "paragraphs": [
+        "Si colocas una Sony A6400 y una Sony ZV-E10 una al lado de la otra con el mismo objetivo y la misma iluminación, es prácticamente imposible distinguir qué clip grabó cada cámara. Ambas montan el sensor CMOS Exmor APS-C de 24,2 megapíxeles con procesador BIONZ X, entregando un 4K a 24p sobremuestreado desde 6K con un nivel de detalle sobresaliente.",
+        "El autoenfoque al ojo (Real-time Eye AF) funciona con la misma rapidez y precisión en los dos cuerpos, manteniendo el rostro nítido aunque el locutor se incline hacia delante o gesticule cerca del micrófono. Tampoco tienen límite de grabación de 29 minutos."
+      ]
+    },
+    {
+      "id": "ergonomia-pantalla-y-zapata",
+      "heading": "Pantalla abatible y zapata superior: la gran diferencia diaria",
+      "level": 2,
+      "paragraphs": [
+        "Aquí es donde la ZV-E10 gana por goleada en un estudio de videopodcast. Su pantalla gira lateralmente sobre una bisagra articulada completa, dejándote ver tu encuadre aunque montes un micrófono direccional, un receptor inalámbrico o una luz LED en la zapata superior de la cámara.",
+        "En la A6400 la pantalla bascula hacia arriba. En cuanto colocas cualquier accesorio encima de la cámara, la zapata tapa por completo la mitad de la pantalla, obligándote a comprar una placa lateral desplazada (rig o cold shoe lateral) para poder verte mientras hablas."
+      ],
+      "callout": {
+        "label": "Detalle que ahorra tomas perdidas",
+        "text": "La Sony ZV-E10 enciende un marco rojo brillante alrededor de la pantalla LCD y un LED rojo frontal cuando está grabando; en la A6400 es mucho más fácil olvidar pulsar el botón Rec."
+      }
+    },
+    {
+      "id": "calor-y-bateria-grabaciones-largas",
+      "heading": "Comportamiento térmico y batería NP-FW50 en episodios de 2 horas",
+      "level": 2,
+      "paragraphs": [
+        "Tanto la A6400 como la ZV-E10 utilizan la batería compacta NP-FW50, que apenas ofrece entre 65 y 80 minutos de grabación continua en 4K. Para cualquier entrevista larga, en ambas cámaras es obligatorio usar una batería falsa (dummy battery) o alimentación USB directa.",
+        "Respecto al calor, ningún cuerpo APS-C pequeño es inmune en verano si grabas en 4K 30p dentro de una habitación sin aire acondicionado, pero la carcasa de aleación de magnesio de la A6400 disipa algo mejor el calor que el plástico de la ZV-E10. En ambos modelos conviene entrar al menú, ajustar Temperatura de apagado automático en Alto y separar la pantalla LCD del cuerpo para que respire la parte trasera."
+      ]
+    },
+    {
+      "id": "conectividad-hdmi-usbc-y-audio",
+      "heading": "Micro HDMI, USB-C y monitorización de audio",
+      "level": 2,
+      "paragraphs": [
+        "Si vas a conectar la cámara a un ordenador o a un mezclador ATEM Mini mediante capturadora HDMI, ambas cámaras ofrecen salida Micro HDMI limpia (sin menús ni iconos en pantalla). Sin embargo, la ZV-E10 suma un puerto USB-C moderno que permite usarla directamente como webcam sin capturadora (a 720p/1080p) y alimentar la cámara por Power Delivery.",
+        "Además, la ZV-E10 integra conector de auriculares de 3,5 mm para comprobar que el audio de referencia o el receptor inalámbrico no entra saturado; la A6400 carece de salida de auriculares."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Veredicto de compra: cuál elegir para tu setup",
+    "paragraphs": [
+      "Compra la Sony ZV-E10 si tu objetivo principal es montar un estudio de videopodcast, YouTube o formación online. Es más barata, más práctica para grabarte sin ayuda gracias a la pantalla lateral y te deja unos 200 euros libres para invertir en un objetivo fijo luminoso (como el Sigma 16mm f/1.4 o el Sony 11mm f/1.8) que mejorará tu imagen diez veces más que cualquier diferencia entre cuerpos.",
+      "Elige la Sony Alpha A6400 únicamente si también eres fotógrafo de viajes o eventos y necesitas el visor electrónico OLED, la construcción sellada de magnesio bajo lluvia o polvo, o si ya la tienes en casa como cámara principal."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Se calientan mucho la A6400 o la ZV-E10 grabando un podcast de 1 hora en 4K?",
+      "answer": "En habitaciones a 20–24 °C, con la pantalla separada del cuerpo y el ajuste de temperatura de apagado en 'Alto', ambas suelen superar la hora de grabación 4K sin apagarse, especialmente si grabas a 24 fps."
+    },
+    {
+      "question": "¿Merece la pena el objetivo kit 16-50 mm para videopodcast?",
+      "answer": "Sirve para empezar con buena luz, pero en interiores suele obligar a subir el ISO y no desenfoca mucho el fondo. En cuanto puedas, cámbialo por un fijo luminoso f/1.4 o f/1.8 como el Sigma 16mm o el Sigma 23mm."
+    },
+    {
+      "question": "¿Puedo usar la Sony ZV-E10 sin capturadora HDMI en OBS?",
+      "answer": "Sí, por cable USB-C funciona como webcam directa plug-and-play, aunque la máxima nitidez y fluidez 4K se obtiene sacando la señal por Micro HDMI a una capturadora como la Elgato Cam Link 4K."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-camaras-videopodcast-4k",
+    "mejores-webcams-4k-podcast-streaming",
+    "mejores-capturadoras-video-hdmi-videopodcast",
+    "como-configurar-obs-studio-videopodcast",
+    "mejores-microfonos-podcast",
+    "mejores-microfonos-inalambricos-solapa-podcast"
+  ]
+}

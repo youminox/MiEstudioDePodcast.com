@@ -1,0 +1,216 @@
+{
+  "id": 245,
+  "slug": "sony-zv-e10-vs-sony-zv-e10-ii",
+  "type": "transactional",
+  "transactionalSubtype": "vs-comparison",
+  "cluster": "camaras-capturadoras-videopodcast",
+  "title": "Sony ZV-E10 vs Sony ZV-E10 II: ¿Cuál Comprar para Estudio?",
+  "metaDescription": "Analizamos si merece la pena el salto a 4K60 10-bit y batería NP-FZ100 de la ZV-E10 II o comprar dos ZV-E10 clásicas para multicámara.",
+  "primaryKeyword": "sony zv e10 vs sony zv e10 ii",
+  "secondaryKeywords": [
+    "sony zv e10 vs sony zv e10 ii amazon",
+    "sony zv e10 vs sony zv e10 ii espana",
+    "sony zv e10 vs sony zv e10 ii precio",
+    "camaras capturadoras videopodcast"
+  ],
+  "searchIntentSummary": "Intención comercial (vs-comparison) orientada a comparar y elegir Sony ZV-E10, Sony ZV-E10 II en Amazon.",
+  "amazonBrandsModels": [
+    "Sony ZV-E10",
+    "Sony ZV-E10 II"
+  ],
+  "gearSpecBadge": {
+    "category": "Comparativa Cámaras Mirrorless APS-C",
+    "connectivity": "USB-C Streaming (UVC) · Micro-HDMI limpio · Entrada Mic 3,5 mm",
+    "gainOrResolution": "ZV-E10: 4K30 8-bit · ZV-E10 II: 4K60 10-bit 4:2:2",
+    "idealRoom": "Estudios de videopodcast fijos en 4K o setups multicámara",
+    "keyAlert": "La ZV-E10 II elimina el obturador mecánico (solo electrónico) y cuesta ~400 € más"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-29",
+  "publishedAt": "2027-03-29",
+  "updatedAt": "2027-03-29",
+  "readTime": "7 min de lectura",
+  "wordCount": 1431,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para un estudio fijo de videopodcast en 4K a 24 o 30 fps con buena iluminación, la Sony ZV-E10 original sigue siendo la compra más inteligente en relación calidad-precio: por lo que cuesta una ZV-E10 II nueva puedes acercarte al coste de dos ZV-E10 clásicas para montar un plano multicámara. Da el salto a la Sony ZV-E10 II únicamente si necesitas grabar en 4K a 60 fps sin recorte fuerte, color de 10 bits 4:2:2 para etalonaje avanzado, menú táctil moderno o la gran autonomía de la batería NP-FZ100.",
+  "comparisonTable": {
+    "caption": "Sony ZV-E10 frente a Sony ZV-E10 II: diferencias clave en videopodcast",
+    "headers": [
+      "Especificación",
+      "Sony ZV-E10 (Mark I)",
+      "Sony ZV-E10 II (Mark II)"
+    ],
+    "rows": [
+      [
+        "Sensor APS-C",
+        "24,2 MP Exmor CMOS",
+        "26 MP Exmor R BSI (como FX30 / a6700)"
+      ],
+      [
+        "Vídeo 4K máximo",
+        "4K hasta 30 fps (8-bit 4:2:0)",
+        "4K hasta 60 fps (10-bit 4:2:2, recorte 1.1x)"
+      ],
+      [
+        "Rolling shutter en 4K",
+        "Alto (~32 ms)",
+        "Muy reducido (~15 ms)"
+      ],
+      [
+        "Batería",
+        "NP-FW50 (pequeña, ~80 min vídeo)",
+        "NP-FZ100 (grande, ~130–160 min vídeo)"
+      ],
+      [
+        "Streaming directo USB-C",
+        "720p30",
+        "Hasta 4K30 / 1080p60 por USB-C UVC"
+      ],
+      [
+        "Obturador mecánico",
+        "Sí (híbrida foto/vídeo)",
+        "No (solo electrónico)"
+      ],
+      [
+        "Precio aproximado (solo cuerpo)",
+        "620 € – 700 €",
+        "1.000 € – 1.100 €"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Sony ZV-E10",
+      "badge": "Mejor Relación Calidad-Precio",
+      "bestFor": "Estudios de videopodcast que graban a 4K24/30 fps con alimentación continua por USB-C y priorizan invertir en ópticas o segunda cámara.",
+      "category": "Cámara Mirrorless APS-C",
+      "connectivity": "USB-C, Micro-HDMI, Mic 3,5 mm, Auriculares, Wi-Fi",
+      "keySpecHighlight": "4K30 oversampled 6K · Montura Sony E · ~650 €",
+      "priceRange": "620 € – 700 €",
+      "keySpecs": [
+        "Sensor APS-C de 24,2 MP con sobremuestreo desde 6K en 4K24p",
+        "Enfoque automático híbrido al ojo en tiempo real muy fiable",
+        "Pantalla abatible lateral y luz tally frontal de grabación",
+        "Compatible con todo el catálogo de objetivos Sony E (Sigma 16mm f/1.4, etc.)"
+      ],
+      "pros": [
+        "Mucho más económica: deja presupuesto para una lente luminosa f/1.4 o capturadora",
+        "La calidad de imagen en 4K24p estático sobre trípode es prácticamente idéntica al ojo normal"
+      ],
+      "cons": [
+        "Batería NP-FW50 pequeña (conviene usar batería falsa dummy para sesiones largas)",
+        "Menú antiguo de Sony sin control táctil y rolling shutter marcado al mover la cámara"
+      ],
+      "analysis": "La primera Sony ZV-E10 sigue dominando miles de estudios de YouTube y videopodcast por una razón matemática simple: en un plano fijo sentado frente al micrófono no necesitas 4K a 60 fps ni cámara lenta. Su 4K a 24 o 25 fps sobremuestreado desde 6K ofrece una nitidez espectacular en cuanto le montas un objetivo fijo luminoso como el Sigma 16mm o 30mm f/1.4. Con una batería falsa USB-C o alimentación continua de red y temperatura de apagado automático configurada en 'Alto', graba episodios de dos horas sin pestañear.",
+      "queryES": "Sony ZV-E10 camara mirrorless",
+      "queryUS": "Sony ZV-E10 mirrorless camera"
+    },
+    {
+      "name": "Sony ZV-E10 II",
+      "badge": "Salto Pro 10-bit y 4K60",
+      "bestFor": "Creadores que graban a 4K60, usan perfiles S-Log3 de 10 bits, hacen directos 4K por USB-C o quieren batería NP-FZ100.",
+      "category": "Cámara Mirrorless APS-C 10-bit",
+      "connectivity": "USB-C (streaming 4K30), Micro-HDMI, Mic 3,5 mm, Auriculares, Wi-Fi 5 GHz",
+      "keySpecHighlight": "4K60 10-bit 4:2:2 · Sensor FX30 · Batería NP-FZ100",
+      "priceRange": "1.000 € – 1.100 €",
+      "keySpecs": [
+        "Sensor retroiluminado de 26 MP con procesador BIONZ XR de última generación",
+        "Grabación interna 4K hasta 60 fps en 10 bits 4:2:2 (S-Log3 y S-Cinetone)",
+        "Batería NP-FZ100 de alta capacidad compartida con la gama Alpha profesional",
+        "Streaming directo por USB-C en 4K30 o 1080p60 sin capturadora HDMI",
+        "Menú táctil vertical y horizontal con interfaz moderna y lector de tarjetas UHS-II"
+      ],
+      "pros": [
+        "Color de 10 bits y perfil S-Cinetone directo de cámara con tonos de piel superiores",
+        "Batería NP-FZ100 aguanta más de dos horas de grabación sin batería falsa",
+        "Streaming USB-C en 1080p60/4K30 sin necesidad de Elgato Cam Link"
+      ],
+      "cons": [
+        "Precio notablemente más alto (~400 € extra frente a la Mark I)",
+        "Sin obturador mecánico: poco recomendable si también quieres hacer fotografía con flash"
+      ],
+      "analysis": "La Sony ZV-E10 II hereda el corazón de la Sony FX30 y la a6700, resolviendo de golpe las cuatro quejas históricas de la primera versión: cambia la batería diminuta por la enorme NP-FZ100, actualiza el menú táctil, reduce a la mitad el efecto gelatina (rolling shutter) y desbloquea grabación 4K a 60 fps en 10 bits 4:2:2. Además, si haces videopodcasts en directo por OBS o StreamYard, su puerto USB-C entrega señal 1080p60 o 4K30 limpia sin gastar 120 euros en una capturadora HDMI.",
+      "queryES": "Sony ZV-E10 II camara mirrorless",
+      "queryUS": "Sony ZV-E10 II mirrorless camera"
+    }
+  ],
+  "sections": [
+    {
+      "id": "calidad-de-imagen-8-bit-vs-10-bit",
+      "heading": "8 bits frente a 10 bits y S-Cinetone: ¿se nota en un videopodcast?",
+      "level": 2,
+      "paragraphs": [
+        "Si iluminas bien tu set con un foco LED continuo y grabas en perfil estándar o Creativo, la diferencia de nitidez entre la Sony ZV-E10 y la ZV-E10 II en 4K a 24 o 25 fps es mínima. Sin embargo, cuando intentas corregir exposición o aplicar LUTs cinematográficos en DaVinci Resolve, el archivo de 8 bits de la ZV-E10 original se rompe antes en degradados de pared o sombras.",
+        "La ZV-E10 II trabaja en 10 bits 4:2:2 e incorpora S-Cinetone de serie, el perfil de color de las cámaras de cine Sony. Permite obtener tonos de piel naturales al instante sin dedicar horas a corregir color y aguanta ajustes agresivos si tu estudio combina luces LED RGB de fondo con luz de ventana."
+      ],
+      "callout": {
+        "label": "Factor temperatura en grabaciones largas",
+        "text": "En ambos modelos debes entrar al menú, ir a 'Temp. apagado auto' y cambiarla de Estándar a Alto. Con la pantalla abierta hacia fuera, tanto la Mark I como la Mark II graban episodios de más de 90 minutos sin sobrecalentarse en interiores."
+      }
+    },
+    {
+      "id": "bateria-np-fz100-y-streaming-usb-c",
+      "heading": "Batería NP-FZ100 y streaming directo por USB-C sin capturadora",
+      "level": 2,
+      "paragraphs": [
+        "La autonomía es la mejora práctica más agradecida de la ZV-E10 II. La batería NP-FW50 de la primera generación obliga en estudio a comprar un adaptador de corriente (batería falsa) o cambiar pila cada hora de charla. La NP-FZ100 de la Mark II supera las dos horas continuas con una sola carga.",
+        "El segundo ahorro oculto está en el puerto USB-C: la ZV-E10 original solo transmite 720p30 por USB, obligándote a comprar una capturadora HDMI tipo Elgato Cam Link 4K si quieres meterla en OBS o Riverside. La ZV-E10 II transmite vídeo 1080p60 o 4K30 directamente por el cable USB-C, ahorrándote unos 100 euros de capturadora."
+      ]
+    },
+    {
+      "id": "el-dilema-del-presupuesto-multicamara",
+      "heading": "El dilema del presupuesto: una ZV-E10 II o dos ZV-E10 clásicas",
+      "level": 2,
+      "paragraphs": [
+        "En un videopodcast de dos personas, el dinamismo del montaje lo da el cambio de plano entre el anfitrión y el invitado, no tener 4K a 60 fps. Por unos 1.100 euros (el coste de una sola ZV-E10 II con óptica kit), puedes plantear dos cámaras Sony ZV-E10 originales de oferta o combinar una ZV-E10 con una lente Sigma 16mm f/1.4 que transforma por completo la profundidad de campo.",
+        "Recuerda que el cuerpo de cámara importa menos que la óptica y la luz: una ZV-E10 original con un objetivo f/1.4 y un foco Amaran con softbox se verá infinitamente más profesional que una ZV-E10 II con el objetivo kit 16-50 mm a oscuras."
+      ],
+      "bullets": [
+        "La ZV-E10 II no tiene obturador mecánico: si haces fotos con flash de estudio, quédate con la Mark I.",
+        "La ZV-E10 original conserva el jack de entrada de micro y salida de auriculares, igual que la II."
+      ]
+    },
+    {
+      "id": "enfoque-al-ojo-y-microfono-en-estudio",
+      "heading": "Enfoque automático al ojo, modo Product Showcase y rolling shutter",
+      "level": 2,
+      "paragraphs": [
+        "Ambas cámaras clavan el enfoque al ojo incluso con diafragmas muy abiertos a f/1.4, manteniendo la nitidez aunque te inclines hacia delante para hablar al micrófono. La ZV-E10 II añade reconocimiento de sujetos más rápido heredado de la a6700 y reduce a la mitad la distorsión por rolling shutter (~15 ms frente a ~32 ms) si mueves la cámara en mano.",
+        "Si enseñas productos o libros a cámara en tu videopodcast, el botón de Exhibición de Productos (Product Showcase) sigue presente en ambas generaciones para cambiar el foco de tu cara al objeto en menos de un segundo sin taparte los ojos."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Guía de compra: qué Sony ZV-E10 encaja con tu estudio",
+    "paragraphs": [
+      "Elige la Sony ZV-E10 (Mark I) si montas un estudio de podcast fijo a 24, 25 o 30 fps, si estás armando un set multicámara de dos o tres ángulos con presupuesto controlado, o si prefieres invertir la diferencia de 400 euros en un buen objetivo fijo f/1.4 y un foco LED con difusor.",
+      "Elige la Sony ZV-E10 II si haces directos en 1080p60 o 4K por USB-C sin capturadora, si grabas clips verticales en 4K60 para Reels/TikTok con cámara lenta suave, si editas color en 10 bits o si ya tienes baterías NP-FZ100 de otras cámaras Sony Alpha."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Sirven los mismos objetivos para la Sony ZV-E10 y la ZV-E10 II?",
+      "answer": "Sí, ambas utilizan exactamente la misma montura Sony E APS-C. Cualquier objetivo Sony, Sigma o Tamron para montura E funciona en los dos modelos sin adaptadores."
+    },
+    {
+      "question": "¿Cuál se calienta menos grabando un podcast de dos horas en 4K?",
+      "answer": "Con el ajuste de temperatura en 'Alto' y la pantalla abatible separada del cuerpo, ambas aguantan bien a 4K24/25p en salas a 22 °C. En 4K60p continuos la ZV-E10 II sí puede limitar el tiempo si la sala es calurosa."
+    },
+    {
+      "question": "¿Puedo usar la batería de la ZV-E10 en la ZV-E10 II?",
+      "answer": "No. La ZV-E10 usa baterías pequeñas NP-FW50, mientras que la ZV-E10 II utiliza las baterías grandes NP-FZ100."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-camaras-videopodcast-4k",
+    "mejores-webcams-4k-podcast-streaming",
+    "mejores-capturadoras-video-hdmi-videopodcast",
+    "como-configurar-obs-studio-videopodcast",
+    "mejores-microfonos-podcast",
+    "mejores-microfonos-inalambricos-solapa-podcast"
+  ]
+}

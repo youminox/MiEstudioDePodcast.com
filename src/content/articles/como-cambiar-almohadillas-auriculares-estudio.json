@@ -1,0 +1,199 @@
+{
+  "id": 236,
+  "slug": "como-cambiar-almohadillas-auriculares-estudio",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "auriculares-monitorizacion",
+  "title": "Cómo Cambiar Almohadillas en Auriculares y su Impacto Acústico",
+  "metaDescription": "Diferencias entre piel sintética (máximo aislamiento) y terciopelo (comodidad transpirable) y cómo afectan al sellado y respuesta de graves.",
+  "primaryKeyword": "como cambiar almohadillas auriculares estudio sonido",
+  "secondaryKeywords": [
+    "como cambiar almohadillas auriculares estudio sonido guia",
+    "como cambiar almohadillas auriculares estudio sonido estudio podcast",
+    "auriculares monitorizacion"
+  ],
+  "searchIntentSummary": "Intención educativa y técnica paso a paso para resolver: como cambiar almohadillas auriculares estudio sonido.",
+  "amazonBrandsModels": [],
+  "gearSpecBadge": {
+    "category": "Mantenimiento y Acústica de Auriculares",
+    "connectivity": "Compatible con copas circulares y ovaladas de estudio",
+    "gainOrResolution": "Piel sintética: +3 a +5 dB aislamiento · Terciopelo: más ventilación",
+    "idealRoom": "Monitorización en grabación (cerrados) o edición prolongada",
+    "keyAlert": "Pasar de piel a terciopelo en auriculares cerrados reduce el subgrave y aumenta la fuga al micro"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-24",
+  "publishedAt": "2027-03-24",
+  "updatedAt": "2027-03-24",
+  "readTime": "6 min de lectura",
+  "wordCount": 1246,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Cambiar las almohadillas de tus auriculares de estudio requiere retirar la pestaña de la ranura perimetral (o girar el anillo de bayoneta en modelos como el Røde NTH-100) y encajar el recambio sin forzar la espuma interior. El material que elijas modifica el sonido: la piel sintética (pleather) sella mejor los graves y bloquea el retorno hacia el micrófono, mientras que el terciopelo (velour) transpira más y suaviza la presión en sesiones largas de edición.",
+  "comparisonTable": {
+    "caption": "Impacto acústico y ergonómico según el material de la almohadilla",
+    "headers": [
+      "Material",
+      "Aislamiento (bleed al micro)",
+      "Respuesta en graves",
+      "Transpiración / Calor",
+      "Uso ideal en podcast"
+    ],
+    "rows": [
+      [
+        "Piel sintética (Pleather / Proteica)",
+        "Alto (sellado hermético)",
+        "Graves llenos y definidos",
+        "Baja (da calor tras 1 hora)",
+        "Grabación frente a micrófonos sensibles"
+      ],
+      [
+        "Terciopelo (Velour)",
+        "Medio (deja pasar algo de sonido)",
+        "Ligera caída en subgraves",
+        "Alta (muy transpirable)",
+        "Edición, mezcla y jornadas de 4+ horas"
+      ],
+      [
+        "Híbrida (piel lateral + tela superior)",
+        "Medio-Alto",
+        "Equilibrada",
+        "Media-Alta",
+        "Equilibrio entre grabación y comodidad"
+      ],
+      [
+        "Almohadilla vieja y aplastada",
+        "Bajo (pierde sellado)",
+        "Agudos punzantes / menos cuerpo",
+        "Se agrieta y suelta restos",
+        "Sustituir cada 12–24 meses de uso diario"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Beyerdynamic EDT 770 V (Terciopelo)",
+      "badge": "Recambio Original Terciopelo",
+      "bestFor": "Propietarios de Beyerdynamic DT 770 Pro que quieren recuperar el tacto y la respuesta acústica original de fábrica.",
+      "category": "Almohadillas de Repuesto Originales",
+      "connectivity": "Encaje por pestaña circular de 100 mm",
+      "keySpecHighlight": "Terciopelo gris/negro + discos de espuma acústica",
+      "priceRange": "24 € – 32 €",
+      "keySpecs": [
+        "Juego oficial de dos almohadillas de terciopelo transpirable para DT 770 Pro y DT 770 M",
+        "Incluye los dos discos finos de espuma protectora frente al transductor",
+        "Diseñadas con la densidad exacta de poro abierto que calibra los 770 Pro"
+      ],
+      "pros": [
+        "Mantiene intacta la curva de respuesta original sin inflar medios-bajos",
+        "Extremadamente cómodas durante horas de edición sin sudor"
+      ],
+      "cons": [
+        "El montaje en la ranura de los Beyerdynamic requiere paciencia en los últimos milímetros"
+      ],
+      "analysis": "En auriculares como los DT 770 Pro, el grosor y la porosidad del terciopelo forman parte del diseño acústico. Usar el recambio oficial EDT 770 V devuelve al instante la separación estéreo y el confort perdido cuando la espuma vieja se aplana.",
+      "queryES": "Beyerdynamic EDT 770 V almohadillas repuesto",
+      "queryUS": "Beyerdynamic EDT 770 V velour ear pads"
+    },
+    {
+      "name": "Brainwavz Almohadillas Piel Proteica Ovaladas",
+      "badge": "Mejora Ergonómica Universal",
+      "bestFor": "Usuarios de Audio-Technica ATH-M50x, M40x o Sony MDR-7506 que buscan mayor profundidad y espuma viscoelástica.",
+      "category": "Almohadillas Memory Foam",
+      "connectivity": "Pestaña universal ovalada",
+      "keySpecHighlight": "Espuma viscoelástica gruesa · Piel proteica suave",
+      "priceRange": "20 € – 28 €",
+      "keySpecs": [
+        "Relleno de espuma viscoelástica de alta densidad que se adapta a la forma de la oreja",
+        "Mayor profundidad interna para que el pabellón auricular no toque el altavoz",
+        "Compatibles con Audio-Technica ATH-M50x/M40x, Shure SRH440/840 y HyperX"
+      ],
+      "pros": [
+        "Alivia la presión de auriculares estrechos de serie como los ATH-M40x",
+        "Mantiene un excelente sellado pasivo para evitar fugas hacia el micrófono"
+      ],
+      "cons": [
+        "Al alejar un poco el driver del oído, puede suavizar ligeramente los medios-altos"
+      ],
+      "analysis": "Cuando las almohadillas finas de serie se cuartean y empiezan a dejar virutas negras en el estudio, unas Brainwavz de piel proteica con espuma viscoelástica no solo rejuvenecen el auricular sino que suelen superar en comodidad al repuesto original.",
+      "queryES": "Brainwavz almohadillas piel proteica ATH M50x",
+      "queryUS": "Brainwavz protein leather earpads ATH M50x"
+    }
+  ],
+  "sections": [
+    {
+      "id": "cuando-toca-cambiar-almohadillas",
+      "heading": "Señales de que tus almohadillas están arruinando tu monitorización",
+      "level": 2,
+      "paragraphs": [
+        "Las almohadillas no son un accesorio meramente estético: son la cámara acústica que sella el altavoz contra tu cabeza. Con el sudor y el uso diario, la espuma interna pierde elasticidad y se aplasta, acercando el transductor al oído más de lo previsto por el fabricante.",
+        "Cuando esto ocurre, oirás un aumento artificial de los agudos (la voz suena más áspera o sibilante), pérdida de cuerpo en graves y menor aislamiento frente al exterior. Si la piel sintética empieza a pelarse o la espuma cede al tocarla sin recuperar su forma, ha llegado el momento de sustituirlas."
+      ]
+    },
+    {
+      "id": "piel-sintetica-vs-terciopelo",
+      "heading": "Piel sintética vs terciopelo: cómo cambia el sonido y el aislamiento",
+      "level": 2,
+      "paragraphs": [
+        "La piel sintética (pleather o piel proteica) crea un cierre prácticamente hermético alrededor de la oreja. Esto refuerza la respuesta de subgraves y evita que la claqueta del episodio o la voz del invitado remoto se cuelen por el micrófono (bleed). Es el material obligatorio si grabas con micrófonos de condensador o subes mucho el volumen de retorno.",
+        "El terciopelo (velour) deja circular el aire, reduciendo el calor y la fatiga en sesiones largas de montaje. A cambio, deja escapar entre 3 y 5 dB más de sonido hacia fuera y suele atenuar ligeramente los graves más profundos. Por eso los fabricantes calibran cada modelo pensando en un material concreto: si cambias de piel a terciopelo en unos ATH-M50x, notarás un sonido más ligero y menos contundente abajo."
+      ],
+      "callout": {
+        "label": "Precaución acústica",
+        "text": "Si editas y ecualizas tus episodios con auriculares, no cambies de tipo de material sin reevaluar tus referencias: unas almohadillas mucho más gruesas alejan el driver y cambian la percepción de graves y agudos."
+      }
+    },
+    {
+      "id": "paso-a-paso-como-cambiarlas",
+      "heading": "Cómo cambiar las almohadillas paso a paso sin romper la pestaña",
+      "level": 2,
+      "paragraphs": [
+        "1. Identifica el sistema de anclaje de tu modelo. La mayoría de auriculares de estudio (Audio-Technica, Sony, Beyerdynamic, Shure) usan una pestaña de vinilo metida en una ranura perimetral; otros modernos como el Røde NTH-100 giran un cuarto de vuelta mediante bayoneta.",
+        "2. Retira la almohadilla vieja tirando con suavidad desde un lateral hasta sacar la pestaña de la guía. Aprovecha para limpiar el polvo de la rejilla y comprobar si los discos de espuma finos que cubren el driver están intactos (cámbialos también si vienen con el recambio).",
+        "3. Para colocar la nueva, introduce primero un borde de la pestaña en la ranura y sujétalo con el pulgar izquierdo mientras vas metiendo el resto del perímetro con la otra mano, o girando la almohadilla poco a poco si tiene muesca de entrada (como en los Beyerdynamic DT 770 Pro). Si la pestaña queda muy tensa, caliéntala unos segundos entre las manos antes de montarla."
+      ],
+      "bullets": [
+        "Nunca uses destornilladores metálicos ni cuchillas para hacer palanca: podrías perforar la membrana del driver.",
+        "Limpia el terciopelo cada pocos meses con agua tibia y jabón neutro, dejándolo secar 24 horas al aire."
+      ]
+    },
+    {
+      "id": "profundidad-angulo-y-discos-de-espuma",
+      "heading": "Profundidad de copa, almohadillas anguladas y discos protectores internos",
+      "level": 2,
+      "paragraphs": [
+        "Más allá del material exterior, la geometría de la almohadilla altera la respuesta acústica casi tanto como una ecualización. Pasar a unas almohadillas más profundas o gruesas aumenta el volumen de aire entre el altavoz y el tímpano: eso suele ampliar ligeramente la sensación de escena estéreo, pero también puede suavizar los medios-altos y exigir algo más de volumen en la interfaz.",
+        "Las almohadillas anguladas (más gruesas en la parte trasera que en la delantera) orientan el transductor hacia el canal auditivo siguiendo la anatomía natural de la oreja, mejorando la comodidad en modelos planos como los Sony MDR-7506 o ATH-M40x. Por último, no olvides el disco fino de espuma o fieltro que cubre el altavoz: además de frenar polvo y pelos que provocarían zumbidos en graves, actúa como filtro acústico calibrado para domar picos agudos entre 6 y 10 kHz."
+      ],
+      "callout": {
+        "label": "Comprueba la simetría al montar",
+        "text": "Tras cambiar las almohadillas, asegúrate de que ambas copas tienen exactamente la misma orientación y que toda la pestaña ha encajado sin dobleces; una pequeña fuga en un solo lado desplaza el centro estéreo al editar voces."
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo lavar las almohadillas de terciopelo en lugar de comprar unas nuevas?",
+      "answer": "Sí, si la espuma interior aún conserva su firmeza. Retíralas, lávalas a mano en agua tibia con unas gotas de jabón suave, aclara bien y déjalas secar completamente sobre una toalla antes de volver a montarlas."
+    },
+    {
+      "question": "¿Por qué las almohadillas baratas genéricas empeoran el sonido?",
+      "answer": "Porque suelen usar espumas demasiado blandas que colapsan o telas demasiado cerradas que tapan las frecuencias medias, provocando un sonido encajonado y pérdida de claridad vocal."
+    },
+    {
+      "question": "¿Cada cuánto tiempo conviene cambiar las almohadillas en un estudio diario?",
+      "answer": "Con un uso de 2 a 4 horas diarias, lo habitual es sustituir las de piel sintética cada 12 a 18 meses y las de terciopelo cada 18 a 24 meses."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-auriculares-estudio-podcast",
+    "audio-technica-ath-m50x",
+    "beyerdynamic-dt-770-pro",
+    "audio-technica-ath-m50x-vs-beyerdynamic-dt-770-pro",
+    "mejores-microfonos-podcast",
+    "mejores-microfonos-inalambricos-solapa-podcast"
+  ]
+}

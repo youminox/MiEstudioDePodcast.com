@@ -1,0 +1,300 @@
+{
+  "id": 105,
+  "slug": "microfonos-consolas-rode-podcast",
+  "type": "transactional",
+  "transactionalSubtype": "brand",
+  "cluster": "microfonos-podcast",
+  "title": "Mejores Micrófonos y Consolas Røde para Podcast: Guía",
+  "metaDescription": "Comparamos toda la gama Røde en Amazon: PodMic, PodMic USB, NT1 5ª Gen, Wireless PRO, RødeCaster Pro II, Duo y brazo PSA1+.",
+  "primaryKeyword": "mejores productos rode para podcast",
+  "secondaryKeywords": [
+    "mejores productos rode para podcast amazon",
+    "mejores productos rode para podcast espana",
+    "mejores productos rode para podcast precio",
+    "microfonos podcast"
+  ],
+  "searchIntentSummary": "Intención comercial (brand) orientada a comparar y elegir Røde PodMic USB, RødeCaster Pro II, RødeCaster Duo en Amazon.",
+  "amazonBrandsModels": [
+    "Røde PodMic USB",
+    "RødeCaster Pro II",
+    "RødeCaster Duo",
+    "Røde Wireless PRO",
+    "Røde NT1 5th Gen",
+    "Røde PSA1+"
+  ],
+  "gearSpecBadge": {
+    "category": "Ecosistema Completo Røde para Podcast",
+    "connectivity": "XLR · USB-C · Bluetooth · Inalámbrico 2,4 GHz",
+    "gainOrResolution": "Previos Revolution hasta 76 dB · 32-bit float",
+    "idealRoom": "Desde escritorios individuales hasta estudios de 4 locutores",
+    "keyAlert": "El PodMic XLR clásico necesita al menos 60 dB de ganancia en la interfaz"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-18",
+  "publishedAt": "2027-01-18",
+  "updatedAt": "2027-01-18",
+  "readTime": "9 min de lectura",
+  "wordCount": 1786,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El catálogo de Røde domina el podcasting porque sus micrófonos, consolas y brazos funcionan como un ecosistema integrado sin necesidad de hardware externo. Para empezar con un solo equipo en casa, el Røde PodMic USB ofrece doble salida XLR/USB-C con DSP; si montas un estudio de dos a cuatro voces con grabación autónoma en microSD, la RødeCaster Duo y la RødeCaster Pro II integran previos Revolution de 76 dB y procesamiento APHEX.",
+  "comparisonTable": {
+    "caption": "Comparativa de los principales productos Røde para podcast disponibles en Amazon",
+    "headers": [
+      "Modelo Røde",
+      "Categoría",
+      "Conectividad principal",
+      "Ganancia / Dato clave",
+      "Uso recomendado"
+    ],
+    "rows": [
+      [
+        "Røde PodMic USB",
+        "Micrófono dinámico",
+        "USB-C + XLR",
+        "Previo Revolution + DSP APHEX",
+        "Creadores en solitario o videopodcast"
+      ],
+      [
+        "RødeCaster Duo",
+        "Consola todo en uno",
+        "2x XLR + 2x USB-C + Bluetooth",
+        "76 dB ganancia · microSD multipista",
+        "Estudios de 1–2 voces con invitados remotos"
+      ],
+      [
+        "RødeCaster Pro II",
+        "Consola todo en uno",
+        "4x XLR + 2x USB-C + Bluetooth",
+        "76 dB ganancia · 6 faders físicos",
+        "Mesas de 3–4 locutores y radio profesional"
+      ],
+      [
+        "Røde Wireless PRO",
+        "Sistema inalámbrico",
+        "2 TX + 1 RX (USB-C / 3,5 mm)",
+        "32-bit float interno + Timecode",
+        "Entrevistas en exteriores y videopodcast móvil"
+      ],
+      [
+        "Røde NT1 5th Gen",
+        "Micrófono condensador",
+        "XLR (+48V) + USB-C",
+        "4 dBA ruido propio · 32-bit float USB",
+        "Locución, audiolibros y salas tratadas"
+      ],
+      [
+        "Røde PSA1+",
+        "Brazo articulado",
+        "Abrazadera de escritorio / empotrado",
+        "Soporta 94 g a 1,2 kg en silencio",
+        "Sujetar PodMic, SM7B o NT1 sin vibraciones"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Røde PodMic USB",
+      "badge": "Mejor Micrófono Versátil",
+      "bestFor": "Podcasters que graban en ordenador por USB-C hoy y quieren compatibilidad XLR profesional mañana.",
+      "category": "Micrófono Dinámico Híbrido",
+      "connectivity": "USB-C, XLR y salida auriculares 3,5 mm",
+      "keySpecHighlight": "USB-C + XLR · Procesado APHEX integrado",
+      "priceRange": "195 € – 225 €",
+      "keySpecs": [
+        "Cápsula dinámica de neodimio cardioide optimizada para voz hablada",
+        "Previo Revolution integrado en modo USB-C con conversión de 24 bits / 48 kHz",
+        "Procesamiento DSP interno mediante Røde Central (compresor, filtro paso alto, Aural Exciter)",
+        "Incluye filtro antipop externo WS14 a medida además del pop shield interno"
+      ],
+      "pros": [
+        "Suena listo para publicar sin interfaz de audio externa por USB-C",
+        "Construcción íntegra en acero con acabado mate ideal para cámara",
+        "Monitorización directa sin latencia desde el propio micrófono"
+      ],
+      "cons": [
+        "En modo XLR sigue necesitando una interfaz con buena ganancia (60 dB o más)",
+        "Su peso de 900 gramos dobla brazos articulados baratos"
+      ],
+      "analysis": "Frente al PodMic original solo XLR (que exigía comprar interfaz y muchas veces un amplificador en línea si tu interfaz era modesta), el PodMic USB resuelve ambas etapas de crecimiento. Por USB-C ofrece un previo sorprendentemente silencioso y la suite APHEX para dar cuerpo de emisora en tiempo real. Cuando amplíes el estudio a una mesa de dos o cuatro personas, simplemente conectas el cable XLR y mantienes exactamente la misma estética y firma vocal.",
+      "queryES": "Rode PodMic USB",
+      "queryUS": "Rode PodMic USB dynamic broadcast microphone"
+    },
+    {
+      "name": "RødeCaster Duo",
+      "badge": "Mejor Consola Compacta",
+      "bestFor": "Estudios de una o dos personas que buscan estudio autónomo sin depender de plugins en el ordenador.",
+      "category": "Consola de Producción de Podcast",
+      "connectivity": "2x Combo XLR/TRS, 2x USB-C, Bluetooth, Receptor Wireless IV",
+      "keySpecHighlight": "76 dB de ganancia · microSD multipista",
+      "priceRange": "480 € – 540 €",
+      "keySpecs": [
+        "Dos previos Revolution de ruido ultrabajo (-131,5 dBV EIN) y +76 dB de ganancia limpia",
+        "Grabación multipista directa en tarjeta microSD o SSD USB-C sin ordenador",
+        "Receptor inalámbrico Serie IV integrado para emparejar Wireless PRO o Wireless GO II sin cables",
+        "Cuatro faders físicos, pantalla táctil de 5,5 pulgadas y seis pads SMART programables"
+      ],
+      "pros": [
+        "Mueve cualquier micrófono dinámico exigente (SM7B, RE20, PodMic) con margen de sobra",
+        "Doble puerto USB-C para conectar dos ordenadores o un PC y un teléfono a la vez",
+        "Empareja transmisores Røde inalámbricos directamente sin receptor en el escritorio"
+      ],
+      "cons": [
+        "Limitada a dos entradas XLR físicas si en el futuro invitas a un tercer locutor presencial"
+      ],
+      "analysis": "La RødeCaster Duo condensa toda la potencia de procesamiento de la Pro II en un chasis mucho más manejable para escritorios domésticos. Su punto fuerte no es solo la ganancia brutal de 76 dB, sino la estabilidad: grabas simultáneamente en microSD y en tu DAW por USB-C, lanzas sintonías desde los pads SMART y atiendes llamadas por Bluetooth con Mix-Minus automático. El receptor inalámbrico integrado es un extra único si alternas entre mesa y entrevistas de pie.",
+      "queryES": "RodeCaster Duo consola podcast",
+      "queryUS": "RodeCaster Duo integrated audio production studio"
+    },
+    {
+      "name": "RødeCaster Pro II",
+      "badge": "Referencia Estudio 4 Voces",
+      "bestFor": "Productoras, mesas redondas de 3–4 personas y creadores que graban directos complejos.",
+      "category": "Consola de Estudio Multipista",
+      "connectivity": "4x Combo XLR/TRS, 2x USB-C, Bluetooth, Wi-Fi/Ethernet",
+      "keySpecHighlight": "4 previos Revolution 76 dB · 8 pads SMART",
+      "priceRange": "650 € – 720 €",
+      "keySpecs": [
+        "Cuatro entradas Neutrik combo con +76 dB de ganancia y alimentación phantom independiente",
+        "Seis faders físicos de recorrido largo más tres canales virtuales configurables",
+        "Cuatro salidas de auriculares independientes de alta potencia en el panel trasero",
+        "Motor de audio cuádruple con efectos APHEX (Big Bottom, Aural Exciter, Compellor)"
+      ],
+      "pros": [
+        "Sustituye interfaz, mesa de mezclas, procesadores vocales y sampler en un único equipo",
+        "Permite guardar perfiles personalizados para cada invitado habitual",
+        "Actualizaciones de firmware continuas que añaden funciones por Wi-Fi"
+      ],
+      "cons": [
+        "Ocupa bastante fondo en escritorios estrechos y exige inversión elevada"
+      ],
+      "analysis": "Si tu formato incluye tertulias de tres o cuatro micrófonos presenciales, la RødeCaster Pro II sigue siendo el estándar de la industria. Cada participante dispone de su propio fader, su salida de auriculares y su cadena APHEX individual calibrada para su timbre de voz. Además, el segundo puerto USB-C permite separar el audio de Discord o Zoom del micrófono principal para editar sin pisarse pistas.",
+      "queryES": "RodeCaster Pro II",
+      "queryUS": "RodeCaster Pro II audio production studio"
+    },
+    {
+      "name": "Røde Wireless PRO",
+      "badge": "Mejor Inalámbrico Exteriores",
+      "bestFor": "Entrevistas en la calle, ferias, videopodcast en movimiento y grabación sin cables.",
+      "category": "Sistema Inalámbrico Dual 2,4 GHz",
+      "connectivity": "USB-C, Lightning, TRS 3,5 mm y receptor integrado RødeCaster",
+      "keySpecHighlight": "32-bit float interno · 40 h memoria · Timecode",
+      "priceRange": "370 € – 420 €",
+      "keySpecs": [
+        "Dos transmisores con micrófono integrado y conectores de solapa Lavalier II con rosca de seguridad",
+        "Grabación interna de respaldo en 32-bit float (32 GB por transmisor) imposible de saturar",
+        "Generador de Timecode interno para sincronizar varias cámaras automáticamente",
+        "Estuche de carga inteligente que transfiere archivos por USB-C a alta velocidad"
+      ],
+      "pros": [
+        "Los 32 bits flotantes salvan cualquier grito o risa inesperada en postproducción",
+        "Incluye dos micrófonos Lavalier II, paravientos peludos, imanes y todos los cables en la caja"
+      ],
+      "cons": [
+        "Precio superior al de kits de entrada como el Hollyland Lark M2"
+      ],
+      "analysis": "Para quien graba entrevistas fuera del estudio o videopodcast sin brazos de micro visibles, el Wireless PRO elimina el miedo a cortes inalámbricos o picos de volumen. Aunque pierdas señal entre cámara y transmisor, cada petaca guarda una copia intacta en 32-bit float lista para recuperar en edición.",
+      "queryES": "Rode Wireless PRO microfono inalambrico",
+      "queryUS": "Rode Wireless PRO compact wireless microphone"
+    },
+    {
+      "name": "Røde NT1 5th Gen",
+      "badge": "Mejor Condensador Estudio",
+      "bestFor": "Voces en off, narración, audiolibros y locutores en habitaciones tratadas acústicamente.",
+      "category": "Micrófono de Condensador Gran Diafragma",
+      "connectivity": "XLR (+48V) y USB-C (32-bit float)",
+      "keySpecHighlight": "4 dBA ruido propio · 32-bit float por USB-C",
+      "priceRange": "235 € – 270 €",
+      "keySpecs": [
+        "Cápsula HF6 de 1 pulgada con respuesta de 20 Hz a 20 kHz y sensibilidad de -32 dBV/Pa",
+        "Ruido propio líder en su clase de tan solo 4 dBA",
+        "Salida dual patentada Dual Connect (XLR + USB-C) con conversión hasta 192 kHz y 32-bit float",
+        "Incluye soporte antivibratorio SM6 con antipop metálico y cable XLR de 6 metros"
+      ],
+      "pros": [
+        "Silencio electrónico absoluto combinado con la seguridad de los 32 bits flotantes por USB",
+        "El paquete trae araña y filtro antipop de alta calidad listos para montar"
+      ],
+      "cons": [
+        "Al ser condensador muy sensible, amplifica el eco si tu sala no tiene paneles o cortinas"
+      ],
+      "analysis": "El NT1 de quinta generación moderniza un clásico de estudio añadiendo puerto USB-C y grabación en 32-bit float directamente desde el micrófono. Si cuentas con un espacio silencioso y tratado, entrega una riqueza vocal imposible para un dinámico; si grabas en un salón vacío, mejor quédate con el PodMic USB.",
+      "queryES": "Rode NT1 5th Gen microfono condensador",
+      "queryUS": "Rode NT1 5th Generation condenser microphone"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-se-estructura-gama-rode",
+      "heading": "Cómo se divide el catálogo Røde para podcasters",
+      "level": 2,
+      "paragraphs": [
+        "Røde organiza su catálogo de podcasting alrededor de un concepto claro: eliminar cajas intermedias. Donde antes necesitabas un micrófono, un activador de ganancia, una interfaz, un compresor físico y una grabadora de respaldo, sus gamas actuales concentran esas funciones dentro del propio micrófono (series USB y NT1 5th Gen) o dentro de sus consolas RødeCaster.",
+        "Además, toda la familia moderna comparte el ecosistema de software Røde Central y Røde Unify, lo que permite actualizar firmware, ajustar puertas de ruido o exportar grabaciones internas en pocos clics tanto en macOS y Windows como en iOS y Android."
+      ]
+    },
+    {
+      "id": "podmic-clasico-vs-podmic-usb",
+      "heading": "PodMic clásico vs PodMic USB: cuándo merece la pena pagar la diferencia",
+      "level": 2,
+      "paragraphs": [
+        "El Røde PodMic original ronda los 95–110 euros y sigue siendo un tanque dinámico muy sólido si ya posees una RødeCaster Duo o una interfaz con al menos 65 dB de ganancia. Sin embargo, si lo conectas a una interfaz antigua de 50 dB, te obligará a añadir un preamplificador en línea que cuesta casi lo mismo que la diferencia con el modelo USB.",
+        "El PodMic USB cuesta alrededor del doble, pero incluye previo digital silencioso, salida de auriculares, filtro antipop WS14 de espuma densa y procesamiento APHEX. Para quien empieza desde cero en ordenador, sale más barato y rinde mejor desde el primer día."
+      ]
+    },
+    {
+      "id": "rodecaster-duo-vs-pro-ii",
+      "heading": "RødeCaster Duo vs RødeCaster Pro II: elige por número de voces",
+      "level": 2,
+      "paragraphs": [
+        "A nivel de calidad sonora, previos Revolution y procesamiento APHEX, la RødeCaster Duo y la RødeCaster Pro II son idénticas. No hay recorte de potencia ni de latencia en el modelo pequeño.",
+        "La decisión se reduce a cuántas personas hablan presencialmente alrededor de la mesa: si el 95 % de tus episodios son en solitario, en dúo o con invitados por videollamada/Bluetooth, la Duo ahorra dinero y espacio. Si organizas tertulias de tres o cuatro micrófonos físicos simultáneos, la Pro II es obligatoria."
+      ],
+      "callout": {
+        "label": "Compatibilidad inalámbrica",
+        "text": "Tanto la Duo como la Pro II pueden emparejar transmisores Wireless PRO o Wireless GO II directamente a uno de sus canales sin ocupar las entradas XLR ni usar cables auxiliares."
+      }
+    },
+    {
+      "id": "por-que-importa-el-brazo-psa1-plus",
+      "heading": "El papel crítico del brazo Røde PSA1+ frente a soportes baratos",
+      "level": 2,
+      "paragraphs": [
+        "Un error habitual al comprar un PodMic o un NT1 es montarlo en un brazo de tijera económico de 20 euros con muelles expuestos. Esos muelles transmiten cada golpe en la mesa como un tambor grave y ceden bajo el peso de micrófonos metálicos cercanos al kilo.",
+        "El Røde PSA1+ utiliza muelles internos amortiguados con funda de neopreno silenciosa y paralelogramo de goma. Te permite recolocar el micrófono en plena entrevista sin que el mecanismo chirríe ni caiga por su propio peso."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Guía de compra rápida según tu estudio Røde",
+    "paragraphs": [
+      "Configuración individual en casa (menos de 350 €): combina un Røde PodMic USB con el brazo Røde PSA1+. No necesitas interfaz externa, evitas el eco gracias a la cápsula dinámica y tienes sonido procesado listo para Spotify o YouTube.",
+      "Estudio profesional de 2 personas: RødeCaster Duo junto con dos PodMic XLR clásicos (o dos Procaster) y dos brazos PSA1+. Tendrás grabación multipista en microSD, cuatro previos equivalentes de sobra y entrada directa para llamadas Bluetooth o micrófonos Wireless PRO en exteriores."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Necesita un Cloudlifter el Røde PodMic si uso una RødeCaster Duo o Pro II?",
+      "answer": "No. Tanto la RødeCaster Duo como la Pro II ofrecen 76 dB de ganancia limpia con previos Revolution, por lo que mueven el PodMic con enorme margen y sin ruido de fondo."
+    },
+    {
+      "question": "¿Puedo conectar un micrófono Røde NT1 5th Gen por USB y XLR al mismo tiempo?",
+      "answer": "Sí, Røde permite utilizar ambas salidas simultáneamente si quieres grabar una copia de seguridad en 32-bit float en el ordenador mientras envías la señal analógica por XLR a una consola o grabadora."
+    },
+    {
+      "question": "¿Qué diferencia hay entre Røde Wireless GO II y Wireless PRO?",
+      "answer": "El Wireless PRO añade grabación interna en 32-bit float (imposible de clipear), 32 GB de memoria frente a unas pocas horas, Timecode para vídeo multicámara y dos micrófonos Lavalier II incluidos en el estuche de carga."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-microfonos-podcast",
+    "microfono-dinamico-vs-condensador-podcast",
+    "como-ajustar-ganancia-microfono-podcast",
+    "usb-vs-xlr-microfono-podcast",
+    "mejores-microfonos-inalambricos-solapa-podcast",
+    "mejores-grabadoras-portatiles-podcast"
+  ]
+}

@@ -1,0 +1,260 @@
+{
+  "id": 179,
+  "slug": "elgato-key-light-air",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "iluminacion-estudio-podcast",
+  "title": "Elgato Key Light Air: Análisis Panel Compacto 1400 lm",
+  "metaDescription": "Reseña de la Elgato Key Light Air: iluminación suave con base independiente, rango 2900–7000K y cuándo basta frente a la Key Light grande.",
+  "primaryKeyword": "elgato key light air analisis",
+  "secondaryKeywords": [
+    "elgato key light air analisis amazon",
+    "elgato key light air analisis espana",
+    "elgato key light air analisis precio",
+    "iluminacion estudio podcast"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product) orientada a comparar y elegir Elgato Key Light Air, Elgato Key Light, Elgato Key Light Neo en Amazon.",
+  "amazonBrandsModels": [
+    "Elgato Key Light Air",
+    "Elgato Key Light",
+    "Elgato Key Light Neo",
+    "Logitech Litra Glow"
+  ],
+  "gearSpecBadge": {
+    "category": "Panel LED Bicolor Wi-Fi Compacto",
+    "connectivity": "Wi-Fi 2,4 GHz (Control Center PC/Mac/Móvil + Stream Deck)",
+    "gainOrResolution": "1400 lúmenes · 2900–7000K · CRI > 92",
+    "idealRoom": "Escritorios pequeños donde no cabe pinza C-Clamp o luz de apoyo/relleno",
+    "keyAlert": "1400 lm requieren colocarla cerca del rostro (50–80 cm) si grabas en cámara DSLR"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-24",
+  "publishedAt": "2027-02-24",
+  "updatedAt": "2027-02-24",
+  "readTime": "8 min de lectura",
+  "wordCount": 1613,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La Elgato Key Light Air es un panel LED Wi-Fi de 1400 lúmenes pensado para escritorios estrechos o mesas con borde cerrado donde no puedes atornillar una pinza. Su base metálica independiente se apoya directamente sobre la mesa, emite una luz suave sin deslumbrar y se controla desde el ordenador o Stream Deck, aunque en cámaras con poca apertura conviene acompañarla de un segundo foco o acercarla por debajo de 80 cm.",
+  "comparisonTable": {
+    "caption": "Elgato Key Light Air frente al resto de paneles compactos de Elgato y Logitech",
+    "headers": [
+      "Modelo",
+      "Potencia máxima",
+      "Sistema de montaje",
+      "Conectividad / Control",
+      "Uso ideal en podcast"
+    ],
+    "rows": [
+      [
+        "Elgato Key Light Air",
+        "1400 lúmenes",
+        "Base pesada independiente de mesa",
+        "Wi-Fi (App + Stream Deck)",
+        "Luz principal cercana en mesas sin borde libre o luz de relleno"
+      ],
+      [
+        "Elgato Key Light",
+        "2800 lúmenes",
+        "Pinza C-Clamp al borde de la mesa",
+        "Wi-Fi (App + Stream Deck)",
+        "Luz principal potente para cámaras DSLR a 1 m de distancia"
+      ],
+      [
+        "Elgato Key Light Neo",
+        "400–1000 lúmenes (según USB)",
+        "Pinza superior para marco de monitor",
+        "Botones físicos + USB / Wi-Fi",
+        "Videollamadas y setups minimalistas con webcam"
+      ],
+      [
+        "Logitech Litra Glow",
+        "250 lúmenes",
+        "Pinza trasera para monitor",
+        "Botones traseros + USB-C (Logi Tune)",
+        "Portátiles y videollamadas rápidas de oficina"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Elgato Key Light Air",
+      "badge": "Producto Analizado",
+      "bestFor": "Creadores con mesas pegadas a la pared, escritorios de cristal o quienes buscan una luz compacta fácil de mover.",
+      "category": "Panel LED Edge-Lit Wi-Fi",
+      "connectivity": "Wi-Fi (Control Center en Windows, macOS, iOS, Android y Stream Deck)",
+      "keySpecHighlight": "1400 lm · Base independiente · 2900–7000K",
+      "priceRange": "115 € – 135 €",
+      "keySpecs": [
+        "80 LED OSRAM de emisión lateral indirecta (edge-lit) con difusor multicapa",
+        "Brillo máximo de 1400 lúmenes y temperatura regulable de 2900K a 7000K",
+        "Base independiente compacta (205 x 205 mm) con mástil extensible de 60 a 88 cm",
+        "Gestión de cables integrada por canaleta trasera y rótula esférica 1/4\""
+      ],
+      "pros": [
+        "No requiere apretar pinzas al tablero: funciona en mesas de cristal o con trasera cerrada",
+        "Emisión lateral indirecta muy agradable para la vista incluso sin llevar gafas",
+        "Integración instantánea con Elgato Control Center y Stream Deck"
+      ],
+      "cons": [
+        "Con 1400 lúmenes queda justa si la alejas a más de un metro o usas objetivos oscuros (f/4 o f/5.6)",
+        "El mástil solo sube hasta 88 cm, algo justo si grabas de pie o con un monitor enorme"
+      ],
+      "analysis": "La Elgato Key Light Air resuelve un problema muy concreto: qué hacer cuando quieres la comodidad del ecosistema Wi-Fi de Elgato pero tu escritorio no admite una mordaza C-Clamp, o cuando ya tienes una luz principal y buscas una segunda unidad discreta para rellenar sombras. Gracias a su arquitectura edge-lit (los LED apuntan hacia los bordes internos de un difusor acrílico en lugar de proyectar directamente hacia tus ojos), puedes tenerla a 60 centímetros de la cara durante una entrevista de dos horas sin lagrimear ni sentir fatiga visual. Además, su pie plano de hierro cabe detrás del monitor sin invadir el espacio del teclado.",
+      "queryES": "Elgato Key Light Air panel LED",
+      "queryUS": "Elgato Key Light Air LED panel"
+    },
+    {
+      "name": "Elgato Key Light",
+      "badge": "Hermana Mayor (2800 lm)",
+      "bestFor": "Estudios fijos con cámara mirrorless que necesitan el doble de potencia y pinza de escritorio.",
+      "category": "Panel LED Profesional Wi-Fi",
+      "connectivity": "Wi-Fi (Control Center + Stream Deck)",
+      "keySpecHighlight": "2800 lm · Pinza C-Clamp hasta 125 cm",
+      "priceRange": "170 € – 200 €",
+      "keySpecs": [
+        "160 LED OSRAM con 2800 lúmenes reales de salida",
+        "Panel de gran superficie (35 x 25 cm) para sombras aún más envolventes",
+        "Pinza C-Clamp metálica con altura máxima de 125 cm"
+      ],
+      "pros": [
+        "El doble de potencia permite trabajar al 30–40 % con ISO bajo en cámara",
+        "Superficie más amplia que suaviza mejor las facciones"
+      ],
+      "cons": [
+        "Exige un borde de mesa libre donde enganchar la mordaza",
+        "Cuesta alrededor de 50–65 € más que la Air"
+      ],
+      "analysis": "Si tu mesa permite anclar una pinza y grabas con cámara DSLR o mirrorless, la Key Light estándar de 2800 lúmenes es una inversión más holgada a largo plazo. La Key Light Air gana únicamente por su base autoportante y su precio más contenido cuando el escritorio es compacto.",
+      "queryES": "Elgato Key Light panel estudio",
+      "queryUS": "Elgato Key Light studio panel"
+    },
+    {
+      "name": "Elgato Key Light Neo",
+      "badge": "Opción Económica USB",
+      "bestFor": "Grabaciones con webcam o portátiles donde se quiere montar la luz encima del monitor sin cables de corriente.",
+      "category": "Panel LED Compacto para Monitor",
+      "connectivity": "USB-C / USB-A + Wi-Fi y botones físicos frontales",
+      "keySpecHighlight": "400 lm (USB-A) / 1000 lm (USB-C PD)",
+      "priceRange": "80 € – 95 €",
+      "keySpecs": [
+        "Se apoya directamente sobre el borde superior del monitor o portátil",
+        "Botones físicos integrados para ajustar brillo y Kelvin sin abrir ninguna app",
+        "Alcanza 1000 lúmenes si se alimenta con cargador USB-C de al menos 15 W"
+      ],
+      "pros": [
+        "No ocupa nada sobre la mesa y permite control táctil directo",
+        "Precio por debajo de los 100 euros"
+      ],
+      "cons": [
+        "Su posición fija encima de la pantalla produce una luz muy frontal y plana",
+        "Menor difusión que la Air al tener un panel más pequeño"
+      ],
+      "analysis": "La Key Light Neo es más barata y cómoda para reuniones o grabaciones rápidas sobre un monitor, pero la Key Light Air ofrece mayor tamaño de difusión y libertad para colocar la luz en un ángulo lateral de 45 grados que aporte volumen al rostro.",
+      "queryES": "Elgato Key Light Neo",
+      "queryUS": "Elgato Key Light Neo"
+    },
+    {
+      "name": "Logitech Litra Glow",
+      "badge": "Alternativa Portátil",
+      "bestFor": "Llevar en la mochila del portátil para grabar episodios desde hoteles o despachos temporales.",
+      "category": "Luz LED USB de Clip",
+      "connectivity": "USB-C (Software Logi Tune)",
+      "keySpecHighlight": "250 lm · 2700–6500K · Ultra compacta",
+      "priceRange": "55 € – 69 €",
+      "keySpecs": [
+        "Difusor TrueSoft de 9 x 9 cm muy ligero",
+        "Clip extensible para monitor con inclinación regulable",
+        "Alimentación directa por el puerto USB del portátil"
+      ],
+      "pros": [
+        "Cabe en cualquier bolsillo de mochila",
+        "Muy fácil de usar sin enchufes de pared"
+      ],
+      "cons": [
+        "250 lúmenes son insuficientes para un estudio de videopodcast serio con cámara dedicada"
+      ],
+      "analysis": "La Litra Glow cumple como luz de emergencia o viaje para webcam, pero no compite en potencia ni en calidad de modelado facial con los 1400 lúmenes de la Key Light Air.",
+      "queryES": "Logitech Litra Glow luz streaming",
+      "queryUS": "Logitech Litra Glow streaming light"
+    }
+  ],
+  "sections": [
+    {
+      "id": "arquitectura-edge-lit",
+      "heading": "Tecnología Edge-Lit y por qué no deslumbra aunque la tengas cerca",
+      "level": 2,
+      "paragraphs": [
+        "Muchos aros de luz y paneles baratos colocan los diodos LED apuntando directamente hacia tu cara detrás de un plástico fino. Aunque difuminen algo el haz, tras veinte minutos mirando hacia la cámara empiezas a notar puntos brillantes molestos y reflejos duros en las gafas.",
+        "La Elgato Key Light Air utiliza un diseño de iluminación lateral (edge-lit): sus 80 LED OSRAM están dispuestos en el perímetro interior del marco y disparan hacia una placa acrílica texturizada que reparte la luz de forma uniforme por toda la superficie frontal. El resultado es un rectángulo suave y continuo que no cansa la vista."
+      ]
+    },
+    {
+      "id": "cuando-bastan-1400-lumenes",
+      "heading": "¿Cuándo bastan 1400 lúmenes (y cuándo se quedan cortos)?",
+      "level": 2,
+      "paragraphs": [
+        "Sobre el papel, 1400 lúmenes equivalen exactamente a la mitad de potencia que la Elgato Key Light estándar (2800 lm). En un estudio oscuro con las persianas bajadas y el panel colocado a unos 60–75 centímetros de tu rostro, trabajarás cómodamente entre el 40 % y el 65 % de brillo con una cámara mirrorless a f/2.8 e ISO 400–800.",
+        "Sin embargo, si grabas en una habitación con mucha luz ambiente, si necesitas alejar el foco a más de un metro y medio para sacarlo de un plano abierto, o si usas un objetivo de kit oscuro (f/4 o f/5.6), la Key Light Air tendrá que ir al 100 % constantemente y aun así te pedirá subir el ISO."
+      ],
+      "callout": {
+        "label": "Combinación ganadora con 2 unidades",
+        "text": "Muchos podcasters compran una Elgato Key Light grande como luz principal (Key) y una Key Light Air más económica como luz de relleno suave (Fill) en el lado contrario de la mesa."
+      }
+    },
+    {
+      "id": "base-independiente-y-altura",
+      "heading": "Base independiente vs pinza: pros y límites reales en tu mesa",
+      "level": 2,
+      "paragraphs": [
+        "El gran argumento de la Air frente a casi todos sus rivales es esa base metálica pesada de 20,5 centímetros de lado. Si tu escritorio es de cristal templado, tiene un borde grueso con cajonera integrada o está encajonado entre dos paredes, una pinza C-Clamp simplemente no se puede instalar.",
+        "El compromiso está en la altura máxima del mástil telescópico: se queda en 88 centímetros desde la superficie de la mesa. Para alguien sentado frente a un monitor estándar de 24 o 27 pulgadas llega justo por encima del marco, pero si usas pantallas ultrawide elevadas o grabas de pie, tendrás que apoyar la base sobre una peana o elegir otro soporte."
+      ]
+    },
+    {
+      "id": "control-center-y-wifi",
+      "heading": "Control Center por Wi-Fi y compatibilidad con Stream Deck",
+      "level": 2,
+      "paragraphs": [
+        "Al encenderse, la Key Light Air se conecta a tu red Wi-Fi de 2,4 GHz y aparece al instante en la aplicación Elgato Control Center de Windows, Mac o móvil. Puedes encenderla, apagarla, ajustar el porcentaje de brillo de 1 en 1 y clavar la temperatura entre 2900K y 7000K sin levantarte de la silla.",
+        "Un aviso práctico: al no incluir botones físicos en el cuerpo del panel (solo un interruptor trasero de encendido/apagado), dependes del Wi-Fi para regularla. Si tu router está lejos o cambias de red con frecuencia, conviene tener el teléfono a mano o vincularla a un Stream Deck."
+      ],
+      "bullets": [
+        "Mismo perfil de color OSRAM en toda la gama Key Light: puedes mezclar una Air y una Key Light normal sin diferencias de tono.",
+        "El adaptador de corriente va integrado en un cable largo con canaleta posterior en el tubo."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Veredicto de compra: ¿Key Light Air, Key Light o Key Light Neo?",
+    "paragraphs": [
+      "Compra la Elgato Key Light Air si tu escritorio no permite enganchar una pinza C-Clamp, si necesitas mover el foco con facilidad por la habitación o si buscas una segunda luz lateral de relleno para acompañar a un foco principal más grande.",
+      "Si tienes borde libre en la mesa y grabas con cámara mirrorless o DSLR, merece la pena estirar el presupuesto unos 55 euros hacia la Elgato Key Light de 2800 lúmenes: te dará el doble de reserva de luz y un mástil más alto."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Se puede usar la Elgato Key Light Air sin conexión a internet?",
+      "answer": "Necesita una red Wi-Fi local (2,4 GHz) para emparejarse con el ordenador o el móvil mediante Control Center, pero no requiere salida activa a internet para funcionar tras configurarla."
+    },
+    {
+      "question": "¿Sirve la Key Light Air para quitar reflejos en gafas graduadas?",
+      "answer": "Sí, siempre que la subas al máximo de su mástil (88 cm), la inclines ligeramente hacia abajo y la coloques a unos 45 grados lateralmente en lugar de ponerla justo detrás de la cámara."
+    },
+    {
+      "question": "¿La rosca de la base es estándar por si quiero poner el panel en un trípode?",
+      "answer": "Sí. El cabezal superior utiliza una rosca fotográfica estándar de 1/4 de pulgada, por lo que puedes desmontar el panel y montarlo en cualquier trípode o brazo compatible."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-kits-iluminacion-led-videopodcast",
+    "esquema-iluminacion-3-puntos-videopodcast",
+    "como-iluminar-videopodcast-sin-reflejos-gafas",
+    "como-disenar-decorar-fondo-estudio-podcast",
+    "mejores-microfonos-podcast",
+    "mejores-microfonos-inalambricos-solapa-podcast"
+  ]
+}

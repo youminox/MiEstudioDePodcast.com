@@ -1,0 +1,297 @@
+{
+  "id": 261,
+  "slug": "monitores-activos-estudio-editar-podcast",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "auriculares-monitorizacion",
+  "title": "Mejores Monitores Activos Compactos para Editar Podcast",
+  "metaDescription": "Altavoces de campo cercano precisos y compactos para revisar mezclas vocales sin fatiga: Edifier MR4, PreSonus Eris 3.5 Gen 2, Kali LP-UNF y Yamaha HS5.",
+  "primaryKeyword": "mejores monitores estudio compactos editar podcast",
+  "secondaryKeywords": [
+    "mejores monitores estudio compactos editar podcast amazon",
+    "mejores monitores estudio compactos editar podcast espana",
+    "mejores monitores estudio compactos editar podcast precio",
+    "auriculares monitorizacion"
+  ],
+  "searchIntentSummary": "Intención comercial (product-type) orientada a comparar y elegir Edifier MR4, PreSonus Eris 3.5 2nd Gen, Yamaha HS5 en Amazon.",
+  "amazonBrandsModels": [
+    "Edifier MR4",
+    "PreSonus Eris 3.5 2nd Gen",
+    "Yamaha HS5",
+    "KRK Rokit 5 G4",
+    "Kali Audio LP-UNF"
+  ],
+  "gearSpecBadge": {
+    "category": "Monitores Activos de Campo Cercano (3,5\" a 5\")",
+    "connectivity": "TRS Balanceado / RCA / USB-C (según modelo)",
+    "gainOrResolution": "Respuesta vocal plana en medios (200 Hz – 4 kHz)",
+    "idealRoom": "Escritorios pequeños y estudios domésticos de edición sin fatiga",
+    "keyAlert": "Evita pegarlos a la pared trasera si tienen puerto bass-reflex posterior; usa pads aislantes"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-06",
+  "publishedAt": "2027-04-06",
+  "updatedAt": "2027-04-06",
+  "readTime": "10 min de lectura",
+  "wordCount": 1904,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para editar podcast en un escritorio compacto sin fatiga auditiva, el Kali Audio LP-UNF es el monitor más preciso del momento gracias a su puerto frontal, entrada USB-C directa y calibración para mesa. Si buscas la opción más económica y fiable por menos de 120 euros, los Edifier MR4 y los PreSonus Eris 3.5 2nd Gen cumplen con creces; y si tienes sala algo tratada y buscas un estándar de estudio en 5 pulgadas, los Yamaha HS5 destacan en claridad vocal.",
+  "comparisonTable": {
+    "caption": "Comparativa de los 5 mejores monitores activos compactos para editar voz y podcast",
+    "headers": [
+      "Modelo",
+      "Woofer / Potencia",
+      "Entradas principales",
+      "Puerto Bass-Reflex",
+      "Perfil recomendado"
+    ],
+    "rows": [
+      [
+        "Kali Audio LP-UNF",
+        "4,5\" · 160W totales",
+        "TRS, RCA, USB-C, Bluetooth",
+        "Frontal (cero acople en pared)",
+        "Escritorios pequeños pegados a pared"
+      ],
+      [
+        "Edifier MR4",
+        "4\" · 42W RMS",
+        "TRS balanceado, RCA, Aux",
+        "Trasero",
+        "Presupuesto ajustado (~100 €) con gran neutralidad"
+      ],
+      [
+        "PreSonus Eris 3.5 2nd Gen",
+        "3,5\" · 50W Clase AB",
+        "TRS balanceado, RCA, Aux",
+        "Trasero",
+        "Mesas muy estrechas y edición básica"
+      ],
+      [
+        "Yamaha HS5",
+        "5\" · 70W por monitor",
+        "XLR y TRS balanceados",
+        "Trasero",
+        "Edición crítica de medios en salas tratadas"
+      ],
+      [
+        "KRK Rokit 5 G4",
+        "5\" · 55W por monitor",
+        "Combo XLR/TRS",
+        "Frontal",
+        "Podcasts con música, diseño sonoro y graves marcados"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Kali Audio LP-UNF",
+      "badge": "Mejor en Escritorio Pequeño",
+      "bestFor": "Editores de podcast con mesa pegada a la pared que buscan precisión de estudio sin interfaz externa obligatoria.",
+      "category": "Sistema de Monitores Ultra-Nearfield",
+      "connectivity": "TRS Balanceado, RCA, USB-C (24-bit/48kHz), Bluetooth 5.1",
+      "keySpecHighlight": "Puerto frontal · DSP de colocación · USB-C directo",
+      "priceRange": "290 € – 340 € (el par)",
+      "keySpecs": [
+        "Sistema diseñado específicamente para escucha a 80 cm en escritorio (Ultra-Nearfield)",
+        "Interruptores DIP traseros para compensar reflejos de mesa, pared o esquina",
+        "Puerto de graves frontal que evita retumbes cuando se colocan pegados a la pared",
+        "Entrada USB-C integrada de 24-bit / 48 kHz además de entradas balanceadas TRS"
+      ],
+      "pros": [
+        "Imagen estéreo y claridad en frecuencias vocales sobresaliente incluso a bajo volumen",
+        "Se conecta directo por USB-C al portátil si no tienes la interfaz encendida",
+        "Puerto frontal muy agradecido en habitaciones pequeñas"
+      ],
+      "cons": [
+        "Precio notablemente superior al de parejas básicas como Edifier MR4 o Eris 3.5",
+        "Un solo altavoz es activo y alimenta al otro mediante cable propietario"
+      ],
+      "analysis": "Kali Audio diseñó los LP-UNF pensando exactamente en el problema del podcaster y creador moderno: mesas poco profundas pegadas a una pared sin tratamiento acústico. Sus interruptores traseros compensan automáticamente el refuerzo de graves que produce la superficie del escritorio y la pared, evitando esa bola de graves artificial que engaña al ecualizar voces. Además, el puerto bass-reflex delantero permite pegarlos casi al muro sin generar resonancias molestas.",
+      "queryES": "Kali Audio LP-UNF monitores estudio",
+      "queryUS": "Kali Audio LP-UNF studio monitors"
+    },
+    {
+      "name": "Edifier MR4",
+      "badge": "Mejor Calidad-Precio (~100 €)",
+      "bestFor": "Creadores que quieren abandonar los altavoces multimedia y editar voces con respuesta neutra por unos 100 euros.",
+      "category": "Monitores Activos 4 Pulgadas",
+      "connectivity": "TRS Balanceado, RCA, Entrada Aux 3,5 mm, Salida Auriculares",
+      "keySpecHighlight": "Modo Monitor / Música · Entradas TRS balanceadas",
+      "priceRange": "95 € – 120 € (el par)",
+      "keySpecs": [
+        "Woofer de 4 pulgadas y tweeter de cúpula de seda de 1 pulgada (42W RMS)",
+        "Selector dual entre modo Monitor (respuesta plana) y modo Música",
+        "Entradas traseras TRS balanceadas de 6,35 mm para conectar a interfaces de audio",
+        "Control de volumen frontal, toma de auriculares y ajuste de graves/agudos"
+      ],
+      "pros": [
+        "Imbatibles en relación calidad-precio por debajo de 120 euros",
+        "Medios sorprendentemente limpios en modo Monitor para detectar sibilancias y nivel de voz",
+        "Toma frontal de auriculares práctica para comprobaciones rápidas"
+      ],
+      "cons": [
+        "Puerto trasero que pide separarlos al menos 15–20 cm de la pared",
+        "No incluyen cables TRS balanceados en la caja"
+      ],
+      "analysis": "Los Edifier MR4 sorprendieron a toda la comunidad de audio por ofrecer unas mediciones de respuesta en frecuencia mucho más planas de lo habitual en su rango de precio. Para editar podcast, activar el modo Monitor (luz roja) entrega unos medios claros donde se distinguen rápido las consonantes agresivas, los cortes de edición mal hechos y el equilibrio entre voz y música de fondo.",
+      "queryES": "Edifier MR4 monitores estudio",
+      "queryUS": "Edifier MR4 powered studio monitors"
+    },
+    {
+      "name": "PreSonus Eris 3.5 2nd Gen",
+      "badge": "Más Compactos",
+      "bestFor": "Escritorios muy estrechos donde apenas caben altavoces de 3,5 pulgadas junto al monitor.",
+      "category": "Monitores Activos 3,5 Pulgadas",
+      "connectivity": "TRS Balanceado, RCA, Aux 3,5 mm, Auriculares frontal",
+      "keySpecHighlight": "Tamaño diminuto · Controles de afinación acústica",
+      "priceRange": "95 € – 115 € (el par)",
+      "keySpecs": [
+        "Woofer de Kevlar de 3,5 pulgadas y tweeter de cúpula de seda (50W Clase AB)",
+        "Controles traseros de ajuste para frecuencias altas y bajas (+/- 6 dB)",
+        "Entradas balanceadas TRS, RCA no balanceado y toma frontal de auriculares",
+        "Modo de ahorro de energía automático tras inactividad en esta 2ª generación"
+      ],
+      "pros": [
+        "Ocupan poquísimo espacio en escritorios pequeños o con dos pantallas",
+        "Fáciles de conectar directamente a cualquier interfaz Focusrite, Audient o RødeCaster"
+      ],
+      "cons": [
+        "Al bajar de 80 Hz pierden cuerpo en voces muy graves respecto a modelos de 4,5 o 5\"",
+        "Ligeramente más coloreados en graves-medios que los Edifier MR4"
+      ],
+      "analysis": "La segunda generación de los PreSonus Eris 3.5 sigue siendo una puerta de entrada muy popular para editores domésticos que tienen el espacio contado. Su tamaño compacto permite colocarlos a ambos lados de un portátil o monitor sin tapar brazos de micrófono, y los diales traseros de ecualización ayudan a domar un poco los agudos o graves según tu habitación.",
+      "queryES": "PreSonus Eris 3.5 2nd Gen monitores",
+      "queryUS": "PreSonus Eris 3.5 2nd Gen studio monitors"
+    },
+    {
+      "name": "Yamaha HS5",
+      "badge": "Estándar de Claridad Vocal",
+      "bestFor": "Estudios fijos que buscan revelar cualquier defecto en la voz, ruido de fondo o exceso de medios.",
+      "category": "Monitores Profesionales Bi-Amplificados 5\"",
+      "connectivity": "XLR Balanceado y TRS 6,35 mm (por unidad)",
+      "keySpecHighlight": "70W bi-amplificados · Medios analíticos implacables",
+      "priceRange": "330 € – 380 € (el par)",
+      "keySpecs": [
+        "Cada monitor es independiente y bi-amplificado (45W graves + 25W agudos)",
+        "Conmutadores Room Control (para atenuar graves cerca de paredes) y High Trim",
+        "Respuesta muy reveladora en frecuencias medias (500 Hz – 4 kHz)",
+        "Chasis rígido de MDF diseñado para minimizar resonancias"
+      ],
+      "pros": [
+        "Si tu podcast suena equilibrado en unos HS5, sonará bien en cualquier coche o móvil",
+        "Construcción profesional robusta pensada para durar más de una década"
+      ],
+      "cons": [
+        "Se venden por unidades sueltas en muchas tiendas (comprueba siempre si es pareja)",
+        "Pueden resultar fatigosos si trabajas 6 horas seguidas a volumen alto en salas muy vivas"
+      ],
+      "analysis": "Los Yamaha HS5 son un clásico en estudios de locución y mezcla porque no maquillan el audio. A diferencia de altavoces multimedia que inflan el grave y brillan en exceso, los HS5 ponen el foco justo donde vive la inteligibilidad de la voz humana. Gracias al interruptor Room Control puedes recortar -2 o -4 dB por debajo de 500 Hz si no puedes alejarlos demasiado de la pared trasera.",
+      "queryES": "Yamaha HS5 monitor estudio",
+      "queryUS": "Yamaha HS5 studio monitor"
+    },
+    {
+      "name": "KRK Rokit 5 G4",
+      "badge": "Ideal con Música y SFX",
+      "bestFor": "Podcasts narrativos con mucho diseño sonoro, música de fondo y escucha cómoda durante largas jornadas.",
+      "category": "Monitores Bi-Amplificados 5\" con DSP",
+      "connectivity": "Combo XLR/TRS Balanceado",
+      "keySpecHighlight": "Puerto frontal · Pantalla LCD con 25 ajustes EQ",
+      "priceRange": "290 € – 340 € (el par)",
+      "keySpecs": [
+        "Woofer de fibra de aramida Kevlar de 5 pulgadas y puerto bass-reflex frontal",
+        "Pantalla LCD trasera con 25 combinaciones de ecualización DSP",
+        "Limitador integrado y almohadilla de espuma aislante en la base"
+      ],
+      "pros": [
+        "Puerto frontal que permite pegarlos cerca de la pared trasera",
+        "Sonido más cálido y menos hiriente que los Yamaha tras varias horas editando"
+      ],
+      "cons": [
+        "Su grave algo más generoso requiere cuidado para no dejar voces finas al ecualizar"
+      ],
+      "analysis": "En su cuarta generación, los KRK Rokit 5 suavizaron el exceso de graves de generaciones pasadas y sumaron una pantalla trasera con ecualización DSP guiada por la app de KRK. Son una opción muy cómoda si editas episodios largos de ficción sonora o entrevistas con banda sonora y prefieres monitores con salida frontal.",
+      "queryES": "KRK Rokit 5 G4 monitor estudio",
+      "queryUS": "KRK Rokit 5 G4 studio monitor"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-editar-con-monitores-y-no-solo-auriculares",
+      "heading": "Por qué alternar auriculares y monitores mejora la mezcla de tu podcast",
+      "level": 2,
+      "paragraphs": [
+        "Grabar siempre debe hacerse con auriculares cerrados para evitar que el sonido se cuele en el micrófono, pero editar episodios de una hora entera únicamente con cascos acaba fatigando el oído. Cuando el oído se cansa, dejas de notar si la música de fondo tapa al invitado o si la voz suena demasiado comprimida.",
+        "Tener unos monitores activos compactos en el escritorio te permite comprobar el balance real entre voces y cortinillas en un entorno natural de escucha, similar al de alguien que escucha tu podcast en los altavoces de un coche, una cocina o un portátil."
+      ]
+    },
+    {
+      "id": "colocacion-triangulo-equilatero",
+      "heading": "Colocación correcta: triángulo equilátero y altura de tweeters",
+      "level": 2,
+      "paragraphs": [
+        "Incluso los mejores monitores sonarán embarrados si los apoyas directamente sobre una mesa hueca mirando hacia tu pecho. Colócalos formando un triángulo equilátero con tu cabeza (misma distancia entre ambos altavoces que desde cada altavoz hasta tus oídos) y apunta los tweeters directamente hacia tus orejas.",
+        "Invierte unos 15–20 euros en unas cuñas o almohadillas de espuma acústica aislante (isolation pads). Desacoplan el altavoz de la madera del escritorio, eliminan vibraciones parásitas en graves-medios y te permiten inclinar ligeramente los monitores hacia arriba si quedan bajos."
+      ],
+      "callout": {
+        "label": "Cuidado con el puerto trasero",
+        "text": "Si eliges monitores con salida bass-reflex trasera (Edifier MR4, PreSonus Eris 3.5, Yamaha HS5), deja al menos 15–25 cm respecto a la pared para que no se inflen los graves artificialmente."
+      }
+    },
+    {
+      "id": "conexiones-balanceadas-y-ruido-electrico",
+      "heading": "Cables TRS balanceados para evitar zumbidos del ordenador",
+      "level": 2,
+      "paragraphs": [
+        "Al conectar monitores activos a una interfaz de audio USB junto a un PC o portátil potente, es muy frecuente escuchar un ligero pitido agudo o zumbido eléctrico (bucle de masa) si utilizas cables RCA normales no balanceados.",
+        "Siempre que tus monitores y tu interfaz tengan salidas y entradas TRS de 6,35 mm o XLR (como ocurre en todos los modelos de esta guía), utiliza cables TRS balanceados (punta-anillo-manguito, idénticos visualmente a un jack estéreo). Cancelan las interferencias electromagnéticas del escritorio y mantienen el silencio absoluto cuando pausas la reproducción."
+      ]
+    },
+    {
+      "id": "calibracion-volumen-y-comprobacion-mono",
+      "heading": "Calibración de volumen (SPL) y prueba en mono para detectar fallos de fase",
+      "level": 2,
+      "paragraphs": [
+        "Editar a un volumen demasiado alto fatiga el oído en veinte minutos, mientras que editar demasiado bajo engaña al cerebro por las curvas de igual sonoridad (Fletcher-Munson): a bajo volumen percibimos menos graves y agudos, lo que suele llevar a sobreecualizar la voz. En un estudio doméstico pequeño, calibra la rueda de tu interfaz para trabajar habitualmente entre 65 y 70 dB SPL en tu punto de escucha (un nivel conversacional cómodo donde puedes hablar sin levantar la voz).",
+        "Además, acostúmbrate a activar el botón Mono en el bus máster de tu DAW durante diez segundos antes de exportar. Si grabaste una entrevista con dos micrófonos cercanos en la misma mesa o añadiste música estéreo de fondo, la suma en mono delatará de inmediato cancelaciones de fase (voz hueca o metálica) y te confirmará si la locución sigue entendiéndose con claridad en el altavoz único de un teléfono móvil."
+      ],
+      "bullets": [
+        "Aplica un filtro paso alto suave entre 75 y 85 Hz en las pistas de voz para evitar que los graves de la mesa ensucien la mezcla en monitores pequeños.",
+        "Comprueba la mezcla en dos volúmenes distintos: a 68 dB SPL para ajustar ecualización y muy bajito (casi en susurro) para validar el equilibrio entre voz y música."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué monitores comprar según tu presupuesto y espacio",
+    "paragraphs": [
+      "Si tu presupuesto ronda los 100 euros y quieres mejorar de inmediato frente a altavoces de ordenador convencionales, los Edifier MR4 ofrecen la respuesta más equilibrada para voz en modo Monitor. Si tu mesa es diminuta y necesitas lo más pequeño posible con TRS balanceado, opta por los PreSonus Eris 3.5 2nd Gen.",
+      "En el tramo de 300 euros, los Kali Audio LP-UNF son hoy la compra más inteligente para estudios domésticos sin tratamiento gracias a su puerto frontal, tamaño contenido y USB-C integrado. Reserva los Yamaha HS5 si ya tienes una sala algo tratada y buscas una lupa implacable para detectar cualquier imperfección en medios."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Necesito un subwoofer para editar un podcast?",
+      "answer": "No. La voz humana fundamental se mueve entre 85 Hz y 300 Hz, y en podcast se suele aplicar un filtro paso alto entre 70 y 90 Hz para limpiar golpes de mesa. Unos monitores de 3,5 a 5 pulgadas cubren de sobra el espectro vocal."
+    },
+    {
+      "question": "¿Puedo conectar los monitores directamente a la salida de auriculares del ordenador?",
+      "answer": "Técnicamente puedes usando un cable minijack a doble RCA, pero es mucho mejor conectarlos mediante cables TRS balanceados a las salidas posteriores de tu interfaz de audio para evitar ruidos eléctricos y controlar el volumen con un dial físico."
+    },
+    {
+      "question": "¿Se venden por parejas o por unidades sueltas?",
+      "answer": "Los Edifier MR4, PreSonus Eris 3.5 2nd Gen y Kali Audio LP-UNF se venden siempre por pareja (un altavoz maestro y otro pasivo unido por cable). Los Yamaha HS5 y KRK Rokit 5 G4 suelen venderse por unidad suelta, así que verifica la descripción antes de pagar."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-auriculares-estudio-podcast",
+    "impedancia-auriculares-estudio-32-80-250-ohmios",
+    "auriculares-cerrados-vs-abiertos-podcast",
+    "que-son-lufs-volumen-estandar-podcast-spotify-youtube",
+    "mejores-microfonos-podcast",
+    "mejores-microfonos-inalambricos-solapa-podcast"
+  ]
+}

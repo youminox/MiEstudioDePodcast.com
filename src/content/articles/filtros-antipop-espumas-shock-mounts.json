@@ -1,0 +1,266 @@
+{
+  "id": 239,
+  "slug": "filtros-antipop-espumas-shock-mounts",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "brazos-tripodes-accesorios",
+  "title": "Mejores Filtros Antipop, Espumas y Arañas Antivibración",
+  "metaDescription": "Elimina golpes de mesa y consonantes explosivas P/B con accesorios compatibles: Røde PSM1, Shure A7WS, filtros metálicos de doble malla y arañas universales.",
+  "primaryKeyword": "mejores filtros antipop shock mount microfono",
+  "secondaryKeywords": [
+    "mejores filtros antipop shock mount microfono amazon",
+    "mejores filtros antipop shock mount microfono espana",
+    "mejores filtros antipop shock mount microfono precio",
+    "brazos tripodes accesorios"
+  ],
+  "searchIntentSummary": "Intención comercial (product-type) orientada a comparar y elegir Røde PSM1 Shock Mount, Shure A7WS Espuma SM7B, Aokeo Filtro Antipop en Amazon.",
+  "amazonBrandsModels": [
+    "Røde PSM1 Shock Mount",
+    "Shure A7WS Espuma SM7B",
+    "Aokeo Filtro Antipop",
+    "Røde WS2 Espuma"
+  ],
+  "gearSpecBadge": {
+    "category": "Aislamiento Mecánico y Acústico de Micro",
+    "connectivity": "Rosca estándar 3/8\" y 5/8\" · Pinzas de brazo articulado",
+    "gainOrResolution": "Atenuación de golpes 10–80 Hz · Control de oclusivas P/B/T",
+    "idealRoom": "Escritorios compartidos, teclados mecánicos y grabaciones cercanas",
+    "keyAlert": "Un filtro antipop de tela mal sujetado con cuello flojo acaba cayendo dentro del plano de cámara"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-26",
+  "publishedAt": "2027-03-26",
+  "updatedAt": "2027-03-26",
+  "readTime": "9 min de lectura",
+  "wordCount": 1781,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para conseguir un audio limpio sin golpes de mesa ni estallidos en las letras P y B, combina una araña antivibración compatible con el peso de tu micrófono (como el Røde PSM1 para modelos broadcast como el Procaster o PodMic) con un filtro antipop de doble capa o una espuma de alta densidad como la Shure A7WS si grabas en cámara y no quieres taparte la cara.",
+  "comparisonTable": {
+    "caption": "Comparativa de accesorios antipop y antivibración clave en Amazon",
+    "headers": [
+      "Accesorio",
+      "Tipo",
+      "Compatibilidad principal",
+      "Impacto en vídeo / audio",
+      "Precio aproximado"
+    ],
+    "rows": [
+      [
+        "Røde PSM1 Shock Mount",
+        "Araña antivibración",
+        "Røde Procaster, Podcaster, NT1 (según rosca)",
+        "Aísla golpes de teclado y mesa sin tapar cámara",
+        "40 € – 52 €"
+      ],
+      [
+        "Shure A7WS Espuma SM7B",
+        "Paravientos de espuma gruesa",
+        "Shure SM7B, SM7dB (y similares de rejilla ancha)",
+        "Permite hablar pegado al micro con estética limpia",
+        "24 € – 32 €"
+      ],
+      [
+        "Aokeo Filtro Antipop",
+        "Filtro externo cuello de ganso",
+        "Pinza universal para cualquier brazo o pie",
+        "Frena oclusivas P/B al 100 % sin apagar agudos",
+        "12 € – 18 €"
+      ],
+      [
+        "Røde WS2 Espuma",
+        "Espuma compacta",
+        "Røde PodMic, Procaster, NT1, NT2-A",
+        "Discreta en videopodcast, protege de saliva y viento",
+        "15 € – 22 €"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Røde PSM1 Shock Mount",
+      "badge": "Araña Antivibración de Referencia",
+      "bestFor": "Locutores con Røde Procaster, Podcaster o micrófonos pesados sujetos a la misma mesa donde teclean.",
+      "category": "Soporte Antivibración (Shock Mount)",
+      "connectivity": "Rosca metálica 3/8\" y adaptador 5/8\"",
+      "keySpecHighlight": "Suspensión elástica reforzada · Construcción rígida",
+      "priceRange": "40 € – 52 €",
+      "keySpecs": [
+        "Soporte de suspensión elástica diseñado específicamente para micrófonos broadcast de carga lateral o frontal pesados",
+        "Anillo de bloqueo roscado en la base para soportar hasta 700–800 gramos sin cabecear",
+        "Incluye adaptador de rosca 3/8\" a 5/8\" para cualquier brazo articulado de estudio",
+        "Gomas elásticas sustituibles si pierden tensión con los años"
+      ],
+      "pros": [
+        "Elimina los graves retumbantes (20–80 Hz) al apoyar los codos o teclear en la mesa",
+        "No cede hacia abajo con el peso del Procaster como ocurre con arañas baratas de plástico"
+      ],
+      "cons": [
+        "Solo encaja en micrófonos que usan base roscada compatible de Røde (no vale para pinzas cilíndricas estándar)"
+      ],
+      "analysis": "Muchos podcasters gastan 200 euros en un buen micrófono y lo atornillan directamente a un brazo barato enganchado a la mesa. Cada golpe en la barra espaciadora o movimiento de taza viaja por el metal hasta la cápsula. El Røde PSM1 desacopla mecánicamente el micrófono mediante bandas elásticas tensas, reduciendo de raíz ese ruido sordo que ningún filtro antipop puede parar.",
+      "queryES": "Rode PSM1 shock mount arana microfono",
+      "queryUS": "Rode PSM1 shock mount"
+    },
+    {
+      "name": "Shure A7WS Espuma SM7B",
+      "badge": "Estándar de Radio en Cámara",
+      "bestFor": "Usuarios de Shure SM7B o SM7dB que hablan a 5 cm del micro y quieren la máxima limpieza estética en vídeo.",
+      "category": "Espuma Paravientos de Alta Densidad",
+      "connectivity": "Encaje a presión sobre el barril del SM7B",
+      "keySpecHighlight": "Espuma gruesa anti-oclusivas · Estilo broadcast",
+      "priceRange": "24 € – 32 €",
+      "keySpecs": [
+        "Repuesto oficial de espuma grande y densa que Shure incluye con el SM7B",
+        "Dispersa el chorro de aire de las consonantes P, B y T antes de que golpeen la cápsula",
+        "Su mayor grosor frente a la espuma fina permite pegarse más al micrófono para ganar intimidad vocal",
+        "Protege la rejilla metálica interna de humedad y polvo"
+      ],
+      "pros": [
+        "No tapa la cara del locutor en videopodcasts como los filtros de aro circulares",
+        "Ayuda a mantener una distancia fija cómoda apoyando casi los labios cerca de la espuma"
+      ],
+      "cons": [
+        "Al ser tan gruesa, atenúa muy ligeramente (1–2 dB) el brillo extremo por encima de 10 kHz",
+        "Con el paso de los años conviene lavarla o reemplazarla por higiene"
+      ],
+      "analysis": "La Shure A7WS es la responsable de esa silueta icónica del SM7B en miles de podcasts. Aunque el SM7B trae también una espuma más fina (RK345), la A7WS gruesa es la que realmente permite hablar a cuatro o cinco centímetros del micrófono sin que las consonantes explosivas saturen la grabación y sin colocar un aro negro delante de tu boca en cámara.",
+      "queryES": "Shure A7WS espuma paravientos SM7B",
+      "queryUS": "Shure A7WS windscreen Shure SM7B"
+    },
+    {
+      "name": "Aokeo Filtro Antipop",
+      "badge": "Mejor Control P/B Económico",
+      "bestFor": "Micrófonos de condensador o dinámicos sin espuma propia que sufren golpes de aire constantes.",
+      "category": "Filtro Antipop Doble Malla",
+      "connectivity": "Pinza universal con goma para brazos y pies",
+      "keySpecHighlight": "Doble capa de nailon · Cuello de ganso de 360°",
+      "priceRange": "12 € – 18 €",
+      "keySpecs": [
+        "Pantalla circular de doble malla de nailon separada por cámara de aire interna",
+        "Cuello de ganso metálico flexible con pinza de tornillo acolchada",
+        "Compatible con brazos articulados tubulares, planos o pies de sobremesa",
+        "Fácil de limpiar con un paño húmedo"
+      ],
+      "pros": [
+        "Frena las oclusivas más violentas con mayor eficacia que una espuma fina de serie",
+        "Apenas altera el timbre natural ni los agudos del micrófono",
+        "Precio mínimo con impacto inmediato en la calidad del audio"
+      ],
+      "cons": [
+        "En videopodcasts puede tapar parte de la boca si no colocas la cámara ligeramente ladeada",
+        "Con el tiempo el cuello flexible puede ceder si se dobla constantemente"
+      ],
+      "analysis": "Si grabas con un micrófono de condensador de estudio o un dinámico de mano sin paravientos grueso, un filtro antipop externo como el Aokeo de doble capa sigue siendo la barrera física más eficaz. Colocado a unos 5 centímetros de la rejilla y otros 5–8 centímetros de tu boca, rompe el golpe de aire de las pes y bes sin restar claridad a la voz.",
+      "queryES": "Aokeo filtro antipop microfono doble capa",
+      "queryUS": "Aokeo pop filter microphone dual layer"
+    },
+    {
+      "name": "Røde WS2 Espuma",
+      "badge": "Espuma Discreta Multiuso",
+      "bestFor": "Propietarios de Røde PodMic, Procaster o condensadores laterales que buscan protección limpia en cámara.",
+      "category": "Paravientos de Espuma Compacta",
+      "connectivity": "Encaje elástico para cápsulas de 45–55 mm de diámetro",
+      "keySpecHighlight": "Espuma acústica de poro abierto · Perfil compacto",
+      "priceRange": "15 € – 22 €",
+      "keySpecs": [
+        "Espuma acústica de densidad calibrada diseñada para minimizar la pérdida de frecuencias altas",
+        "Encaja a la perfección en Røde PodMic, PodMic USB, Procaster, Podcaster, NT1 y NT2-A",
+        "Reduce oclusivas suaves, seseos de aire y protege la rejilla frente a saliva",
+        "Estética minimalista en negro mate que no distrae en planos de vídeo"
+      ],
+      "pros": [
+        "Encaje ceñido que no se gira ni se cae al mover el brazo articulado",
+        "Mantiene mucho mejor el brillo vocal que las espumas baratas de paquete de cinco"
+      ],
+      "cons": [
+        "Si hablas directamente de frente a 3 cm con mucha fuerza, un filtro externo de malla frena más aire"
+      ],
+      "analysis": "El Røde PodMic, por ejemplo, incorpora un filtro antipop interno correcto, pero si te acercas mucho sigue dejando pasar algún golpe de aire. Añadir la espuma oficial Røde WS2 resuelve esas oclusivas residuales manteniendo el micrófono compacto y elegante en cámara. Además, actúa como barrera higiénica si varios invitados comparten el mismo micrófono.",
+      "queryES": "Rode WS2 espuma microfono PodMic",
+      "queryUS": "Rode WS2 pop filter foam windscreen"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencia-golpe-mecanico-vs-oclusiva",
+      "heading": "Golpes de mesa vs oclusivas de aire: por qué necesitas soluciones distintas",
+      "level": 2,
+      "paragraphs": [
+        "Es fácil confundir ambos problemas porque los dos suenan como un 'pum' grave en los auriculares, pero su origen físico es opuesto. Las vibraciones mecánicas (teclear, mover el ratón, dar un golpecito a la mesa) viajan en forma de onda sólida a través del brazo articulado hasta el chasis del micrófono. Solo una araña antivibración (shock mount) con gomas elásticas puede absorberlas.",
+        "Las oclusivas (plosives) son ráfagas de aire comprimido que salen de tu boca al pronunciar la P, la B o la T y golpean la membrana directamente. Aquí la araña no hace nada: necesitas una barrera porosa —espuma densa o filtro antipop de malla— que disperse ese chorro de aire sin frenar las ondas sonoras."
+      ]
+    },
+    {
+      "id": "malla-nailon-vs-metal-vs-espuma",
+      "heading": "Filtro de nailon, malla metálica o espuma: cuál elegir según tu formato",
+      "level": 2,
+      "paragraphs": [
+        "Si grabas solo audio o tu plano de cámara es lateral, un filtro antipop externo de doble malla de nailon (como el Aokeo) ofrece la mayor transparencia acústica y máxima protección contra estallidos de aire.",
+        "En videopodcasts frontales donde quieres que se vea tu expresión facial completa sin un disco negro delante de la cara, una espuma calibrada sobre la cápsula (Shure A7WS o Røde WS2) combinada con colocar el micrófono ligeramente a 45 grados respecto a tu boca es la solución más limpia."
+      ],
+      "callout": {
+        "label": "Técnica gratuita anti-plosives",
+        "text": "Gira el micrófono unos 30–45 grados apuntando hacia la comisura de tus labios en lugar de frente a la boca: el chorro de aire de las P y B pasará de largo por delante de la rejilla."
+      }
+    },
+    {
+      "id": "compatibilidad-de-aranas-y-roscas",
+      "heading": "Cómo acertar con el diámetro y la rosca de tu araña antivibración",
+      "level": 2,
+      "paragraphs": [
+        "Antes de comprar un shock mount universal, comprueba el diámetro exacto del cuerpo de tu micrófono y dónde están sus botones o puertos USB/XLR. Las arañas baratas de pinza elástica suelen tapar los potenciómetros de micrófonos USB como el Yeti o ceder con el peso de un dinámico metálico.",
+        "Revisa también las roscas: en Europa los brazos suelen traer rosca de 3/8\" y en América o brazos de estudio pesados 5/8\". Casi todas las arañas de marca incluyen el pequeño adaptador reductor dorado o plateado dentro de la rosca; guárdalo bien."
+      ],
+      "bullets": [
+        "Activa un filtro paso alto (High-Pass) a 80 Hz en tu interfaz o DAW para rematar cualquier vibración grave residual.",
+        "No aprietes en exceso el adaptador de rosca con alicates o será imposible sacarlo después."
+      ]
+    },
+    {
+      "id": "mantenimiento-gomas-y-desacople-de-mesa",
+      "heading": "Tensión del cable XLR, desgaste de gomas y desacople de la mesa",
+      "level": 2,
+      "paragraphs": [
+        "Un detalle que arruina el trabajo de la mejor araña antivibración es dejar el cable XLR tirante desde el brazo hasta la base del micrófono. Si el cable está tenso, actúa como un puente rígido que transmite directamente los golpes del escritorio hacia la cápsula saltándose la suspensión elástica. Deja siempre un pequeño bucle de alivio (de unos 8–10 cm) entre la pinza del brazo y el conector del micrófono.",
+        "Revisa también las bandas elásticas de tu shock mount cada año: cuando la goma pierde elasticidad, el cuerpo del micrófono cae unos milímetros y puede llegar a rozar el aro metálico exterior al mover el brazo, generando crujidos o resonancias. Y si trabajas con un teclado mecánico ruidoso sobre una mesa hueca de melamina, intercala una lámina de goma o neopreno de 3–5 mm entre la mordaza del brazo y el tablero (o pasa directamente a un pie de suelo separado de la mesa)."
+      ],
+      "bullets": [
+        "Comprueba que el cable XLR no golpea contra el tubo metálico del brazo articulado cuando gesticulas.",
+        "Guarda siempre el par de gomas de repuesto que suelen venir en la caja del shock mount."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Combinación recomendada para dejar tu escritorio libre de ruidos",
+    "paragraphs": [
+      "Si usas un brazo articulado anclado al mismo escritorio donde tienes el teclado y ya grabas con un micrófono dinámico pesado tipo Røde Procaster o similar, invierte primero en una araña sólida como el Røde PSM1 y añade la espuma Røde WS2 si grabas en vídeo.",
+      "Si tienes un Shure SM7B o SM7dB, asegúrate de montar la espuma gruesa Shure A7WS para hablar de cerca sin taparte la cara. Y si grabas con un condensador de brazo, un filtro antipop externo de doble malla como el Aokeo por menos de 18 euros marcará una mejora inmediata desde el primer episodio."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Un filtro antipop metálico es mejor que uno de doble tela de nailon?",
+      "answer": "El metálico dura más y es más fácil de lavar, aunque algunos modelos baratos producen un leve silbido o coloración metálica en las sibilancias si hablas muy pegado. El de doble tela de nailon suele sonar más neutro por menos dinero."
+    },
+    {
+      "question": "¿Mi micrófono dinámico pesado necesita araña antivibración obligatoriamente?",
+      "answer": "Muchos dinámicos broadcast (como el Shure SM7B o el Røde PodMic) ya traen suspensión neumática o elástica interna. Aun así, si das golpes frecuentes en la mesa donde está anclado el brazo, una araña externa o un soporte de pie separado reduce aún más los retumbes."
+    },
+    {
+      "question": "¿Puedo usar un calcetín o espuma genérica barata como filtro antipop?",
+      "answer": "Como emergencia puntual funciona, pero las espumas muy cerradas de mala calidad recortan mucho los agudos y hacen que la voz suene apagada y sin definición."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-brazos-articulados-microfono-podcast",
+    "mejores-tripodes-soportes-camara-podcast",
+    "mejores-teleprompters-camaras-podcast",
+    "como-colocar-brazo-microfono-sin-tapar-cara",
+    "mejores-microfonos-podcast",
+    "mejores-microfonos-inalambricos-solapa-podcast"
+  ]
+}

@@ -1,0 +1,261 @@
+{
+  "id": 225,
+  "slug": "tarjetas-sd-ssd-externos-videopodcast-4k",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "camaras-capturadoras-videopodcast",
+  "title": "Mejores Tarjetas SD V60 y SSD Externos para Videopodcast 4K",
+  "metaDescription": "Almacenamiento fiable sin cortes de escritura en 4K 10-bit y edición multipista: SanDisk Extreme PRO, Lexar V60, Samsung T7 Shield y Crucial X9 Pro.",
+  "primaryKeyword": "mejores tarjetas sd ssd videopodcast 4k",
+  "secondaryKeywords": [
+    "mejores tarjetas sd ssd videopodcast 4k amazon",
+    "mejores tarjetas sd ssd videopodcast 4k espana",
+    "mejores tarjetas sd ssd videopodcast 4k precio",
+    "camaras capturadoras videopodcast"
+  ],
+  "searchIntentSummary": "Intención comercial (product-type) orientada a comparar y elegir SanDisk Extreme PRO UHS-I/II, Lexar Professional 1667x V60, Samsung T7 Shield SSD en Amazon.",
+  "amazonBrandsModels": [
+    "SanDisk Extreme PRO UHS-I/II",
+    "Lexar Professional 1667x V60",
+    "Samsung T7 Shield SSD",
+    "Crucial X9 Pro SSD"
+  ],
+  "gearSpecBadge": {
+    "category": "Almacenamiento para Vídeo 4K y Edición",
+    "connectivity": "SDXC UHS-I / UHS-II · USB-C 3.2 Gen 2 (10 Gbps)",
+    "gainOrResolution": "Escritura sostenida 30–90 MB/s (SD) · 1000 MB/s (SSD)",
+    "idealRoom": "Grabación multicámara 4K 10-bit y edición directa sin proxies",
+    "keyAlert": "La velocidad máxima de lectura en caja no garantiza grabación 4K sin cortes"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-19",
+  "publishedAt": "2027-03-19",
+  "updatedAt": "2027-03-19",
+  "readTime": "9 min de lectura",
+  "wordCount": 1754,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para grabar videopodcasts en 4K sin que la cámara detenga la grabación a mitad de entrevista, necesitas tarjetas SD con certificación mínima V30 (30 MB/s sostenidos) para códecs de 8 bits hasta 150 Mbps, o V60 UHS-II (60 MB/s sostenidos) si grabas en 4K 10-bit 4:2:2. Para editar varias cámaras a la vez sin tirones en Premiere o DaVinci Resolve, un SSD externo NVMe USB-C como el Samsung T7 Shield o el Crucial X9 Pro es casi obligatorio.",
+  "comparisonTable": {
+    "caption": "Comparativa de tarjetas SD y SSD externos recomendados para videopodcast 4K",
+    "headers": [
+      "Modelo",
+      "Tipo / Bus",
+      "Velocidad sostenida mínima",
+      "Capacidad recomendada",
+      "Uso ideal en estudio"
+    ],
+    "rows": [
+      [
+        "SanDisk Extreme PRO UHS-I / UHS-II",
+        "SDXC (V30 o V60/V90)",
+        "30 MB/s (V30) · 60 MB/s (V60)",
+        "128 GB – 256 GB",
+        "Cámara principal Sony/Canon 4K 8-bit y 10-bit"
+      ],
+      [
+        "Lexar Professional 1667x V60",
+        "SDXC UHS-II (V60)",
+        "60 MB/s garantizados",
+        "128 GB – 256 GB",
+        "Mejor relación precio/GB para 4K 10-bit largo"
+      ],
+      [
+        "Samsung T7 Shield SSD",
+        "SSD USB 3.2 Gen 2",
+        "~950–1000 MB/s",
+        "1 TB – 2 TB",
+        "Edición multicámara 4K y grabación directa USB-C"
+      ],
+      [
+        "Crucial X9 Pro SSD",
+        "SSD USB 3.2 Gen 2",
+        "~950–1050 MB/s",
+        "1 TB – 2 TB",
+        "Archivo activo ultracompacto para portátil"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Lexar Professional 1667x V60",
+      "badge": "Mejor Relación Calidad-Precio V60",
+      "bestFor": "Cámaras mirrorless con ranura UHS-II que graban episodios de 1–2 horas en 4K 10-bit.",
+      "category": "Tarjeta SDXC UHS-II V60",
+      "connectivity": "SDXC UHS-II (retrocompatible UHS-I)",
+      "keySpecHighlight": "250 MB/s lectura · V60 (60 MB/s mínimos)",
+      "priceRange": "40 € – 75 € (128/256 GB)",
+      "keySpecs": [
+        "Certificación Video Speed Class V60 que garantiza 60 MB/s de escritura continua",
+        "Interfaz UHS-II de doble fila de pines con hasta 250 MB/s de descarga al ordenador",
+        "Disponible en 128 GB, 256 GB y 512 GB para rodajes largos sin cambiar tarjeta"
+      ],
+      "pros": [
+        "Precio muy inferior al de tarjetas V90 manteniendo 60 MB/s reales sostenidos",
+        "Soporta flujos 4K 10-bit 4:2:2 de 200 a 400 Mbps sin errores de buffer",
+        "Descarga mucho más rápida hacia tu SSD al terminar el episodio"
+      ],
+      "cons": [
+        "La escritura en cámaras UHS-II ronda los 90–120 MB/s, insuficiente para All-Intra 4K 120fps",
+        "Si tu cámara solo tiene ranura UHS-I, no aprovecharás la velocidad extra de descarga en cámara"
+      ],
+      "analysis": "La Lexar Professional 1667x V60 es el punto dulce para podcasters que graban con Sony ZV-E10 II, A6700, A7 IV, Canon R8 o Panasonic S5 II. Mientras una V90 de 256 GB supera los 200 euros, esta V60 cuesta menos de la mitad y cubre cualquier grabación 4K a 24, 25 o 30 fps en Long-GOP 10-bit. Además, su bus UHS-II reduce a la mitad el tiempo de volcado al disco.",
+      "queryES": "Lexar Professional 1667x 128GB V60 SD",
+      "queryUS": "Lexar Professional 1667x 128GB V60 SDXC"
+    },
+    {
+      "name": "SanDisk Extreme PRO UHS-I/II",
+      "badge": "Estándar Más Fiable",
+      "bestFor": "Creadores que buscan máxima compatibilidad en cámaras 4K 8-bit (V30) o 10-bit (V60/V90).",
+      "category": "Tarjeta SDXC UHS-I / UHS-II",
+      "connectivity": "SDXC UHS-I (V30) o UHS-II (V60)",
+      "keySpecHighlight": "Hasta 200 MB/s (UHS-I) · 280 MB/s (UHS-II)",
+      "priceRange": "25 € – 120 €",
+      "keySpecs": [
+        "Versión UHS-I V30 válida para 4K 8-bit (100–150 Mbps) y grabadoras Røde/Zoom",
+        "Versión UHS-II V60 diseñada para códecs 4K 10-bit sin caídas térmicas",
+        "Resistencia probada frente a temperatura, golpes y rayos X"
+      ],
+      "pros": [
+        "Fiabilidad contrastada en todo tipo de cámaras Sony, Canon y grabadoras de audio",
+        "Fácil de encontrar en Amazon en packs o capacidades de 128 GB y 256 GB"
+      ],
+      "cons": [
+        "Hay que fijarse bien al comprar para no confundir la versión V30 UHS-I con la V60 UHS-II",
+        "La versión UHS-II suele ser algo más cara que la Lexar equivalente"
+      ],
+      "analysis": "SanDisk Extreme PRO sigue siendo la referencia más extendida en estudios de podcasting y vídeo. Si grabas en 4K estándar de 100 Mbps (8 bits) con una Sony ZV-E10 original o una webcam con ranura, la versión V30 UHS-I de 128 GB o 256 GB es económica y sobrada. Si tu cámara exige tarjetas UHS-II para activar perfiles 10-bit 4:2:2 o All-Intra, asegúrate de elegir la variante V60 negra y roja con doble fila de pines traseros.",
+      "queryES": "SanDisk Extreme PRO SDXC V30 V60 128GB",
+      "queryUS": "SanDisk Extreme PRO SDXC UHS-II V60"
+    },
+    {
+      "name": "Samsung T7 Shield SSD",
+      "badge": "Mejor SSD para Edición y Grabación",
+      "bestFor": "Editar multicámara 4K directamente desde el disco o grabar desde consolas/cámaras USB-C.",
+      "category": "SSD Externo NVMe USB-C",
+      "connectivity": "USB-C 3.2 Gen 2 (10 Gbps)",
+      "keySpecHighlight": "Hasta 1050 MB/s · Carcasa IP65 sin estrangulamiento",
+      "priceRange": "105 € – 185 € (1 TB / 2 TB)",
+      "keySpecs": [
+        "Velocidad secuencial sostenida cercana a 950–1000 MB/s incluso en transferencias largas",
+        "Chasis de goma rugerizada con certificación IP65 frente a polvo y salpicaduras",
+        "Compatible con macOS, Windows, iPad, Blackmagic Pocket y Sony/ATEM Mini Pro ISO"
+      ],
+      "pros": [
+        "Mantiene alta velocidad sostenida cuando vuelcas 150 GB de vídeo tras un rodaje",
+        "Apenas sufre estrangulamiento térmico frente al T7 estándar",
+        "Incluye cables USB-C a USB-C y USB-C a USB-A en la caja"
+      ],
+      "cons": [
+        "Ligeramente más grueso y pesado que el Crucial X9 Pro por su funda de goma"
+      ],
+      "analysis": "El Samsung T7 Shield resuelve el fallo típico de muchos SSD baratos: la caída brusca de velocidad al llenarse su caché SLC tras copiar 30 o 40 GB seguidos. Mover archivos brutos de dos cámaras 4K y reproducir varias pistas en Premiere Pro o DaVinci Resolve exige estabilidad sostenida, y el T7 Shield aguanta sin estrangulamiento térmico. También es ideal para grabar directamente por USB-C desde mezcladores como ATEM Mini Pro ISO.",
+      "queryES": "Samsung T7 Shield 1TB 2TB SSD externo",
+      "queryUS": "Samsung T7 Shield 1TB 2TB portable SSD"
+    },
+    {
+      "name": "Crucial X9 Pro SSD",
+      "badge": "Más Compacto y Ligero",
+      "bestFor": "Editores móviles que llevan el proyecto del estudio a casa y valoran tamaño mínimo.",
+      "category": "SSD Externo NVMe USB-C",
+      "connectivity": "USB-C 3.2 Gen 2 (10 Gbps)",
+      "keySpecHighlight": "1050 MB/s · Chasis aluminio IP55 de 38 g",
+      "priceRange": "95 € – 170 € (1 TB / 2 TB)",
+      "keySpecs": [
+        "Velocidades sostenidas de lectura y escritura de hasta 1050 MB/s en puerto USB 10 Gbps",
+        "Cuerpo de aluminio anodizado ultracompacto (65 x 50 mm) con resistencia IP55",
+        "Controladora Micron optimizada para mantener rendimiento estable sin caché agresiva"
+      ],
+      "pros": [
+        "Cabe en cualquier bolsillo o estuche de cámara junto a las tarjetas SD",
+        "Excelente rendimiento sostenido en escritura continua",
+        "Suele costar algo menos que el Samsung T7 Shield en ofertas de Amazon"
+      ],
+      "cons": [
+        "Solo trae cable USB-C a USB-C (necesitas adaptador si tu PC solo tiene USB-A)"
+      ],
+      "analysis": "El Crucial X9 Pro compite cara a cara con el Samsung T7 Shield utilizando memorias Micron de buena calidad y evitando el bajón de rendimiento del X9 normal. Su carcasa metálica disipa bien el calor y ocupa la mitad que un disco duro tradicional. Si editas en un MacBook o portátil moderno con puertos USB-C y sueles transportar los proyectos entre oficina y casa, resulta comodísimo y muy rápido.",
+      "queryES": "Crucial X9 Pro 1TB 2TB SSD externo",
+      "queryUS": "Crucial X9 Pro 1TB 2TB portable SSD"
+    }
+  ],
+  "sections": [
+    {
+      "id": "v30-vs-v60-vs-v90",
+      "heading": "V30 vs V60 vs V90: qué velocidad necesita realmente tu cámara 4K",
+      "level": 2,
+      "paragraphs": [
+        "El error más frecuente al comprar tarjetas SD es fijarse en el número grande de la esquina (por ejemplo, '200 MB/s'), que casi siempre indica la velocidad máxima de lectura al pasar archivos al ordenador, no la velocidad mínima de escritura continua que exige tu cámara.",
+        "Para saber si una tarjeta cortará tu grabación tras 15 minutos, debes mirar el logotipo 'V' (Video Speed Class). Ese número marca los megabytes por segundo garantizados en todo momento. Como los bitrates de cámara se miden en megabits por segundo (Mbps) y 1 byte equivale a 8 bits, una grabación 4K de 100 Mbps consume solo 12,5 MB/s, por lo que una tarjeta V30 (30 MB/s) va sobrada."
+      ],
+      "bullets": [
+        "V30 (30 MB/s): suficiente para 4K 8-bit hasta 150–200 Mbps y audio multipista.",
+        "V60 (60 MB/s): recomendada para 4K 10-bit 4:2:2 (200–400 Mbps) o 4K a 50/60 fps.",
+        "V90 (90 MB/s): solo necesaria en códecs All-Intra de muy alto bitrate o cámara lenta extrema."
+      ]
+    },
+    {
+      "id": "calculo-capacidad-horas",
+      "heading": "Cuántos GB ocupa una hora de videopodcast en 4K",
+      "level": 2,
+      "paragraphs": [
+        "Antes de elegir entre tarjetas de 64 GB, 128 GB o 256 GB, calcula el peso real de tus episodios. A un bitrate estándar de 100 Mbps (típico en Sony XAVC S 4K), cada hora de vídeo consume aproximadamente 45 GB por cámara. Si grabas una charla de hora y media en 4K 10-bit a 200 Mbps, una sola cámara genera cerca de 135 GB en un único archivo.",
+        "Por eso, las tarjetas de 64 GB han quedado obsoletas para videopodcast: te obligarían a parar la entrevista a mitad de conversación para cambiar de tarjeta. El mínimo práctico hoy son 128 GB por cámara, siendo 256 GB la capacidad más tranquila para grabaciones largas o sesiones dobles."
+      ]
+    },
+    {
+      "id": "ssd-edicion-vs-archivo",
+      "heading": "SSD externo para editar vs disco mecánico HDD para archivar",
+      "level": 2,
+      "paragraphs": [
+        "Editar vídeo 4K desde el disco interno del portátil llena el sistema en dos semanas, pero hacerlo desde un disco duro mecánico tradicional (HDD) convierte la reproducción en una sucesión de tirones en cuanto aplicas corrección de color o apilas dos ángulos multicámara.",
+        "La estrategia que mejor funciona en estudios profesionales separa dos niveles de almacenamiento: un SSD NVMe USB-C de 1 TB o 2 TB (como el Samsung T7 Shield o el Crucial X9 Pro) conectado a un puerto USB 3.2 Gen 2 para trabajar los proyectos activos con fluidez, y un disco duro HDD grande (4 TB a 8 TB) o NAS en casa para guardar episodios ya publicados."
+      ],
+      "callout": {
+        "label": "Cuidado con el puerto y el cable",
+        "text": "Un SSD de 1050 MB/s caerá a 40 MB/s si usas un cable de carga barato (USB 2.0) o lo enchufas a un hub sin velocidad USB 3.2. Usa siempre el cable corto certificado incluido en la caja."
+      }
+    },
+    {
+      "id": "regla-copia-seguridad",
+      "heading": "Flujo de respaldo para no perder nunca un episodio grabado",
+      "level": 2,
+      "paragraphs": [
+        "Perder una entrevista de una hora con un invitado difícil de conseguir porque falló una tarjeta es uno de los peores golpes para un creador. Si tu cámara dispone de doble ranura SD, activa la grabación simultánea (Relay o Backup) para que ambas tarjetas guarden una copia idéntica en tiempo real.",
+        "Si tu cámara solo tiene una ranura, no borres ni formatees la tarjeta SD hasta que hayas volcado el material al SSD de edición y hayas comprobado que los archivos de vídeo y las pistas WAV de tu interfaz se abren sin corrupción. Formatea siempre la tarjeta dentro del menú de la propia cámara antes de la siguiente sesión, nunca desde el ordenador."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué combinación comprar según tu cámara y presupuesto",
+    "paragraphs": [
+      "Si grabas con cámaras 4K estándar (Sony ZV-E10, Canon R50 o webcams avanzadas), empieza con una SanDisk Extreme PRO V30 de 256 GB por cámara y un SSD Crucial X9 Pro o Samsung T7 Shield de 1 TB para editar con fluidez sin pagar por funciones que no necesitas.",
+      "Si utilizas cámaras 4K 10-bit 4:2:2 (Sony A6700, A7 IV, Canon R7/R8 o Panasonic S5 II) con varios planos largos semanales, elige tarjetas Lexar Professional 1667x V60 de 256 GB y un Samsung T7 Shield de 2 TB para descargar 200 GB en pocos minutos."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo usar una tarjeta microSD con adaptador en una cámara 4K?",
+      "answer": "En grabaciones 4K 8-bit hasta 100 Mbps suele funcionar si la microSD es V30 de marca fiable, pero los adaptadores añaden un punto mecánico de fallo. Para cámaras principales de estudio es preferible usar tarjetas SD de tamaño completo."
+    },
+    {
+      "question": "¿Sirve un SSD externo para grabar directamente desde la RødeCaster o el Zoom?",
+      "answer": "Las consolas RødeCaster Pro II y Duo permiten grabar directamente en un SSD externo conectado al puerto USB trasero destinado a almacenamiento, aunque para máxima estabilidad portátil sigue siendo recomendable dejar una microSD V30 instalada."
+    },
+    {
+      "question": "¿Necesito un SSD de 2000 MB/s (USB 3.2 Gen 2x2) para editar videopodcast?",
+      "answer": "No. La mayoría de ordenadores Mac no soportan USB 3.2 Gen 2x2 (20 Gbps) y lo limitan a 10 Gbps (unos 1000 MB/s), que además es más que suficiente para reproducir hasta cuatro pistas 4K simultáneas."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-camaras-videopodcast-4k",
+    "mejores-webcams-4k-podcast-streaming",
+    "mejores-capturadoras-video-hdmi-videopodcast",
+    "como-configurar-obs-studio-videopodcast",
+    "mejores-microfonos-podcast",
+    "mejores-microfonos-inalambricos-solapa-podcast"
+  ]
+}

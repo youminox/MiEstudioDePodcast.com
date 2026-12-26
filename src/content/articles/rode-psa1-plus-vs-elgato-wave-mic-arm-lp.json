@@ -1,0 +1,211 @@
+{
+  "id": 300,
+  "slug": "rode-psa1-plus-vs-elgato-wave-mic-arm-lp",
+  "type": "transactional",
+  "transactionalSubtype": "vs-comparison",
+  "cluster": "brazos-tripodes-accesorios",
+  "title": "Røde PSA1+ vs Elgato Wave Mic Arm LP: ¿Alto o Perfil Bajo?",
+  "metaDescription": "Cuándo conviene el alcance elevado del Røde PSA1+ y cuándo gana el despeje visual en cámara del Elgato Wave Mic Arm LP.",
+  "primaryKeyword": "rode psa1 plus vs elgato wave mic arm lp",
+  "secondaryKeywords": [
+    "rode psa1 plus vs elgato wave mic arm lp amazon",
+    "rode psa1 plus vs elgato wave mic arm lp espana",
+    "rode psa1 plus vs elgato wave mic arm lp precio",
+    "brazos tripodes accesorios"
+  ],
+  "searchIntentSummary": "Intención comercial (vs-comparison) orientada a comparar y elegir Røde PSA1+, Elgato Wave Mic Arm LP en Amazon.",
+  "amazonBrandsModels": [
+    "Røde PSA1+",
+    "Elgato Wave Mic Arm LP"
+  ],
+  "gearSpecBadge": {
+    "category": "Brazos Articulados de Estudio para Micrófono",
+    "connectivity": "Roscas 3/8\" y 5/8\" incluidas · Pinza de escritorio",
+    "gainOrResolution": "Soporta 1,2 kg (Røde) vs 2,0 kg (Elgato) · Movimiento silencioso",
+    "idealRoom": "PSA1+ por encima del monitor · Wave LP por debajo de la línea visual",
+    "keyAlert": "Mide el espacio libre tras tu mesa: el PSA1+ necesita margen para el codo trasero"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-25",
+  "publishedAt": "2027-04-25",
+  "updatedAt": "2027-04-25",
+  "readTime": "7 min de lectura",
+  "wordCount": 1398,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Elgato Wave Mic Arm LP es la mejor elección si grabas videopodcast o trabajas frente a varios monitores y quieres que el brazo pase por debajo de la pantalla sin taparte la cara ni invadir el encuadre. El Røde PSA1+ gana si necesitas un alcance vertical elevado para superar monitores altos, si grabas de pie o si prefieres ajustar la altura exacta del micrófono con una sola mano gracias a su paralelogramo amortiguado.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica y ergonómica: Røde PSA1+ vs Elgato Wave Mic Arm LP",
+    "headers": [
+      "Característica",
+      "Røde PSA1+",
+      "Elgato Wave Mic Arm LP"
+    ],
+    "rows": [
+      [
+        "Formato de trabajo",
+        "Brazo alto tradicional (paralelogramo)",
+        "Brazo de perfil bajo (bajo monitor)"
+      ],
+      [
+        "Carga soportada",
+        "94 g – 1,2 kg",
+        "Hasta 2,0 kg"
+      ],
+      [
+        "Alcance horizontal / vertical",
+        "940 mm horiz. / 860 mm vert.",
+        "740 mm horiz. / perfil bajo fijo"
+      ],
+      [
+        "Gestión de cables",
+        "Clips integrados en la funda de neopreno",
+        "Canaletas magnéticas ocultas de aluminio"
+      ],
+      [
+        "Anclaje a mesa",
+        "Pinza hasta 70 mm + inserto empotrable",
+        "Pinza acolchada hasta 60 mm"
+      ],
+      [
+        "Precio aproximado",
+        "115 € – 135 €",
+        "95 € – 115 €"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Røde PSA1+",
+      "badge": "Mejor Brazo Alto Tradicional",
+      "bestFor": "Locutores con mesas amplias, micrófonos pesados y quienes ajustan la altura con frecuencia o graban de pie.",
+      "category": "Brazo Articulado de Estudio",
+      "connectivity": "Rosca 3/8\" y adaptador 5/8\" + pinza y soporte empotrable",
+      "keySpecHighlight": "Funda de neopreno silenciosa · Alcance 94 cm",
+      "priceRange": "115 € – 135 €",
+      "keySpecs": [
+        "Estructura de paralelogramo con muelles internos completamente silenciados",
+        "Funda exterior de neopreno que elimina ruidos metálicos y amortigua golpes",
+        "Rango de peso equilibrado desde 94 g (micros ligeros) hasta 1,2 kg (SM7B/RE20)",
+        "Rotación completa de 360 grados e incluye kit de montaje empotrado en mesa"
+      ],
+      "pros": [
+        "Movimiento flotante ultrasuave: colocas el micro en cualquier altura con dos dedos",
+        "El alcance de 94 cm permite montarlo detrás del monitor y llegar cómodo a tu boca",
+        "Silencio absoluto al recolocarlo incluso con la ganancia subida"
+      ],
+      "cons": [
+        "El codo articulado ocupa bastante espacio visual si tienes una cámara frontal",
+        "Requiere algo de espacio detrás de la mesa si lo anclas en el borde posterior"
+      ],
+      "analysis": "El Røde PSA1+ perfeccionó al clásico PSA1 resolviendo sus dos puntos débiles: el ruido metálico de los muelles al moverlo y la tendencia a levantarse solo con micrófonos ligeros. Su funda de neopreno y los puntos de contacto amortiguados con goma lo convierten en uno de los brazos más silenciosos del mercado. Gracias a su diseño de paralelogramo, el micrófono mantiene siempre la inclinación elegida mientras lo subes o lo bajas casi un metro, ideal si alternas entre grabar sentado y de pie o si tienes que salvar la altura de un monitor grande.",
+      "queryES": "Rode PSA1+ brazo microfono",
+      "queryUS": "Rode PSA1+ studio boom arm"
+    },
+    {
+      "name": "Elgato Wave Mic Arm LP",
+      "badge": "Rey del Videopodcast y Despeje",
+      "bestFor": "Setups de videopodcast, streaming y escritorios con monitores dobles donde prima la limpieza visual.",
+      "category": "Brazo de Perfil Bajo (Low Profile)",
+      "connectivity": "Rótula metálica 1/4\" con adaptadores 3/8\" y 5/8\"",
+      "keySpecHighlight": "Canaleta magnética · Soporta hasta 2 kg",
+      "priceRange": "95 € – 115 €",
+      "keySpecs": [
+        "Diseño de perfil bajo que discurre por debajo de la línea de visión de los monitores",
+        "Construcción íntegra en metal con capacidad de carga de hasta 2 kilogramos",
+        "Canaletas magnéticas integradas para ocultar cables XLR o USB sin bridas",
+        "Rótula de bola con giro de 360° horizontal y 90° vertical en el extremo"
+      ],
+      "pros": [
+        "Despeja por completo la vista de tus pantallas y no tapa la cara en cámara",
+        "Las tapas magnéticas dejan los cables totalmente invisibles en dos segundos",
+        "Aguanta sin pestañear micrófonos muy pesados más suspensión externa"
+      ],
+      "cons": [
+        "No tiene ajuste rápido de altura flotante: la altura base es fija salvo inclinación",
+        "Si tienes mucho equipo delante (teclado, interfaz, notas), el brazo puede rozar"
+      ],
+      "analysis": "El Elgato Wave Mic Arm LP cambió la estética de los estudios de videopodcast y streaming. Al venir desde un lateral por debajo de la altura del hombro, desaparece de tu campo visual hacia el monitor y evita esa sensación de 'muro metálico' cruzando la pantalla en cámara. Su construcción completamente metálica soporta hasta 2 kilos —más que suficiente para un Electro-Voice RE20 con su araña 309A— y las canaletas magnéticas permiten guardar un cable XLR grueso sin que cuelgue ni haga ruido al girar.",
+      "queryES": "Elgato Wave Mic Arm LP brazo perfil bajo",
+      "queryUS": "Elgato Wave Mic Arm LP low profile"
+    }
+  ],
+  "sections": [
+    {
+      "id": "alto-vs-perfil-bajo-en-camara",
+      "heading": "Brazo alto frente a perfil bajo: qué cambia en tu encuadre de vídeo",
+      "level": 2,
+      "paragraphs": [
+        "Si solo grabas audio, la estética importa menos; pero en videopodcast, la posición del brazo define tu composición. Un brazo alto como el Røde PSA1+ suele entrar desde arriba o desde el lateral a la altura de la cara, por lo que una parte del brazo y la horquilla del micro aparecen en el tercio lateral del plano.",
+        "El Elgato Wave Mic Arm LP trabaja por debajo de la línea de los hombros. En plano medio o plano pecho, el brazo queda prácticamente oculto tras el borde inferior del encuadre o paralelo a la mesa, dejando ver únicamente el micrófono frente a ti y manteniendo despejada tu expresión facial."
+      ],
+      "callout": {
+        "label": "Atención a la altura del escritorio",
+        "text": "Un brazo de perfil bajo exige tener espacio libre sobre la mesa entre el lateral y tu boca; si colocas la interfaz, el vaso de agua o una libreta justo en su trayectoria, tropezará al apartarlo."
+      }
+    },
+    {
+      "id": "carga-y-compatibilidad-microfonos",
+      "heading": "Peso soportado: del ligero PodMic al pesado RE20 con suspensión",
+      "level": 2,
+      "paragraphs": [
+        "Los brazos baratos de 25 euros ceden bajo el peso de un Shure SM7B (765 g) o un Røde PodMic (937 g), obligando a apretar las palomillas hasta dañar la rosca. Aquí ambos competidores juegan en otra liga.",
+        "El Røde PSA1+ equilibra con suavidad cualquier micrófono entre 94 gramos y 1,2 kilos. El Elgato Wave Mic Arm LP sube el límite hasta los 2 kilos gracias a su estructura rígida sin muelles de tensión flotante, lo que lo hace ideal si combinas un micrófono pesado con una araña metálica voluminosa y un filtro antipop."
+      ]
+    },
+    {
+      "id": "silencio-mecanico-y-cables",
+      "heading": "Silencio al mover el brazo y gestión oculta de cables XLR",
+      "level": 2,
+      "paragraphs": [
+        "Nada delata tanto a un brazo económico como el chirrido de un muelle tensado entrando por el micrófono cada vez que te acercas para hablar. En el PSA1+, Røde ha recubierto el brazo con una funda de neopreno y ha aislado los puntos de fricción para que puedas reajustarlo en mitad de una frase sin que se cuele un solo clic.",
+        "El Elgato Wave Mic Arm LP también gira en completo silencio sobre sus rótulas ajustables con llave Allen, y remata la faena con canaletas magnéticas a lo largo de ambos tramos. Metes el cable XLR o USB-C dentro, cierras la tapa imantada y el cable queda invisible y sujeto sin bridas ni velcros."
+      ],
+      "bullets": [
+        "Røde PSA1+: admite cables gruesos sujetos con los clips externos de la funda.",
+        "Elgato Wave LP: canaleta interna limpia, aunque cables XLR ultra gruesos entran muy justos."
+      ]
+    },
+    {
+      "id": "espacio-en-mesa-y-anclaje",
+      "heading": "Grosor de mesa, alcance y espacio detrás del monitor",
+      "level": 2,
+      "paragraphs": [
+        "Antes de decidirte, mide tu escritorio. El Røde PSA1+ abre su pinza hasta 70 mm (e incluye un buje roscado para atornillar perforando la madera si lo prefieres) y ofrece 94 cm de alcance horizontal, perfecto para cruzar por encima de monitores grandes desde la parte trasera.",
+        "El Elgato Wave Mic Arm LP abre su mordaza hasta 60 mm, alcanza 74 cm en horizontal y rota 360 grados con total fluidez. Funciona de maravilla anclado en un lateral o justo debajo de un monitor montado en brazo VESA con al menos 15 cm de holgura libre sobre la encimera."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Veredicto: cuándo elegir Røde PSA1+ y cuándo Elgato Wave Mic Arm LP",
+    "paragraphs": [
+      "Compra el Elgato Wave Mic Arm LP si grabas videopodcast o haces directos frente a la cámara, usas uno o varios monitores grandes y quieres que el brazo desaparezca visualmente con una gestión de cables impecable.",
+      "Elige el Røde PSA1+ si necesitas subir y bajar el micrófono constantemente (por ejemplo, si a veces grabas de pie), si tu escritorio tiene objetos delante que impedirían girar un brazo bajo, o si quieres anclarlo detrás de una pantalla y llegar por arriba con casi un metro de alcance."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El Elgato Wave Mic Arm LP sirve si quiero grabar de pie en un escritorio elevable?",
+      "answer": "Sí funciona si el propio escritorio sube contigo hasta tu altura de pie. Si el escritorio es fijo y tú te pones de pie, el perfil bajo se quedará demasiado abajo y necesitarás un brazo alto como el Røde PSA1+."
+    },
+    {
+      "question": "¿Necesito adaptadores aparte para montar un Shure SM7B o Røde PodMic en alguno de los dos?",
+      "answer": "No. Tanto el Røde PSA1+ como el Elgato Wave Mic Arm LP incluyen en la caja los adaptadores de rosca estándar de 3/8\" y 5/8\", compatibles con prácticamente todos los micrófonos y pinzas del mercado."
+    },
+    {
+      "question": "¿Caben cables XLR normales en las canaletas magnéticas del Elgato Wave Mic Arm LP?",
+      "answer": "Sí, los cables XLR estándar de 6 mm de diámetro caben sin problemas y permiten cerrar las tapas magnéticas. Solo los cables trenzados muy gruesos de más de 7–8 mm pueden quedar algo justos."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-brazos-articulados-microfono-podcast",
+    "mejores-tripodes-soportes-camara-podcast",
+    "mejores-teleprompters-camaras-podcast",
+    "como-colocar-brazo-microfono-sin-tapar-cara",
+    "mejores-microfonos-podcast",
+    "mejores-microfonos-inalambricos-solapa-podcast"
+  ]
+}

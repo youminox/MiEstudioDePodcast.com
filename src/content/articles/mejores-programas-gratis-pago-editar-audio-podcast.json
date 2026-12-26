@@ -1,0 +1,213 @@
+{
+  "id": 70,
+  "slug": "mejores-programas-gratis-pago-editar-audio-podcast",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "acustica-kits-produccion",
+  "title": "Mejores Programas para Grabar y Editar Audio de Podcast",
+  "metaDescription": "Comparativa real entre Audacity, Reaper, GarageBand, Adobe Audition, Logic Pro y Descript según curva de aprendizaje y velocidad.",
+  "primaryKeyword": "mejores programas editar audio podcast gratis",
+  "secondaryKeywords": [
+    "mejores programas editar audio podcast gratis guia",
+    "mejores programas editar audio podcast gratis estudio podcast",
+    "acustica kits produccion"
+  ],
+  "searchIntentSummary": "Intención educativa y técnica paso a paso para resolver: mejores programas editar audio podcast gratis.",
+  "amazonBrandsModels": [],
+  "gearSpecBadge": {
+    "category": "Software DAW y Edición Vocal",
+    "connectivity": "Compatible con interfaces USB-C, XLR y micrófonos USB",
+    "gainOrResolution": "Soporte 24-bit / 32-bit float · Exportación MP3/WAV -16 LUFS",
+    "idealRoom": "Cualquier ordenador Windows, macOS o flujo basado en texto",
+    "keyAlert": "Evita editores destructivos antiguos si haces episodios largos con muchos cortes y música"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2026-12-31",
+  "publishedAt": "2026-12-31",
+  "updatedAt": "2026-12-31",
+  "readTime": "6 min de lectura",
+  "wordCount": 1076,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Si buscas editar audio de podcast gratis, Audacity es la opción más directa para empezar hoy en Windows o Mac, GarageBand destaca por su sencillez en Apple y Reaper ofrece potencia profesional sin suscripciones tras su prueba de 60 días. Para editar borrando texto como un documento gana Descript, mientras Logic Pro y Adobe Audition lideran en entornos avanzados.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica de los 6 mejores programas para editar podcast",
+    "headers": [
+      "Programa",
+      "Precio / Licencia",
+      "Sistema",
+      "Edición no destructiva",
+      "Perfil recomendado"
+    ],
+    "rows": [
+      [
+        "Audacity",
+        "100 % Gratis (Open Source)",
+        "Windows, macOS, Linux",
+        "Parcial (efectos en tiempo real recientes)",
+        "Principiantes y cortes rápidos sin coste"
+      ],
+      [
+        "Reaper",
+        "60 días prueba · 60 $ pago único",
+        "Windows, macOS, Linux",
+        "Total (muy ligera)",
+        "Edición rápida, plantillas y multipista estable"
+      ],
+      [
+        "GarageBand",
+        "100 % Gratis",
+        "Solo macOS / iOS",
+        "Total",
+        "Usuarios de Mac que buscan interfaz amigable"
+      ],
+      [
+        "Descript",
+        "Gratis limitado · ~16 $/mes",
+        "Windows, macOS",
+        "Basada en transcripción",
+        "Entrevistas largas limpiadas por texto"
+      ],
+      [
+        "Adobe Audition",
+        "Suscripción (~26 €/mes)",
+        "Windows, macOS",
+        "Total + vista espectral",
+        "Restauración de audio y usuarios Creative Cloud"
+      ],
+      [
+        "Logic Pro",
+        "229,99 € pago único",
+        "Solo macOS",
+        "Total",
+        "Estudios Mac con mezcla musical y locución pro"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Sony MDR-7506",
+      "badge": "Referencia para Editar Audio",
+      "bestFor": "Detectar clics bucales, sibilancias, cortes bruscos y ruido de fondo mientras editas en tu DAW.",
+      "category": "Auriculares Cerrados de Estudio",
+      "connectivity": "Jack 3,5 mm + adaptador 6,35 mm",
+      "keySpecHighlight": "Transductores 40 mm · Respuesta analítica",
+      "priceRange": "95 € – 115 €",
+      "keySpecs": [
+        "Diseño cerrado circumaural con buen aislamiento pasivo",
+        "Respuesta detallada en medios y agudos para cazar defectos de edición",
+        "Cable en espiral de 3 metros y diseño plegable muy duradero"
+      ],
+      "pros": [
+        "Estándar histórico en cabinas de radio y montaje de podcast",
+        "Muestran al instante errores de fade o respiraciones sin maquillar"
+      ],
+      "cons": [
+        "Almohadillas originales algo finas tras sesiones de más de tres horas"
+      ],
+      "analysis": "Cambiar de programa de edición no mejora tus mezclas si editas con auriculares Bluetooth que comprimen los agudos. Los Sony MDR-7506 revelan cada detalle crítico de tu pista.",
+      "queryES": "Sony MDR-7506 auriculares estudio",
+      "queryUS": "Sony MDR-7506 studio monitor headphones"
+    },
+    {
+      "name": "Focusrite Vocaster One",
+      "badge": "Interfaz para Grabar Limpio",
+      "bestFor": "Locutores en solitario que quieren entrar directo al DAW con 70 dB de ganancia y menos posproducción.",
+      "category": "Interfaz USB-C de Podcast",
+      "connectivity": "USB-C, 1x XLR, TRRS, Salida Cámara",
+      "keySpecHighlight": "70 dB de ganancia · Auto Gain + Enhance",
+      "priceRange": "95 € – 125 €",
+      "keySpecs": [
+        "Previo de 70 dB capaz de mover micrófonos dinámicos exigentes sin ruido",
+        "Auto Gain automático y cuatro preajustes Enhance integrados",
+        "Loopback estéreo para capturar música o llamadas en tu editor"
+      ],
+      "pros": [
+        "Reduce a la mitad el tiempo de ecualización y compresión posterior",
+        "Compatible de forma nativa con Audacity, Reaper, GarageBand y Audition"
+      ],
+      "cons": [
+        "Una única entrada XLR si más adelante sumas un segundo invitado presencial"
+      ],
+      "analysis": "Ningún DAW arregla gratis una toma grabada con previos ruidosos o saturados; entrar con señal limpia por Vocaster simplifica toda la edición.",
+      "queryES": "Focusrite Vocaster One interfaz podcast",
+      "queryUS": "Focusrite Vocaster One podcast audio interface"
+    }
+  ],
+  "sections": [
+    {
+      "id": "audacity-y-garageband-gratis",
+      "heading": "Audacity y GarageBand: hasta dónde llegan las opciones gratuitas",
+      "level": 2,
+      "paragraphs": [
+        "Audacity sigue siendo el punto de partida más popular porque es gratuito, multiplataforma y abre en segundos incluso en portátiles modestos. Sus últimas versiones añadieron efectos no destructivos en tiempo real y soporte para 32 bits en coma flotante, lo que permite ecualizar o comprimir sin destruir el archivo original.",
+        "Si usas Mac, GarageBand ofrece una ventaja clara frente a Audacity desde el minuto uno: su línea de tiempo es totalmente no destructiva, incluye compresores y ecualizadores visuales muy intuitivos y permite guardar cadenas de efectos vocales por pista para no repetir ajustes en cada episodio."
+      ]
+    },
+    {
+      "id": "reaper-el-favorito-profesional",
+      "heading": "Reaper: por qué tantos editores profesionales lo prefieren",
+      "level": 2,
+      "paragraphs": [
+        "Aunque su interfaz inicial parece sobria, Reaper es probablemente el editor más rápido del mercado para podcasting semanal. Ocupa menos de 100 MB, casi nunca se cierra en sesiones largas de dos horas con ocho pistas y permite crear atajos de teclado para cortar silencios, aplicar fundidos cruzados (crossfades) y normalizar a -16 LUFS con un solo botón.",
+        "Su evaluación completa dura 60 días sin marcas de agua ni funciones bloqueadas, y la licencia personal de pago único cuesta 60 dólares para dos versiones completas, amortizándose en cuestión de semanas frente a cualquier suscripción mensual."
+      ],
+      "callout": {
+        "label": "Flujo clave en Reaper",
+        "text": "Configura una plantilla de proyecto con tus pistas de Host, Invitado, Música y Sintonía ya ecualizadas y con limitador en el máster; cada nuevo episodio tardará la mitad en quedar listo."
+      }
+    },
+    {
+      "id": "descript-edicion-por-texto",
+      "heading": "Descript: editar un podcast como si fuera un documento de Word",
+      "level": 2,
+      "paragraphs": [
+        "Descript cambió las reglas para creadores que odian mirar formas de onda: transcribe automáticamente el audio en español y te permite eliminar muletillas, pausas largas o frases enteras simplemente seleccionando y borrando palabras en el texto.",
+        "Además integra Studio Sound, una herramienta por inteligencia artificial capaz de limpiar eco de sala en grabaciones remotas difíciles. Su punto débil es el modelo de suscripción mensual y que, cuando necesitas ajustes finos de música o transiciones complejas, sigue siendo menos preciso que un DAW tradicional como Reaper o Audition."
+      ]
+    },
+    {
+      "id": "adobe-audition-y-logic-pro",
+      "heading": "Adobe Audition vs Logic Pro: cuándo merece la pena pagar software pro",
+      "level": 2,
+      "paragraphs": [
+        "Adobe Audition brilla especialmente en restauración forense gracias a su editor de frecuencia espectral: puedes dibujar un recuadro sobre el timbre de un móvil o un golpe de mesa puntual y borrarlo sin afectar a la voz. Si ya pagas Creative Cloud por Premiere, su integración directa ahorra pasos, aunque pagar la suscripción suelta solo para podcasting resulta caro.",
+        "Logic Pro, exclusivo de macOS por un pago único de 229,99 €, hereda todo lo bueno de GarageBand sumando herramientas de mezcla avanzadas, medidores de sonoridad LUFS integrados y automatización precisa. Compensa si también produces música o buscas un entorno definitivo en Mac sin cuotas mensuales."
+      ]
+    },
+    {
+      "id": "como-elegir-segun-tu-flujo",
+      "heading": "Cómo elegir programa según tu nivel, equipo y frecuencia de publicación",
+      "level": 2,
+      "paragraphs": [
+        "Si publicas un episodio al mes en solitario y quieres coste cero hoy mismo, empieza con GarageBand en Mac o Audacity en Windows. No necesitas gastar dinero en software antes de dominar la colocación del micrófono y la compresión básica.",
+        "En cuanto publiques cada semana entrevistas de 45–90 minutos, da el salto a Reaper para ganar velocidad de montaje con atajos y plantillas, o prueba Descript si tu prioridad absoluta es recortar muletillas y reutilizar fragmentos por texto."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Con qué programa es más fácil conseguir el volumen estándar de Spotify (-16 LUFS)?",
+      "answer": "Reaper, Logic Pro y Adobe Audition incluyen medidores de sonoridad LUFS integrados o exportación normalizada directa. En Audacity también puedes lograrlo gratis usando el efecto Normalizar Sonoridad (Loudness Normalization) a -16 LUFS."
+    },
+    {
+      "question": "¿Puedo grabar varias pistas USB a la vez en Audacity o GarageBand?",
+      "answer": "No de forma fiable con varios micrófonos USB distintos. Para grabar dos o más voces en pistas separadas necesitas una interfaz XLR multipista (que aparece como un único dispositivo multicanal) o grabar en remoto con plataformas como Riverside."
+    },
+    {
+      "question": "¿Audacity sigue siendo seguro y gratuito hoy en día?",
+      "answer": "Sí, Audacity sigue siendo software libre y gratuito de código abierto. Puedes desactivar cualquier telemetría opcional desde sus preferencias y utilizarlo sin límites ni marcas de agua."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-kits-completos-estudio-podcast",
+    "mejores-paneles-acusticos-estudio-podcast",
+    "trampas-graves-paneles-madera-acusticos",
+    "kits-podcast-2-personas-amazon",
+    "mejores-microfonos-podcast",
+    "mejores-microfonos-inalambricos-solapa-podcast"
+  ]
+}

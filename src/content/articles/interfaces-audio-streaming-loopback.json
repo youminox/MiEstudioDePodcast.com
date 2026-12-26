@@ -1,0 +1,280 @@
+{
+  "id": 213,
+  "slug": "interfaces-audio-streaming-loopback",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "interfaces-mezcladoras-audio",
+  "title": "Mejores Interfaces de Audio con Loopback Nativo para Streaming",
+  "metaDescription": "Interfaces optimizadas para mezclar OBS, Discord, Spotify y micrófono sin cables virtuales: Elgato Wave XLR, Scarlett 4ª Gen, Yamaha AG03 MK2 y Audient EVO 4.",
+  "primaryKeyword": "mejores interfaces audio con loopback streaming",
+  "secondaryKeywords": [
+    "mejores interfaces audio con loopback streaming amazon",
+    "mejores interfaces audio con loopback streaming espana",
+    "mejores interfaces audio con loopback streaming precio",
+    "interfaces mezcladoras audio"
+  ],
+  "searchIntentSummary": "Intención comercial (product-type) orientada a comparar y elegir Elgato Wave XLR, Focusrite Scarlett 2i2 4th Gen, Yamaha AG03 MK2 en Amazon.",
+  "amazonBrandsModels": [
+    "Elgato Wave XLR",
+    "Focusrite Scarlett 2i2 4th Gen",
+    "Yamaha AG03 MK2",
+    "Audient EVO 4",
+    "RødeCaster Duo"
+  ],
+  "gearSpecBadge": {
+    "category": "Interfaces USB-C con Loopback Nativo",
+    "connectivity": "USB-C · Entradas XLR (+48V) · Enrutamiento virtual interno",
+    "gainOrResolution": "58–76 dB de ganancia limpia · 24-bit / 48–192 kHz",
+    "idealRoom": "Setups de streaming en Twitch/YouTube y videopodcasts con OBS/Discord",
+    "keyAlert": "Sin Loopback nativo o submezclas independientes, corres el riesgo de enviar el eco de Discord de vuelta a tus invitados"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-13",
+  "publishedAt": "2027-03-13",
+  "updatedAt": "2027-03-13",
+  "readTime": "9 min de lectura",
+  "wordCount": 1737,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Las mejores interfaces de audio con Loopback nativo para streaming y podcast son la Elgato Wave XLR (si usas un solo micrófono y quieres el mejor mezclador virtual de Windows/Mac con Wave Link), la Focusrite Scarlett 2i2 4th Gen (ideal para dos micrófonos con 69 dB de ganancia y Loopback sencillo) y la Yamaha AG03 MK2 (para quienes prefieren faders y botones físicos dedicados). Si buscas producción autónoma con pads y doble USB, la RødeCaster Duo es la referencia superior.",
+  "comparisonTable": {
+    "caption": "Interfaces con Loopback nativo comparadas para streaming, OBS y Discord",
+    "headers": [
+      "Modelo",
+      "Entradas XLR / Ganancia",
+      "Sistema de Loopback",
+      "Control físico en mesa",
+      "Ideal para"
+    ],
+    "rows": [
+      [
+        "Elgato Wave XLR",
+        "1 XLR · 75 dB",
+        "Wave Link (9 canales virtuales)",
+        "Dial multifunción + Mute capacitivo",
+        "Streamers 1 mic que separan OBS, Discord y Spotify"
+      ],
+      [
+        "Focusrite Scarlett 2i2 4th Gen",
+        "2 XLR · 69 dB",
+        "Loopback estéreo Focusrite Control 2",
+        "Ganancia independiente + Auto Gain",
+        "Podcast de 2 voces + música y streaming"
+      ],
+      [
+        "Yamaha AG03 MK2",
+        "1 XLR · ~54 dB",
+        "Interruptor físico Loopback 3 modos",
+        "Fader de 60 mm + EQ/Comp/Reverb DSP",
+        "Control táctil inmediato sin abrir software"
+      ],
+      [
+        "Audient EVO 4",
+        "2 XLR · 58 dB",
+        "Mezclador Loop-back en EVO App",
+        "Rueda única Smartgain",
+        "Estudio portátil minimalista y económico"
+      ],
+      [
+        "RødeCaster Duo",
+        "2 XLR · 76 dB",
+        "Doble USB-C + canales virtuales",
+        "4 faders físicos + 6 pads + pantalla",
+        "Podcast profesional y directo multicapa"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Elgato Wave XLR",
+      "badge": "Rey del Enrutamiento en OBS",
+      "bestFor": "Streamers y podcasters en solitario que quieren separar música, juego, Discord y voz sin VoiceMeeter.",
+      "category": "Interfaz USB-C + Mezclador Virtual",
+      "connectivity": "USB-C, 1x XLR (+48V), salida de auriculares 3,5 mm",
+      "keySpecHighlight": "75 dB ganancia · Software Wave Link · Clipguard",
+      "priceRange": "155 € – 175 €",
+      "keySpecs": [
+        "Previo ultracompacto con hasta 75 dB de ganancia limpia para Shure SM7B o PodMic",
+        "Acceso completo al software Wave Link con mezcla independiente para auriculares y para el directo (Stream Mix)",
+        "Botón táctil capacitivo superior para silenciar el micrófono sin ruidos mecánicos"
+      ],
+      "pros": [
+        "Permite escuchar Spotify en tus auriculares sin que suene en la grabación o en el directo de Twitch",
+        "Tecnología Clipguard que evita distorsiones repentinas cuando gritas"
+      ],
+      "cons": [
+        "Solo tiene una entrada XLR; no sirve para dos micrófonos presenciales"
+      ],
+      "analysis": "La Elgato Wave XLR resuelve el mayor dolor de cabeza del streaming moderno: separar pistas de audio sin instalar cables virtuales inestables como VoiceMeeter. Con Wave Link creas dos mezclas paralelas —una para lo que tú escuchas y otra para lo que sale por OBS— y ajustas el volumen de cada app de forma independiente.",
+      "queryES": "Elgato Wave XLR interfaz audio",
+      "queryUS": "Elgato Wave XLR audio interface"
+    },
+    {
+      "name": "Focusrite Scarlett 2i2 4th Gen",
+      "badge": "Mejor Estándar de 2 Entradas",
+      "bestFor": "Creadores que necesitan dos entradas XLR con gran ganancia y Loopback fiable para capturar audio del sistema.",
+      "category": "Interfaz de Estudio USB-C",
+      "connectivity": "USB-C, 2x XLR traseros, 2x línea frontales, 1x auriculares",
+      "keySpecHighlight": "69 dB ganancia · Loopback estéreo · Auto Gain",
+      "priceRange": "185 € – 215 €",
+      "keySpecs": [
+        "Previos de 4ª generación con 69 dB de ganancia y modo Air para brillo vocal",
+        "Canal virtual de Loopback integrado en Focusrite Control 2 para grabar el audio del PC/Mac",
+        "Funciones Auto Gain y Clip Safe que ajustan el nivel automáticamente antes de saturar"
+      ],
+      "pros": [
+        "Calidad de conversión sobresaliente tanto para voz hablada como para instrumentos",
+        "Mueve micrófonos dinámicos exigentes sin necesidad de amplificador externo"
+      ],
+      "cons": [
+        "Su Loopback mezcla todo el retorno del sistema; no crea 8 canales virtuales separados como Wave Link"
+      ],
+      "analysis": "A diferencia de generaciones anteriores donde el Loopback estaba reservado a la Scarlett 4i4, la 4ª Gen de la 2i2 por fin lo incluye de serie. Si grabas un podcast de dos personas o reproduces vídeos y clips del navegador en directo en OBS, captura la señal limpia con latencia mínima.",
+      "queryES": "Focusrite Scarlett 2i2 4th Gen",
+      "queryUS": "Focusrite Scarlett 2i2 4th Gen"
+    },
+    {
+      "name": "Yamaha AG03 MK2",
+      "badge": "Mejor Control Físico Rápido",
+      "bestFor": "Quienes odian ajustar volúmenes con el ratón y prefieren un fader físico dedicado para el micrófono.",
+      "category": "Mezcladora Streaming USB-C",
+      "connectivity": "USB-C, 1x XLR/TRS, entrada línea estéreo, 4-pole TRRS móvil",
+      "keySpecHighlight": "Fader 60 mm · DSP integrado · Switch Loopback",
+      "priceRange": "145 € – 170 €",
+      "keySpecs": [
+        "Interruptor físico frontal de 3 posiciones: Dry CH 1-2G, Input Mix y Loopback",
+        "Fader lineal de 60 mm para subir o bajar la voz al instante y botón físico de Mute",
+        "Procesador DSP interno con compresor, ecualizador y reverb sin consumo de CPU"
+      ],
+      "pros": [
+        "Todo se controla con los dedos en el escritorio sin depender de tener abierta una app en pantalla",
+        "Incluye conexión TRRS de 4 polos para emitir directo desde iPad o smartphone"
+      ],
+      "cons": [
+        "Su previo ronda los 54 dB; con un Shure SM7B muy alejado queda algo justo sin activador"
+      ],
+      "analysis": "La Yamaha AG03 MK2 es una mini consola diseñada específicamente para directos. Su interruptor físico de Loopback permite decidir en un segundo si quieres enviar a OBS solo tu micro limpio o la mezcla completa de micro + música de fondo + efectos.",
+      "queryES": "Yamaha AG03 MK2 mezcladora streaming",
+      "queryUS": "Yamaha AG03 MK2 streaming mixer"
+    },
+    {
+      "name": "Audient EVO 4",
+      "badge": "Más Económica con 2 XLR",
+      "bestFor": "Estudios compactos o mochilas de viaje que necesitan 2 entradas XLR y Loopback por menos de 130 €.",
+      "category": "Interfaz Portátil USB-C",
+      "connectivity": "USB-C, 2x Combo XLR/Jack, 1x auriculares, 2x monitores",
+      "keySpecHighlight": "58 dB ganancia · Smartgain · Loop-back dedicado",
+      "priceRange": "115 € – 135 €",
+      "keySpecs": [
+        "Dos previos limpios de diseño Audient con 58 dB de ganancia",
+        "Mezclador Loop-back dedicado que aparece como entrada independiente en OBS o Audacity",
+        "Botón Smartgain que calibra automáticamente uno o los dos micrófonos a la vez"
+      ],
+      "pros": [
+        "Excelente relación calidad-precio con dos entradas XLR reales y Loopback estable",
+        "Tamaño diminuto ideal para grabar fuera de casa con un portátil"
+      ],
+      "cons": [
+        "Acabado en plástico mate y rueda única que requiere pulsar para elegir canal"
+      ],
+      "analysis": "La Audient EVO 4 suele pasar desapercibida frente a Focusrite, pero su mezclador de Loopback en software es sorprendentemente claro: puedes grabar la llamada de Zoom o el audio de YouTube junto a dos micrófonos en pistas separadas sin configuraciones crípticas.",
+      "queryES": "Audient EVO 4 interfaz audio",
+      "queryUS": "Audient EVO 4 audio interface"
+    },
+    {
+      "name": "RødeCaster Duo",
+      "badge": "Estudio Todo en Uno Avanzado",
+      "bestFor": "Producciones híbridas con invitados presenciales, llamadas Bluetooth y pistas separadas en OBS.",
+      "category": "Consola de Producción USB-C / microSD",
+      "connectivity": "2x USB-C simultáneos, 2x XLR Revolution, Bluetooth, microSD",
+      "keySpecHighlight": "76 dB ganancia · Doble USB-C · 6 Smart Pads",
+      "priceRange": "470 € – 520 €",
+      "keySpecs": [
+        "Doble puerto USB-C que separa físicamente la señal del ordenador principal y una segunda fuente o dispositivo",
+        "Previos Revolution de 76 dB ultrabajos en ruido con procesamiento APHEX por canal",
+        "Cuatro faders físicos programables más tres faders virtuales para música, chat y juegos"
+      ],
+      "pros": [
+        "Elimina cualquier problema de Mix-Minus en Discord, Zoom o llamadas Bluetooth",
+        "Graba copia de seguridad multipista en microSD mientras emites por USB a OBS"
+      ],
+      "cons": [
+        "Precio muy superior al de una interfaz USB convencional"
+      ],
+      "analysis": "La RødeCaster Duo lleva el concepto de Loopback al nivel profesional gracias a sus dos interfaces USB independientes dentro de la misma caja. Puedes asignar Discord a un USB, la música del PC al canal virtual y tus dos micros a faders físicos, controlando todo con las manos.",
+      "queryES": "RodeCaster Duo consola podcast",
+      "queryUS": "RodeCaster Duo podcast console"
+    }
+  ],
+  "sections": [
+    {
+      "id": "que-es-loopback-nativo",
+      "heading": "Por qué necesitas Loopback nativo y no cables virtuales",
+      "paragraphs": [
+        "Cuando conectas un micrófono a una interfaz tradicional, el ordenador solo recibe la señal de esa entrada XLR. Si durante un directo en OBS o un podcast quieres reproducir un vídeo de YouTube, poner música de Spotify o grabar la voz de un invitado en Discord, necesitas capturar también el audio interno del sistema y mezclarlo con tu voz.",
+        "Antes se recurría a programas puente como VoiceMeeter o BlackHole, pero cualquier actualización de Windows o macOS podía romper el enrutamiento y generar crujidos o retrasos. Una interfaz con Loopback nativo realiza esa suma directamente en el hardware o en su controlador oficial con latencia cercana a cero."
+      ]
+    },
+    {
+      "id": "loopback-simple-vs-submezclas",
+      "heading": "Diferencia clave: Loopback simple vs canales virtuales independientes",
+      "paragraphs": [
+        "No todos los sistemas de Loopback funcionan igual. Un Loopback simple (como el de la Yamaha AG03 MK2 o Scarlett 2i2 4th Gen) toma todo lo que suena en tu salida principal de Windows/Mac y lo reenvía hacia una entrada virtual para grabarlo. Funciona genial si solo pones música o vídeos, pero si estás en una llamada de Discord y envías el Loopback entero de vuelta a Discord, tus amigos escucharán su propia voz con eco.",
+        "Por eso los sistemas con canales virtuales o submezclas separadas (como Elgato Wave Link o los canales múltiples de RødeCaster Duo) son tan valorados en streaming: asignas Spotify a un canal que solo va a OBS, Discord a otro que solo va a tus auriculares y al stream, y tu micrófono al canal de conversación."
+      ],
+      "callout": {
+        "label": "Evita el eco en Discord",
+        "text": "Si usas una interfaz con Loopback simple en OBS, nunca selecciones el canal 'Loopback' como tu micrófono de entrada dentro de Discord o Zoom. En esas apps de llamada debes elegir exclusivamente la entrada directa de tu micrófono (Mic 1)."
+      }
+    },
+    {
+      "id": "ganancia-para-micros-dinamicos",
+      "heading": "Ganancia limpia: el detalle que muchos pasan por alto",
+      "paragraphs": [
+        "Muchos streamers compran micrófonos dinámicos de baja sensibilidad como el Shure SM7B, el Røde PodMic o el Audio-Technica AT2040 para no captar el teclado mecánico ni el eco del cuarto. Esos micrófonos necesitan al menos 60 dB de ganancia limpia para sonar con cuerpo sin introducir siseo electrónico.",
+        "En esta comparativa, la Elgato Wave XLR (75 dB), la RødeCaster Duo (76 dB) y la Scarlett 2i2 4th Gen (69 dB) mueven esos micrófonos sin accesorios extra. En cambio, la Yamaha AG03 MK2 (~54 dB) o la Audient EVO 4 (58 dB) rinden mejor con micrófonos algo más sensibles o acompañadas de un activador en línea si hablas suave."
+      ]
+    },
+    {
+      "id": "configuracion-rapida-obs",
+      "heading": "Cómo configurar tu interfaz Loopback en OBS Studio en 3 pasos",
+      "bullets": [
+        "1. Desactiva en OBS el 'Audio del escritorio' por defecto para no duplicar sonidos por accidente.",
+        "2. Añade tu voz como fuente de captura de entrada eligiendo el canal físico de tu micrófono (con filtros de puerta y compresor en OBS o en el DSP de la interfaz).",
+        "3. Añade una segunda fuente de entrada seleccionando el canal virtual 'Wave Link Stream' o 'Loopback 1-2' para capturar música, navegador y Discord con volumen independiente."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué interfaz con Loopback comprar según tu flujo de trabajo",
+    "paragraphs": [
+      "Si emites en solitario, juegas o comentas vídeos en directo y quieres el control más limpio sobre qué suena en tus auriculares frente a lo que oye tu audiencia, la Elgato Wave XLR es la compra más inteligente del mercado gracias a Wave Link.",
+      "Si grabas entrevistas presenciales con dos micrófonos XLR o tocas instrumentos además de hacer directos, la Focusrite Scarlett 2i2 4th Gen ofrece mejores previos y dos entradas por poco más dinero. Y si prefieres botones y faders físicos para no tocar el ratón en mitad de un directo, elige la Yamaha AG03 MK2 (para 1 micro) o da el salto a la RødeCaster Duo."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo usar el Loopback de la Scarlett 2i2 4th Gen en Mac y Windows sin instalar nada raro?",
+      "answer": "Sí. Solo necesitas instalar la aplicación oficial Focusrite Control 2 (disponible para macOS y Windows). Una vez instalada, el canal 'Loopback 1-2' aparece automáticamente como dispositivo de entrada en OBS, Audacity o cualquier DAW."
+    },
+    {
+      "question": "¿Elgato Wave XLR permite aplicar plugins VST a mi voz en tiempo real?",
+      "answer": "Sí. El software Wave Link integrado soporta plugins VST3 y Audio Units (como ecualizadores, compresores o puertas de ruido de terceros) directamente sobre la pista del micrófono antes de enviarla a OBS o Discord."
+    },
+    {
+      "question": "¿La Yamaha AG03 MK2 sirve para un Shure SM7B?",
+      "answer": "Funciona, pero su previo de ~54 dB de ganancia te obligará a llevar la perilla casi al máximo si hablas a más de 10 cm. Si vas a usar un SM7B clásico, es preferible la Elgato Wave XLR o la Scarlett 2i2 4th Gen que superan los 69 dB."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-interfaces-audio-podcast",
+    "mejores-consolas-mezcladoras-podcast",
+    "que-es-funcion-loopback-interfaz-audio",
+    "grabacion-multipista-vs-estereo-podcast",
+    "mejores-microfonos-podcast",
+    "mejores-microfonos-inalambricos-solapa-podcast"
+  ]
+}

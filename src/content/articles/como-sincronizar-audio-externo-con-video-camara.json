@@ -1,0 +1,188 @@
+{
+  "id": 118,
+  "slug": "como-sincronizar-audio-externo-con-video-camara",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "microfonos-inalambricos-grabadoras",
+  "title": "Cómo Sincronizar Audio Externo y Vídeo Multicámara Rápido",
+  "metaDescription": "Tres métodos infalibles paso a paso: claqueta inicial, sincronización automática por forma de onda y código de tiempo (Timecode LTC).",
+  "primaryKeyword": "como sincronizar audio externo con video camara",
+  "secondaryKeywords": [
+    "como sincronizar audio externo con video camara guia",
+    "como sincronizar audio externo con video camara estudio podcast",
+    "microfonos inalambricos grabadoras"
+  ],
+  "searchIntentSummary": "Intención educativa y técnica paso a paso para resolver: como sincronizar audio externo con video camara.",
+  "amazonBrandsModels": [],
+  "gearSpecBadge": {
+    "category": "Flujo de Trabajo Audio + Vídeo",
+    "connectivity": "Grabadora externa · Cámara DSLR/Mirrorless · Editor NLE",
+    "gainOrResolution": "48 kHz / 24-bit o 32-bit float · Sync exacto al fotograma",
+    "idealRoom": "Vídeo podcasts de 1 a 3 cámaras con audio multipista",
+    "keyAlert": "Graba siempre a 48 kHz en el audio externo para evitar desfase progresivo (drift)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-24",
+  "publishedAt": "2027-01-24",
+  "updatedAt": "2027-01-24",
+  "readTime": "6 min de lectura",
+  "wordCount": 1206,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para sincronizar audio externo con vídeo de forma rápida, graba siempre una pista de referencia en el micrófono interno de la cámara y alinea ambas pistas en tu editor mediante sincronización automática por forma de onda. Si usas varias cámaras o grabas episodios largos sin cortes, da una palmada clara al inicio o utiliza código de tiempo (Timecode LTC).",
+  "comparisonTable": {
+    "caption": "Comparativa de los tres métodos para sincronizar audio externo y vídeo",
+    "headers": [
+      "Método de sincronización",
+      "Equipo adicional necesario",
+      "Tiempo en edición",
+      "Fiabilidad en multicámara"
+    ],
+    "rows": [
+      [
+        "Claqueta o palmada manual",
+        "Ninguno (solo tus manos)",
+        "1–2 minutos por toma",
+        "Alta si las cámaras no tienen cortes distintos"
+      ],
+      [
+        "Automática por forma de onda",
+        "Micro interno de cámara activo",
+        "10–30 segundos (automático)",
+        "Muy alta, salvo en salas con eco extremo o cortes largos"
+      ],
+      [
+        "Código de tiempo (Timecode LTC)",
+        "Generadores LTC o transmisores con TC",
+        "Instantáneo (1 clic)",
+        "Total: alinea horas de clips sueltos al fotograma exacto"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Røde Wireless PRO",
+      "badge": "Inalámbrico con Timecode",
+      "bestFor": "Creadores de vídeo podcast que buscan grabación interna en 32 bits float y sincronización por Timecode.",
+      "category": "Sistema Inalámbrico Dual con Timecode",
+      "connectivity": "3,5 mm TRS · USB-C · Salida Timecode LTC",
+      "keySpecHighlight": "32-bit float + Generador de Timecode integrado",
+      "priceRange": "360 € – 410 €",
+      "keySpecs": [
+        "Dos transmisores con 32 GB de grabación interna de respaldo en 32-bit float",
+        "Generador de código de tiempo (Timecode) integrado compatible con DaVinci y Premiere",
+        "Incluye dos micrófonos de solapa Lavalier II y estuche de carga inteligente"
+      ],
+      "pros": [
+        "Envía el audio y el Timecode simultáneamente a la cámara si lo necesitas",
+        "Los 32 bits flotantes evitan cualquier saturación en risas o gritos"
+      ],
+      "cons": [
+        "Para sincronizar varias cámaras a la vez necesitarás pasar el receptor por cada una o usar generadores dedicados"
+      ],
+      "analysis": "El Røde Wireless PRO simplifica muchísimo el flujo híbrido de audio y vídeo: graba el audio limpio internamente en sus transmisores mientras puede inyectar una señal de Timecode por el canal derecho de tu cámara, logrando que DaVinci Resolve o Premiere alineen todo en segundos.",
+      "queryES": "Rode Wireless PRO microfono inalambrico timecode",
+      "queryUS": "Rode Wireless PRO wireless microphone timecode"
+    },
+    {
+      "name": "Deity TC-1",
+      "badge": "Generador Timecode Dedicado",
+      "bestFor": "Estudios multicámara de 2 o 3 ángulos que graban muchas tomas independientes cada semana.",
+      "category": "Generador de Código de Tiempo",
+      "connectivity": "Bluetooth · 3,5 mm TRS · USB-C",
+      "keySpecHighlight": "Precisión 0,5 ppm · Control desde app Sidus Audio",
+      "priceRange": "185 € – 220 € (unidad) / Kit 3 uds",
+      "keySpecs": [
+        "Generador de Timecode inalámbrico sincronizable desde el móvil vía Bluetooth",
+        "Deriva ultrabaja: menos de 1 fotograma de desfase en 72 horas continuas",
+        "Pantalla OLED frontal y micrófono de referencia integrado para cámaras sin entrada TC"
+      ],
+      "pros": [
+        "Sincroniza múltiples cámaras y grabadoras de audio a la vez desde una sola app",
+        "Batería de larga duración con carga rápida por USB-C"
+      ],
+      "cons": [
+        "Requiere una unidad por cada cámara o grabadora que no tenga entrada nativa en red"
+      ],
+      "analysis": "Cuando pasas de una cámara a dos o tres planos en un vídeo podcast, buscar formas de onda en decenas de clips sueltos se vuelve tedioso. El Deity TC-1 estampa la misma hora exacta en el canal de audio auxiliar de cada cámara para que tu editor monte la secuencia multicámara con un clic.",
+      "queryES": "Deity TC-1 generador timecode",
+      "queryUS": "Deity TC-1 wireless timecode generator"
+    }
+  ],
+  "sections": [
+    {
+      "id": "regla-previa-48khz-audio-guia",
+      "heading": "La regla previa obligatoria: 48 kHz y audio guía en cámara",
+      "level": 2,
+      "paragraphs": [
+        "Antes de elegir método, asegúrate de configurar tu interfaz, grabadora portátil o micrófono USB exactamente a 48 kHz (24 o 32 bits). El vídeo digital trabaja de forma nativa a 48 kHz; si grabas el audio externo por error a 44,1 kHz (el formato de CD musical), el sonido irá perdiendo sincronía poco a poco a medida que avance el episodio.",
+        "Además, nunca silencies por completo el micrófono interno de la cámara. Ese audio ambiente suena mal para publicar, pero sirve como pista guía (scratch audio) imprescindible para que tú o tu programa de edición veáis exactamente dónde encajar la pista buena."
+      ]
+    },
+    {
+      "id": "metodo-1-claqueta-manual",
+      "heading": "Método 1: Claqueta o palmada manual al inicio de la grabación",
+      "level": 2,
+      "paragraphs": [
+        "Es el método universal porque no cuesta dinero y funciona en cualquier programa de edición, desde CapCut hasta DaVinci Resolve. Una vez que todas las cámaras y la grabadora de audio estén grabando, colócate delante del plano principal y da una única palmada fuerte y seca, asegurándote de que tus manos se vean bien en pantalla.",
+        "En la línea de tiempo de tu editor, amplía la pista de audio de la cámara y la pista del micrófono externo hasta ver el pico vertical (transitorio) de esa palmada. Arrastra la pista externa hasta que ambos picos coincidan en el mismo milisegundo, comprueba que no hay eco doble al reproducir ambos juntos y silencia el audio de la cámara."
+      ]
+    },
+    {
+      "id": "metodo-2-sincronizacion-por-forma-de-onda",
+      "heading": "Método 2: Sincronización automática por forma de onda",
+      "level": 2,
+      "paragraphs": [
+        "Si ya tienes un audio guía en cada cámara, deja que el ordenador haga el trabajo pesado. En DaVinci Resolve, selecciona los clips de vídeo y el archivo de audio en el Media Pool, haz clic derecho y elige 'Auto Sync Audio -> Based on Waveform'. En Adobe Premiere Pro, selecciona las pistas en la línea de tiempo, pulsa clic derecho y selecciona 'Sincronizar -> Audio'.",
+        "Este sistema tarda pocos segundos y funciona muy bien en estudios domésticos, pero puede fallar en dos casos: cuando una cámara está tan lejos de la mesa que solo capta murmullos lejanos, o cuando una cámara para y vuelve a grabar mientras el audio externo sigue continuo."
+      ],
+      "callout": {
+        "label": "Truco para clips largos",
+        "text": "En Premiere Pro, si creas una secuencia multicámara (Create Multi-Camera Source Sequence) eligiendo 'Audio' como punto de sincronización, el programa alinea automáticamente dos o tres cámaras y las pistas externas en un solo paso."
+      }
+    },
+    {
+      "id": "metodo-3-codigo-de-tiempo-timecode",
+      "heading": "Método 3: Código de tiempo (Timecode LTC) para flujos multicámara",
+      "level": 2,
+      "paragraphs": [
+        "El Timecode es un reloj digital compartido que escribe el número exacto de hora, minuto, segundo y fotograma en cada archivo de vídeo y de audio. Con dispositivos como el Deity TC-1 o el Røde Wireless PRO, puedes inyectar esa señal sonora (LTC) por la entrada de micrófono de cada cámara mirrorless.",
+        "Al importar todo en DaVinci Resolve o Premiere, el editor lee el código de tiempo incrustado en la pista de audio y coloca cada plano en su segundo exacto al instante, incluso si las cámaras se encendieron y apagaron veinte veces durante la entrevista. Es la solución definitiva para productoras y estudios con varias cámaras."
+      ]
+    },
+    {
+      "id": "como-corregir-desfase-progresivo",
+      "heading": "Qué hacer si el audio empieza sincronizado y se desfasa al final (drift)",
+      "level": 2,
+      "paragraphs": [
+        "A veces alineas la palmada del minuto cero a la perfección, pero al llegar al minuto cuarenta notas que la boca va dos o tres fotogramas adelantada respecto a la voz. Ese fenómeno se llama audio drift y ocurre porque los relojes internos de cristal de dos aparatos baratos nunca corren a la velocidad idéntica al 100 %.",
+        "Para corregirlo sin volver a grabar, haz un pequeño corte en la pista de audio cada 15 minutos en un silencio entre frases y desliza el bloque uno o dos fotogramas hacia el sitio correcto. Si usas ordenadores o interfaces distintas habitualmente, asegúrate también de que la tasa de fotogramas (25 fps, 29,97 fps o 30 fps) coincida en todas las cámaras."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué no conectar la interfaz o grabadora directo a la cámara y ahorrarme sincronizar?",
+      "answer": "Puedes hacerlo con una salida Camera Out, pero los previos de las cámaras DSLR/mirrorless suelen añadir ruido de fondo y limitar la grabación a 2 pistas estéreo, perdiendo el control multipista en edición."
+    },
+    {
+      "question": "¿Necesito una claqueta de cine real o sirve una palmada?",
+      "answer": "Una palmada seca y visible frente a la cámara funciona exactamente igual de bien que una claqueta física para sincronizar audio y vídeo en un estudio de podcast."
+    },
+    {
+      "question": "¿Qué editor gratuito sincroniza audio por forma de onda mejor?",
+      "answer": "DaVinci Resolve en su versión gratuita incluye sincronización automática por forma de onda y por Timecode LTC sin limitaciones, siendo la opción más rápida frente a editores básicos."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-microfonos-inalambricos-solapa-podcast",
+    "mejores-grabadoras-portatiles-podcast",
+    "dji-mic-2",
+    "rode-wireless-pro",
+    "mejores-microfonos-podcast",
+    "mejores-interfaces-audio-podcast"
+  ]
+}

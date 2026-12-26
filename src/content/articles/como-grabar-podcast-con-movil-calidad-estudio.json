@@ -1,0 +1,189 @@
+{
+  "id": 262,
+  "slug": "como-grabar-podcast-con-movil-calidad-estudio",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "microfonos-podcast",
+  "title": "Cómo Grabar un Podcast con el Móvil con Calidad Profesional",
+  "metaDescription": "Apps recomendadas en iOS y Android, modo avión, micrófonos USB-C compatibles y acústica improvisada para lograr audio broadcast desde tu teléfono.",
+  "primaryKeyword": "como grabar podcast con el movil calidad",
+  "secondaryKeywords": [
+    "como grabar podcast con el movil calidad guia",
+    "como grabar podcast con el movil calidad estudio podcast",
+    "microfonos podcast"
+  ],
+  "searchIntentSummary": "Intención educativa y técnica paso a paso para resolver: como grabar podcast con el movil calidad.",
+  "amazonBrandsModels": [],
+  "gearSpecBadge": {
+    "category": "Producción Móvil (iOS / Android)",
+    "connectivity": "USB-C directo (iPhone 15/16 y Android) · Lightning con adaptador oficial",
+    "gainOrResolution": "WAV / PCM sin comprimir · 24-bit / 48 kHz",
+    "idealRoom": "Viajes, hoteles, dormitorios con textiles y grabaciones de urgencia",
+    "keyAlert": "Evita grabar notas de voz comprimidas en M4A/AAC bajo; activa modo avión y formato WAV"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-06",
+  "publishedAt": "2027-04-06",
+  "updatedAt": "2027-04-06",
+  "readTime": "6 min de lectura",
+  "wordCount": 1130,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para grabar un podcast con el móvil con calidad profesional necesitas tres cosas: activar el modo avión antes de empezar, grabar en formato WAV sin comprimir (48 kHz / 24-bit) usando una app dedicada como Røde Reporter o Dolby On, y conectar un micrófono externo USB-C (o colocar el teléfono en un entorno muy amortiguado con cojines y mantas si grabas con la cápsula interna).",
+  "comparisonTable": {
+    "caption": "Opciones de captura desde smartphone ordenadas por calidad final de audio",
+    "headers": [
+      "Configuración en móvil",
+      "Calidad vocal obtenida",
+      "Control de ruido de sala",
+      "Coste adicional"
+    ],
+    "rows": [
+      [
+        "Micrófono dinámico USB-C (ej. Samson Q2U / MV7+)",
+        "Idéntica a un estudio con PC",
+        "Excelente (rechazo cardioide cercano)",
+        "70 € – 290 €"
+      ],
+      [
+        "Sistema inalámbrico USB-C (ej. DJI Mic Mini / Røde)",
+        "Muy buena para 1–2 personas en vídeo",
+        "Media-Alta (solapa cerca del pecho)",
+        "90 € – 170 €"
+      ],
+      [
+        "App WAV + micrófono interno + armario con ropa",
+        "Sorprendentemente usable en emergencia",
+        "Alta gracias a la absorción textil",
+        "0 €"
+      ],
+      [
+        "App Notas de Voz estándar en cuarto vacío",
+        "Baja (eco metálico y compresión)",
+        "Muy pobre",
+        "0 €"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Samson Q2U (con cable USB-C)",
+      "badge": "Dinámico USB-C Económico",
+      "bestFor": "Conectar directamente a un móvil USB-C en viajes o escritorios sin ordenador y sonar como en estudio.",
+      "category": "Micrófono Dinámico USB/XLR",
+      "connectivity": "USB (requiere adaptador USB-A a USB-C OTG) y XLR",
+      "keySpecHighlight": "Cápsula dinámica · Toma de auriculares sin latencia",
+      "priceRange": "70 € – 85 €",
+      "keySpecs": [
+        "Micrófono dinámico cardioide que rechaza el eco de habitaciones de hotel o salones",
+        "Salida directa de auriculares en el propio cuerpo del micro para monitorizar tu voz",
+        "Compatible con iOS y Android conectándolo por USB (usando adaptador OTG o cámara Apple)"
+      ],
+      "pros": [
+        "Salto de calidad abismal frente al micrófono integrado del teléfono por menos de 85 euros",
+        "Te sirve después para conectar a una interfaz XLR si amplías el estudio"
+      ],
+      "cons": [
+        "Incluye cables USB-A antiguos de serie; necesitas un adaptador USB-C OTG de unos euros"
+      ],
+      "analysis": "Un micrófono dinámico conectado al móvil convierte el teléfono en una grabadora portátil de nivel broadcast. El Samson Q2U apenas consume batería del smartphone y te permite escucharte en tiempo real con auriculares conectados al propio micrófono.",
+      "queryES": "Samson Q2U microfono dinamico USB XLR",
+      "queryUS": "Samson Q2U dynamic USB XLR microphone"
+    },
+    {
+      "name": "Røde Wireless ME / DJI Mic Mini (USB-C)",
+      "badge": "Mejor para Vídeo Móvil y Entrevistas",
+      "bestFor": "Grabar entrevistas cara a cara de 2 personas con el móvil en eventos, cafeterías o exteriores.",
+      "category": "Sistema Inalámbrico Digital 2,4 GHz",
+      "connectivity": "Receptor USB-C directo al teléfono",
+      "keySpecHighlight": "Dos emisores opcionales · Plug & Play",
+      "priceRange": "95 € – 169 €",
+      "keySpecs": [
+        "Receptor miniatura que se enchufa directo al puerto USB-C sin cables colgando",
+        "Transmisores ligeros con micrófono integrado y clip magnético o pinza",
+        "Pistas limpias y nivelación automática de ganancia (GainAssist)"
+      ],
+      "pros": [
+        "Permite grabar videopodcast con el móvil a 2 metros de distancia con voz en primer plano",
+        "Cero configuración compleja en iPhone y Android modernos"
+      ],
+      "cons": [
+        "Al ser cápsulas omnidireccionales captan más ambiente que un dinámico de mano"
+      ],
+      "analysis": "Si grabas entrevistas en vídeo con la cámara del teléfono, un receptor inalámbrico USB-C elimina el problema de tener el móvil lejos de la boca de los interlocutores.",
+      "queryES": "DJI Mic Mini inalambrico USB-C",
+      "queryUS": "DJI Mic Mini wireless microphone USB-C"
+    }
+  ],
+  "sections": [
+    {
+      "id": "preparar-el-telefono-antes-de-grabar",
+      "heading": "Preparación previa: modo avión, batería y formato sin comprimir",
+      "level": 2,
+      "paragraphs": [
+        "Antes de pulsar el botón de grabar en un teléfono, activa siempre el modo avión (dejando el Wi-Fi apagado si es grabación local, o solo Wi-Fi si usas Riverside/SquadCast móvil). Una llamada entrante o una vibración de notificación puede cortar la app de grabación o arruinar diez minutos de entrevista con un zumbido.",
+        "Comprueba también que tienes al menos 2–3 GB libres y desactiva el ahorro de batería agresivo. A diferencia de la app nativa de Notas de Voz —que suele comprimir en AAC a tasas bajas y aplicar filtros agresivos—, configura tu grabadora para guardar archivos WAV / PCM a 48 kHz y 24 bits: ocupan unos 17 MB por minuto por pista mono, pero conservan todo el rango dinámico para editar después."
+      ]
+    },
+    {
+      "id": "apps-recomendadas-ios-android",
+      "heading": "Mejores aplicaciones para grabar audio limpio en iOS y Android",
+      "level": 2,
+      "paragraphs": [
+        "En iPhone y Android, la aplicación gratuita Røde Reporter es una de las más estables: permite elegir grabación en WAV sin comprimir hasta 48 kHz, muestra un medidor de picos grande para vigilar que no satures y reconoce automáticamente micrófonos USB externos.",
+        "Si grabas con el micrófono interno del móvil en una habitación cualquiera, Dolby On (gratuita en iOS y Android) aplica una reducción de ruido suave y ecualización dinámica pensada para mejorar cápsulas de teléfono. Para entrevistas remotas con otra persona desde el propio móvil, tanto Riverside como Spotify for Creators permiten grabar pista local en el teléfono para evitar cortes de internet."
+      ],
+      "callout": {
+        "label": "Regla de nivelación",
+        "text": "Ajusta la ganancia de entrada en la app para que tus picos de voz al hablar fuerte se muevan entre -12 dB y -6 dB. Si toca 0 dB, distorsionará de forma irrecuperable."
+      }
+    },
+    {
+      "id": "acustica-improvisada-y-posicion",
+      "heading": "Cómo colocar el móvil y domar el eco sin gastar dinero",
+      "level": 2,
+      "paragraphs": [
+        "Si no tienes micrófono externo y debes grabar un episodio de urgencia con el micrófono integrado del móvil, la acústica manda. Nunca dejes el teléfono apoyado plano sobre una mesa de madera: las ondas de tu voz rebotan en el tablero e introducen un sonido hueco muy desagradable.",
+        "Coloca el móvil sobre un trípode pequeño o apoyado en una pila de libros doblando una toalla debajo, a unos 15–20 cm de tu boca y ligeramente de lado (a 30 grados) para evitar golpes de aire en las 'p' y 'b'. Si estás en casa o en un hotel, abre el armario lleno de ropa y habla mirando hacia los abrigos: la tela absorbe el 80 % de las reflexiones de la habitación."
+      ],
+      "bullets": [
+        "No sujetes el teléfono con la mano mientras hablas: el roce de los dedos genera ruidos graves imposibles de quitar.",
+        "Si grabas en exteriores, cubre la base del micrófono del móvil con un calcetín fino o paravientos improvisado si hace brisa."
+      ]
+    },
+    {
+      "id": "conectar-microfonos-usb-c-externos",
+      "heading": "Conectar micrófonos USB-C o interfaces al teléfono",
+      "level": 2,
+      "paragraphs": [
+        "Los iPhone 15 y 16 y prácticamente cualquier Android actual con puerto USB-C admiten micrófonos USB Class Compliant de forma directa: enchufas un Shure MV7+, un Røde PodMic USB o un Samson Q2U (con adaptador OTG) y el sistema lo selecciona automáticamente como fuente de entrada.",
+        "Si tienes un iPhone antiguo con conector Lightning, no compres adaptadores genéricos baratos porque suelen fallar al alimentar el micrófono; usa el adaptador oficial de Lightning a USB 3 con toma de corriente para poder enchufar un cargador a la vez si grabas episodios largos."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Los auriculares Bluetooth (AirPods) sirven para grabar un podcast en el móvil?",
+      "answer": "No es recomendable. El perfil de micrófono Bluetooth (HFP) comprime muchísimo el ancho de banda y hace que tu voz suene metálica y telefónica. Es mucho mejor usar el propio micrófono del móvil en un entorno silencioso o un micro cableado USB-C."
+    },
+    {
+      "question": "¿Puedo conectar un micrófono XLR profesional al teléfono?",
+      "answer": "Sí, intercalando una interfaz USB-C compatible con dispositivos móviles (como la Focusrite Vocaster Two o la Røde AI-Micro para solapa) o una grabadora portátil como el Zoom PodTrak P4 en modo interfaz."
+    },
+    {
+      "question": "¿Cuánto ocupa 1 hora de podcast grabada en WAV en el móvil?",
+      "answer": "En formato WAV mono a 48 kHz y 24 bits ocupa aproximadamente 500 MB por hora (alrededor de 1 GB si grabas en pista estéreo). Asegúrate de tener espacio libre suficiente antes de empezar."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-microfonos-podcast",
+    "shure-sm7b",
+    "shure-mv7-plus",
+    "rode-podmic-usb",
+    "mejores-microfonos-inalambricos-solapa-podcast",
+    "mejores-grabadoras-portatiles-podcast"
+  ]
+}

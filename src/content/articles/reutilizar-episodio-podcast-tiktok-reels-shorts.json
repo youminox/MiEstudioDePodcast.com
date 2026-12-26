@@ -1,0 +1,193 @@
+{
+  "id": 136,
+  "slug": "reutilizar-episodio-podcast-tiktok-reels-shorts",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "acustica-kits-produccion",
+  "title": "Cómo Convertir 1 Episodio en 15 Piezas para Reels y Shorts",
+  "metaDescription": "Sistema de corte de micro-historias de 35–55 segundos con gancho visual, subtítulos legibles y publicación escalonada en redes.",
+  "primaryKeyword": "como sacar clips podcast tiktok reels shorts",
+  "secondaryKeywords": [
+    "como sacar clips podcast tiktok reels shorts guia",
+    "como sacar clips podcast tiktok reels shorts estudio podcast",
+    "acustica kits produccion"
+  ],
+  "searchIntentSummary": "Intención educativa y técnica paso a paso para resolver: como sacar clips podcast tiktok reels shorts.",
+  "amazonBrandsModels": [],
+  "gearSpecBadge": {
+    "category": "Flujo de Distribución Vertical 9:16",
+    "connectivity": "Resolución 1080×1920 · 30/60 fps · Subtítulos zona segura",
+    "gainOrResolution": "Duración ideal por clip: 35–55 s · Gancho en primeros 3 s",
+    "idealRoom": "Episodios de 45–60 min convertidos en 12–15 piezas semanales",
+    "keyAlert": "No publiques fragmentos sin contexto ni subtítulos tapados por la interfaz"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-02",
+  "publishedAt": "2027-02-02",
+  "updatedAt": "2027-02-02",
+  "readTime": "6 min de lectura",
+  "wordCount": 1191,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para transformar un episodio de podcast de 45 a 60 minutos en 15 piezas verticales efectivas para TikTok, Instagram Reels y YouTube Shorts, deja de recortar frases sueltas al azar y extrae micro-historias completas de 35 a 55 segundos con estructura de gancho, desarrollo y remate. Marca los mejores momentos en directo mientras grabas, reencuadra en 9:16 (1080×1920) manteniendo los ojos en el tercio superior y coloca subtítulos grandes dentro de la zona segura central.",
+  "comparisonTable": {
+    "caption": "Flujos de trabajo para extraer y editar clips verticales de podcast",
+    "headers": [
+      "Método de edición",
+      "Tiempo por 15 clips",
+      "Control creativo",
+      "Recomendado para"
+    ],
+    "rows": [
+      [
+        "Edición por texto (Descript / Premiere Text)",
+        "60 – 90 minutos",
+        "Alto (reencuadre y audio pro)",
+        "Podcasts semanales que cuidan marca y ritmo"
+      ],
+      [
+        "Recorte asistido por IA (OpusClip / Submagic)",
+        "20 – 35 minutos",
+        "Medio (requiere revisar cortes)",
+        "Creadores con poco tiempo que buscan volumen rápido"
+      ],
+      [
+        "Montaje manual NLE (DaVinci / CapCut)",
+        "2 – 3 horas",
+        "Total (multicámara y color)",
+        "Producciones con varios ángulos de cámara y plantillas"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Elgato Stream Deck MK.2",
+      "badge": "Acelerador de Marcadores",
+      "bestFor": "Podcasters que graban en OBS o editan en Premiere/DaVinci y quieren marcar los mejores momentos con un toque sin mirar el teclado.",
+      "category": "Controlador de Estudio USB",
+      "connectivity": "USB-C (Windows y macOS)",
+      "keySpecHighlight": "15 teclas LCD · Marcadores de tiempo en vivo",
+      "priceRange": "140 € – 169 €",
+      "keySpecs": [
+        "15 teclas LCD personalizables para disparar marcadores de capítulo en OBS o DAW",
+        "Integración nativa con OBS Studio, Premiere Pro, DaVinci Resolve y Audacity",
+        "Soporte inclinado desmontable y carátulas intercambiables"
+      ],
+      "pros": [
+        "Ahorra horas de visionado posterior al dejar marcados los clips durante la charla",
+        "Sirve también para cambiar de cámara o lanzar sintonías en directo"
+      ],
+      "cons": [
+        "Requiere configurar inicialmente los atajos en tu software de grabación"
+      ],
+      "analysis": "El cuello de botella al sacar 15 clips no es exportarlos, sino volver a escuchar una hora entera buscando dónde hubo una buena anécdota. Pulsar un botón físico en el Stream Deck cada vez que el invitado dice una frase potente reduce el tiempo de selección a cinco minutos.",
+      "queryES": "Elgato Stream Deck MK.2",
+      "queryUS": "Elgato Stream Deck MK.2"
+    },
+    {
+      "name": "SanDisk Extreme Portable SSD 1 TB",
+      "badge": "Almacenamiento Edición 4K",
+      "bestFor": "Editores que trabajan con archivos multicámara 4K pesados para recortar y reencuadrar clips verticales sin tirones.",
+      "category": "Disco SSD Externo USB-C",
+      "connectivity": "USB 3.2 Gen 2 (hasta 1050 MB/s)",
+      "keySpecHighlight": "1 TB · 1050 MB/s · Resistente a caídas",
+      "priceRange": "105 € – 130 €",
+      "keySpecs": [
+        "Velocidad de lectura de hasta 1050 MB/s ideal para líneas de tiempo 4K en directo",
+        "Protección IP65 frente a polvo y salpicaduras con carcasa de silicona",
+        "Compatible directo con Mac, PC y grabación externa en cámaras o iPhone Pro"
+      ],
+      "pros": [
+        "Permite editar proyectos de podcast completos sin llenar el disco interno del portátil",
+        "Lectura instantánea al generar decenas de renders verticales 1080×1920"
+      ],
+      "cons": [
+        "El rendimiento máximo exige puerto USB-C 10 Gbps en el ordenador"
+      ],
+      "analysis": "Cuando pasas de audio puro a videopodcast 4K con dos cámaras para hacer zoom digital en formato 9:16, cada episodio pesa decenas de gigabytes. Editar directamente desde un SSD rápido como el SanDisk Extreme evita cuellos de botella al exportar quince piezas seguidas.",
+      "queryES": "SanDisk Extreme Portable SSD 1TB",
+      "queryUS": "SanDisk Extreme Portable SSD 1TB"
+    }
+  ],
+  "sections": [
+    {
+      "id": "regla-micro-historia-35-55s",
+      "heading": "La estructura de 35–55 segundos: gancho, desarrollo y remate",
+      "level": 2,
+      "paragraphs": [
+        "El error número uno al reutilizar un podcast es cortar un fragmento de conversación en medio de una frase y esperar que funcione en TikTok o Reels. En un feed vertical el espectador no sabe quién eres ni de qué estabas hablando cinco minutos antes: si en los primeros tres segundos no entiende la premisa, desliza.",
+        "Cada una de tus 15 piezas debe funcionar como una micro-historia autónoma con tres partes claras: un gancho inicial (una pregunta incómoda, un dato sorprendente o una afirmación tajante, aunque tengas que mover esa frase del final del bloque al principio en edición), 25–40 segundos de explicación concreta y un cierre limpio sin silencios largos."
+      ]
+    },
+    {
+      "id": "sistema-marcadores-en-vivo",
+      "heading": "Cómo encontrar 15 clips sin volver a escuchar todo el episodio",
+      "level": 2,
+      "paragraphs": [
+        "Si tardas tres horas en revisar un episodio de 60 minutos para elegir cortes, abandonarás el sistema en la tercera semana. La clave está en marcar los momentos durante la propia grabación: cada vez que tú o tu invitado soltéis una respuesta brillante, una risa genuina o un consejo accionable, pulsa una tecla de marcador en OBS, en tu grabadora o anota el minuto exacto en una hoja.",
+        "Si grabas en plataformas con transcripción automática como Descript o Riverside, el proceso es igual de veloz: buscas palabras clave, preguntas que tú mismo formulaste o los picos altos de la forma de onda y seleccionas directamente los párrafos de texto."
+      ],
+      "callout": {
+        "label": "Fórmula de los 15 bloques",
+        "text": "Un episodio de 50 minutos suele tener 5–7 preguntas principales. Saca 2 clips por cada pregunta (la idea principal + una anécdota o matiz) y tendrás 12–15 piezas sin forzar."
+      }
+    },
+    {
+      "id": "encuadre-9-16-y-resolucion",
+      "heading": "Reencuadre vertical 9:16 sin perder calidad ni cortar caras",
+      "level": 2,
+      "paragraphs": [
+        "Si grabas tu videopodcast horizontal en 4K (3840×2160), puedes recortar una ventana vertical de 1080×1920 píxeles centrada en quien habla sin pérdida de nitidez. Si grabas en 1080p horizontal y amplías para llenar el vertical, la imagen perderá foco; en ese caso, usa formato pantalla dividida (arriba el anfitrión, abajo el invitado) o un plano abierto superior con fondo diseñado.",
+        "Recuerda desactivar las transiciones lentas y cortar los 'ehh', las respiraciones largas y los micro-silencios entre preguntas. En formato vertical, eliminar dos segundos muertos entre frases aumenta drásticamente la retención media."
+      ]
+    },
+    {
+      "id": "subtitulos-y-zona-segura",
+      "heading": "Subtítulos dinámicos y zonas seguras de TikTok, Reels y Shorts",
+      "level": 2,
+      "paragraphs": [
+        "Más de la mitad de los usuarios ven los primeros segundos del feed sin sonido o en transporte público. Añade subtítulos palabra por palabra o de dos en dos líneas cortas (3–4 palabras máximo), con tipografía sans-serif gruesa y borde o sombra oscura para que se lean sobre cualquier camiseta.",
+        "Vigila estrictamente las zonas seguras: la parte inferior (últimos 25 % de la pantalla) queda tapada por la descripción y el audio, y el margen derecho (15 %) lo ocupan los botones de Me Gusta y comentarios. Coloca los subtítulos en el tercio medio-bajo y un titular corto fijo en la parte superior central."
+      ]
+    },
+    {
+      "id": "calendario-publicacion-escalonada",
+      "heading": "Calendario de publicación escalonada para no quemar el episodio",
+      "level": 2,
+      "paragraphs": [
+        "Publicar los 15 clips en dos días satura a tu audiencia y desperdicia semanas de visibilidad. Distribuye el contenido de forma escalonada para mantener vivo tu canal entre episodios:"
+      ],
+      "bullets": [
+        "Día 1 (estreno del episodio): publica los 2 clips más fuertes con enlace o llamada al episodio completo.",
+        "Días 2 a 7: publica 1 clip diario alternando temas distintos (una anécdota, un debate, un consejo técnico).",
+        "Semanas 2 a 4: programa los 7 clips restantes como contenido atemporal (evergreen) en Shorts, Reels y TikTok.",
+        "Recicla los 2 clips con mejor retención al cabo de 60 días cambiando únicamente el titular superior de gancho."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Es mejor subir exactamente el mismo archivo a TikTok, Reels y YouTube Shorts?",
+      "answer": "Sí, puedes exportar un único máster vertical 1080×1920 sin marcas de agua y subirlo de forma nativa a las tres plataformas. Evita siempre descargar el vídeo desde TikTok con su logotipo para resubirlo a Reels o Shorts, porque los algoritmos penalizan el alcance."
+    },
+    {
+      "question": "¿Cuántos segundos debe durar un clip de podcast para tener mayor retención?",
+      "answer": "El punto dulce actual está entre 35 y 55 segundos. Permite desarrollar una idea completa con contexto suficiente para generar comentarios, sin alargarse tanto como para que caiga la curva de visualización."
+    },
+    {
+      "question": "¿Conviene poner música de fondo en los clips de podcast?",
+      "answer": "Solo si es muy sutil (alrededor de -28 a -32 dB por debajo de la voz) y sin letra. Si la música compite con la claridad de la conversación o distrae, es mejor dejar únicamente la voz limpia y procesada."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-kits-completos-estudio-podcast",
+    "mejores-paneles-acusticos-estudio-podcast",
+    "trampas-graves-paneles-madera-acusticos",
+    "kits-podcast-2-personas-amazon",
+    "mejores-microfonos-podcast",
+    "mejores-microfonos-inalambricos-solapa-podcast"
+  ]
+}

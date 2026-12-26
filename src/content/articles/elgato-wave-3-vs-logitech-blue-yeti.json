@@ -1,0 +1,211 @@
+{
+  "id": 253,
+  "slug": "elgato-wave-3-vs-logitech-blue-yeti",
+  "type": "transactional",
+  "transactionalSubtype": "vs-comparison",
+  "cluster": "microfonos-podcast",
+  "title": "Elgato Wave:3 vs Logitech Blue Yeti: Cuál Comprar",
+  "metaDescription": "Comparativa definitiva de micrófonos USB para streaming y podcast: Wave Link + Clipguard frente a los 4 patrones polares del clásico Blue Yeti.",
+  "primaryKeyword": "elgato wave 3 vs blue yeti",
+  "secondaryKeywords": [
+    "elgato wave 3 vs blue yeti amazon",
+    "elgato wave 3 vs blue yeti espana",
+    "elgato wave 3 vs blue yeti precio",
+    "microfonos podcast"
+  ],
+  "searchIntentSummary": "Intención comercial (vs-comparison) orientada a comparar y elegir Elgato Wave:3, Logitech Blue Yeti en Amazon.",
+  "amazonBrandsModels": [
+    "Elgato Wave:3",
+    "Logitech Blue Yeti"
+  ],
+  "gearSpecBadge": {
+    "category": "Comparativa Micrófonos Condensador USB",
+    "connectivity": "Wave:3 (USB-C) · Blue Yeti (Mini-USB / USB-B)",
+    "gainOrResolution": "Wave:3 (24-bit / 96 kHz + Clipguard) · Yeti (16-bit / 48 kHz)",
+    "idealRoom": "Escritorios de streaming y podcast en solitario (Yeti admite mesa grupal)",
+    "keyAlert": "Ambos son de condensador: captan teclado y eco si no los acercas a 12–15 cm"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-02",
+  "publishedAt": "2027-04-02",
+  "updatedAt": "2027-04-02",
+  "readTime": "7 min de lectura",
+  "wordCount": 1423,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Elgato Wave:3 es claramente mejor compra para la mayoría de podcasters y streamers individuales actuales: graba a 24-bit / 96 kHz por USB-C, incorpora tecnología anti-recorte Clipguard, pesa casi un kilo menos sobre un brazo articulado y desbloquea el potente mezclador virtual Wave Link con soporte de plugins VST. El Logitech Blue Yeti solo merece la pena si necesitas grabar a dos o más personas alrededor de un mismo micrófono gracias a sus modos bidireccional y omnidireccional, o si lo encuentras muy rebajado.",
+  "comparisonTable": {
+    "caption": "Elgato Wave:3 frente a Logitech Blue Yeti: especificaciones técnicas reales",
+    "headers": [
+      "Especificación",
+      "Elgato Wave:3",
+      "Logitech Blue Yeti"
+    ],
+    "rows": [
+      [
+        "Cápsula y patrón polar",
+        "1x Condensador cardioide (17 mm)",
+        "3x Condensador (Cardioide, Bidireccional, Omni, Estéreo)"
+      ],
+      [
+        "Resolución digital",
+        "24-bit / 96 kHz",
+        "16-bit / 48 kHz"
+      ],
+      [
+        "Conector físico",
+        "USB-C moderno",
+        "Mini-USB antiguo (en versión estándar)"
+      ],
+      [
+        "Protección anti-saturación",
+        "Clipguard por hardware",
+        "No (solo ganancia manual)"
+      ],
+      [
+        "Software mezclador",
+        "Wave Link (enrutado multipista + VST en tiempo real)",
+        "Logitech G HUB / Blue VO!CE"
+      ],
+      [
+        "Peso (sin soporte)",
+        "280 g (muy fácil de colgar en cualquier brazo)",
+        "550 g solo cuerpo / 1 kg con peana (exige brazo fuerte)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Elgato Wave:3",
+      "badge": "Ganador General",
+      "bestFor": "Creadores en solitario que quieren voz nítida, cero saturaciones al gritar y mezcla virtual profesional con Wave Link.",
+      "category": "Micrófono de Condensador USB-C",
+      "connectivity": "USB-C + Salida Auriculares 3,5 mm",
+      "keySpecHighlight": "24-bit / 96 kHz · Clipguard · Wave Link",
+      "priceRange": "135 € – 160 €",
+      "keySpecs": [
+        "Conversión digital de 24-bit / 96 kHz con rango dinámico limpio",
+        "Tecnología propietaria Clipguard que desvía los picos extremos para evitar distorsión digital",
+        "Botón capacitivo superior de silencio silencioso (sin clic mecánico) y dial multifunción frontal",
+        "Incluye licencia completa del mezclador Elgato Wave Link con soporte de efectos VST3/AU"
+      ],
+      "pros": [
+        "Wave Link permite separar música, navegador, juego y voz en directo o en OBS",
+        "Clipguard salva grabaciones cuando te ríes fuerte o subes el tono de golpe",
+        "Ligero y compacto (280 g), compatible con brazos articulados económicos sin que cedan"
+      ],
+      "cons": [
+        "Solo ofrece patrón cardioide (pensado para una sola persona frente al micro)",
+        "No incluye filtro antipop externo en la caja (aunque lleva malla interna básica)"
+      ],
+      "analysis": "El Elgato Wave:3 representa la evolución moderna del micrófono USB de escritorio. Frente al diseño veterano del Yeti, Elgato priorizó lo que de verdad falla en un estudio doméstico: el recorte digital cuando alguien se entusiasma hablando (resuelto por Clipguard), el peso excesivo en brazos articulados y la gestión caótica de pistas de audio en Windows y Mac (resuelta con Wave Link). Con un brazo articulado y un filtro antipop o recorte de graves desde el software, entrega una voz presente, limpia y mucho más fácil de ecualizar.",
+      "queryES": "Elgato Wave 3 microfono usb",
+      "queryUS": "Elgato Wave 3 USB microphone"
+    },
+    {
+      "name": "Logitech Blue Yeti",
+      "badge": "Clásico Multipatrones",
+      "bestFor": "Mesas puntuales con dos personas frente a frente (modo bidireccional) o grabaciones ASMR en estéreo.",
+      "category": "Micrófono de Condensador USB Multipatrones",
+      "connectivity": "Mini-USB + Salida Auriculares 3,5 mm",
+      "keySpecHighlight": "4 Patrones Polares · Software Blue VO!CE",
+      "priceRange": "105 € – 135 €",
+      "keySpecs": [
+        "Matriz de tres cápsulas de 14 mm que habilita modos Cardioide, Bidireccional, Omnidireccional y Estéreo",
+        "Resolución de 16-bit / 48 kHz con amplificador de auriculares integrado y botón físico de Mute",
+        "Compatible con presets de voz Blue VO!CE dentro de Logitech G HUB",
+        "Peana metálica pesada de sobremesa con rosca inferior de 5/8\" para brazo"
+      ],
+      "pros": [
+        "Único de los dos que permite sentar a dos personas cara a cara con un solo micrófono",
+        "Construcción metálica muy robusta y estética reconocible en cámara",
+        "Suele encontrarse con descuentos frecuentes por debajo de 110 euros"
+      ],
+      "cons": [
+        "Conector Mini-USB anticuado y frágil si desconectas cables a menudo",
+        "Muy pesado (exige brazo articulado reforzado) y capta muchísimo ruido de teclado sobre su peana"
+      ],
+      "analysis": "El Logitech Blue Yeti ha sido durante años la puerta de entrada al podcasting, y su versatilidad de cuatro patrones polares sigue teniendo sentido si grabas entrevistas presenciales ocasionales con un solo micrófono en modo bidireccional o grabas ASMR en estéreo. Sin embargo, para un único locutor en un escritorio moderno acusa el paso del tiempo: su puerto Mini-USB es delicado, su peso de más de medio kilo sin peana obliga a comprar brazos de gama alta para que no cabecee y sus 16 bits no tienen protección hardware frente a picos repentinos.",
+      "queryES": "Logitech Blue Yeti microfono usb",
+      "queryUS": "Logitech Blue Yeti USB microphone"
+    }
+  ],
+  "sections": [
+    {
+      "id": "calidad-de-sonido-y-clipguard",
+      "heading": "Calidad de sonido, conversión de 24 bits y protección Clipguard",
+      "level": 2,
+      "paragraphs": [
+        "A nivel puramente acústico, ambos son micrófonos de condensador pensados para recoger voz con buen detalle en frecuencias medias y agudas. La diferencia práctica aparece cuando el volumen de la conversación cambia de golpe. En el Blue Yeti (16-bit / 48 kHz), si calibras la ganancia para hablar normal y de pronto sueltas una carcajada fuerte, la señal golpea el techo de los 0 dBFS y genera una distorsión digital áspera irrecuperable.",
+        "El Elgato Wave:3 trabaja a 24-bit / 96 kHz y suma Clipguard: un circuito analógico doble que, al detectar un pico próximo a la saturación, redirige al instante la señal hacia un segundo canal con menor ganancia y los combina de forma transparente. En la práctica, puedes reír o enfatizar una frase sin arruinar la toma."
+      ]
+    },
+    {
+      "id": "wave-link-vs-blue-voice",
+      "heading": "El verdadero factor diferencial: Wave Link frente a Blue VO!CE",
+      "level": 2,
+      "paragraphs": [
+        "Al comprar cualquiera de estos dos modelos también estás eligiendo su ecosistema de software. Logitech ofrece Blue VO!CE dentro de G HUB, que incluye ecualizadores predefinidos, compresor y efectos divertidos para sonar tipo radio antigua o corregir sibilancias al vuelo.",
+        "Elgato juega en otra liga con Wave Link: además de aceptar plugins VST de terceros (como reductores de ruido, EQ paramétricas o compresores gratuitos de nivel estudio) en tiempo real, actúa como una mesa de mezclas virtual de hasta nueve entradas. Puedes enviar a tus auriculares la música alta mientras la audiencia de OBS o Riverside recibe solo tu voz limpia, todo controlado con independencia."
+      ],
+      "callout": {
+        "label": "Nota de compatibilidad",
+        "text": "Tanto Wave Link como Logitech G HUB funcionan en Windows y macOS (Apple Silicon incluido), aunque Wave Link destaca especialmente por lo estable que resulta al enrutar pistas hacia OBS Studio."
+      }
+    },
+    {
+      "id": "ergonomia-y-brazos-articulados",
+      "heading": "Peso, puerto USB-C y cómo se comportan en un brazo articulado",
+      "level": 2,
+      "paragraphs": [
+        "Un error clásico con el Blue Yeti es dejarlo apoyado sobre su peana metálica al lado del teclado: como es un micrófono de condensador muy sensible, cada pulsación de tecla y vibración de la mesa viaja por la base hacia la cápsula. Y cuando decides pasarlo a un brazo articulado, sus 550 gramos (casi 1 kg con montura antivibratoria) hacen que los brazos baratos de muelles cedan hacia abajo.",
+        "El Elgato Wave:3 pesa apenas 280 gramos, lleva un puerto USB-C moderno en la parte trasera y un botón capacitivo superior de silencio que se activa rozándolo con la yema sin provocar ningún 'clic' mecánico en la grabación."
+      ],
+      "bullets": [
+        "Para hablar al Wave:3 y al Yeti en modo cardioide, colócalos siempre en vertical (no apuntando la punta superior como un micro de mano, ya que ambos captan por el lateral frontal).",
+        "Añade un filtro antipop de tela o espuma y mantén una distancia de 12 a 15 cm para minimizar el eco de la habitación."
+      ]
+    },
+    {
+      "id": "cuando-sigue-ganando-blue-yeti",
+      "heading": "En qué escenarios concretos sigue ganando el Logitech Blue Yeti",
+      "level": 2,
+      "paragraphs": [
+        "Aunque el Wave:3 es técnicamente superior para un creador individual, el Blue Yeti conserva dos bazas reales. La primera es su selector físico de cuatro patrones polares: si grabas un podcast ocasional con un invitado sentado al otro lado de la mesa y no quieres comprar dos micrófonos ni una interfaz, el modo bidireccional (figura en 8) te saca del apuro al instante.",
+        "La segunda es el precio en ofertas puntuales: cuando el Blue Yeti baja de los 100 euros en campañas de Amazon, sigue siendo una opción sólida si ya tienes un brazo resistente y no necesitas mezcla multipista virtual."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Veredicto final: Elgato Wave:3 o Logitech Blue Yeti",
+    "paragraphs": [
+      "Elige el Elgato Wave:3 si grabas en solitario podcasts, vídeos de YouTube o directos en Twitch/OBS: su conector USB-C, la ligereza para brazos articulados, la protección Clipguard y el mezclador Wave Link lo convierten en una herramienta mucho más moderna y duradera.",
+      "Elige el Logitech Blue Yeti únicamente si vas a aprovechar el patrón bidireccional/omnidireccional para grabar a varias personas con un solo micro, haces contenido ASMR en estéreo o lo consigues con una rebaja importante frente al Elgato."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El Elgato Wave:3 se puede usar con consola PlayStation o Mac sin Wave Link?",
+      "answer": "Sí, funciona como dispositivo USB estándar Plug & Play en Mac, Windows, iPad USB-C y PS5 sin necesidad de instalar software, aunque en PC/Mac es donde aprovechas Wave Link."
+    },
+    {
+      "question": "¿Se habla por la parte superior del Blue Yeti y del Wave:3?",
+      "answer": "No. Ambos son micrófonos de captación lateral (side-address): debes hablar frente al logotipo frontal de la rejilla, con el cuerpo del micrófono en posición vertical o inclinado ligeramente."
+    },
+    {
+      "question": "¿Cuál capta menos ruido de teclado y eco de habitación?",
+      "answer": "Al ser ambos de condensador cardioide tienen una sensibilidad parecida; sin embargo, el Wave:3 pesa menos (más fácil de acercar a tu boca con un brazo económico) y permite cargar plugins VST de reducción de ruido directamente en Wave Link."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-microfonos-podcast",
+    "microfono-dinamico-vs-condensador-podcast",
+    "como-ajustar-ganancia-microfono-podcast",
+    "usb-vs-xlr-microfono-podcast",
+    "mejores-microfonos-inalambricos-solapa-podcast",
+    "mejores-grabadoras-portatiles-podcast"
+  ]
+}

@@ -1,0 +1,264 @@
+{
+  "id": 89,
+  "slug": "audio-technica-at2040",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "microfonos-podcast",
+  "title": "Audio-Technica AT2040: Análisis Hipercardioide para Podcast",
+  "metaDescription": "Analizamos el Audio-Technica AT2040: patrón hipercardioide ultra cerrado para reducir el cruce de voces en mesas de podcast compartidas.",
+  "primaryKeyword": "audio technica at2040 analisis",
+  "secondaryKeywords": [
+    "audio technica at2040 analisis amazon",
+    "audio technica at2040 analisis espana",
+    "audio technica at2040 analisis precio",
+    "microfonos podcast"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product) orientada a comparar y elegir Audio-Technica AT2040, Røde PodMic, Shure MV7X en Amazon.",
+  "amazonBrandsModels": [
+    "Audio-Technica AT2040",
+    "Røde PodMic",
+    "Shure MV7X",
+    "Elgato Wave DX"
+  ],
+  "gearSpecBadge": {
+    "category": "Micrófono Dinámico Hipercardioide XLR",
+    "connectivity": "XLR balanceado (no requiere +48V Phantom)",
+    "gainOrResolution": "Sensibilidad -53 dBV/Pa · Respuesta 80 Hz – 16 kHz",
+    "idealRoom": "Mesas con 2–4 locutores cercanos y salas con ruido o eco",
+    "keyAlert": "Al ser hipercardioide, si giras la cabeza fuera del eje pierdes volumen rápido"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-10",
+  "publishedAt": "2027-01-10",
+  "updatedAt": "2027-01-10",
+  "readTime": "8 min de lectura",
+  "wordCount": 1541,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Audio-Technica AT2040 es uno de los micrófonos dinámicos XLR más eficaces alrededor de los 100 euros para aislar voces en habitaciones ruidosas o mesas compartidas. Su patrón polar hipercardioide concentra la captura justo delante de la rejilla, incorporando además filtro antipop multietapa y suspensión interna para eliminar ruidos de golpes sin accesorios externos.",
+  "comparisonTable": {
+    "caption": "Audio-Technica AT2040 frente a sus tres rivales directos en Amazon",
+    "headers": [
+      "Modelo",
+      "Patrón Polar",
+      "Sensibilidad / Ganancia",
+      "Antipop y Suspensión",
+      "Precio aproximado"
+    ],
+    "rows": [
+      [
+        "Audio-Technica AT2040",
+        "Hipercardioide",
+        "-53 dBV/Pa (pide ~55 dB)",
+        "Antipop multietapa + suspensión interna",
+        "95 € – 115 €"
+      ],
+      [
+        "Røde PodMic",
+        "Cardioide",
+        "-57 dBV/Pa (pide ~60 dB)",
+        "Antipop interno + soporte integrado",
+        "95 € – 110 €"
+      ],
+      [
+        "Shure MV7X",
+        "Cardioide (Voice Isolation)",
+        "-55 dBV/Pa (pide ~55 dB)",
+        "Espuma antipop incluida",
+        "170 € – 195 €"
+      ],
+      [
+        "Elgato Wave DX",
+        "Cardioide",
+        "-52 dBV/Pa (pide ~52 dB)",
+        "Antipop interno de doble capa",
+        "95 € – 110 €"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Audio-Technica AT2040",
+      "badge": "Producto Analizado",
+      "bestFor": "Estudios de 2 a 4 locutores en la misma mesa o grabaciones en cuartos con ruido lateral de ventiladores y teclados.",
+      "category": "Micrófono Dinámico Broadcast XLR",
+      "connectivity": "XLR (pasivo, sin +48V)",
+      "keySpecHighlight": "Hipercardioide · Filtro antipop multietapa",
+      "priceRange": "95 € – 115 €",
+      "keySpecs": [
+        "Cápsula dinámica de gran diafragma con patrón polar hipercardioide cerrado",
+        "Respuesta de frecuencia de 80 Hz a 16 kHz centrada en el rango vocal",
+        "Filtro antipop de malla multietapa integrado y montaje antivibración interno",
+        "Cuerpo metálico robusto con pinza basculante AT8487 y adaptador de rosca"
+      ],
+      "pros": [
+        "Rechazo lateral sobresaliente que reduce el cruce de voces entre invitados",
+        "Controla muy bien las oclusivas (P y B) y golpes de brazo sin espuma externa",
+        "Más sensible que el Røde PodMic (-53 dBV/Pa frente a -57 dBV/Pa)"
+      ],
+      "cons": [
+        "El patrón hipercardioide exige mantener la boca alineada frente al micrófono",
+        "Su lóbulo trasero estrecho puede captar algo si hay una pared dura justo detrás"
+      ],
+      "analysis": "El Audio-Technica AT2040 traslada la filosofía de los micrófonos broadcast de gama alta a la franja de los 100 euros. Su gran baza frente a casi todos sus competidores directos es el patrón hipercardioide: mientras un cardioide estándar sigue recogiendo bastante sonido a los lados (a 90 y 120 grados), el AT2040 cierra el ángulo de escucha para centrarse en tu boca. En una mesa de tertulia con dos o tres personas, eso significa pistas mucho más limpias y menos eco hueco al mezclar. Además, su filtro antipop multietapa integrado hace innecesario añadir espumas feas frente a la cámara.",
+      "queryES": "Audio-Technica AT2040 microfono podcast",
+      "queryUS": "Audio-Technica AT2040 hypercardioid dynamic microphone"
+    },
+    {
+      "name": "Røde PodMic",
+      "badge": "Rival Más Popular",
+      "bestFor": "Locutores que buscan estética radiofónica compacta y ya tienen interfaz con al menos 60 dB de ganancia.",
+      "category": "Micrófono Dinámico Cardioide",
+      "connectivity": "XLR",
+      "keySpecHighlight": "Chasis acero · Horquilla integrada",
+      "priceRange": "95 € – 110 €",
+      "keySpecs": [
+        "Cápsula dinámica cardioide con filtro antipop interno",
+        "Construcción íntegramente en latón y acero de 937 gramos",
+        "Horquilla basculante integrada directamente en el cuerpo"
+      ],
+      "pros": [
+        "Construcción prácticamente indestructible y estética muy cuidada en vídeo",
+        "Medios muy presentes que atraviesan bien la mezcla"
+      ],
+      "cons": [
+        "Pesa casi un kilo y vence brazos articulados baratos con facilidad",
+        "Pide más ganancia limpia (-57 dBV/Pa) que el AT2040 y es más sensible a oclusivas"
+      ],
+      "analysis": "El Røde PodMic es el competidor histórico del AT2040 al mismo precio. Su horquilla integrada es más práctica que la pinza del AT2040 y su peso transmite lujo, pero el AT2040 gana en rechazo lateral gracias al patrón hipercardioide, controla mejor los golpes de aire sin añadir espuma externa y exige unos 4 dB menos de ganancia en la interfaz.",
+      "queryES": "Rode PodMic microfono XLR",
+      "queryUS": "Rode PodMic dynamic podcasting microphone"
+    },
+    {
+      "name": "Shure MV7X",
+      "badge": "Alternativa Superior",
+      "bestFor": "Quienes buscan el perfil vocal de la familia Shure SM7B/MV7 con mayor presupuesto.",
+      "category": "Micrófono Dinámico XLR",
+      "connectivity": "XLR",
+      "keySpecHighlight": "Voice Isolation · Muy ligero",
+      "priceRange": "170 € – 195 €",
+      "keySpecs": [
+        "Cápsula dinámica cardioide con tecnología Voice Isolation de Shure",
+        "Respuesta de 50 Hz a 16 kHz con mayor presencia vocal en medios-altos",
+        "Horquilla integrada compacta compatible con cualquier brazo ligero"
+      ],
+      "pros": [
+        "Timbre vocal muy pulido estilo broadcast con mínima ecualización",
+        "Ligero y cómodo de posicionar sin tapar la cara en cámara"
+      ],
+      "cons": [
+        "Cuesta casi el doble que el Audio-Technica AT2040"
+      ],
+      "analysis": "El Shure MV7X ofrece un sonido ligeramente más refinado en medios-altos y una ergonomía excelente por su horquilla compacta. Sin embargo, si necesitas equipar dos, tres o cuatro puestos de micrófono para un videopodcast grupal, elegir el AT2040 permite ahorrar cientos de euros manteniendo un aislamiento excelente.",
+      "queryES": "Shure MV7X microfono podcast XLR",
+      "queryUS": "Shure MV7X XLR podcast microphone"
+    },
+    {
+      "name": "Elgato Wave DX",
+      "badge": "Rival Minimalista",
+      "bestFor": "Creadores de vídeo y streaming que buscan estética discreta y montaje flexible en brazo bajo.",
+      "category": "Micrófono Dinámico Cardioide",
+      "connectivity": "XLR",
+      "keySpecHighlight": "Estética limpia · Fácil de mover",
+      "priceRange": "95 € – 110 €",
+      "keySpecs": [
+        "Cápsula dinámica cardioide desarrollada junto a Lewitt",
+        "Logotipo giratorio y montaje mono-punto desmontable para ambos lados",
+        "Sensibilidad de -52 dBV/Pa amigable con interfaces económicas"
+      ],
+      "pros": [
+        "Muy fácil de integrar en plano sin cables ni pinzas aparatosas",
+        "Respuesta muy neutra para quien prefiere ecualizar a su gusto"
+      ],
+      "cons": [
+        "Su patrón cardioide ancho recoge algo más de entorno lateral que el AT2040"
+      ],
+      "analysis": "El Elgato Wave DX compite euro a euro con el AT2040 ofreciendo un diseño más estilizado para escritorio y streaming. El AT2040 sigue siendo superior cuando el aislamiento entre dos voces cercanas o frente a un ordenador ruidoso es la prioridad número uno.",
+      "queryES": "Elgato Wave DX microfono XLR",
+      "queryUS": "Elgato Wave DX dynamic XLR microphone"
+    }
+  ],
+  "sections": [
+    {
+      "id": "patron-hipercardioide-explicado",
+      "heading": "Por qué el patrón hipercardioide marca la diferencia en mesas compartidas",
+      "level": 2,
+      "paragraphs": [
+        "La mayoría de micrófonos de podcast utilizan un patrón cardioide estándar en forma de corazón, que atenúa los sonidos traseros (180 grados) pero mantiene bastante apertura hacia los laterales. Cuando sientas a dos o tres invitados alrededor de una mesa redonda, las voces laterales se cuelan inevitablemente por los lados.",
+        "El Audio-Technica AT2040 emplea un patrón hipercardioide mucho más estrecho, con sus puntos de máximo rechazo situados alrededor de 110–120 grados a izquierda y derecha. Si colocas los micrófonos formando ángulo entre los locutores, el rechazo hacia el compañero sentado al lado es notablemente superior, reduciendo el efecto de voz hueca en la mezcla."
+      ],
+      "callout": {
+        "label": "Regla de colocación hipercardioide",
+        "text": "Todo patrón hipercardioide tiene un pequeño lóbulo de sensibilidad justo por detrás (180 grados). Procura que detrás del micrófono no haya otro locutor hablando directamente hacia esa parte trasera."
+      }
+    },
+    {
+      "id": "calidad-sonido-y-antipop",
+      "heading": "Perfil sonoro, filtro antipop multietapa y aislamiento de golpes",
+      "level": 2,
+      "paragraphs": [
+        "Audio-Technica ha recortado ligeramente la respuesta por debajo de 80 Hz en el AT2040 para limpiar de serie los retumbes de tráfico, aire acondicionado o vibraciones del suelo. El resultado es una voz cálida pero firme en graves medios, sin sensación de bola emborronada, y unos agudos suaves que evitan sibilancias estridentes.",
+        "Su rejilla oculta un filtro antipop multietapa de espuma y malla que frena de forma sorprendente las consonantes explosivas (P, B, T) incluso hablando a cinco o seis centímetros. Además, la cápsula flota dentro de un soporte antivibración interno que absorbe toques accidentales en el brazo o la mesa."
+      ]
+    },
+    {
+      "id": "requisitos-ganancia-interfaz",
+      "heading": "Cuánta ganancia necesita y con qué interfaces funciona mejor",
+      "level": 2,
+      "paragraphs": [
+        "Con una sensibilidad declarada de -53 dBV/Pa (2,2 mV), el AT2040 es algo más fácil de mover que un Røde PodMic o un Shure SM7B. Aun así, al ser un dinámico XLR pasivo, agradece una interfaz moderna que entregue al menos 55 a 60 dB de ganancia limpia sin introducir silbido de previo.",
+        "Funciona de maravilla conectado directamente a interfaces actuales como la Focusrite Vocaster One/Two, Scarlett 4th Gen, Audient iD4/iD14 MKII, RødeCaster Duo o Zoom PodTrak P4, sin necesidad de gastar dinero en un Cloudlifter ni en activadores en línea."
+      ]
+    },
+    {
+      "id": "ergonomia-y-tecnica-de-uso",
+      "heading": "Ergonomía en cámara y técnica de microfonía para no perder cuerpo",
+      "level": 2,
+      "paragraphs": [
+        "El AT2040 pesa 615 gramos, una cifra intermedia que permite montarlo en prácticamente cualquier brazo articulado de gama media sin que se caiga por su propio peso. Su diseño es de captación frontal (end-address): debes apuntar la rejilla plana directamente hacia la boca a una distancia de entre 5 y 12 centímetros.",
+        "Debido a su ángulo cerrado, si eres de los que gesticulan mucho y giran la cabeza 45 grados hacia un compañero mientras hablan, notarás una caída de volumen más rápida que con un cardioide ancho. Acostumbrarse a mantener el micrófono orientado hacia tu barbilla soluciona el problema."
+      ]
+    },
+    {
+      "id": "at2040-xlr-vs-usb-y-rivales",
+      "heading": "AT2040 frente a Røde PodMic, Shure MV7X y la versión AT2040USB",
+      "level": 2,
+      "paragraphs": [
+        "Frente al Røde PodMic, el AT2040 es más ligero, requiere menos ganancia y rechaza mejor el ruido lateral y las oclusivas sin accesorios. Frente al Elgato Wave DX, ofrece un aislamiento direccional más agresivo a costa de una estética algo más tradicional.",
+        "Ten en cuenta que Audio-Technica también comercializa el AT2040USB si grabas en solitario sin interfaz; sin embargo, para podcasts de dos o más personas con interfaz o grabadora multipista, este AT2040 XLR sigue siendo la opción más versátil y económica por puesto."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Veredicto de compra: cuándo apostar por el Audio-Technica AT2040",
+    "paragraphs": [
+      "El Audio-Technica AT2040 es una de las compras más inteligentes alrededor de 100 euros si grabas en una habitación sin tratamiento acústico, tienes ruido de fondo constante o montas una mesa de podcast con dos, tres o cuatro micrófonos XLR cercanos. Su patrón hipercardioide y su antipop interno ahorran dinero en accesorios y horas de limpieza en edición.",
+      "Solo te recomendaría mirar otra opción si grabas exclusivamente en solitario sin interfaz (donde el Maono PD200X o el AT2040USB son más directos) o si buscas un brazo integrado en el propio cuerpo del micrófono como el del Røde PodMic o el Shure MV7X."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El Audio-Technica AT2040 necesita alimentación Phantom +48V?",
+      "answer": "No. Es un micrófono dinámico pasivo, por lo que funciona sin +48V en cualquier interfaz XLR o grabadora portátil."
+    },
+    {
+      "question": "¿Necesita Cloudlifter o preamplificador en línea?",
+      "answer": "Con interfaces modernas de 55–70 dB de ganancia (Focusrite 4th Gen, Vocaster, Audient MKII, RødeCaster) no lo necesita. Solo sería útil si usas una mesa antigua o interfaz muy básica con ruido al subir la ganancia al máximo."
+    },
+    {
+      "question": "¿Sirve el AT2040 para cantar o grabar instrumentos?",
+      "answer": "Está optimizado específicamente para voz hablada y broadcast (corte en 80 Hz y presencia controlada). Para voz cantada o guitarra acústica en estudio tratado rendirá mejor un condensador como el AT2020."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-microfonos-podcast",
+    "microfono-dinamico-vs-condensador-podcast",
+    "como-ajustar-ganancia-microfono-podcast",
+    "usb-vs-xlr-microfono-podcast",
+    "mejores-microfonos-inalambricos-solapa-podcast",
+    "mejores-grabadoras-portatiles-podcast"
+  ]
+}

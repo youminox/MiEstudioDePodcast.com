@@ -1,0 +1,267 @@
+{
+  "id": 95,
+  "slug": "focusrite-scarlett-solo-4th-gen",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "interfaces-mezcladoras-audio",
+  "title": "Focusrite Scarlett Solo 4ª Gen: Análisis para 1 Micrófono",
+  "metaDescription": "Analizamos la Focusrite Scarlett Solo 4th Gen: mejoras frente a la 3ª Gen, previo de 57 dB, Loopback nativo y para qué creadores basta 1 XLR.",
+  "primaryKeyword": "focusrite scarlett solo 4th gen analisis",
+  "secondaryKeywords": [
+    "focusrite scarlett solo 4th gen analisis amazon",
+    "focusrite scarlett solo 4th gen analisis espana",
+    "focusrite scarlett solo 4th gen analisis precio",
+    "interfaces mezcladoras audio"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product) orientada a comparar y elegir Focusrite Scarlett Solo 4th Gen, Focusrite Scarlett 2i2 4th Gen, Elgato Wave XLR en Amazon.",
+  "amazonBrandsModels": [
+    "Focusrite Scarlett Solo 4th Gen",
+    "Focusrite Scarlett 2i2 4th Gen",
+    "Elgato Wave XLR",
+    "Audient iD4 MKII"
+  ],
+  "gearSpecBadge": {
+    "category": "Interfaz USB-C de 1 Canal XLR",
+    "connectivity": "1x XLR trasero · 1x Instrumento Hi-Z · USB-C · Loopback",
+    "gainOrResolution": "57 dB de ganancia · 24-bit / 192 kHz (120 dB rango)",
+    "idealRoom": "Podcasters solistas, locutores y músicos de estudio casero",
+    "keyAlert": "Entrega 57 dB (no 69 dB como la 2i2) y no incluye Auto Gain ni Clip Safe"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-13",
+  "publishedAt": "2027-01-13",
+  "updatedAt": "2027-01-13",
+  "readTime": "9 min de lectura",
+  "wordCount": 1795,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La Focusrite Scarlett Solo de 4ª generación mejora claramente a la 3ª Gen al mover el conector XLR a la parte trasera, separar el volumen de auriculares del de monitores y sumar Loopback nativo con conversores de 120 dB. Sin embargo, su previo entrega 57 dB (no 69 dB como la 2i2), por lo que conviene para micrófonos de condensador o dinámicos estándar, no para un SM7B sin activador.",
+  "comparisonTable": {
+    "caption": "Focusrite Scarlett Solo 4th Gen frente a sus rivales de 1 y 2 canales",
+    "headers": [
+      "Modelo",
+      "Previo XLR / Ganancia",
+      "Loopback y Software",
+      "Funciones destacadas",
+      "Perfil de creador"
+    ],
+    "rows": [
+      [
+        "Focusrite Scarlett Solo 4th Gen",
+        "1 XLR trasero · 57 dB",
+        "Sí (Loopback estéreo)",
+        "Modo Air (Presence + Drive), volumen de cascos independiente",
+        "Locutor solista o músico con 1 micro y guitarra"
+      ],
+      [
+        "Focusrite Scarlett 2i2 4th Gen",
+        "2 XLR traseros · 69 dB",
+        "Sí (Loopback estéreo)",
+        "Auto Gain, Clip Safe, 69 dB para dinámicos duros",
+        "Dúos o quien usa micrófonos tipo SM7B sin FetHead"
+      ],
+      [
+        "Elgato Wave XLR",
+        "1 XLR trasero · 75 dB",
+        "Sí (Mezclador Wave Link)",
+        "Clipguard antidistorsión y mute capacitivo",
+        "Streamers y podcasters solistas con dinámicos exigentes"
+      ],
+      [
+        "Audient iD4 MKII",
+        "1 XLR trasero · 58 dB",
+        "Sí (Loopback integrado)",
+        "Doble salida auriculares (6,35 + 3,5 mm) y ScrollControl",
+        "Locutores que priorizan claridad de previo y 2 cascos"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Focusrite Scarlett Solo 4th Gen",
+      "badge": "Producto Analizado",
+      "bestFor": "Creadores en solitario que graban con un micrófono de condensador o dinámico estándar y valoran la sencillez.",
+      "category": "Interfaz USB-C Compacta",
+      "connectivity": "1x XLR trasero, 1x Jack 6,35 mm Hi-Z frontal, USB-C, 2x Salidas TRS",
+      "keySpecHighlight": "57 dB · Loopback nativo · 24-bit/192 kHz",
+      "priceRange": "125 € – 145 €",
+      "keySpecs": [
+        "Un previo de micrófono en la parte trasera con 57 dB de ganancia y +48V",
+        "Conversores RedNet de 24-bit / 192 kHz con 120 dB de rango dinámico",
+        "Modo Air mejorado con dos etapas: Presence y Harmonic Drive",
+        "Loopback estéreo integrado y potenciómetro independiente para auriculares"
+      ],
+      "pros": [
+        "Conector XLR trasero que despeja por completo los cables de la parte frontal",
+        "Volumen independiente para auriculares y monitores (gran mejora frente a la 3ª Gen)",
+        "Función Loopback nativa ideal para grabar entrevistas de Zoom o música del PC"
+      ],
+      "cons": [
+        "Sus 57 dB de ganancia quedan justos para micrófonos muy duros como el Shure SM7B",
+        "No incluye Auto Gain ni Clip Safe, funciones reservadas a la Scarlett 2i2 4th Gen"
+      ],
+      "analysis": "La cuarta generación de la Scarlett Solo corrige casi todas las incomodidades ergonómicas de la tercera generación sin disparar el precio. Al trasladar la entrada XLR a la parte trasera y separar por fin la rueda de volumen de los auriculares de la salida de altavoces, se convierte en una interfaz mucho más limpia para un escritorio pequeño. Su calidad de conversión de 120 dB está al nivel de gamas superiores y el Loopback nativo facilita capturar audio del navegador o llamadas sin cables virtuales de terceros. Eso sí, conviene tener muy claro un detalle técnico que mucha gente pasa por alto: a diferencia de la 2i2 4th Gen (69 dB), la Solo 4th Gen ofrece 57 dB de ganancia y prescinde de Auto Gain y Clip Safe. Para un condensador como el Røde NT1 o un dinámico sensible como el Shure MV7+ o Samson Q2U va sobrada; para un SM7B necesitarás un FetHead.",
+      "queryES": "Focusrite Scarlett Solo 4th Gen interfaz",
+      "queryUS": "Focusrite Scarlett Solo 4th Gen audio interface"
+    },
+    {
+      "name": "Focusrite Scarlett 2i2 4th Gen",
+      "badge": "Hermana Mayor 69 dB",
+      "bestFor": "Quienes prevén grabar con dos micrófonos en el futuro o usan dinámicos de baja sensibilidad sin activador.",
+      "category": "Interfaz USB-C de 2 Canales",
+      "connectivity": "2x XLR traseros, 2x Línea/Hi-Z frontales, USB-C",
+      "keySpecHighlight": "69 dB · Auto Gain + Clip Safe",
+      "priceRange": "185 € – 215 €",
+      "keySpecs": [
+        "Dos previos de 4ª generación con 69 dB de ganancia limpia (+12 dB frente a la Solo)",
+        "Calibración automática Auto Gain y protección antirecortes Clip Safe",
+        "Dos entradas XLR traseras para entrevistas presenciales de dos locutores"
+      ],
+      "pros": [
+        "Mueve micrófonos tipo Shure SM7B o RE20 sin amplificadores externos",
+        "Añade un segundo canal XLR por apenas 55–65 € más"
+      ],
+      "cons": [
+        "Sigue teniendo una sola salida de auriculares para dos personas"
+      ],
+      "analysis": "La diferencia entre la Solo 4th Gen y la 2i2 4th Gen ya no es solo el número de entradas. La 2i2 aporta 69 dB de ganancia frente a 57 dB, Auto Gain y Clip Safe. Si planeas usar un micrófono dinámico duro o invitar a alguien de vez en cuando, estirar el presupuesto hacia la 2i2 sale más barato que comprar luego un activador en línea.",
+      "queryES": "Focusrite Scarlett 2i2 4th Gen",
+      "queryUS": "Focusrite Scarlett 2i2 4th Gen"
+    },
+    {
+      "name": "Elgato Wave XLR",
+      "badge": "Rival para Dinámicos",
+      "bestFor": "Podcasters solistas y streamers que usan Shure SM7B o PodMic y quieren mezcla digital multipista.",
+      "category": "Interfaz Vocal USB-C",
+      "connectivity": "1x XLR trasero, USB-C, 1x Auriculares 3,5 mm",
+      "keySpecHighlight": "75 dB · Clipguard + Wave Link",
+      "priceRange": "145 € – 170 €",
+      "keySpecs": [
+        "Previo ultrapotente de 75 dB con tecnología Clipguard contra picos",
+        "Botón táctil capacitivo superior para silenciar el micro sin ruido mecánico",
+        "Acceso completo al mezclador virtual Wave Link con soporte para plugins VST"
+      ],
+      "pros": [
+        "75 dB de ganancia que mueven cualquier dinámico del mercado sin esfuerzo",
+        "Software Wave Link muy superior al control básico si haces streaming en OBS"
+      ],
+      "cons": [
+        "Sin entradas de instrumento Hi-Z ni salidas balanceadas para monitores de estudio"
+      ],
+      "analysis": "Por un precio muy cercano al de la Scarlett Solo 4th Gen, la Elgato Wave XLR sacrifica las conexiones musicales (guitarra y monitores balanceados) a cambio de 75 dB de ganancia para micrófonos dinámicos, mute táctil y el excelente ecosistema Wave Link.",
+      "queryES": "Elgato Wave XLR interfaz",
+      "queryUS": "Elgato Wave XLR"
+    },
+    {
+      "name": "Audient iD4 MKII",
+      "badge": "Alternativa de Estudio",
+      "bestFor": "Locutores y músicos que buscan previo de consola británico y doble salida de auriculares.",
+      "category": "Interfaz USB-C de 1 Previo",
+      "connectivity": "1x Combo XLR/TRS trasero, 1x JFET D.I., USB-C, 2x Auriculares",
+      "keySpecHighlight": "58 dB · Doble salida de auriculares",
+      "priceRange": "140 € – 160 €",
+      "keySpecs": [
+        "Previo de micrófono Audient Console con 58 dB de ganancia limpia",
+        "Doble salida frontal de auriculares (6,35 mm y 3,5 mm) simultánea",
+        "Rueda principal multifunción ScrollControl y Loopback integrado"
+      ],
+      "pros": [
+        "Te permite enchufar auriculares grandes y pequeños sin adaptadores",
+        "Construcción totalmente metálica de gran solidez"
+      ],
+      "cons": [
+        "Software iD algo menos intuitivo que Focusrite Control 2 para principiantes"
+      ],
+      "analysis": "La Audient iD4 MKII compite euro a euro con la Scarlett Solo 4th Gen. Empatan prácticamente en ganancia (58 dB frente a 57 dB), pero la Audient destaca por ofrecer dos tomas de auriculares simultáneas y un sonido ligeramente más neutro.",
+      "queryES": "Audient iD4 MKII interfaz",
+      "queryUS": "Audient iD4 MKII"
+    }
+  ],
+  "sections": [
+    {
+      "id": "mejoras-frente-a-3a-gen",
+      "heading": "Qué cambia realmente frente a la Scarlett Solo de 3ª generación",
+      "level": 2,
+      "paragraphs": [
+        "A primera vista parecen casi idénticas con su chasis rojo anodizado, pero la 4ª generación corrige tres defectos históricos de la Solo. Primero, la entrada XLR pasa a la parte trasera, evitando que un cable grueso de micrófono cruce por delante de tus manos. Segundo, la salida de auriculares por fin tiene su propio control de volumen independiente, separado del dial grande de los monitores de estudio.",
+        "Tercero, los conversores heredan la tecnología de la serie profesional RedNet de Focusrite, elevando el rango dinámico hasta unos notables 120 dB e incorporando un amplificador de auriculares rediseñado con más empuje para cascos de estudio de hasta 300 ohmios."
+      ]
+    },
+    {
+      "id": "previo-57db-y-modo-air",
+      "heading": "Previo de 57 dB y Modo Air: la diferencia clave con la Scarlett 2i2",
+      "level": 2,
+      "paragraphs": [
+        "Es fundamental aclarar una confusión habitual en tiendas y foros: la Scarlett Solo 4th Gen NO lleva el mismo previo de 69 dB que la Scarlett 2i2 4th Gen. En la Solo, el previo entrega 57 dB de ganancia máxima y tampoco incorpora los botones de Auto Gain ni de Clip Safe.",
+        "¿Es esto un problema? Depende totalmente de tu micrófono. Con cualquier condensador XLR (+48V) o con dinámicos de sensibilidad media como el Samson Q2U, el Shure SM58 o el Røde PodMic USB en modo XLR, esos 57 dB funcionan con limpieza excelente. Solo notarás el límite si conectas un Shure SM7B o un Electro-Voice RE20 directamente, donde trabajarás al 95–100 % del dial y agradecerás un preamplificador en línea."
+      ],
+      "callout": {
+        "label": "Modo Air en dos pasos",
+        "text": "Al pulsar el botón Air una vez activas Presence (realce limpio en agudos para dar aire a la voz); una segunda pulsación suma Harmonic Drive, añadiendo saturación armónica suave inspirada en las consolas ISA."
+      }
+    },
+    {
+      "id": "loopback-nativo-y-software",
+      "heading": "Loopback nativo y Focusrite Control 2 para podcasters",
+      "level": 2,
+      "paragraphs": [
+        "Hasta la tercera generación, si querías grabar la voz de un invitado desde Discord o lanzar música desde Spotify en tu podcast usando una Scarlett Solo, necesitabas instalar cables virtuales externos como BlackHole o Voicemeeter. La 4ª generación incluye Loopback nativo por hardware.",
+        "Desde la aplicación Focusrite Control 2 puedes enviar el retorno del sistema hacia un par de canales virtuales de entrada en Audacity, Reaper o OBS Studio. Así grabas tu micrófono en una pista y el audio del ordenador en otra con cero complicaciones de latencia."
+      ]
+    },
+    {
+      "id": "un-xlr-vs-dos-xlr",
+      "heading": "¿Te basta un solo canal XLR o te quedarás corto pronto?",
+      "level": 2,
+      "paragraphs": [
+        "La Scarlett Solo 4th Gen tiene una entrada de micrófono XLR y una entrada frontal de jack de 6,35 mm pensada exclusivamente para guitarra o bajo (Hi-Z / Línea). No puedes enchufar un segundo micrófono dinámico en ese jack frontal sin adaptadores de impedancia que degradan la señal.",
+        "Por tanto, solo te basta un XLR si grabas en solitario, si tus invitados siempre entran en remoto por Riverside, Zencastr o Zoom, o si combinas locución con guitarra acústica o eléctrica. Si existe la mínima posibilidad de sentar a un coanfitrión en la misma mesa, salta directamente a una interfaz de dos XLR."
+      ],
+      "bullets": [
+        "Ideal para locución, audiolibros, voz en off, streaming solitario y cantautores.",
+        "Incluye paquete de software de inicio con Ableton Live Lite, Pro Tools Intro+ y plugins de Hitmaker Expansion."
+      ]
+    },
+    {
+      "id": "veredicto-para-quien-es",
+      "heading": "Para quién es la Focusrite Scarlett Solo 4th Gen (y alternativas)",
+      "level": 2,
+      "paragraphs": [
+        "Cómprala si quieres la interfaz de escritorio más fiable y sencilla de configurar para un solo micrófono XLR y buscas también entrada de guitarra o monitores de estudio balanceados. Su diseño con conector trasero y Loopback nativo la hace comodísima para el día a día.",
+        "Descarta la Solo y mira otras opciones si tu micrófono principal es un Shure SM7B sin activador (en ese caso elige la Elgato Wave XLR de 75 dB o la Scarlett 2i2 4th Gen de 69 dB), o si necesitas grabar podcast de dos personas en el mismo cuarto (donde la Focusrite Vocaster Two gana por goleada)."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Veredicto de compra: Scarlett Solo 4ª Gen frente a 2i2 y Wave XLR",
+    "paragraphs": [
+      "La Focusrite Scarlett Solo 4th Gen es una actualización muy bien pensada para creadores individuales que quieren dar el salto del USB al sonido XLR con total fiabilidad. Su única limitación real frente a sus rivales directos son los 57 dB de ganancia y la ausencia de Auto Gain.",
+      "Si usas micrófonos de condensador o dinámicos fáciles de mover, acertarás de lleno por menos de 145 euros. Si en cambio ya sabes que quieres un micrófono broadcast de baja sensibilidad o un segundo canal futuro, invertir un poco más en la Scarlett 2i2 4th Gen o la Elgato Wave XLR te ahorrará actualizar el equipo en seis meses."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿La Focusrite Scarlett Solo 4th Gen puede mover un Shure SM7B?",
+      "answer": "Va muy justa porque su previo entrega 57 dB de ganancia (a diferencia de la 2i2 4th Gen que alcanza 69 dB). Con el SM7B necesitarás subir la ganancia casi al máximo o intercalar un activador en línea como el Triton FetHead o Cloudlifter."
+    },
+    {
+      "question": "¿Funciona la Scarlett Solo 4th Gen con iPad o iPhone USB-C sin enchufe?",
+      "answer": "Sí. Es compatible plug-and-play (Class Compliant) con iPad Pro/Air y iPhone 15/16 con USB-C, aunque el consumo con +48V activado reducirá la batería del dispositivo."
+    },
+    {
+      "question": "¿Se pueden conectar dos micrófonos a la Scarlett Solo 4th Gen?",
+      "answer": "No de forma nativa. Solo dispone de una entrada de micrófono XLR; la entrada frontal de 6,35 mm está diseñada para instrumentos (guitarra, bajo) o señales de línea."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-interfaces-audio-podcast",
+    "mejores-consolas-mezcladoras-podcast",
+    "que-es-funcion-loopback-interfaz-audio",
+    "grabacion-multipista-vs-estereo-podcast",
+    "mejores-microfonos-podcast",
+    "mejores-microfonos-inalambricos-solapa-podcast"
+  ]
+}

@@ -1,0 +1,232 @@
+{
+  "id": 281,
+  "slug": "kits-podcast-4-personas-mesa-redonda",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "acustica-kits-produccion",
+  "title": "Mejores Kits de Podcast para 4 Personas y Tertulias",
+  "metaDescription": "Configuraciones cerradas de 4 micrófonos XLR, mesa multipista y 4 auriculares cerrados para grabar mesas redondas limpias sin cruces.",
+  "primaryKeyword": "mejores kits podcast 4 personas",
+  "secondaryKeywords": [
+    "mejores kits podcast 4 personas amazon",
+    "mejores kits podcast 4 personas espana",
+    "mejores kits podcast 4 personas precio",
+    "acustica kits produccion"
+  ],
+  "searchIntentSummary": "Intención comercial (product-type) orientada a comparar y elegir RødeCaster Pro II + 4x Røde PodMic, Zoom PodTrak P4 + 4x Shure SM58, Tascam Mixcast 4 Bundle 4 Voces en Amazon.",
+  "amazonBrandsModels": [
+    "RødeCaster Pro II + 4x Røde PodMic",
+    "Zoom PodTrak P4 + 4x Shure SM58",
+    "Tascam Mixcast 4 Bundle 4 Voces"
+  ],
+  "gearSpecBadge": {
+    "category": "Kit Completo de Tertulia 4 Voces",
+    "connectivity": "4x XLR Balanceados · 4x Salidas de Auriculares",
+    "gainOrResolution": "Multipista WAV independiente · Previos de 65–76 dB",
+    "idealRoom": "Mesas redondas de 140–180 cm en salas tratadas o domésticas",
+    "keyAlert": "Nunca grabes 4 personas en una sola pista estéreo: exige grabación multipista real"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-16",
+  "publishedAt": "2027-04-16",
+  "updatedAt": "2027-04-16",
+  "readTime": "9 min de lectura",
+  "wordCount": 1827,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para grabar un podcast de 4 personas en mesa redonda sin que las voces se pisen ni suene a eco de sala, necesitas cuatro micrófonos dinámicos cardioides conectados por XLR a una consola o grabadora con cuatro previos reales y cuatro salidas independientes de auriculares. El kit RødeCaster Pro II + 4x Røde PodMic es la referencia fija de estudio, el Zoom PodTrak P4 + 4x Shure SM58 lidera en presupuesto y portabilidad, y el Tascam Mixcast 4 Bundle ofrece una alternativa sólida con faders largos y 4 auriculares incluidos.",
+  "comparisonTable": {
+    "caption": "Comparativa de los 3 mejores kits de podcast para 4 personas en Amazon",
+    "headers": [
+      "Kit / Configuración",
+      "Consola y Previos",
+      "Micrófonos (x4)",
+      "Autonomía / Portabilidad",
+      "Presupuesto aprox."
+    ],
+    "rows": [
+      [
+        "RødeCaster Pro II + 4x Røde PodMic",
+        "76 dB Revolution · microSD + USB dual",
+        "4x Røde PodMic (dinámicos broadcast)",
+        "Estudio fijo (alimentación USB-C PD)",
+        "1.150 € – 1.350 €"
+      ],
+      [
+        "Zoom PodTrak P4 + 4x Shure SM58",
+        "~70 dB · SD multipista 16-bit",
+        "4x Shure SM58 (dinámicos todo terreno)",
+        "100 % portátil con 2 pilas AA o power bank",
+        "580 € – 680 €"
+      ],
+      [
+        "Tascam Mixcast 4 Bundle 4 Voces",
+        "Previos HDDA · SD + USB + Mix-Minus",
+        "4x Tascam TM-70 (dinámicos supercardioides)",
+        "Estudio fijo (adaptador de corriente 12V)",
+        "750 € – 920 €"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "RødeCaster Pro II + 4x Røde PodMic",
+      "badge": "Mejor Kit de Estudio Fijo",
+      "bestFor": "Mesas redondas semanales y videopodcasts de 4 personas que buscan calidad broadcast y procesamiento en tiempo real.",
+      "category": "Kit Profesional 4 Voces XLR",
+      "connectivity": "4x Combo Neutrik XLR/TRS, Dual USB-C, Bluetooth, microSD",
+      "keySpecHighlight": "76 dB ganancia limpia · Procesamiento APHEX por canal",
+      "priceRange": "1.150 € – 1.350 €",
+      "keySpecs": [
+        "Consola RødeCaster Pro II con cuatro previos Revolution de ultra bajo ruido (76 dB)",
+        "Cuatro micrófonos dinámicos Røde PodMic con filtro antipop interno y chasis metálico",
+        "Cuatro salidas de auriculares de 6,35 mm con control individual de volumen",
+        "Grabación multipista directa en tarjeta microSD y por USB-C a 24-bit / 48 kHz"
+      ],
+      "pros": [
+        "Puerta de ruido, compresor y ecualizador APHEX independientes en cada uno de los 4 canales",
+        "Mueve los Røde PodMic con total soltura y cero silbido de fondo",
+        "Permite meter música de sintonía y llamadas Bluetooth con Mix-Minus automático"
+      ],
+      "cons": [
+        "Inversión elevada si aún tienes que sumar cuatro brazos articulados y cuatro auriculares",
+        "Requiere toma de corriente USB-C de 30W; no funciona con pilas"
+      ],
+      "analysis": "Combinar la RødeCaster Pro II con cuatro Røde PodMic es el estándar actual de los estudios de videopodcast y tertulias en español. En una mesa con cuatro personas hablando a la vez, la ventaja decisiva de esta consola no está solo en sus 76 dB de ganancia limpia, sino en poder activar una puerta de ruido (noise gate) calibrada por canal: mientras habla el invitado 1, los micrófonos de los otros tres se atenúan automáticamente unos decibelios, reduciendo el eco acumulado de la habitación. Además, el diseño frontal de los PodMic queda estético en cámara y resiste golpes accidentales en la mesa gracias a su suspensión interna.",
+      "queryES": "RodeCaster Pro II Rode PodMic kit",
+      "queryUS": "RodeCaster Pro II Rode PodMic 4 person bundle"
+    },
+    {
+      "name": "Zoom PodTrak P4 + 4x Shure SM58",
+      "badge": "Mejor Calidad-Precio y Portátil",
+      "bestFor": "Proyectos con presupuesto ajustado, clubes, asociaciones o equipos que graban tertulias fuera de un estudio fijo.",
+      "category": "Kit Portátil 4 Voces XLR",
+      "connectivity": "4x XLR, 4x Auriculares 3,5 mm, USB-C, SDHC",
+      "keySpecHighlight": "Funciona con pilas AA · 4x Shure SM58 legendarios",
+      "priceRange": "580 € – 680 €",
+      "keySpecs": [
+        "Grabadora Zoom PodTrak P4 con cuatro entradas XLR y cuatro salidas de auriculares",
+        "Cuatro micrófonos Shure SM58 dinámicos cardioides con rechazo fuera de eje excelente",
+        "Grabación multipista en tarjeta SD (cada voz en su archivo WAV separado)",
+        "Autonomía con 2 pilas AA o batería externa USB-C para grabar en cualquier lugar"
+      ],
+      "pros": [
+        "Cuesta prácticamente la mitad que un montaje de estudio con consola grande",
+        "Los Shure SM58 soportan caídas, viajes y voces muy potentes sin distorsionar",
+        "Cabe entero en una mochila mediana junto con cuatro cables XLR"
+      ],
+      "cons": [
+        "La PodTrak P4 graba a 16-bit / 44,1 kHz y carece de puertas de ruido o compresor integrado",
+        "Las salidas de auriculares son de 3,5 mm y tienen menos potencia para cascos de 250 ohmios"
+      ],
+      "analysis": "Si quieres cuatro pistas limpias gastando lo mínimo sensato, el combo de Zoom PodTrak P4 con cuatro Shure SM58 es prácticamente indestructible. El SM58 lleva décadas en escenarios precisamente porque su patrón cardioide ignora el ruido lateral y aguanta presiones sonoras altísimas si alguien se ríe cerca de la rejilla. Por su parte, la PodTrak P4 resuelve el mayor quebradero de cabeza de las mesas baratas: ofrece cuatro salidas de auriculares con rueda de volumen individual sin necesidad de comprar un amplificador distribuidor aparte. A cambio de renunciar al procesamiento en tiempo real y a la pantalla táctil, obtienes un estudio portátil que funciona incluso sin enchufe.",
+      "queryES": "Zoom PodTrak P4 Shure SM58",
+      "queryUS": "Zoom PodTrak P4 Shure SM58 4 microphone kit"
+    },
+    {
+      "name": "Tascam Mixcast 4 Bundle 4 Voces",
+      "badge": "Alternativa Todo Incluido",
+      "bestFor": "Equipos que prefieren comprar una sola caja con consola, 4 micrófonos, 4 auriculares cerrados, pies y cables.",
+      "category": "Bundle Completo Todo en Uno",
+      "connectivity": "4x Combo XLR/TRS, Bluetooth, TRRS, USB-C, SD",
+      "keySpecHighlight": "Faders de 100 mm · Incluye 4 auriculares y 4 micros",
+      "priceRange": "750 € – 920 €",
+      "keySpecs": [
+        "Consola Tascam Mixcast 4 con previos HDDA y faders físicos largos de cuatro canales",
+        "Cuatro micrófonos dinámicos Tascam TM-70 con patrón supercardioide estrecho",
+        "Cuatro auriculares cerrados TH-02, cuatro soportes de sobremesa y cables XLR",
+        "Grabación multipista de hasta 14 pistas en tarjeta SD y compatibilidad USB con DAW"
+      ],
+      "pros": [
+        "Solución llave en mano: no tienes que buscar compatibilidades de cables ni auriculares",
+        "Los micrófonos TM-70 supercardioides aíslan muy bien en mesas pequeñas",
+        "Faders físicos muy cómodos para mezclar niveles al vuelo"
+      ],
+      "cons": [
+        "Los pies de sobremesa incluidos transmiten vibraciones si golpeas la mesa (mejor pasar a brazos)",
+        "El software de edición y actualización de Tascam es menos ágil que el de Røde"
+      ],
+      "analysis": "El paquete de cuatro voces alrededor de la Tascam Mixcast 4 resulta especialmente cómodo para centros educativos, agencias o empresas que quieren hacer un único pedido y empezar a grabar esa misma tarde. Sus micrófonos TM-70 tienen un patrón supercardioide muy direccional optimizado para la voz hablada, lo que ayuda a contener el cruce entre locutores sentados cerca. Además, la Mixcast 4 graba multipista real en tarjeta SD e incluye pads de sonido y Bluetooth con Mix-Minus, situándose en un punto intermedio muy atractivo entre la sencillez de la PodTrak P4 y el precio de la RødeCaster Pro II.",
+      "queryES": "Tascam Mixcast 4 kit podcast",
+      "queryUS": "Tascam Mixcast 4 podcast station 4 person bundle"
+    }
+  ],
+  "sections": [
+    {
+      "id": "el-problema-del-sangrado-en-4-voces",
+      "heading": "El gran enemigo de las tertulias de 4 personas: el sangrado acústico (bleed)",
+      "level": 2,
+      "paragraphs": [
+        "Grabar a cuatro personas alrededor de una misma mesa multiplica por cuatro los problemas acústicos de un podcast individual. Cuando el locutor A habla, su voz no solo entra en su propio micrófono, sino que llega unas milésimas de segundo más tarde a los micrófonos B, C y D.",
+        "Al sumar esas cuatro pistas en edición, ese micro-retraso genera cancelaciones de fase conocidas como filtro de peine: la voz suena metálica, hueca y lejana, como grabada en un baño. Por eso es obligatorio usar micrófonos dinámicos cardioides o supercardioides y descartar por completo los micrófonos de condensador o un único micrófono omnidireccional en el centro de la mesa."
+      ],
+      "callout": {
+        "label": "Regla de la distancia 3:1",
+        "text": "Para evitar cancelaciones de fase en una mesa redonda, la distancia entre dos micrófonos distintos debe ser al menos tres veces mayor que la distancia de cada boca a su propio micrófono (por ejemplo, 10 cm de la boca y mínimo 60–80 cm entre micros)."
+      }
+    },
+    {
+      "id": "como-colocar-4-microfonos-en-la-mesa",
+      "heading": "Cómo colocar 4 micrófonos y brazos articulados en una mesa redonda o rectangular",
+      "level": 2,
+      "paragraphs": [
+        "La disposición física de los locutores cambia por completo la limpieza de la mezcla. En una mesa rectangular estrecha donde dos personas se sientan enfrente de otras dos, apunta siempre la parte trasera de cada micrófono hacia la persona de enfrente, ya que es el punto ciego de máximo rechazo en un patrón cardioide.",
+        "Si usas brazos articulados tipo tijera o de perfil bajo sujetos al borde de la mesa, evitas que los golpes de manos, tazas o codos viajen directamente hasta la cápsula, algo que sí ocurre con los trípodes rígidos de sobremesa. Además, mantener a cada tertuliano a un palmo corto (8–12 cm) del filtro antipop permite bajar la ganancia de los previos y capturar mucha menos reverberación del cuarto."
+      ],
+      "bullets": [
+        "Coloca una alfombra gruesa bajo la mesa y manteles textiles o tapetes de neopreno encima para absorber reflexiones tempranas.",
+        "Si los cuatro habláis en una mesa circular pequeña, gira ligeramente los micros hacia el exterior en lugar de apuntar todos al centro."
+      ]
+    },
+    {
+      "id": "por-que-importa-el-multipista-real",
+      "heading": "Grabación multipista real frente a mezcla estéreo: no negocies este punto",
+      "level": 2,
+      "paragraphs": [
+        "Muchos mezcladores analógicos económicos con USB prometen cuatro entradas XLR, pero al conectarlos al ordenador solo envían dos pistas (una mezcla estéreo izquierda/derecha) donde las cuatro voces quedan pegadas para siempre.",
+        "En una tertulia de cuatro voces la grabación multipista independiente es irrenunciable: necesitas cuatro archivos WAV separados (uno por micrófono). Solo así podrás silenciar en edición la pista de quien tose mientras otro habla, aplicar una puerta de ruido o bajar 4 dB al invitado que habla más fuerte sin afectar a los demás. Tanto la RødeCaster Pro II como la Zoom PodTrak P4 y la Tascam Mixcast 4 graban pistas individuales reales en tarjeta de memoria."
+      ]
+    },
+    {
+      "id": "auriculares-y-monitorizacion-para-4",
+      "heading": "Cuatro auriculares cerrados y salidas independientes sin divisores pasivos",
+      "level": 2,
+      "paragraphs": [
+        "A menudo se olvida que en un kit de cuatro personas hacen falta cuatro auriculares cerrados (como Audio-Technica ATH-M20x, Sony MDR-7506 o Sennheiser HD 280 Pro) y cuatro salidas amplificadas independientes. Usar un cable divisor pasivo barato divide la potencia entre cuatro y hace que nadie se escuche bien.",
+        "Los auriculares cerrados cumplen dos funciones críticas en tertulias: ayudan a que cada invitado mantenga una distancia constante respecto a su micrófono al escucharse en directo, e impiden que el sonido del monitor vuelva a colarse por la cápsula. Evita los auriculares abiertos en grabaciones grupales porque filtran audio hacia fuera."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir el kit de 4 personas adecuado para tu presupuesto",
+    "paragraphs": [
+      "Empieza definiendo dónde vais a grabar el 90 % de los episodios. Si montáis un estudio fijo en una oficina o habitación dedicada y queréis publicar tanto en audio como en YouTube, el pack RødeCaster Pro II + 4x Røde PodMic amortiza su precio desde el primer mes gracias a sus puertas de ruido en hardware, sus 76 dB de ganancia y la comodidad de sus presets vocales.",
+      "Si el proyecto acaba de arrancar, grabáis en distintas ubicaciones o necesitáis llevar todo el equipo en una mochila, la Zoom PodTrak P4 con cuatro Shure SM58 y cuatro auriculares cerrados económicos ofrece un sonido profesional por la mitad de inversión. Reserva siempre un 15–20 % del presupuesto total para cuatro cables XLR apantallados de 3 metros, filtros antipop de espuma y brazos articulados que aíslen la mesa."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo usar 4 micrófonos USB conectados a un hub USB en el mismo ordenador?",
+      "answer": "No es recomendable. Windows y macOS gestionan muy mal múltiples interfaces USB idénticas a la vez, provocando desfases de reloj progresivos (drift), cortes de audio y conflictos de nombres. Para 4 voces usa siempre 4 micrófonos XLR conectados a una única consola o grabadora."
+    },
+    {
+      "question": "¿Necesito activadores tipo Cloudlifter con estos kits de 4 voces?",
+      "answer": "No. La RødeCaster Pro II entrega 76 dB limpios sobrados para el PodMic, y tanto el Shure SM58 como el Tascam TM-70 tienen mayor sensibilidad y funcionan perfectamente con los previos de la Zoom PodTrak P4 y la Mixcast 4."
+    },
+    {
+      "question": "¿Cuántos gigas ocupa una hora de podcast multipista de 4 personas?",
+      "answer": "A 24-bit y 48 kHz, cada pista mono WAV ocupa unos 520 MB por hora. En una sesión de cuatro pistas más la mezcla estéreo de referencia, una hora ronda los 3 GB; con una tarjeta SD de 64 GB o 128 GB V30 tienes margen para más de veinte episodios."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-kits-completos-estudio-podcast",
+    "mejores-paneles-acusticos-estudio-podcast",
+    "insonorizar-vs-acondicionar-habitacion-podcast",
+    "como-quitar-eco-habitacion-podcast-sin-obras",
+    "mejores-microfonos-podcast",
+    "mejores-microfonos-inalambricos-solapa-podcast"
+  ]
+}

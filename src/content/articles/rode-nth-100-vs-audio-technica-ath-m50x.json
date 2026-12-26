@@ -1,0 +1,211 @@
+{
+  "id": 298,
+  "slug": "rode-nth-100-vs-audio-technica-ath-m50x",
+  "type": "transactional",
+  "transactionalSubtype": "vs-comparison",
+  "cluster": "auriculares-monitorizacion",
+  "title": "Røde NTH-100 vs Audio-Technica ATH-M50x: Comodidad y Voz",
+  "metaDescription": "Gel refrigerante Alcantara y respuesta natural de Røde frente a portabilidad y contundencia en graves de los ATH-M50x.",
+  "primaryKeyword": "rode nth 100 vs ath m50x",
+  "secondaryKeywords": [
+    "rode nth 100 vs ath m50x amazon",
+    "rode nth 100 vs ath m50x espana",
+    "rode nth 100 vs ath m50x precio",
+    "auriculares monitorizacion"
+  ],
+  "searchIntentSummary": "Intención comercial (vs-comparison) orientada a comparar y elegir Røde NTH-100, Audio-Technica ATH-M50x en Amazon.",
+  "amazonBrandsModels": [
+    "Røde NTH-100",
+    "Audio-Technica ATH-M50x"
+  ],
+  "gearSpecBadge": {
+    "category": "Auriculares Cerrados de Estudio para Podcast",
+    "connectivity": "Cable desmontable 3,5 mm + adaptador 6,35 mm",
+    "gainOrResolution": "Røde: 32 Ω (5 Hz–35 kHz) · ATH-M50x: 38 Ω (15 Hz–28 kHz)",
+    "idealRoom": "Monitorización en directo sin sangrado al micro y edición en DAW",
+    "keyAlert": "Røde prioriza comodidad térmica en sesiones largas; ATH-M50x se pliega para viajar"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-24",
+  "publishedAt": "2027-04-24",
+  "updatedAt": "2027-04-24",
+  "readTime": "7 min de lectura",
+  "wordCount": 1302,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Los Røde NTH-100 son mejores si grabas o editas episodios largos de más de dos horas en un estudio fijo, gracias a sus almohadillas de Alcantara con gel refrigerante CoolTech y un perfil sonoro centrado en medios naturales ideales para detectar fallos en la voz. Los Audio-Technica ATH-M50x ganan si viajas con tu equipo (se pliegan), prefieres graves con más pegada para música o quieres tres cables distintos incluidos en la caja.",
+  "comparisonTable": {
+    "caption": "Comparativa directa entre Røde NTH-100 y Audio-Technica ATH-M50x",
+    "headers": [
+      "Característica",
+      "Røde NTH-100",
+      "Audio-Technica ATH-M50x"
+    ],
+    "rows": [
+      [
+        "Diseño y plegado",
+        "Circumaural cerrado · No plegable",
+        "Circumaural cerrado · Plegable + giro 90°"
+      ],
+      [
+        "Material de almohadillas",
+        "Alcantara + gel refrigerante CoolTech",
+        "Polipiel sintética estándar"
+      ],
+      [
+        "Impedancia y sensibilidad",
+        "32 Ω · 110 dB/V",
+        "38 Ω · 99 dB/mW"
+      ],
+      [
+        "Perfil sonoro",
+        "Cálido-neutro, medios vocales muy claros",
+        "Ligero realce en subgraves y agudos"
+      ],
+      [
+        "Entrada de cable",
+        "Dual (izquierda o derecha) con bloqueo",
+        "Solo lado izquierdo (3 cables incluidos)"
+      ],
+      [
+        "Peso aproximado",
+        "350 g",
+        "285 g"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Røde NTH-100",
+      "badge": "Más Cómodos en Sesiones Largas",
+      "bestFor": "Locutores y editores de podcast que pasan horas con los auriculares puestos y buscan frescor y naturalidad vocal.",
+      "category": "Auriculares de Estudio Cerrados",
+      "connectivity": "Jack 3,5 mm desmontable en copa izquierda o derecha + 6,35 mm",
+      "keySpecHighlight": "Alcantara + Gel CoolTech · Entrada de cable dual",
+      "priceRange": "135 € – 160 €",
+      "keySpecs": [
+        "Transductores dinámicos de 40 mm emparejados con respuesta de 5 Hz a 35 kHz",
+        "Almohadillas y diadema en Alcantara con gel CoolTech que disipa el calor",
+        "Sistema de bloqueo FitLok para fijar la talla exacta de la diadema",
+        "Conector de cable seleccionable en cualquiera de las dos copas según tu mesa"
+      ],
+      "pros": [
+        "No recalientan las orejas ni tras tres horas seguidas de edición",
+        "Excelente aislamiento pasivo y rango medio muy fiel para juzgar la voz hablada",
+        "Poder enchufar el cable a la izquierda o a la derecha evita cruces molestos"
+      ],
+      "cons": [
+        "No se pliegan y ocupan bastante en una mochila pequeña",
+        "Pesan 350 g (65 g más que los M50x), aunque reparten bien la presión"
+      ],
+      "analysis": "Røde diseñó los NTH-100 pensando específicamente en creadores que trabajan con voz hablada durante jornadas maratonianas. Frente a la polipiel tradicional que hace sudar a los cuarenta minutos, el tejido Alcantara combinado con gel refrigerante mantiene una temperatura agradable y reduce la fatiga física. Sonoramente evitan exagerar los agudos metálicos, permitiendo detectar con precisión sibilancias, clics de boca o ecos de sala sin cansar el oído. Su detalle estrella en estudio es la doble entrada de cable: si tu interfaz está a la derecha, enchufas el cable en la copa derecha y te olvidas de cables cruzando por delante del teclado.",
+      "queryES": "Rode NTH-100 auriculares estudio",
+      "queryUS": "Rode NTH-100 studio headphones"
+    },
+    {
+      "name": "Audio-Technica ATH-M50x",
+      "badge": "Clásico Plegable Todoterreno",
+      "bestFor": "Creadores móviles, grabación en exteriores y quienes combinan podcast con escucha musical o DJ.",
+      "category": "Auriculares Profesionales Plegables",
+      "connectivity": "Jack 3,5 mm con bloqueo + 3 cables incluidos (rizado, 3 m y 1,2 m)",
+      "keySpecHighlight": "Plegables 90° · 285 g · 3 cables de serie",
+      "priceRange": "140 € – 165 €",
+      "keySpecs": [
+        "Drivers de gran apertura de 45 mm con imanes de neodimio y bobina CCAW",
+        "Copas giratorias 90 grados para monitorización con un solo oído y plegado compacto",
+        "Impedancia de 38 Ω compatible con cualquier portátil, grabadora o móvil",
+        "Incluye cable rizado de estudio, cable recto de 3 m, cable corto de 1,2 m y bolsa"
+      ],
+      "pros": [
+        "Se pliegan por completo y caben en cualquier mochila junto a una PodTrak P4",
+        "Construcción muy probada durante años en estudios y directos",
+        "Tres cables intercambiables en la caja para cada situación"
+      ],
+      "cons": [
+        "Las almohadillas de polipiel generan calor y pueden cuartearse tras 2–3 años",
+        "Fuerza de sujeción algo firme en cabezas grandes durante sesiones muy largas"
+      ],
+      "analysis": "Los Audio-Technica ATH-M50x son un estándar indiscutible desde hace más de una década por su versatilidad y resistencia. Si grabas entrevistas fuera de casa, el hecho de poder plegarlos y llevarlos en su funda dentro de una mochila pequeña marca una diferencia enorme frente a los rígidos NTH-100. Además, sus copas giratorias facilitan dejar un oído libre para escuchar al invitado en la misma sala. En sonido ofrecen una pegada más marcada en subgraves y brillo extra en agudos, algo muy disfrutable para música pero que conviene tener presente para no pasarse recortando graves al ecualizar tu voz.",
+      "queryES": "Audio-Technica ATH-M50x auriculares",
+      "queryUS": "Audio-Technica ATH-M50x studio headphones"
+    }
+  ],
+  "sections": [
+    {
+      "id": "comodidad-y-calor-en-sesiones",
+      "heading": "Comodidad térmica, gafas y fatiga tras dos horas de grabación",
+      "level": 2,
+      "paragraphs": [
+        "Cuando grabas o editas un episodio de 90 minutos, la comodidad pesa tanto como la respuesta en frecuencia. Los Audio-Technica ATH-M50x utilizan almohadillas de polipiel relativamente estrechas que sellan bien, pero acumulan calor y pueden apretar las patillas de las gafas si tienes la cabeza ancha.",
+        "Los Røde NTH-100 dan un salto claro en ergonomía de escritorio: sus almohadillas triangulares recubiertas de Alcantara rodean la oreja con más holgura y el gel CoolTech tarda mucho más en calentarse. Además, el mecanismo FitLok bloquea las copas en tu medida exacta para que no tengas que reajustar la diadema cada día."
+      ],
+      "callout": {
+        "label": "Truco si usas gafas en cámara",
+        "text": "Cuanto más blanda y profunda sea la almohadilla (como la del NTH-100), menos presión ejerce sobre la montura y menor fuga de sonido se escapa hacia el micrófono."
+      }
+    },
+    {
+      "id": "perfil-sonoro-para-voz",
+      "heading": "Firma sonora: fidelidad vocal frente a pegada en graves y agudos",
+      "level": 2,
+      "paragraphs": [
+        "Ninguno de los dos modelos es plano de laboratorio, pero sus ligeras coloraciones van en direcciones distintas. Los Røde NTH-100 priorizan la zona media donde vive la inteligibilidad de la voz humana, con agudos suaves que te permiten escuchar tu propio retorno durante horas sin fatiga auditiva.",
+        "Los ATH-M50x presentan una curva en V moderada: subgraves con más cuerpo y un realce en frecuencias altas que hace que la música suene vibrante. Al editar voz, esa brillantez extra ayuda a cazar ruidos de saliva o eses, aunque puede engañarte si mezclas música de fondo demasiado baja."
+      ]
+    },
+    {
+      "id": "aislamiento-y-sangrado",
+      "heading": "Aislamiento pasivo: evitar que el retorno se cuele en el micrófono",
+      "level": 2,
+      "paragraphs": [
+        "En un estudio de podcast, unos auriculares cerrados deben impedir que la voz del invitado remoto o la sintonía de entrada salgan por las copas y vuelvan a entrar por tu micrófono. Tanto los Røde NTH-100 como los ATH-M50x sellan con eficacia a volúmenes normales de monitorización.",
+        "Los M50x ejercen un punto más de presión lateral de serie, lo que les da una ligera ventaja aislando ruidos externos en cafeterías o ferias. En habitación silenciosa, ambos mantienen un sangrado mínimo incluso usando micrófonos de condensador sensibles."
+      ]
+    },
+    {
+      "id": "impedancia-y-cables",
+      "heading": "Impedancia, compatibilidad con interfaces y accesorios incluidos",
+      "level": 2,
+      "paragraphs": [
+        "Con 32 ohmios (NTH-100) y 38 ohmios (ATH-M50x), ninguno de los dos requiere amplificadores dedicados de alta potencia: funcionan sobrados en la salida de auriculares de una Focusrite Vocaster, una Zoom PodTrak P4, un portátil o un teléfono con adaptador.",
+        "En el apartado de cables gana Audio-Technica por goleada: incluye un cable rizado ideal para mesa, uno recto largo de 3 metros y uno corto de 1,2 metros. Røde entrega un único cable recto de 2,4 metros, compensado por la comodidad de poder conectarlo en la copa izquierda o derecha indistintamente."
+      ],
+      "bullets": [
+        "Røde NTH-100: 1 cable recto de 2,4 m con entrada dual izquierda/derecha.",
+        "ATH-M50x: 3 cables desmontables (rizado, 3 m recto y 1,2 m recto) + funda."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Veredicto de compra: cuál encaja mejor en tu estudio",
+    "paragraphs": [
+      "Elige los Røde NTH-100 si tus auriculares se quedan fijos sobre el escritorio, grabas o editas episodios largos de forma habitual y buscas la máxima comodidad térmica junto a una reproducción vocal natural.",
+      "Quédate con los Audio-Technica ATH-M50x si viajas con tu grabadora portátil en mochila, si grabas entrevistas con una copa girada fuera del oído, o si además de hacer podcast produces música y quieres unos auriculares plegables con tres cables incluidos."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Valen ambos modelos para conectarlos directamente a una Zoom PodTrak P4 o Focusrite Scarlett?",
+      "answer": "Sí. Sus impedancias de 32 Ω (Røde) y 38 Ω (Audio-Technica) son muy fáciles de mover para cualquier interfaz USB, grabadora portátil o salida de ordenador sin necesidad de amplificador externo."
+    },
+    {
+      "question": "¿Se pueden cambiar las almohadillas de ambos cuando se desgasten?",
+      "answer": "Sí, tanto Røde como Audio-Technica venden almohadillas de repuesto originales y también existen recambios compatibles en Amazon, incluyendo almohadillas de terciopelo o gel para los ATH-M50x."
+    },
+    {
+      "question": "¿Cuál se nota más discreto si grabo videopodcast en cámara?",
+      "answer": "Los dos tienen un diseño sobrio en negro mate que funciona bien en vídeo, aunque el perfil ligeramente más delgado de las copas del NTH-100 sobresale un poco menos de los laterales de la cabeza que la bisagra plegable del M50x."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-auriculares-estudio-podcast",
+    "impedancia-auriculares-estudio-32-80-250-ohmios",
+    "auriculares-cerrados-vs-abiertos-podcast",
+    "que-son-lufs-volumen-estandar-podcast-spotify-youtube",
+    "mejores-microfonos-podcast",
+    "mejores-microfonos-inalambricos-solapa-podcast"
+  ]
+}
