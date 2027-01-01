@@ -11,6 +11,7 @@ import HeroPodcastStage from "@/components/home/HeroPodcastStage";
 import CurvedMarqueeDivider from "@/components/home/CurvedMarqueeDivider";
 import StickyMicScrollSection from "@/components/home/StickyMicScrollSection";
 import StudioLineupShowcase from "@/components/home/StudioLineupShowcase";
+import AmazonHomeShowcase from "@/components/home/AmazonHomeShowcase";
 import PodcastStudioConfigurator from "@/components/PodcastStudioConfigurator";
 
 export const revalidate = 86400;
@@ -110,6 +111,9 @@ export default function HomePage() {
 
       {/* 5. Juno 3-Format Studio Lineup Showcase */}
       <StudioLineupShowcase />
+
+      {/* 5.5 Live Amazon Creators ES Star Gear Showcase */}
+      <AmazonHomeShowcase />
 
       {/* 6. Mandatory Visual Gallery: EXCLUSIVELY the 20 Day-1 Transactional Articles with Real WebP Photos */}
       {featuredWithPhotos.length > 0 && (

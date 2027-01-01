@@ -12,6 +12,8 @@ interface AmazonButtonProps extends AmazonLinkSpec {
   label?: string;
   compact?: boolean;
   className?: string;
+  liveUrl?: string | null;
+  regionOverride?: AmazonStoreRegion;
 }
 
 export default function AmazonButton({
@@ -22,27 +24,34 @@ export default function AmazonButton({
   label,
   compact = false,
   className = "",
+  liveUrl,
+  regionOverride,
 }: AmazonButtonProps) {
-  const [region, setRegion] = useState<AmazonStoreRegion>("ES");
+  const [detectedRegion, setDetectedRegion] = useState<AmazonStoreRegion>("ES");
 
   useEffect(() => {
-    setRegion(detectUserAmazonRegion());
+    if (regionOverride) return;
+    setDetectedRegion(detectUserAmazonRegion());
     const onChange = (e: Event) => {
       const detail = (e as CustomEvent<AmazonStoreRegion>).detail;
-      if (detail === "ES" || detail === "US") setRegion(detail);
+      if (detail === "ES" || detail === "US") setDetectedRegion(detail);
     };
     window.addEventListener("medp-region-change", onChange);
     return () => window.removeEventListener("medp-region-change", onChange);
-  }, []);
+  }, [regionOverride]);
 
-  const href = buildAmazonUrl({ queryES, queryUS, asinES, asinUS }, region);
+  const region = regionOverride || detectedRegion;
+  const href =
+    region === "ES" && liveUrl
+      ? liveUrl
+      : buildAmazonUrl({ queryES, queryUS, asinES, asinUS }, region);
   const storeName = region === "ES" ? "Amazon España" : "Amazon USA/Latam";
 
   return (
     <a
       href={href}
       target="_blank"
-      rel="nofollow sponsored"
+      rel="nofollow sponsored noopener noreferrer"
       className={`inline-flex items-center justify-center gap-2 rounded-full bg-[#231812] font-extrabold text-[#faf4ed] shadow-sm transition-all hover:-translate-y-0.5 hover:bg-[#3d2a20] ${
         compact ? "px-4 py-2 text-xs" : "px-5 py-3 text-xs sm:text-sm"
       } ${className}`}

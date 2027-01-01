@@ -1,8 +1,26 @@
 import Link from "next/link";
 import ReadingProgress from "@/components/ReadingProgress";
-import AmazonProductCard from "@/components/AmazonProductCard";
+import AmazonLiveComparisonBlock from "@/components/AmazonLiveComparisonBlock";
 import { getClusterById, LEGAL_OWNER, SITE_DOMAIN, SITE_NAME, SITE_URL } from "@/lib/site";
-import { SUBTYPE_LABELS, type ArticleCardDTO, type ArticleData } from "@/lib/types";
+import { SUBTYPE_LABELS, type ArticleCardDTO, type ArticleData, type ArticleTable } from "@/lib/types";
+
+const STATIC_PRICE_COL_RE =
+  /^(precio(\s+(aprox\.?|aproximado|orientativo|estimado))?|rango\s+de\s+precio)$/i;
+
+function sanitizeTableNoStaticPrices(table: ArticleTable): ArticleTable {
+  const dropIndices = new Set<number>();
+  table.headers.forEach((h, i) => {
+    if (STATIC_PRICE_COL_RE.test(h.trim())) {
+      dropIndices.add(i);
+    }
+  });
+  if (dropIndices.size === 0) return table;
+  return {
+    ...table,
+    headers: table.headers.filter((_, i) => !dropIndices.has(i)),
+    rows: table.rows.map((row) => row.filter((_, i) => !dropIndices.has(i))),
+  };
+}
 
 function slugifyId(text: string, idx: number): string {
   const base = text
@@ -279,54 +297,53 @@ export default function ArticleLayout({
             )}
 
             {/* Comparison Table */}
-            {article.comparisonTable && article.comparisonTable.rows.length > 0 && (
-              <section id="tabla-comparativa" className="scroll-mt-24">
-                <h2 className="font-display text-2xl font-black tracking-tight text-[#231812] sm:text-3xl">
-                  {article.comparisonTable.caption || "Tabla Comparativa Técnica"}
-                </h2>
-                <div className="mt-4 medp-table-wrap">
-                  <table className="medp-table">
-                    <thead>
-                      <tr>
-                        {article.comparisonTable.headers.map((h) => (
-                          <th key={h}>{h}</th>
-                        ))}
-                      </tr>
-                    </thead>
-                    <tbody>
-                      {article.comparisonTable.rows.map((row, rIdx) => (
-                        <tr key={rIdx}>
-                          {row.map((cell, cIdx) => (
-                            <td key={cIdx} className={cIdx === 0 ? "font-bold text-[#231812]" : ""}>
-                              {cell}
-                            </td>
+            {article.comparisonTable && article.comparisonTable.rows.length > 0 && (() => {
+              const safeTable = sanitizeTableNoStaticPrices(article.comparisonTable);
+              return (
+                <section id="tabla-comparativa" className="scroll-mt-24">
+                  <h2 className="font-display text-2xl font-black tracking-tight text-[#231812] sm:text-3xl">
+                    {safeTable.caption || "Tabla Comparativa Técnica"}
+                  </h2>
+                  <div className="mt-4 medp-table-wrap">
+                    <table className="medp-table">
+                      <thead>
+                        <tr>
+                          {safeTable.headers.map((h) => (
+                            <th key={h}>{h}</th>
                           ))}
                         </tr>
-                      ))}
-                    </tbody>
-                  </table>
-                </div>
-              </section>
-            )}
+                      </thead>
+                      <tbody>
+                        {safeTable.rows.map((row, rIdx) => (
+                          <tr key={rIdx}>
+                            {row.map((cell, cIdx) => (
+                              <td key={cIdx} className={cIdx === 0 ? "font-bold text-[#231812]" : ""}>
+                                {cell}
+                              </td>
+                            ))}
+                          </tr>
+                        ))}
+                      </tbody>
+                    </table>
+                  </div>
+                </section>
+              );
+            })()}
 
-            {/* Products Analyzed */}
+            {/* Products Analyzed (Amazon Creators ES Live + Cards/Table Toggle) */}
             {article.products && article.products.length > 0 && (
-              <section id="modelos-analizados" className="scroll-mt-24 space-y-5">
-                <h2 className="font-display text-2xl font-black tracking-tight text-[#231812] sm:text-3xl">
-                  {article.type === "transactional"
+              <AmazonLiveComparisonBlock
+                products={article.products}
+                heading={
+                  article.type === "transactional"
                     ? article.transactionalSubtype === "single-product"
                       ? "Análisis Detallado del Equipo y Alternativas Reales"
                       : article.transactionalSubtype === "vs-comparison"
                         ? "Equipos Comparados y Enlaces en Amazon"
                         : "Modelos Analizados y Recomendados en Amazon"
-                    : "Equipo de Estudio Recomendado en Amazon"}
-                </h2>
-                <div className="space-y-5">
-                  {article.products.map((prod, idx) => (
-                    <AmazonProductCard key={prod.name} product={prod} index={idx} />
-                  ))}
-                </div>
-              </section>
+                    : "Equipo de Estudio Recomendado en Amazon"
+                }
+              />
             )}
 
             {/* Structured Editorial Sections */}
@@ -374,30 +391,33 @@ export default function ArticleLayout({
                     </div>
                   )}
 
-                  {sec.table && sec.table.rows.length > 0 && (
-                    <div className="medp-table-wrap">
-                      <table className="medp-table">
-                        <thead>
-                          <tr>
-                            {sec.table.headers.map((h) => (
-                              <th key={h}>{h}</th>
-                            ))}
-                          </tr>
-                        </thead>
-                        <tbody>
-                          {sec.table.rows.map((row, rIdx) => (
-                            <tr key={rIdx}>
-                              {row.map((cell, cIdx) => (
-                                <td key={cIdx} className={cIdx === 0 ? "font-bold text-[#231812]" : ""}>
-                                  {cell}
-                                </td>
+                  {sec.table && sec.table.rows.length > 0 && (() => {
+                    const safeSecTable = sanitizeTableNoStaticPrices(sec.table);
+                    return (
+                      <div className="medp-table-wrap">
+                        <table className="medp-table">
+                          <thead>
+                            <tr>
+                              {safeSecTable.headers.map((h) => (
+                                <th key={h}>{h}</th>
                               ))}
                             </tr>
-                          ))}
-                        </tbody>
-                      </table>
-                    </div>
-                  )}
+                          </thead>
+                          <tbody>
+                            {safeSecTable.rows.map((row, rIdx) => (
+                              <tr key={rIdx}>
+                                {row.map((cell, cIdx) => (
+                                  <td key={cIdx} className={cIdx === 0 ? "font-bold text-[#231812]" : ""}>
+                                    {cell}
+                                  </td>
+                                ))}
+                              </tr>
+                            ))}
+                          </tbody>
+                        </table>
+                      </div>
+                    );
+                  })()}
                 </section>
               );
             })}
